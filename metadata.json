@@ -1,0 +1,6 @@
+{
+  "name": "SAS Pintar - MauPintar Bimbingan Belajar",
+  "description": "Aplikasi web persiapan Sumatif Akhir Semester (SAS) Ganjil Kelas 11 SMA Jurusan IPS Kurikulum Merdeka Fase F dengan 14 mata pelajaran, 420 soal berilustrasi, modul materi inti multi-bab, kartu bukti PNG berstempel anti-edit AI, printout PDF seluruh mapel, asisten dubbing suara, dan sinkronisasi Google Drive & Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
