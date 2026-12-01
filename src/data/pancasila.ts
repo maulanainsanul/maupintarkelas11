@@ -20,6 +20,12 @@ export const pancasilaSubject: Subject = {
       illustrationId: 'pancasila-ideologi-terbuka',
       summary:
         'Pancasila merupakan dasar negara, pandangan hidup bangsa, sekaligus ideologi terbuka yang mampu berinteraksi dengan perkembangan zaman tanpa mengubah nilai dasarnya.',
+      readingPassage: {
+        title: 'Teks Pokok: Alinea IV Pembukaan UUD NRI Tahun 1945 & Dimensi Ideologi',
+        source: 'Buku Paket Pendidikan Pancasila Kelas XI Kemendikbudristek & BPIP',
+        excerpt:
+          '"...maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-Undang Dasar Negara Indonesia, yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat dengan berdasar kepada Ketuhanan Yang Maha Esa, Kemanusiaan yang adil dan beradab, Persatuan Indonesia, dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, serta dengan mewujudkan suatu keadilan sosial bagi seluruh rakyat Indonesia."',
+      },
       numberedPoints: [
         {
           heading: 'Keterkaitan Antarsila dalam Pancasila',
@@ -46,6 +52,15 @@ export const pancasilaSubject: Subject = {
           detail:
             'Keterbukaan Pancasila bukan kebebasan mutlak; pembaruan tidak boleh bertentangan dengan stabilitas nasional yang dinamis, larangan terhadap komunisme/Marxisme-Leninisme (TAP MPRS No. XXV/MPRS/1966), serta larangan separatisme dan radikalisme.',
         },
+        {
+          heading: 'Lima Kedudukan Utama Pancasila dalam Bernegara',
+          detail:
+            'Selain sebagai ideologi terbuka, Pancasila berkedudukan sebagai: (1) Dasar Negara (staatfundamentalnorm), (2) Pandangan Hidup Bangsa (way of life), (3) Sumber dari Segala Sumber Hukum Negara (Pasal 2 UU No. 12/2011), (4) Kepribadian Bangsa, dan (5) Perjanjian Luhur pendiri bangsa.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Modul Pendamping SMA Sidoarjo: Nilai Instrumental Pancasila di tingkat daerah diwujudkan melalui Peraturan Daerah (Perda) Kabupaten Sidoarjo, seperti Perda Penyelenggaraan Pendidikan dan Perda Perlindungan Lahan Pertanian Pangan Berkelanjutan.',
+        'Ingat pembeda di soal SAS: Nilai Dasar/Instrumental/Praksis adalah tingkatan operasional nilai, sedangkan Realitas/Idealisme/Fleksibilitas adalah tiga dimensi keterbukaan ideologi menurut Alfian.',
       ],
       visualTables: [
         {
@@ -85,6 +100,12 @@ export const pancasilaSubject: Subject = {
       illustrationId: 'pancasila-demokrasi-uud',
       summary:
         'Indonesia menganut demokrasi konstitusional (Demokrasi Pancasila) yang berlandaskan kedaulatan rakyat menurut UUD NRI Tahun 1945 melalui mekanisme pemilu langsung, umum, bebas, rahasia, jujur, dan adil.',
+      readingPassage: {
+        title: 'Kutipan Pasal Konstitusional: Pasal 1(2)-(3), Pasal 22E(1) & Pasal 28E(3) UUD 1945',
+        source: 'Naskah UUD NRI Tahun 1945 (JDIH Setneg & Buku Pendidikan Pancasila XI)',
+        excerpt:
+          'Pasal 1 ayat (2): "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar."\nPasal 1 ayat (3): "Negara Indonesia adalah negara hukum."\nPasal 22E ayat (1): "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali."\nPasal 28E ayat (3): "Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat."',
+      },
       numberedPoints: [
         {
           heading: 'Hakikat Kedaulatan Rakyat (Pasal 1 Ayat 2 UUD NRI 1945)',
@@ -111,6 +132,15 @@ export const pancasilaSubject: Subject = {
           detail:
             'Kekuasaan terdistribusi melalui mekanisme checks and balances antara Presiden (eksekutif), DPR & DPD (legislatif), serta MA & MK (yudikatif), disertai peran KPU sebagai penyelenggara pemilu mandiri.',
         },
+        {
+          heading: 'Hak & Kewajiban Warga Negara (Pasal 27–34 UUD NRI 1945) & 10 Pilar Demokrasi',
+          detail:
+            'Hak dan kewajiban warga negara mencakup kesamaan hukum dan pemerintahan (Pasal 27 ayat 1), penghidupan layak (Pasal 27 ayat 2), bela negara (Pasal 27 ayat 3 & Pasal 30), pendidikan (Pasal 31), serta jaminan sosial (Pasal 34). Menurut Ahmad Sanusi, Demokrasi Pancasila berdiri di atas 10 pilar termasuk berketuhanan, berkecerdasan, berkedaulatan rakyat, rule of law, dan pemisahan kekuasaan.',
+        },
+      ],
+      companionNotes: [
+        'Praktik Demokrasi Sekolah & Daerah Sidoarjo: Siswa SMA usia 17 tahun di Sidoarjo berpartisipasi sebagai pemilih pemula pada Pilkada Bupati/Gubernur dengan prinsip LUBER JURDIL serta musyawarah forum OSIS/MPK.',
+        'Bedakan kewenangan Yudikatif: Mahkamah Konstitusi (MK) menguji Undang-Undang terhadap UUD 1945 dan sengketa pemilu; Mahkamah Agung (MA) menguji peraturan di bawah UU (seperti PP/Perpres/Perda) terhadap UU.',
       ],
       visualTables: [
         {
@@ -151,6 +181,12 @@ export const pancasilaSubject: Subject = {
       illustrationId: 'pancasila-harmoni-hukum',
       summary:
         'Keberagaman suku, agama, ras, dan antargolongan (SARA) di Indonesia diikat oleh semboyan Bhinneka Tunggal Ika serta ditegakkan melalui kesadaran dan kepatuhan warga terhadap norma hukum yang adil.',
+      readingPassage: {
+        title: 'Kutipan Pasal 7 UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022',
+        source: 'Buku Paket Pendidikan Pancasila Kelas XI Kemendikbudristek',
+        excerpt:
+          'Jenis dan hierarki Peraturan Perundang-undangan terdiri atas: (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, (2) Ketetapan Majelis Permusyawaratan Rakyat, (3) Undang-Undang / Peraturan Pemerintah Pengganti Undang-Undang, (4) Peraturan Pemerintah, (5) Peraturan Presiden, (6) Peraturan Daerah Provinsi, dan (7) Peraturan Daerah Kabupaten/Kota.',
+      },
       numberedPoints: [
         {
           heading: 'Makna Harmoni dalam Keberagaman',
@@ -177,6 +213,15 @@ export const pancasilaSubject: Subject = {
           detail:
             'Diwujudkan dengan mematuhi tata tertib sekolah, menaati aturan lalu lintas, membayar pajak tepat waktu, menjaga fasilitas umum, serta menolak praktik suap atau perundungan.',
         },
+        {
+          heading: 'Sistem Peradilan RI & Strategi Menghadapi ATHG Ipoleksosbudhankam',
+          detail:
+            'Kekuasaan kehakiman dilaksanakan oleh Mahkamah Agung beserta 4 lingkungan peradilan di bawahnya (Peradilan Umum, Agama, Militer, Tata Usaha Negara/PTUN) serta Mahkamah Konstitusi. Untuk menjaga NKRI, masyarakat mewaspadai Ancaman, Tantangan, Hambatan, dan Gangguan (ATHG) di bidang ideologi, politik, ekonomi, sosial budaya, dan pertahanan keamanan (Ipoleksosbudhankam).',
+        },
+      ],
+      companionNotes: [
+        'Bekal Konteks Sidoarjo: Masyarakat Kabupaten Sidoarjo bersifat heterogen (Jawa Arekan, Madura, pendatang industri & mahasiswa). Harmoni sosial terjaga melalui gotong royong kampung, forum kerukunan umat beragama, dan kepatuhan Perda ketertiban umum.',
+        'Ingat prinsip hierarki: Perda Kabupaten Sidoarjo tidak boleh bertentangan dengan Perda Provinsi Jawa Timur maupun Undang-Undang Nasional.',
       ],
       visualTables: [
         {
@@ -236,15 +281,27 @@ export const pancasilaSubject: Subject = {
   officialSources: [
     {
       title: 'Pendidikan Pancasila untuk SMA/MA/SMK/MAK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek & BPIP (Sri Cahyati, Siti Nurjanah, Ali Usman)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen & BPIP (Sri Cahyati, Siti Nurjanah, Ali Usman)',
       description: 'Buku teks resmi Kurikulum Merdeka materi Pancasila, UUD 1945, Demokrasi, dan Taat Hukum.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'JDIH Sekretariat Negara & Naskah Resmi UUD NRI Tahun 1945',
       publisher: 'Kementerian Sekretariat Negara RI',
       description: 'Referensi pasal UUD NRI 1945 dan UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan.',
       url: 'https://jdih.setneg.go.id',
+    },
+    {
+      title: 'Kompas Skola — Materi & Latihan Soal Pendidikan Pancasila SMA',
+      publisher: 'Kompas.com Edukasi',
+      description: 'Artikel penjelasan populer tentang Pancasila ideologi terbuka, demokrasi konstitusional, dan peradilan RI.',
+      url: 'https://www.kompas.com/skola',
+    },
+    {
+      title: 'JDIH Kabupaten Sidoarjo — Produk Hukum & Perda Daerah',
+      publisher: 'Pemerintah Kabupaten Sidoarjo',
+      description: 'Contoh nyata penerapan Nilai Instrumental Pancasila melalui Perda Kabupaten Sidoarjo.',
+      url: 'https://jdih.sidoarjokab.go.id',
     },
   ],
   questions: [

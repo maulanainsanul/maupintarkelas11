@@ -153,7 +153,7 @@ export function StudyView({
               className="mc-btn mc-btn-gold px-3 py-1.5 text-xs"
             >
               <FileDown className="w-4 h-4" />
-              <span>Unduh Semua (14 Mapel · PDF)</span>
+              <span>Unduh Semua ({subjects.length} Mapel · PDF)</span>
             </button>
           </div>
         </div>
@@ -302,6 +302,25 @@ export function StudyView({
                 {ch.summary}
               </p>
 
+              {ch.readingPassage && (
+                <div className="bg-[#fffdf6] border-2 border-[#3a352c] p-4 space-y-2 shadow-[3px_3px_0_rgba(24,26,31,0.16)]">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#d4cbb8] pb-1.5">
+                    <span className="font-mono text-[11px] font-bold text-[#8f221d] uppercase">
+                      KUTIPAN BACAAN ASLI BUKU PAKET &amp; TEKS ACUAN
+                    </span>
+                    <span className="font-mono text-[11px] text-[#524d42]">
+                      {ch.readingPassage.source}
+                    </span>
+                  </div>
+                  <div className="font-display font-bold text-sm text-[#181a1f]">
+                    {ch.readingPassage.title}
+                  </div>
+                  <p className="text-xs sm:text-sm text-[#2a2722] leading-relaxed whitespace-pre-line">
+                    {ch.readingPassage.excerpt}
+                  </p>
+                </div>
+              )}
+
               <ChapterIllustration
                 illustrationId={ch.illustrationId}
                 title={ch.title}
@@ -331,6 +350,22 @@ export function StudyView({
                   ))}
                 </div>
               </div>
+
+              {ch.companionNotes && ch.companionNotes.length > 0 && (
+                <div className="bg-[#eef6ea] border-2 border-[#2f6c1e] p-4 space-y-2">
+                  <div className="font-mono text-xs font-bold text-[#1d4d12] uppercase">
+                    MODUL PENDAMPING SISWA &amp; KONTEKS DAERAH SIDOARJO
+                  </div>
+                  <ul className="space-y-1.5 text-xs sm:text-sm text-[#181a1f]">
+                    {ch.companionNotes.map((note, nIdx) => (
+                      <li key={nIdx} className="flex items-start gap-2">
+                        <span className="font-mono font-bold text-[#3b8526]">▸</span>
+                        <span>{note}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               {/* Visual Tables */}
               {ch.visualTables.length > 0 && (
@@ -445,9 +480,14 @@ export function StudyView({
 
       {/* Official Sources */}
       <section className="mc-panel p-5 space-y-3">
-        <h3 className="font-display font-extrabold text-base text-[#181a1f]">
-          Sumber Resmi Kemendikbudristek, Kemenag &amp; Rujukan Akademik
-        </h3>
+        <div>
+          <h3 className="font-display font-extrabold text-base text-[#181a1f]">
+            Sumber Buku Paket Resmi &amp; Rekomendasi Portal Latihan Soal Terpercaya (Sidoarjo &amp; Nasional)
+          </h3>
+          <p className="text-xs text-[#524d42] mt-0.5">
+            Gunakan tautan resmi di bawah ini untuk mengunduh buku paket Kemendikbudristek/Kemenag, mengakses modul ajar guru SMA, serta berlatih bank soal terpercaya yang selaras dengan materi sekolah di Sidoarjo.
+          </p>
+        </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {subject.officialSources.map((src, idx) => (
             <div key={idx} className="mc-panel-subtle p-3.5 flex flex-col justify-between gap-2">

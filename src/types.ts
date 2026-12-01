@@ -14,7 +14,9 @@ export type SubjectTexture =
   | 'mc-tex-quartz'
   | 'mc-tex-obsidian'
   | 'mc-tex-iron'
-  | 'mc-tex-prismarine';
+  | 'mc-tex-prismarine'
+  | 'mc-tex-amber'
+  | 'mc-tex-slate';
 
 export interface VisualTable {
   title: string;
@@ -34,13 +36,21 @@ export interface ChapterExample {
   sasKey: string;
 }
 
+export interface ReadingPassage {
+  title: string;
+  source: string;
+  excerpt: string;
+}
+
 export interface Chapter {
   id: string;
   number: number;
   title: string;
   illustrationId: string;
   summary: string;
+  readingPassage?: ReadingPassage;
   numberedPoints: ChapterPoint[];
+  companionNotes?: string[];
   visualTables: VisualTable[];
   examples: ChapterExample[];
   goldenRuleTitle: string;
@@ -77,7 +87,7 @@ export interface Subject {
   code: string;
   name: string;
   shortName: string;
-  category: 'Wajib' | 'Peminatan IPS' | 'Pilihan / Vokasi';
+  category: 'Wajib' | 'Peminatan IPS' | 'Pilihan / Vokasi' | 'Muatan Lokal Jatim';
   audioLang: AudioLang;
   texture: SubjectTexture;
   accentHex: string;
@@ -98,7 +108,11 @@ export type ViolationType =
   | 'split_screen'
   | 'copy_paste'
   | 'context_menu'
-  | 'shortcut_blocked';
+  | 'shortcut_blocked'
+  | 'devtools_open'
+  | 'screenshot_attempt'
+  | 'page_reload'
+  | 'drag_select';
 
 export interface ViolationRecord {
   id: string;
@@ -144,6 +158,7 @@ export interface ExamSubmission {
   submittedAt: string;
   sealCode: string;
   sealHash: string;
+  serverAuthSig?: string;
   answers: SubmittedAnswerDetail[];
 }
 

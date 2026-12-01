@@ -240,12 +240,14 @@ export default function App() {
         )}
       </main>
 
-      <LearningAssistant
-        route={route}
-        subjectName={activeSubject?.name}
-        chapterTitle={route === 'study' ? studyChapterTitle : undefined}
-        questionPrompt={route === 'exam' ? examQuestionPrompt : undefined}
-      />
+      {route !== 'exam' && (
+        <LearningAssistant
+          route={route}
+          subjectName={activeSubject?.name}
+          chapterTitle={route === 'study' ? studyChapterTitle : undefined}
+          questionPrompt={undefined}
+        />
+      )}
 
       <Footer />
 

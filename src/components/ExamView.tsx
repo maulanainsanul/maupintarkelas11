@@ -6,9 +6,11 @@ import {
   ChevronRight,
   Clock,
   Flag,
+  Lock,
   Maximize2,
   Send,
   ShieldAlert,
+  Shuffle,
   Volume2,
   VolumeX,
 } from 'lucide-react';
@@ -87,12 +89,43 @@ export function ExamView({
   onQuestionPromptChange,
 }: ExamViewProps) {
   const totalDurationSec = mode === 'full' ? 45 * 60 : 15 * 60;
+  const lockStorageKey = `saspintar_exam_lock_${subject.id}_${studentName.trim().toLowerCase()}`;
+
+  const initialLock = useMemo(() => {
+    if (typeof window === 'undefined') return null;
+    try {
+      const raw = sessionStorage.getItem(lockStorageKey);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw) as {
+        sessionId?: string;
+        startedAt?: number;
+        violations?: ViolationRecord[];
+      };
+      const priorViolations = Array.isArray(parsed.violations) ? parsed.violations : [];
+      const reloadEntry: ViolationRecord = {
+        id: `viol-reload-${Date.now()}`,
+        type: 'page_reload',
+        label: 'Muat Ulang Halaman Ujian',
+        timestamp: new Date().toISOString(),
+        detail: 'Siswa me-refresh browser saat sesi kuis sedang aktif',
+      };
+      return {
+        sessionId: parsed.sessionId,
+        startedAt: parsed.startedAt,
+        violations: [...priorViolations, reloadEntry],
+      };
+    } catch {
+      return null;
+    }
+  }, [lockStorageKey]);
+
   const sessionIdRef = useRef<string>(
-    typeof crypto !== 'undefined' && crypto.randomUUID
-      ? crypto.randomUUID()
-      : `sess-${Date.now()}-${Math.random().toString(16).slice(2, 8)}`
+    initialLock?.sessionId ||
+      (typeof crypto !== 'undefined' && crypto.randomUUID
+        ? crypto.randomUUID()
+        : `sess-${Date.now()}-${Math.random().toString(16).slice(2, 8)}`)
   );
-  const startTimeRef = useRef<number>(Date.now());
+  const startTimeRef = useRef<number>(initialLock?.startedAt || Date.now());
   const submittingRef = useRef<boolean>(false);
   const lastViolationTsRef = useRef<Record<string, number>>({});
 
@@ -109,8 +142,14 @@ export function ExamView({
     Array(examQuestions.length).fill(false)
   );
   const [remainingSec, setRemainingSec] = useState(totalDurationSec);
-  const [violations, setViolations] = useState<ViolationRecord[]>([]);
-  const [warningToast, setWarningToast] = useState<string | null>(null);
+  const [violations, setViolations] = useState<ViolationRecord[]>(
+    () => initialLock?.violations || []
+  );
+  const [warningToast, setWarningToast] = useState<string | null>(() =>
+    initialLock
+      ? 'Terdeteksi muat ulang halaman (refresh) di tengah ujian. Pelanggaran telah dilampirkan!'
+      : null
+  );
   const [needsFullscreenResume, setNeedsFullscreenResume] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -123,12 +162,30 @@ export function ExamView({
   const selectedRef = useRef<(number | null)[]>(selectedAnswers);
   selectedRef.current = selectedAnswers;
 
+  // Persist active session lock + violations in sessionStorage to prevent refresh bypass
+  useEffect(() => {
+    if (typeof window === 'undefined' || submittingRef.current) return;
+    try {
+      sessionStorage.setItem(
+        lockStorageKey,
+        JSON.stringify({
+          sessionId: sessionIdRef.current,
+          startedAt: startTimeRef.current,
+          violations,
+        })
+      );
+    } catch {
+      // ignore storage failure
+    }
+  }, [lockStorageKey, violations]);
+
   const recordViolation = useCallback(
     (type: ViolationType, label: string, detail: string) => {
       if (submittingRef.current) return;
       const now = Date.now();
+      const cooldown = type === 'window_blur' || type === 'devtools_open' ? 2500 : 1200;
       const last = lastViolationTsRef.current[type] || 0;
-      if (now - last < 1200) return;
+      if (now - last < cooldown) return;
       lastViolationTsRef.current[type] = now;
 
       mcSound.violation();
@@ -140,7 +197,9 @@ export function ExamView({
         detail,
       };
       setViolations((prev) => [...prev, entry]);
-      setWarningToast(`Peringatan Kejujuran: ${label} (${detail})`);
+      setWarningToast(
+        `KECURANGAN TERDETEKSI: ${label} (${detail}). Pelanggaran ini otomatis tercatat di kartu foto!`
+      );
     },
     []
   );
@@ -150,86 +209,180 @@ export function ExamView({
     if (!useFullscreen || typeof document === 'undefined') return;
     if (document.documentElement.requestFullscreen && !document.fullscreenElement) {
       document.documentElement.requestFullscreen().catch(() => {
-        // Ignore if browser rejects programmatic fullscreen
+        // Ignore if browser blocks programmatic fullscreen
       });
     }
   }, [useFullscreen]);
 
-  // Honesty Monitor Listeners
+  // Warn before accidental tab close/reload during active exam
   useEffect(() => {
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (submittingRef.current) return;
+      e.preventDefault();
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', onBeforeUnload);
+    return () => window.removeEventListener('beforeunload', onBeforeUnload);
+  }, []);
+
+  // Super-Strict Multi-Layer Honesty Monitor Listeners
+  useEffect(() => {
+    const checkViewportAnomalies = () => {
+      if (typeof window === 'undefined') return;
+      if (
+        window.screen?.availWidth >= 900 &&
+        window.innerWidth < window.screen.availWidth * 0.62
+      ) {
+        recordViolation(
+          'split_screen',
+          'Indikasi Layar Terbelah / Resize',
+          `Lebar jendela menyusut ke ${window.innerWidth}px (split-screen)`
+        );
+      }
+      if (
+        window.outerWidth > 0 &&
+        window.innerWidth > 0 &&
+        (window.outerWidth - window.innerWidth > 200 ||
+          window.outerHeight - window.innerHeight > 240)
+      ) {
+        recordViolation(
+          'devtools_open',
+          'Indikasi DevTools / Konsol Terbuka',
+          'Selisih dimensi luar-dalam jendela mencurigakan'
+        );
+      }
+    };
+
     const onVisibility = () => {
-      if (document.hidden) {
-        recordViolation('tab_switch', 'Berpindah Tab / Aplikasi', 'Tab browser disembunyikan saat ujian');
+      if (document.hidden || document.visibilityState !== 'visible') {
+        recordViolation(
+          'tab_switch',
+          'Berpindah Tab / Aplikasi',
+          'Tab browser disembunyikan atau berpindah jendela saat ujian'
+        );
       }
     };
     const onBlur = () => {
-      recordViolation('window_blur', 'Jendela Kehilangan Fokus', 'Pengguna beralih ke jendela/aplikasi lain');
+      recordViolation(
+        'window_blur',
+        'Jendela Kehilangan Fokus',
+        'Pengguna keluar dari fokus jendela ujian'
+      );
     };
     const onFullscreenChange = () => {
       if (useFullscreen && !document.fullscreenElement && !submittingRef.current) {
         setNeedsFullscreenResume(true);
-        recordViolation('fullscreen_exit', 'Keluar Layar Penuh', 'Mode fullscreen dimatikan sebelum ujian selesai');
+        recordViolation(
+          'fullscreen_exit',
+          'Keluar Mode Layar Penuh',
+          'Layar penuh dimatikan sebelum ujian selesai'
+        );
       } else if (document.fullscreenElement) {
         setNeedsFullscreenResume(false);
-      }
-    };
-    const onResize = () => {
-      if (
-        typeof window !== 'undefined' &&
-        window.screen?.availWidth >= 900 &&
-        window.innerWidth < window.screen.availWidth * 0.56
-      ) {
-        recordViolation(
-          'split_screen',
-          'Indikasi Layar Terbelah',
-          `Lebar jendela menyusut ke ${window.innerWidth}px (split-screen)`
-        );
       }
     };
     const onCopyPaste = (e: ClipboardEvent) => {
       e.preventDefault();
       recordViolation('copy_paste', 'Aksi Salin/Tempel Diblokir', `Percobaan ${e.type} teks ujian`);
     };
+    const onSelectOrDrag = (e: Event) => {
+      e.preventDefault();
+      recordViolation(
+        'drag_select',
+        'Blokir Seleksi / Seret Teks',
+        `Percobaan ${e.type === 'dragstart' ? 'drag konten' : 'blok seleksi teks'} soal`
+      );
+    };
     const onContextMenu = (e: MouseEvent) => {
       e.preventDefault();
       recordViolation('context_menu', 'Klik Kanan Diblokir', 'Membuka menu konteks saat ujian');
     };
+    const onBeforePrint = () => {
+      recordViolation(
+        'screenshot_attempt',
+        'Percobaan Cetak / Print Layar',
+        'Dialog cetak browser terdeteksi saat ujian'
+      );
+    };
     const onKeyDown = (e: KeyboardEvent) => {
       const key = e.key.toLowerCase();
       const mod = e.ctrlKey || e.metaKey;
-      const blockedModKeys = ['c', 'v', 'x', 'u', 's', 'p', 'a'];
+      const blockedModKeys = ['c', 'v', 'x', 'u', 's', 'p', 'a', 'f', 'g', 'r', 'w'];
       const isDevTools =
-        key === 'f12' || (mod && e.shiftKey && ['i', 'j', 'c'].includes(key));
-      if (isDevTools || key === 'printscreen' || (mod && blockedModKeys.includes(key))) {
+        key === 'f12' ||
+        (mod && e.shiftKey && ['i', 'j', 'c', 'k', 's'].includes(key));
+      const isMetaAlone = key === 'meta' || key === 'os';
+      const isAltTab = e.altKey && key === 'tab';
+
+      if (
+        isDevTools ||
+        key === 'printscreen' ||
+        isMetaAlone ||
+        isAltTab ||
+        (mod && blockedModKeys.includes(key))
+      ) {
         e.preventDefault();
         recordViolation(
-          'shortcut_blocked',
-          'Pintasan Terlarang Diblokir',
-          `Tombol pintasan (${e.key}) diblokir oleh pengawas`
+          key === 'printscreen' ? 'screenshot_attempt' : 'shortcut_blocked',
+          key === 'printscreen' ? 'Percobaan Tangkapan Layar' : 'Pintasan Terlarang Diblokir',
+          `Tombol/pintasan (${e.key}) diblokir oleh pengawas`
+        );
+      }
+    };
+    const onKeyUp = (e: KeyboardEvent) => {
+      if (e.key.toLowerCase() === 'printscreen') {
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText('').catch(() => undefined);
+        }
+        recordViolation(
+          'screenshot_attempt',
+          'Percobaan Tangkapan Layar',
+          'Tombol PrintScreen ditekan saat sesi ujian'
         );
       }
     };
 
+    const monitorInterval = window.setInterval(() => {
+      if (submittingRef.current) return;
+      if (!document.hasFocus()) {
+        recordViolation(
+          'window_blur',
+          'Fokus Browser Hilang',
+          'Jendela ujian tidak berada di fokus utama'
+        );
+      }
+      checkViewportAnomalies();
+    }, 900);
+
     document.addEventListener('visibilitychange', onVisibility);
     window.addEventListener('blur', onBlur);
     document.addEventListener('fullscreenchange', onFullscreenChange);
-    window.addEventListener('resize', onResize);
+    window.addEventListener('resize', checkViewportAnomalies);
     document.addEventListener('copy', onCopyPaste);
     document.addEventListener('cut', onCopyPaste);
     document.addEventListener('paste', onCopyPaste);
+    document.addEventListener('selectstart', onSelectOrDrag);
+    document.addEventListener('dragstart', onSelectOrDrag);
     document.addEventListener('contextmenu', onContextMenu);
-    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('beforeprint', onBeforePrint);
+    window.addEventListener('keydown', onKeyDown, true);
+    window.addEventListener('keyup', onKeyUp, true);
 
     return () => {
+      window.clearInterval(monitorInterval);
       document.removeEventListener('visibilitychange', onVisibility);
       window.removeEventListener('blur', onBlur);
       document.removeEventListener('fullscreenchange', onFullscreenChange);
-      window.removeEventListener('resize', onResize);
+      window.removeEventListener('resize', checkViewportAnomalies);
       document.removeEventListener('copy', onCopyPaste);
       document.removeEventListener('cut', onCopyPaste);
       document.removeEventListener('paste', onCopyPaste);
+      document.removeEventListener('selectstart', onSelectOrDrag);
+      document.removeEventListener('dragstart', onSelectOrDrag);
       document.removeEventListener('contextmenu', onContextMenu);
-      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('beforeprint', onBeforePrint);
+      window.removeEventListener('keydown', onKeyDown, true);
+      window.removeEventListener('keyup', onKeyUp, true);
     };
   }, [recordViolation, useFullscreen]);
 
@@ -239,6 +392,14 @@ export function ExamView({
     setIsSubmitting(true);
     setShowSubmitModal(false);
     stopSpeaking();
+
+    if (typeof window !== 'undefined') {
+      try {
+        sessionStorage.removeItem(lockStorageKey);
+      } catch {
+        // ignore
+      }
+    }
 
     if (typeof document !== 'undefined' && document.fullscreenElement) {
       document.exitFullscreen().catch(() => undefined);
@@ -298,7 +459,7 @@ export function ExamView({
       submittedAt,
     });
 
-    const submission: ExamSubmission = {
+    let finalSubmission: ExamSubmission = {
       sessionId: sessionIdRef.current,
       studentName: studentName.trim(),
       gradeLabel: 'Kelas 11 IPS',
@@ -321,18 +482,24 @@ export function ExamView({
     };
 
     try {
-      await fetch('/api/submit-exam', {
+      const res = await fetch('/api/submit-exam', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(submission),
+        body: JSON.stringify(finalSubmission),
       });
+      if (res.ok) {
+        const data = (await res.json()) as { submission?: ExamSubmission };
+        if (data.submission) {
+          finalSubmission = data.submission;
+        }
+      }
     } catch {
-      // Even if network is offline, local submission + PNG generation remain intact
+      // Offline fallback keeps local submission + immediate PNG auto-download working
     }
 
     mcSound.submitSuccess();
-    onComplete(submission);
-  }, [attemptNumber, examQuestions, mode, onComplete, studentName, subject]);
+    onComplete(finalSubmission);
+  }, [attemptNumber, examQuestions, lockStorageKey, mode, onComplete, studentName, subject]);
 
   // Countdown Timer
   useEffect(() => {
@@ -401,12 +568,54 @@ export function ExamView({
   const optionLabels = ['A', 'B', 'C', 'D'];
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-4 select-none">
+    <div className="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-4 select-none relative">
+      {/* Fullscreen Exit Lock Overlay — blocks viewing questions outside fullscreen */}
+      {needsFullscreenResume && (
+        <div className="fixed inset-0 z-50 bg-[#181a1f]/95 flex items-center justify-center p-4">
+          <div className="mc-panel max-w-lg w-full p-6 space-y-4 text-center">
+            <div className="w-14 h-14 bg-[#8f221d] border-3 border-[#181a1f] text-[#ffd84d] mx-auto flex items-center justify-center">
+              <Lock className="w-7 h-7" />
+            </div>
+            <h2 className="font-display font-extrabold text-xl text-[#8a171b]">
+              Ujian Dikunci Sementara — Layar Penuh Terputus!
+            </h2>
+            <p className="text-sm text-[#3a352c]">
+              Sistem pengawas mendeteksi kamu keluar dari mode layar penuh. Kejadian ini sudah tercatat ke log pelanggaran (total:{' '}
+              <strong>{violations.length}</strong>) dan akan tercetak pada kartu bukti foto PNG.
+            </p>
+            <div className="flex flex-wrap justify-center gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => {
+                  document.documentElement.requestFullscreen?.().catch(() => undefined);
+                  setNeedsFullscreenResume(false);
+                }}
+                className="mc-btn mc-btn-emerald px-5 py-2.5 text-sm"
+              >
+                <Maximize2 className="w-4 h-4" />
+                <span>Kembali ke Layar Penuh &amp; Lanjutkan</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleFinalSubmit}
+                className="mc-btn mc-btn-crimson px-4 py-2.5 text-sm"
+              >
+                <span>Kumpulkan Sekarang</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Top Exam Control Bar */}
       <div className="mc-panel p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <div className="font-mono text-[11px] font-bold text-[#3b8526]">
-            SIMULASI SAS AKTIF · {studentName.toUpperCase()} · PERCOBAAN #{attemptNumber}
+          <div className="font-mono text-[11px] font-bold text-[#3b8526] flex flex-wrap items-center gap-2">
+            <span>SIMULASI SAS AKTIF · {studentName.toUpperCase()} · PERCOBAAN #{attemptNumber}</span>
+            <span className="inline-flex items-center gap-1 text-[#1f4896]">
+              <Shuffle className="w-3 h-3" />
+              <span>SOAL &amp; OPSI A/B/C/D TERACAK</span>
+            </span>
           </div>
           <h1 className="font-display font-extrabold text-base sm:text-xl text-[#181a1f]">
             {subject.name} ({mode === 'full' ? '30 Soal' : '10 Soal Acak'})
@@ -466,40 +675,20 @@ export function ExamView({
         </div>
       </div>
 
-      {/* Warning Toast / Fullscreen Prompt */}
-      {(warningToast || needsFullscreenResume) && (
+      {/* Warning Toast */}
+      {warningToast && (
         <div className="bg-[#8f221d] border-3 border-[#181a1f] text-white px-4 py-3 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold">
             <AlertTriangle className="w-5 h-5 text-[#ffd84d] shrink-0" />
-            <span>
-              {warningToast ||
-                'Mode layar penuh keluar. Klik tombol di kanan untuk kembali masuk layar penuh.'}
-            </span>
+            <span>{warningToast}</span>
           </div>
-          <div className="flex items-center gap-2">
-            {needsFullscreenResume && (
-              <button
-                type="button"
-                onClick={() => {
-                  document.documentElement.requestFullscreen?.().catch(() => undefined);
-                  setNeedsFullscreenResume(false);
-                }}
-                className="mc-btn mc-btn-gold px-3 py-1 text-xs"
-              >
-                <Maximize2 className="w-3.5 h-3.5" />
-                <span>Masuk Fullscreen</span>
-              </button>
-            )}
-            {warningToast && (
-              <button
-                type="button"
-                onClick={() => setWarningToast(null)}
-                className="mc-btn mc-btn-dark px-2.5 py-1 text-xs"
-              >
-                Tutup
-              </button>
-            )}
-          </div>
+          <button
+            type="button"
+            onClick={() => setWarningToast(null)}
+            className="mc-btn mc-btn-dark px-2.5 py-1 text-xs"
+          >
+            Tutup
+          </button>
         </div>
       )}
 
@@ -720,6 +909,13 @@ export function ExamView({
               <span>Belum dijawab ({examQuestions.length - answeredCount})</span>
             </div>
           </div>
+
+          <div className="mc-slot p-3 space-y-1 text-[11px] text-[#c4cbd6]">
+            <div className="font-mono font-bold text-[#ffd84d]">PENGAWAS SUPER KETAT AKTIF</div>
+            <div>
+              Anti pindah tab, anti split-screen, anti copy/drag teks, anti klik kanan, anti DevTools, anti screenshot, &amp; pengacak jawaban aktif otomatis.
+            </div>
+          </div>
         </aside>
       </div>
 
@@ -756,7 +952,7 @@ export function ExamView({
               </div>
             </div>
             <p className="text-xs text-[#3a352c]">
-              Setelah dikumpulkan, nilai akhir dihitung otomatis dan kartu bukti PNG berstempel SHA-256 akan langsung diunduh ke perangkatmu.
+              Setelah dikumpulkan, nilai dihitung server dan kartu bukti foto PNG berlogo MauPintar + catatan pelanggaran akan langsung terunduh otomatis ke perangkatmu.
             </p>
             <div className="flex items-center justify-end gap-2">
               <button
@@ -776,7 +972,7 @@ export function ExamView({
                 onClick={handleFinalSubmit}
                 className="mc-btn mc-btn-emerald px-4 py-2 text-xs"
               >
-                {isSubmitting ? 'Memproses Segel...' : 'Ya, Kumpulkan Sekarang'}
+                {isSubmitting ? 'Mengunduh Kartu Bukti...' : 'Ya, Kumpulkan Sekarang'}
               </button>
             </div>
           </div>

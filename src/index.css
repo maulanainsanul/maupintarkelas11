@@ -365,6 +365,21 @@ h4,
   background-size: 16px 16px;
 }
 
+.mc-tex-amber {
+  background-color: #8c5a18;
+  background-image:
+    linear-gradient(45deg, rgba(240, 179, 66, 0.24) 25%, transparent 25%, transparent 75%, rgba(74, 43, 8, 0.3) 75%),
+    linear-gradient(-45deg, rgba(255, 208, 102, 0.16) 25%, transparent 25%);
+  background-size: 16px 16px;
+}
+
+.mc-tex-slate {
+  background-color: #2f436e;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(121, 154, 222, 0.2) 0 8px, rgba(22, 34, 61, 0.28) 8px 16px),
+    repeating-linear-gradient(0deg, rgba(169, 194, 245, 0.14) 0 8px, transparent 8px 16px);
+}
+
 /* Google Sign-In Official Material Style (Sharp Block Adapted) */
 .gsi-material-button {
   display: inline-flex;

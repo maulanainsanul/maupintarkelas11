@@ -42,6 +42,16 @@ export const senibudayaSubject: Subject = {
             'Seniman bereksperimen menggabungkan media konvensional (cat akrilik, pastel, tinta) dengan bahan non-konvensional (serat alam, kardus, kawat, logam bekas, bubur kertas) untuk melahirkan kebaruan tekstur dan pesan ekologis.',
         },
       ],
+      readingPassage: {
+        title: 'Eksplorasi Media Campuran (Mixed Media) dan Ekspresi Rupa',
+        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 1)',
+        excerpt:
+          'Dalam penciptaan karya seni rupa modern maupun kontemporer, seniman tidak lagi dibatasi oleh satu jenis bahan tunggal. Penggabungan cat akrilik dengan potongan kain perca, serbuk kayu, atau limbah plastik kemasan menghasilkan tekstur nyata sekaligus menguatkan pusat perhatian (focal point) komposisi. Keseimbangan asimetris sering dipilih agar karya terasa dinamis namun tetap memiliki kesatuan visual yang harmonis.',
+      },
+      companionNotes: [
+        'Konteks Kriya Sidoarjo: Perajin di Kampung Batik Jetis Sidoarjo kerap bereksperimen memadukan motif klasik Beras Wutah dan Kembang Tebu dengan pewarna alami maupun kain perca menjadi karya kriya dekoratif 2D dan tas fungsional 3D.',
+        'Pendalaman Modul Siswa: Bedakan "Tekstur Nyata" (kasar/halus saat diraba jari, misal kolase pasir atau ukiran kayu) dengan "Tekstur Semu" (hanya tampak kasar secara visual lewat arsiran gambar).',
+      ],
       visualTables: [
         {
           title: 'Matriks Unsur Warna, Prinsip Komposisi & Teknik Berkarya',
@@ -103,6 +113,16 @@ export const senibudayaSubject: Subject = {
             'Proyeksi Isometris menampilkan tiga sisi benda 3D sekaligus dalam satu gambar dengan kemiringan sumbu 30° kiri dan kanan serta skala 1:1. Proyeksi Ortogonal menampilkan tampak dua dimensi terpisah (tampak depan, atas, samping) secara tegak lurus bidang proyeksi (Kuadran I Eropa & Kuadran III Amerika).',
         },
       ],
+      readingPassage: {
+        title: 'Hukum Perspektif Ruang dan Proyeksi Teknik dalam Gambar Arsitektural',
+        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 2)',
+        excerpt:
+          'Gambar perspektif meniru cara kerja penglihatan mata manusia: garis-garis yang sejajar di dunia nyata tampak menyatu ke satu atau beberapa titik hilang pada garis horizon. Garis horizon selalu mengikuti tinggi mata pengamat—saat pengamat memotret dari gedung tinggi (sudut mata burung), garis horizon terletak di bagian atas bidang gambar sehingga bagian atap bangunan terlihat jelas. Sebaliknya, proyeksi isometris mempertahankan ukuran sejajar bersudut 30 derajat tanpa titik hilang.',
+      },
+      companionNotes: [
+        'Observasi Arsitektur Sidoarjo: Menggambar eksterior Monumen Jayandaru di Alun-alun Sidoarjo atau struktur bata merah Candi Pari di Porong dari sudut pojok paling tepat menggunakan perspektif 2 titik hilang agar kesan volume bangunan tergambar proporsional.',
+        'Tips Pengerjaan Soal: Jika garis benda semakin menjauh semakin mengecil menuju titik hilang -> Perspektif; jika garis sisi depan dan belakang tetap sejajar 30° -> Proyeksi Isometris.',
+      ],
       visualTables: [
         {
           title: 'Perbandingan Jenis Gambar Perspektif dan Proyeksi Teknik',
@@ -163,6 +183,16 @@ export const senibudayaSubject: Subject = {
           detail:
             'Seni kontemporer melampaui batas sekat media konvensional (seni instalasi ruang, video art, street art, seni interaktif digital) untuk merespons isu sosial, ekologi, dan identitas masa kini.',
         },
+      ],
+      readingPassage: {
+        title: 'Empat Tahapan Kritik Seni Rupa menurut Edmund Burke Feldman',
+        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit Apresiasi & Kritik)',
+        excerpt:
+          'Penulisan kritik seni yang objektif mengikuti empat langkah berurutan. Tahap Deskripsi hanya mencatat fakta visual yang kasat mata seperti ukuran, media, warna, dan figur tanpa tafsiran pribadi. Tahap Analisis Formal menelaah bagaimana unsur garis, warna, dan prinsip keseimbangan/irama bekerja bersama. Tahap Interpretasi menggali pesan atau simbol di balik karya, sebelum akhirnya ditutup dengan Evaluasi mengenai kualitas pencapaian artistik karya tersebut.',
+      },
+      companionNotes: [
+        'Konteks Apresiasi Jawa Timur & Sidoarjo: Pelajar SMA di Sidoarjo dapat menerapkan kritik seni Feldman ketika mengapresiasi pameran Dewan Kesenian Sidoarjo, karya instalasi lingkungan pesisir delta, maupun lukisan maestro Jawa Timur di Galeri Prabangkara Surabaya.',
+        'Kunci Pembeda Soal: Kalimat yang masih menyebut ukuran kanvas dan warna dominan = Deskripsi; menyebut simbol perjuangan/kehidupan = Interpretasi.',
       ],
       visualTables: [
         {
@@ -230,6 +260,18 @@ export const senibudayaSubject: Subject = {
       publisher: 'Kementerian Kebudayaan RI',
       description: 'Referensi arsip karya Raden Saleh, S. Sudjojono, Affandi, dan seni instalasi kontemporer Indonesia.',
       url: 'https://galnas-id.com',
+    },
+    {
+      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar Seni Rupa Fase F',
+      publisher: 'Kemendikbudristek RI',
+      description: 'Sumber rujukan perangkat ajar guru Seni Budaya SMA dan bank soal latihan teori warna, perspektif, serta kritik Feldman.',
+      url: 'https://guru.kemdikbud.go.id',
+    },
+    {
+      title: 'Portal Sumber Belajar — Seni Rupa Nusantara & Kritik Seni',
+      publisher: 'Pusdatin Kemendikbudristek',
+      description: 'Materi pendamping siswa berisi pengayaan ragam kriya Nusantara dan aliran seni rupa modern Indonesia.',
+      url: 'https://sumber.belajar.kemdikbud.go.id',
     },
   ],
   questions: [
@@ -545,7 +587,7 @@ export const senibudayaSubject: Subject = {
       chapterId: 'sen-bab-3',
       chapterTitle: 'Apresiasi, Kritik Seni & Seni Rupa Nusantara/Kontemporer',
       prompt: 'Maestro seni lukis Indonesia abad ke-19 yang dikenal dengan karya dramatis beraliran Romantisme berjudul "Penangkapan Pangeran Diponegoro" adalah ....',
-      options: ['Affandi Koesoema', 'Basoeki Abdullah', 'Raden Saleh Syarif Bustaman', 'S. Sudjojono'],
+      options: ['Affandi Koesoema', 'Basoeki Abdullah', 'Raden Saleh', 'S. Sudjojono'],
       correctIndex: 2,
       explanation: 'Raden Saleh melukis karya ikonik Penangkapan Pangeran Diponegoro (1857) dengan gaya Romantisme yang sarat emosi perlawanan dan martabat bangsa.',
     },

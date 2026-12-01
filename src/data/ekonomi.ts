@@ -20,6 +20,12 @@ export const ekonomiSubject: Subject = {
       illustrationId: 'eko-badan-usaha-shu',
       summary:
         'Perekonomian Indonesia menggerakkan tiga pelaku utama (BUMN/BUMD, BUMS, dan Koperasi sebagai sokoguru perekonomian berdasar Pasal 33 UUD NRI 1945) beserta manajemen perusahaan dan perhitungan Sisa Hasil Usaha (SHU).',
+      readingPassage: {
+        title: 'Bacaan Kontekstual: "Koperasi Perajin Tas Tanggulangin & Peran BUMD Jawa Timur"',
+        source: 'Adaptasi Buku Ekonomi Kelas XI Kemendikbudristek (Yeni Fitriani & Aisyah Nurjanah)',
+        excerpt:
+          'Di sentra kerajinan kulit Tanggulangin, Sidoarjo, banyak perajin menggabungkan kekuatan permodalan dan pemasaran melalui Koperasi Usaha Mikro agar memperoleh bahan baku kulit dengan harga terjangkau. Sesuai UU No. 25 Tahun 1992, pemegang kekuasaan tertinggi koperasi adalah Rapat Anggota dan keuntungan (SHU) dibagikan adil berdasar jasa modal serta jasa usaha anggota.',
+      },
       numberedPoints: [
         {
           heading: 'BUMN (Perum dan Persero) serta BUMD',
@@ -46,6 +52,15 @@ export const ekonomiSubject: Subject = {
           detail:
             'Pengelolaan badan usaha memerlukan Planning (perencanaan), Organizing (pengorganisasian), Actuating (penggerakan/pelaksanaan), dan Controlling (pengawasan).',
         },
+        {
+          heading: 'Unsur Manajemen (6M) & Tingkatan Manajemen',
+          detail:
+            'Operasional badan usaha menggerakkan 6M: Man (manusia), Money (uang), Material (bahan baku), Machine (mesin), Method (metode kerja), dan Market (pasar). Struktur manajer terbagi atas Top Management (Direksi/CEO penentu kebijakan strategis), Middle Management (Kepala Divisi), dan Lower/Supervisory Management (Mandor/Supervisor).',
+        },
+      ],
+      companionNotes: [
+        'Contoh Nyata di Sidoarjo: Perumda Delta Tirta Sidoarjo merupakan BUMD penyedia air bersih milik Pemkab Sidoarjo, sedangkan PT Kereta Api Indonesia (Persero) yang melayani jalur komuter Sidoarjo–Surabaya adalah BUMN Persero dengan modal saham.',
+        'Pada soal hitungan SHU Koperasi, periksa dua komponen terpisah: Jasa Modal (proporsi simpanan anggota) + Jasa Usaha/Pembelian (proporsi transaksi anggota).',
       ],
       visualTables: [
         {
@@ -86,6 +101,12 @@ export const ekonomiSubject: Subject = {
       illustrationId: 'eko-pendapatan-nasional',
       summary:
         'Pendapatan nasional mengukur kinerja ekonomi makro suatu negara melalui enam konsep turunan (PDB hingga DI), tiga pendekatan penghitungan, pendapatan per kapita, serta ketimpangan distribusi pendapatan (Kurva Lorenz & Koefisien Gini).',
+      readingPassage: {
+        title: 'Bacaan Ekonomi Makro: "Struktur Industri Pengolahan & PDRB Kabupaten Sidoarjo"',
+        source: 'Adaptasi Buku Ekonomi Kelas XI & Data Makro BPS Kabupaten Sidoarjo',
+        excerpt:
+          'Sebagaimana Produk Domestik Bruto (PDB) di tingkat nasional, di tingkat kabupaten diukur Produk Domestik Regional Bruto (PDRB) berdasarkan nilai tambah seluruh sektor—di Kabupaten Sidoarjo didominasi industri pengolahan, perdagangan, serta perikanan tambak. Untuk menilai pemerataan hasilnya kepada masyarakat digunakan Indeks Gini dan Kurva Lorenz.',
+      },
       numberedPoints: [
         {
           heading: 'Tiga Pendekatan Perhitungan Pendapatan Nasional',
@@ -112,6 +133,15 @@ export const ekonomiSubject: Subject = {
           detail:
             'Koefisien Gini (G) bernilai 0 hingga 1. G < 0,30 = ketimpangan rendah; 0,30 <= G <= 0,50 = ketimpangan sedang; G > 0,50 = ketimpangan tinggi. Semakin cembung Kurva Lorenz menjauhi garis diagonal, semakin timpang distribusi pendapatan.',
         },
+        {
+          heading: 'Kriteria Ketimpangan Pendapatan Bank Dunia',
+          detail:
+            'Bank Dunia mengukur ketimpangan dari porsi pendapatan nasional yang dinikmati oleh 40% kelompok penduduk termiskin: < 12% berarti ketimpangan TINGGI, 12%–17% berarti ketimpangan SEDANG, dan > 17% berarti ketimpangan RENDAH.',
+        },
+      ],
+      companionNotes: [
+        'Jebakan Soal PDB Pendekatan Produksi: Jangan pernah menjumlahkan harga barang setengah jadi dengan barang jadi sekaligus; gunakan hanya NILAI TAMBAH (value added) pada setiap tahap produksi untuk menghindari penghitungan ganda (double counting).',
+        'Hafalkan batas Rasio Gini: < 0,30 (rendah/merata), 0,30–0,50 (sedang), > 0,50 (tinggi/timpang).',
       ],
       visualTables: [
         {
@@ -153,6 +183,12 @@ export const ekonomiSubject: Subject = {
       illustrationId: 'eko-inflasi-tenagakerja',
       summary:
         'Ketenagakerjaan membedakan angkatan kerja dan bukan angkatan kerja beserta jenis pengangguran, sedangkan kebijakan moneter menjaga nilai uang dan mengendalikan inflasi yang diukur melalui indeks harga (IHK, Laspeyres, Paasche).',
+      readingPassage: {
+        title: 'Bacaan Moneter & Tenaga Kerja: "Menjaga Daya Beli & Serapan Kerja Daerah Industri"',
+        source: 'Buku Paket Ekonomi Kelas XI Kemendikbudristek & Edukasi Bank Indonesia',
+        excerpt:
+          'Kawasan industri Buduran, Waru, dan Gedangan di Sidoarjo menyerap puluhan ribu tenaga kerja terampil. Ketika otomasi pabrik menggantikan tenaga manual, pekerja tanpa keterampilan baru berisiko mengalami pengangguran struktural. Di sisi lain, kenaikan harga bahan pokok diukur lewat Indeks Harga Konsumen (IHK) untuk merumuskan kebijakan moneter Bank Indonesia.',
+      },
       numberedPoints: [
         {
           heading: 'Struktur Penduduk Usia Kerja & TPAK',
@@ -179,6 +215,15 @@ export const ekonomiSubject: Subject = {
           detail:
             'Laju Inflasi = [(IHK_t - IHK_t-1) / IHK_t-1] × 100%. Tingkat keparahan: Ringan (<10%/tahun), Sedang (10–30%), Berat (30–100%), Hiperinflasi (>100%). Dikendalikan lewat Kebijakan Moneter Kontraktif Bank Sentral (naikkan BI Rate/suku bunga, jual SBI, naikkan Giro Wajib Minimum) dan Kebijakan Fiskal (naikkan pajak, hemat belanja).',
         },
+        {
+          heading: 'Penyebab Inflasi (Demand-Pull vs Cost-Push) & Sistem Upah',
+          detail:
+            'Demand-pull inflation dipicu lonjakan permintaan agregat, sedangkan Cost-push inflation dipicu kenaikan biaya produksi (BBM, upah, bahan baku). Dalam ketenagakerjaan dikenal sistem upah menurut waktu, satuan hasil (output unit), dan upah borongan proyek.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Ketenagakerjaan Jawa Timur: Siswa SMA (15 tahun ke atas) yang masih sekolah penuh waktu dan belum mencari kerja digolongkan sebagai BUKAN Angkatan Kerja (bukan pengangguran terbuka).',
+        'Ingat arah Kebijakan Moneter Kontraktif saat Inflasi: BI menarik kelebihan uang beredar dengan MENJUAL SBN/SBI, MENAIKKAN BI Rate, dan MENAIKKAN Giro Wajib Minimum.',
       ],
       visualTables: [
         {
@@ -236,9 +281,9 @@ export const ekonomiSubject: Subject = {
   officialSources: [
     {
       title: 'Ekonomi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Yeni Fitriani & Aisyah Nurjanah)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Yeni Fitriani & Aisyah Nurjanah)',
       description: 'Buku teks siswa resmi Kurikulum Merdeka materi Badan Usaha, Pendapatan Nasional, Ketenagakerjaan, dan Inflasi.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Bank Indonesia — Edukasi Inflasi, Kebijakan Moneter & Sistem Pembayaran',
@@ -251,6 +296,12 @@ export const ekonomiSubject: Subject = {
       publisher: 'BPS Republik Indonesia',
       description: 'Rujukan konsep resmi PDB, tingkat pengangguran terbuka, TPAK, dan IHK nasional.',
       url: 'https://www.bps.go.id',
+    },
+    {
+      title: 'BPS Kabupaten Sidoarjo — PDRB, Ketenagakerjaan & UMKM Daerah',
+      publisher: 'Badan Pusat Statistik Kabupaten Sidoarjo',
+      description: 'Data riil ekonomi makro dan ketenagakerjaan Kabupaten Sidoarjo sebagai bahan latihan analisis.',
+      url: 'https://sidoarjokab.bps.go.id',
     },
   ],
   questions: [

@@ -20,6 +20,12 @@ export const binggrisSubject: Subject = {
       illustrationId: 'binggris-digital-literacy',
       summary:
         'Unit 1 membahas identitas digital pelajar, etika berkomunikasi di media sosial, verifikasi fakta daring, serta struktur kebahasaan teks Analytical Exposition untuk menyampaikan argumen logis.',
+      readingPassage: {
+        title: 'Unit 1 Reading Excerpt: "Why Digital Etiquette Matters for High School Students"',
+        source: 'Adapted from English for Change Grade XI (Puji Astuti, dkk. — Kemendikbudristek)',
+        excerpt:
+          'In the era of rapid social media sharing, students actively construct their digital identities every day. Firstly, polite communication online prevents cyberbullying and preserves mutual respect among classmates. Secondly, checking sources before reposting news builds digital trustworthiness. In conclusion, practicing responsible digital etiquette is essential for every young citizen.',
+      },
       numberedPoints: [
         {
           heading: 'Social Function of Analytical Exposition',
@@ -46,6 +52,15 @@ export const binggrisSubject: Subject = {
           detail:
             'Ungkapan menyatakan pendapat dalam diskusi: "In my opinion...", "From my perspective...", "I strongly believe that...", dan ungkapan menyetujui/menyanggah secara santun: "I see your point, however..."',
         },
+        {
+          heading: 'Suggestions and Offers (Memberi Saran & Tawaran)',
+          detail:
+            'Memberi saran memakai: "Why don\'t you + V1?", "How about + V-ing?", "You had better + V1". Memberi tawaran memakai: "Would you like me to + V1?", "Shall I + V1?", "May I help you...?" beserta respons menerima ("Thank you, that would be helpful") atau menolak halus ("No, thank you, I can manage").',
+        },
+      ],
+      companionNotes: [
+        'Modul Pendamping Sidoarjo: Siswa SMA di Sidoarjo sering berdiskusi dalam bahasa Inggris mengenai etika bermedia sosial saat mengomentari berita lokal Delta Brantas, promosi UMKM Batik Tulis Jetis, maupun review tempat wisata Lumpur Porong secara objektif dan bebas hoaks.',
+        'Tips Penguasaan Kosa Kata: Bedakan "opinion/stance" (Thesis), "evidence/data" (Arguments), dan "restatement" (Reiteration) agar tidak tertukar dengan Recommendation pada teks Hortatory.',
       ],
       visualTables: [
         {
@@ -84,6 +99,12 @@ export const binggrisSubject: Subject = {
       illustrationId: 'binggris-love-environment',
       summary:
         'Unit 2 memadukan teks deskriptif kondisi lingkungan dan teks prosedur (mengelola sampah, daur ulang, hemat energi) dengan penggunaan Noun Phrase, Imperative Verbs, dan Sequence Connectors.',
+      readingPassage: {
+        title: 'Unit 2 Reading Excerpt: "How to Make Eco-Bricks from Plastic Bottle Waste"',
+        source: 'Adapted from English for Change Grade XI Unit 2 (Love Your Environment)',
+        excerpt:
+          'Plastic packaging waste often clogs local drainage channels due to careless disposal. To turn waste into useful building blocks, first collect clean, dry plastic bottles and non-recyclable wrappers. Next, cut the wrappers into small pieces and press them tightly inside the bottle using a wooden stick. Finally, seal the cap securely once the bottle feels rock-solid.',
+      },
       numberedPoints: [
         {
           heading: 'Descriptive Text for Environmental Issues',
@@ -110,6 +131,15 @@ export const binggrisSubject: Subject = {
           detail:
             'Menghubungkan perilaku manusia dan dampak ekologis memakai "due to", "because of" (diikuti noun phrase), serta "because", "as a result" (diikuti klausa lengkap).',
         },
+        {
+          heading: 'Passive Voice & Degrees of Comparison in Environmental Texts',
+          detail:
+            'Kalimat pasif menekankan objek/tindakan: Simple Present Passive (am/is/are + V3, misal "Plastic waste is sorted by students"), Simple Past Passive (was/were + V3), dan Modal Passive (should/must + be + V3). Perbandingan dampak lingkungan memakai Comparative (-er/more) dan Superlative (-est/the most).',
+        },
+      ],
+      companionNotes: [
+        'Keterkaitan Lingkungan Sidoarjo (Sekolah Adiwiyata): Banyak SMAN di Sidoarjo menerapkan program 3R (ecobrick, kompos daun sekolah, pemilahan sampah kantin) sebagai wujud nyata materi Unit 2 Love Your Environment.',
+        'Ingat kaidah tata bahasa sasaran ujian: "because + Subject + Verb", sedangkan "because of / due to + Noun Phrase".',
       ],
       visualTables: [
         {
@@ -150,6 +180,12 @@ export const binggrisSubject: Subject = {
       illustrationId: 'binggris-healthy-life',
       summary:
         'Unit 3 membahas pola hidup sehat fisik dan mental remaja (nutrisi seimbang, tidur cukup, olahraga, manajemen stres) melalui teks Hortatory Exposition yang ditutup dengan saran/rekomendasi.',
+      readingPassage: {
+        title: 'Unit 3 Reading Excerpt: "Why Teenagers Should Maintain Balanced Nutrition and Sleep"',
+        source: 'Adapted from English for Change Grade XI Unit 3 (Healthy Life for a Healthy Future)',
+        excerpt:
+          'Many high school students skip breakfast and stay awake past midnight scrolling on smartphones. If adolescents keep this sedentary routine, their concentration and immunity will decline sharply. Therefore, students should prioritize nutrient-rich meals, drink sufficient water, and switch off screens before sleeping.',
+      },
       numberedPoints: [
         {
           heading: 'Social Function of Hortatory Exposition',
@@ -176,6 +212,15 @@ export const binggrisSubject: Subject = {
           detail:
             'Menjelaskan akibat nyata yang mungkin terjadi di masa depan: If + Simple Present, S + will/can/should + V1 (contoh: "If teenagers sleep eight hours nightly, they will concentrate better at school.").',
         },
+        {
+          heading: 'Conditional Type 2 & Formal Invitation Structure (Pengayaan SAS)',
+          detail:
+            'Conditional Type 2 untuk pengandaian kini/saran imajinatif berpola: If + Simple Past (were/V2), S + would + V1 (contoh: "If students slept earlier, they would feel fresher"). Pada soal teks fungsional, Formal Invitation memuat Invitee, Body (Occasion, Day/Date, Time, Venue), RSVP, dan Inviter.',
+        },
+      ],
+      companionNotes: [
+        'Fokus Ujian SAS B. Inggris Kelas XI: Identifikasi kata modal "should / ought to / had better" di paragraf terakhir sebagai penanda Recommendation pada Hortatory Exposition.',
+        'Perhatikan Conditional Type 1: jangan memakai "will" di dalam anak kalimat "If...", melainkan pada klausa akibat (main clause).',
       ],
       visualTables: [
         {
@@ -233,15 +278,27 @@ export const binggrisSubject: Subject = {
   officialSources: [
     {
       title: 'Bahasa Inggris: English for Change untuk SMA/MA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Puji Astuti, dkk.)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Puji Astuti, dkk.)',
       description: 'Buku siswa resmi Kurikulum Merdeka mencakup Unit 1 Digital Literacies, Unit 2 Environment, dan Unit 3 Healthy Life.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Belajar Kurikulum Merdeka Bahasa Inggris Fase F',
-      publisher: 'Kemendikbudristek RI',
-      description: 'Referensi resmi capaian pembelajaran literasi teks eksposisi, deskriptif, dan prosedur SMA.',
-      url: 'https://guru.kemdikbud.go.id',
+      title: 'Ruang GTK — Modul Ajar Bahasa Inggris Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Referensi resmi capaian pembelajaran dan modul ajar guru SMA di Sidoarjo.',
+      url: 'https://guru.kemendikdasmen.go.id',
+    },
+    {
+      title: 'BBC Learning English — Grammar, Vocabulary & Reading',
+      publisher: 'BBC World Service',
+      description: 'Sumber latihan tata bahasa terpercaya (Passive Voice, Conditionals, Exposition Connectors) bagi pelajar SMA.',
+      url: 'https://www.bbc.co.uk/learningenglish',
+    },
+    {
+      title: 'Brain Academy — Kisi-Kisi & Contoh Soal SAS Bahasa Inggris XI',
+      publisher: 'Brain Academy (Ruangguru)',
+      description: 'Artikel pembahasan soal teks Analytical/Hortatory Exposition, Passive Voice, dan Suggestions.',
+      url: 'https://www.brainacademy.id',
     },
   ],
   questions: [

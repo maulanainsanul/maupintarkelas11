@@ -20,6 +20,12 @@ export const geografiSubject: Subject = {
       illustrationId: 'geo-posisi-maritim',
       summary:
         'Letak astronomis, geografis, dan geologis menjadikan Indonesia beriklim tropis, berada di persimpangan jalur pelayaran dunia (ALKI I, II, III), kaya sumber daya mineral-vulkanik, sekaligus menuntut tata kelola Poros Maritim Dunia.',
+      readingPassage: {
+        title: 'Teks Geografis: "Posisi Silang Indonesia, ALKI II & Koridor Maritim Selat Madura"',
+        source: 'Adaptasi Buku Paket Geografi Kelas XI Kemendikbudristek (Budi Handoyo)',
+        excerpt:
+          'Posisi geografis Indonesia di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik dilalui tiga Alur Laut Kepulauan Indonesia (ALKI I, II, dan III). Koridor Selat Madura dan Pelabuhan Tanjung Perak–Teluk Lamong terhubung langsung menuju ALKI II (Selat Lombok–Makassar) sebagai urat nadi perdagangan Jawa Timur dan kawasan timur Indonesia.',
+      },
       numberedPoints: [
         {
           heading: 'Letak Astronomis (6° LU – 11° LS dan 95° BT – 141° BT)',
@@ -46,6 +52,15 @@ export const geografiSubject: Subject = {
           detail:
             'Meliputi: (1) Pembangunan budaya maritim, (2) Pengelolaan dan penjagaan sumber daya laut, (3) Pengembangan infrastruktur & konektivitas maritim (tol laut), (4) Diplomasi maritim, dan (5) Pertahanan maritim untuk kedaulatan perairan Nusantara.',
         },
+        {
+          heading: 'Batas Darat Indonesia & Pola Angin Monsun',
+          detail:
+            'Secara daratan, Indonesia berbatasan langsung dengan Malaysia (Kalimantan), Papua Nugini (Papua), dan Timor Leste (NTT). Posisi silang memicu Angin Monsun Barat (Okt–Apr, kaya uap air -> musim hujan) dan Angin Monsun Timur (Apr–Okt, kering dari Australia -> musim kemarau).',
+        },
+      ],
+      companionNotes: [
+        'Geografi Wilayah Sidoarjo (Kota Delta): Kabupaten Sidoarjo berada pada posisi astronomis sekitar 7°23’–7°35’ LS dan 112°31’–112°54’ BT (zona waktu WIB), berupa dataran rendah aluvial Delta Brantas yang diapit Kali Mas di utara, Kali Porong di selatan, dan Selat Madura di timur.',
+        'Jebakan umum SAS: Jangan tertukar 3 lempeng tektonik pembentuk Indonesia (Eurasia, Indo-Australia, Pasifik) dengan batas wilayah laut UNCLOS (Teritorial 12 mil, Tambahan 24 mil, ZEE 200 mil).',
       ],
       visualTables: [
         {
@@ -85,6 +100,12 @@ export const geografiSubject: Subject = {
       illustrationId: 'geo-sda-berkelanjutan',
       summary:
         'Sumber Daya Alam (SDA) diklasifikasikan berdasarkan pemulihan, sifat, dan kegunaan (termasuk Bahan Galian A, B, C), serta wajib dikelola dengan prinsip pembangunan berkelanjutan dan berwawasan lingkungan.',
+      readingPassage: {
+        title: 'Bacaan Studi Kasus SDA: "Tata Kelola Ekosistem Tambak Pesisir & Pengendalian Lumpur Porong"',
+        source: 'Modul Pendamping Geografi SMA Jawa Timur & Konteks Kabupaten Sidoarjo',
+        excerpt:
+          'Wilayah pesisir timur Sidoarjo (Waru, Sedati, Buduran, Sidoarjo, Candi, Tanggulangin, Jabon) merupakan sentra budidaya perikanan air payau bandeng dan udang terbesar di Jawa Timur. Keberlanjutan tambak bergantung pada pengendalian pencemaran industri Kali Porong, pencegahan intrusi air laut, serta penyusunan AMDAL ketat pada kawasan industri.',
+      },
       numberedPoints: [
         {
           heading: 'Klasifikasi SDA Berdasarkan Kelestarian & Sifat',
@@ -106,6 +127,15 @@ export const geografiSubject: Subject = {
           detail:
             'Pemanfaatan SDA masa kini tidak boleh mengorbankan kemampuan generasi mendatang melalui prinsip selektif, rehabilitasi/reklamasi pascatambang, daur ulang logam, serta transisi energi baru terbarukan (panas bumi/geotermal, surya, hidro).',
         },
+        {
+          heading: 'Penggolongan Bahan Tambang (Golongan A, B, C) & Hilirisasi',
+          detail:
+            'Bahan galian diklasifikasikan menjadi Golongan A/Strategis (minyak bumi, gas alam, batu bara, nikel, timah—penting bagi pertahanan/ekonomi negara), Golongan B/Vital (emas, perak, tembaga, bauksit), dan Golongan C/Industri (pasir, batu kapur, gamping, tanah liat). Hilirisasi smelter meningkatkan nilai tambah bijih mineral di dalam negeri.',
+        },
+      ],
+      companionNotes: [
+        'Konteks Geologi & SDA Jawa Timur–Sidoarjo: Selain potensi perikanan payau Delta Brantas, wilayah Porong–Tanggulangin mencatat fenomena semburan lumpur panas sejak Mei 2006 yang menuntut pengelolaan drainase Kali Porong dan tata ruang mitigasi bencana geologis berkelanjutan.',
+        'Pelajari perbedaan bahan galian strategis (Golongan A: minyak bumi, gas, batu bara, nikel), vital (Golongan B: emas, tembaga, bauksit), dan industri lokal (Golongan C: pasir, batu kapur, tanah liat).',
       ],
       visualTables: [
         {
@@ -146,6 +176,12 @@ export const geografiSubject: Subject = {
       illustrationId: 'geo-wallace-weber',
       summary:
         'Persebaran flora dan fauna di Indonesia terbagi menjadi tiga wilayah zoogeografis oleh Garis Wallace dan Garis Weber, sementara di tingkat global terbentuk berbagai bioma daratan berdasarkan iklim, disertai upaya konservasi in-situ dan ex-situ.',
+      readingPassage: {
+        title: 'Bacaan Flora-Fauna Nusantara: "Garis Wallace–Weber & Kawasan Mangrove Pesisir Timur"',
+        source: 'Buku Paket Geografi Kelas XI Kemendikbudristek & Konteks Ekosistem Jawa Timur',
+        excerpt:
+          'Secara biogeografis, Pulau Jawa (termasuk kawasan pesisir Delta Brantas dan Taman Hutan Raya R. Soerjo di selatan Sidoarjo–Pasuruan) berada di sebelah barat Garis Wallace sehingga tergolong Zona Asiatis (Paparan Sunda). Sabuk hijau mangrove seperti Avicennia dan Rhizophora di pesisir timur Sidoarjo berfungsi menahan abrasi sekaligus habitat burung air migran.',
+      },
       numberedPoints: [
         {
           heading: 'Garis Wallace dan Garis Weber dalam Persebaran Fauna Indonesia',
@@ -172,6 +208,15 @@ export const geografiSubject: Subject = {
           detail:
             'Konservasi In-Situ menjaga spesies di habitat aslinya (Taman Nasional Ujung Kulon, TN Komodo, Cagar Alam, Suaka Margasatwa). Konservasi Ex-Situ melestarikan spesies di luar habitat aslinya (Kebun Raya Bogor, Taman Safari, kebun binatang, bank benih).',
         },
+        {
+          heading: 'Empat Faktor Persebaran Flora dan Fauna',
+          detail:
+            'Sebaran makhluk hidup di permukaan bumi dipengaruhi faktor: (1) Klimatik (suhu, curah hujan, angin, kelembapan), (2) Edafik (kesuburan tanah, humus, pH, tekstur), (3) Fisiografis/Topografi (ketinggian tempat & kemiringan lereng), dan (4) Biotik (interaksi tumbuhan, hewan, dan campur tangan manusia).',
+        },
+      ],
+      companionNotes: [
+        'Contoh Konservasi di Sekitar Sidoarjo: Kawasan Mangrove Pulau Lusi (Lumpur Sidoarjo) di muara Kali Porong, Jabon berkembang menjadi habitat ekowisata mangrove dan burung pesisir (In-Situ), sedangkan Taman Safari II Prigen (Pasuruan) dan Kebun Raya Purwodadi adalah contoh konservasi Ex-Situ dekat Sidoarjo.',
+        'Ingat urutan dari Barat ke Timur: Zona Asiatis (Paparan Sunda) -> Garis Wallace -> Zona Peralihan (Wallacea) -> Garis Weber -> Zona Australis (Paparan Sahul).',
       ],
       visualTables: [
         {
@@ -228,15 +273,27 @@ export const geografiSubject: Subject = {
   officialSources: [
     {
       title: 'Geografi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Budi Handoyo)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Budi Handoyo)',
       description: 'Buku siswa resmi Kurikulum Merdeka materi Posisi Strategis, Sumber Daya Alam, dan Keragaman Hayati.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Badan Informasi Geospasial (BIG) — Rujukan Wilayah & Batas Maritim RI',
       publisher: 'BIG Republik Indonesia',
       description: 'Portal resmi data spasial kepulauan, zona waktu, dan batas laut Nusantara.',
       url: 'https://www.big.go.id',
+    },
+    {
+      title: 'BPS Kabupaten Sidoarjo — Data Geografi, Iklim & Perikanan Daerah',
+      publisher: 'Badan Pusat Statistik Kabupaten Sidoarjo',
+      description: 'Statistik resmi luas wilayah kecamatan, curah hujan, dan produksi tambak bandeng/udang di Sidoarjo.',
+      url: 'https://sidoarjokab.bps.go.id',
+    },
+    {
+      title: 'Rumah Pendidikan Kemendikdasmen — Geografi Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Materi ajar interaktif dan bank soal latihan HOTS geografi untuk siswa SMA Kelas XI IPS.',
+      url: 'https://rumah.pendidikan.go.id',
     },
   ],
   questions: [
@@ -496,15 +553,15 @@ export const geografiSubject: Subject = {
       id: 'geo-q18',
       chapterId: 'geo-bab-2',
       chapterTitle: 'Potensi dan Pengelolaan Sumber Daya Alam Berkelanjutan',
-      prompt: 'Pembangunan berkelanjutan (sustainable development) dalam mengelola sumber daya alam Indonesia berarti memanfaatkan kekayaan alam dengan tetap ....',
+      prompt: 'Menurut klasifikasi barang tambang di Indonesia, bahan galian berupa minyak bumi, gas alam, batu bara, dan nikel yang sangat strategis bagi pertahanan dan perekonomian nasional digolongkan ke dalam ....',
       options: [
-        'Menghabiskan seluruh cadangan tambang dalam satu dekade',
-        'Mempertimbangkan kelestarian ekosistem bagi generasi mendatang',
-        'Melarang seluruh pemanfaatan hasil laut oleh nelayan kecil',
-        'Mengimpor semua bahan pangan meski lahan subur tersedia',
+        'Bahan galian golongan C (industri)',
+        'Bahan galian golongan A (strategis)',
+        'Bahan galian golongan D (nonlogam)',
+        'Bahan galian organik terbarukan',
       ],
       correctIndex: 1,
-      explanation: 'Pembangunan berkelanjutan menyeimbangkan pertumbuhan ekonomi, keadilan sosial, dan daya dukung lingkungan demi generasi kini dan masa depan.',
+      explanation: 'Bahan galian Golongan A (strategis) meliputi minyak bumi, gas bumi, batu bara, nikel, dan uranium; Golongan B (vital) meliputi emas, perak, tembaga; Golongan C meliputi pasir dan batu gamping.',
     },
     {
       id: 'geo-q19',
@@ -608,7 +665,7 @@ export const geografiSubject: Subject = {
       chapterId: 'geo-bab-3',
       chapterTitle: 'Keragaman Hayati di Indonesia dan Dunia (Garis Wallace, Weber & Bioma)',
       prompt: 'Perhatikan ciri bioma berikut: curah hujan musiman sedang, didominasi padang rumput luas yang diselingi pohon akasia atau palem yang tersebar, cocok bagi herbivora besar seperti zebra atau rusa. Bioma tersebut adalah ....',
-      options: ['Bioma Taiga', 'Bioma Sabana', 'Bioma Gurun', 'Bioma Hutan Hujan Tropis'],
+      options: ['Bioma Taiga', 'Bioma Sabana', 'Bioma Gurun', 'Bioma Stepa'],
       correctIndex: 1,
       explanation: 'Sabana adalah padang rumput yang diselingi pepohonan berkelompok/tersebar, ditemukan di Afrika Timur dan sebagian wilayah Nusa Tenggara Timur Indonesia.',
     },
@@ -658,15 +715,15 @@ export const geografiSubject: Subject = {
       id: 'geo-q30',
       chapterId: 'geo-bab-3',
       chapterTitle: 'Keragaman Hayati di Indonesia dan Dunia (Garis Wallace, Weber & Bioma)',
-      prompt: 'Manfaat strategis pelestarian keanekaragaman hayati hutan tropis Indonesia bagi ketahanan pangan dan kesehatan masa depan adalah ....',
+      prompt: 'Tanaman teh tumbuh subur pada daerah dataran tinggi bersuhu sejuk di atas 1.000 mdpl dengan tanah andosol gembur, sedangkan bakau tumbuh di pantai berlumpur pasang surut. Faktor persebaran flora yang paling menonjol pada perbedaan habitat ketinggian dan kondisi tanah tersebut adalah ....',
       options: [
-        'Menghilangkan kebutuhan terhadap riset biologi dan obat modern',
-        'Menyediakan sumber plasma nutfah pangan dan bahan baku obat',
-        'Mengubah seluruh kawasan konservasi menjadi perkebunan tunggal',
-        'Mempercepat laju kepunahan spesies lokal yang berumur panjang',
+        'Faktor astronomis dan batas wilayah laut',
+        'Faktor fisiografis dan edafik (kondisi tanah)',
+        'Faktor pergeseran lempeng benua tunggal',
+        'Faktor rotasi zona waktu nasional daerah',
       ],
       correctIndex: 1,
-      explanation: 'Keanekaragaman hayati menyimpan kekayaan genetik (plasma nutfah) untuk pemuliaan tanaman pangan tahan hama serta bahan aktif obat-obatan medis.',
+      explanation: 'Ketinggian tempat/lereng termasuk faktor fisiografis (topografi), sedangkan jenis/kesuburan/kelembapan tanah termasuk faktor edafik dalam persebaran flora-fauna.',
     },
   ],
 };

@@ -20,6 +20,12 @@ export const matematikaSubject: Subject = {
       illustrationId: 'mat-fungsi-invers',
       summary:
         'Fungsi memetakan setiap anggota daerah asal (domain) tepat satu ke daerah kawan (kodomain). Dua fungsi dapat digabungkan lewat operasi aljabar maupun komposisi (f o g)(x) = f(g(x)), serta dibalik melalui fungsi invers f^-1(x) jika bersifat bijektif.',
+      readingPassage: {
+        title: 'Masalah Kontekstual Buku Paket: "Komposisi Biaya Produksi Batik & Kerupuk UMKM"',
+        source: 'Adaptasi Buku Matematika Kelas XI Kemendikbudristek (Dicky Susanto, dkk.)',
+        excerpt:
+          'Sebuah rumah produksi UMKM di Sidoarjo memproses bahan mentah x (kg) menjadi adonan kerupuk melalui fungsi g(x) = 4x + 2 (bungkus), lalu total biaya pengemasan dan penggorengan mengikuti fungsi f(m) = 5.000m + 15.000 (rupiah). Untuk mengetahui biaya langsung dari berat bahan mentah x, digunakan fungsi komposisi (f o g)(x) = f(g(x)), sedangkan untuk melacak kebutuhan bahan mentah dari total anggaran dipakai fungsi invers.',
+      },
       numberedPoints: [
         {
           heading: 'Domain, Kodomain, dan Range Fungsi',
@@ -46,6 +52,15 @@ export const matematikaSubject: Subject = {
           detail:
             'Untuk f(x) = (ax + b)/(cx + d), inversnya adalah f^-1(x) = (-dx + b)/(cx - a) dengan x != a/c. Untuk invers komposisi berlaku aturan sepatu-kaus kaki: (f o g)^-1(x) = (g^-1 o f^-1)(x).',
         },
+        {
+          heading: 'Klasifikasi Fungsi: Injektif, Surjektif, dan Bijektif',
+          detail:
+            'Fungsi Injektif (satu-satu) memetakan domain berbeda ke hasil berbeda. Fungsi Surjektif (onto) memastikan setiap anggota kodomain punya pasangan. Gabungan keduanya adalah Bijektif—syarat mutlak agar fungsi punya invers.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Soal Cerita SAS SMA Sidoarjo: Pada soal fungsi komposisi dua tahap, selalu cek urutan proses: tahap pertama adalah fungsi yang di dalam (sebelah kanan pada f o g), lalu hasilnya dimasukkan ke fungsi luar (sebelah kiri).',
+        'Jangan lupa syarat domain real: di dalam tanda akar kuadrat wajib >= 0, dan penyebut pecahan wajib != 0.',
       ],
       visualTables: [
         {
@@ -86,6 +101,12 @@ export const matematikaSubject: Subject = {
       illustrationId: 'mat-lingkaran-singgung',
       summary:
         'Lingkaran memiliki sifat geometris simetris antara sudut pusat dan sudut keliling, segiempat tali busur, serta garis singgung persekutuan luar dan dalam antara dua lingkaran.',
+      readingPassage: {
+        title: 'Aplikasi Geometri Buku Paket: "Sabuk Penggerak Dua Katrol Mesin Industri"',
+        source: 'Adaptasi Bab Lingkaran Matematika Kelas XI Kemendikbudristek',
+        excerpt:
+          'Pada mesin penggilingan atau pompa air tambak di kawasan industri Sidoarjo, dua buah roda katrol berjari-jari berbeda R dan r dihubungkan dengan sabuk (belt) yang menyinggung sisi luar kedua roda (GSPL) atau menyilang di antara kedua roda (GSPD). Panjang lintasan lurus sabuk antara titik singgung ditentukan dengan teorema Pythagoras terhadap jarak kedua pusat.',
+      },
       numberedPoints: [
         {
           heading: 'Hubungan Sudut Pusat dan Sudut Keliling',
@@ -112,6 +133,15 @@ export const matematikaSubject: Subject = {
           detail:
             'Garis singgung persekutuan dalam memotong segmen penghubung kedua pusat dan dirumuskan: p = akar(d^2 - (R + r)^2), dengan syarat d > R + r.',
         },
+        {
+          heading: 'Panjang Busur, Luas Juring, dan Persamaan Lingkaran Analitik',
+          detail:
+            'Panjang busur = (alpha/360) x 2*pi*r dan Luas juring = (alpha/360) x pi*r^2. Persamaan lingkaran berpusat (a,b) berjari-jari r adalah (x - a)^2 + (y - b)^2 = r^2 (khusus pusat (0,0): x^2 + y^2 = r^2).',
+        },
+      ],
+      companionNotes: [
+        'Trik Cepat Hitung SAS: Hafalkan tripel Pythagoras populer (3-4-5, 5-12-13, 8-15-17, 7-24-25) beserta kelipatannya (6-8-10, 9-12-15, 10-24-26) agar mencari GSPL/GSPD jauh lebih cepat dan akurat.',
+        'Ingat juga sifat segiempat tali busur: dua sudut yang saling berhadapan selalu berjumlah tepat 180 derajat.',
       ],
       visualTables: [
         {
@@ -152,6 +182,12 @@ export const matematikaSubject: Subject = {
       illustrationId: 'mat-statistika-regresi',
       summary:
         'Analisis data bivariat (dua variabel kuantitatif X dan Y) menggunakan diagram pencar (scatter plot), persamaan garis regresi linear metode kuadrat terkecil, serta koefisien korelasi Pearson (r) dan determinasi (r^2).',
+      readingPassage: {
+        title: 'Studi Data Bivariat: "Korelasi Suhu Air Tambak & Hasil Panen Bandeng Delta"',
+        source: 'Adaptasi Bab Statistika Regresi Matematika Kelas XI Kemendikbudristek',
+        excerpt:
+          'Dalam Statistika Kelas XI Kurikulum Merdeka, siswa belajar menganalisis hubungan dua variabel kuantitatif (X = variabel bebas/independen, Y = variabel terikat/dependen) melalui diagram pencar (scatter plot), menentukan garis regresi y_topi = a + bx, serta menafsirkan koefisien korelasi r dan determinasi r^2 secara hati-hati tanpa menyamakan korelasi dengan sebab-akibat langsung.',
+      },
       numberedPoints: [
         {
           heading: 'Variabel Bebas (X) dan Variabel Terikat (Y)',
@@ -178,6 +214,15 @@ export const matematikaSubject: Subject = {
           detail:
             'Nilai r berada pada selang -1 <= r <= 1. Mendekati +1 berarti korelasi positif sangat kuat; mendekati -1 korelasi negatif sangat kuat; mendekati 0 sangat lemah. Koefisien determinasi r^2 (dalam %) menyatakan proporsi variasi Y yang dijelaskan oleh X. Korelasi bukan berarti kausalitas langsung!',
         },
+        {
+          heading: 'Rumus Pearson & Nilai Residu Model Regresi',
+          detail:
+            'Secara aljabar r = SSxy / akar(SSxx · SSyy) dan gradien b = SSxy / SSxx. Selisih nilai pengamatan aktual dengan prediksi garis disebut residu (e = y_aktual - y_topi); metode kuadrat terkecil meminimalkan jumlah kuadrat residu.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Modul Pendamping Matematika IPS: Perhatikan sumbu diagram pencar—variabel penyebab/prediktor (misal lama belajar atau biaya promosi) diletakkan di sumbu mendatar X, sedangkan variabel hasil di sumbu tegak Y.',
+        'Selalu ingat: garis regresi linear selalu melalui titik rata-rata (x_rata, y_rata), dan tanda gradien b (+ atau -) selalu sama dengan tanda korelasi r.',
       ],
       visualTables: [
         {
@@ -236,15 +281,27 @@ export const matematikaSubject: Subject = {
   officialSources: [
     {
       title: 'Matematika untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Dicky Susanto, Savitri K. Sihombing, dkk.)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Dicky Susanto, Savitri K. Sihombing, dkk.)',
       description: 'Buku siswa resmi Kurikulum Merdeka mencakup Komposisi & Invers Fungsi, Lingkaran, dan Statistika.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Referensi Pembelajaran Matematika Fase F',
-      publisher: 'Kemendikbudristek RI',
-      description: 'Capaian pembelajaran dan panduan asesmen Matematika SMA Kelas XI.',
-      url: 'https://guru.kemdikbud.go.id',
+      title: 'Ruang GTK — Capaian Pembelajaran Matematika Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Capaian pembelajaran, modul ajar guru SMA, dan panduan asesmen Matematika Kelas XI.',
+      url: 'https://guru.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Rumah Pendidikan Kemendikdasmen — Numerasi SMA',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Latihan soal numerasi kontekstual resmi (fungsi, geometri lingkaran, dan regresi data).',
+      url: 'https://rumah.pendidikan.go.id',
+    },
+    {
+      title: 'Artikel & Bank Soal Matematika Kelas 11 Kurikulum Merdeka',
+      publisher: 'Ruangguru Indonesia',
+      description: 'Pembahasan ringkas konsep komposisi-invers fungsi, garis singgung lingkaran, serta diagram pencar regresi linear.',
+      url: 'https://www.ruangguru.com',
     },
   ],
   questions: [
@@ -333,15 +390,15 @@ export const matematikaSubject: Subject = {
       id: 'mat-q8',
       chapterId: 'mat-bab-1',
       chapterTitle: 'Komposisi Fungsi dan Fungsi Invers',
-      prompt: 'Diketahui (g o f)(x) = 2x + 7 dan f^-1(x) = (x - 1)/2. Nilai dari (f o g)^-1(x) memenuhi sifat komposisi invers yaitu ....',
+      prompt: 'Agar sebuah fungsi f memetakan himpunan A ke B memiliki fungsi invers f^-1 yang juga sah merupakan fungsi, sifat pemetaan yang wajib dipenuhi f adalah ....',
       options: [
-        '(f^-1 o g^-1)(x)',
-        '(f o g)(x)',
-        '(g o f)(x)',
-        '(g^-1 o f^-1)(x)',
+        'fungsi konstan saja',
+        'fungsi surjektif saja',
+        'fungsi periodik saja',
+        'fungsi bijektif penuh',
       ],
       correctIndex: 3,
-      explanation: 'Sifat umum invers komposisi menyatakan bahwa (f o g)^-1(x) = (g^-1 o f^-1)(x), yaitu urutan fungsi inversnya dibalik.',
+      explanation: 'Syarat mutlak sebuah fungsi mempunyai fungsi invers adalah bersifat bijektif (berkorespondensi satu-satu, yaitu sekaligus injektif dan surjektif).',
     },
     {
       id: 'mat-q9',
@@ -452,10 +509,10 @@ export const matematikaSubject: Subject = {
       id: 'mat-q19',
       chapterId: 'mat-bab-2',
       chapterTitle: 'Lingkaran: Sudut, Tali Busur & Garis Singgung',
-      prompt: 'Tiga sudut keliling P, Q, dan R berada pada lingkaran yang sama dan ketiganya menghadap busur MN yang sama. Jika jumlah besar sudut P + Q + R = 126 derajat, maka besar sudut pusat MON adalah ....',
-      options: ['42 derajat', '63 derajat', '84 derajat', '96 derajat'],
+      prompt: 'Taman berbentuk lingkaran di Alun-alun Sidoarjo memiliki jari-jari r = 21 m. Jika satu sektor taman berupa juring bersudut pusat 60 derajat akan ditanami rumput gajah (pi = 22/7), luas sektor yang ditanami rumput adalah ....',
+      options: ['154 m^2', '462 m^2', '231 m^2', '693 m^2'],
       correctIndex: 2,
-      explanation: 'Karena menghadap busur sama, P = Q = R = 126 / 3 = 42°. Sudut pusat MON = 2 × 42° = 84 derajat.',
+      explanation: 'Luas juring = (60/360) x (22/7) x 21 x 21 = (1/6) x 1.386 = 231 m^2.',
     },
     {
       id: 'mat-q20',

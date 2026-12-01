@@ -20,6 +20,12 @@ export const sosiologiSubject: Subject = {
       illustrationId: 'sos-kelompok-sosial',
       summary:
         'Manusia adalah makhluk sosial (zoon politicon) yang membentuk berbagai kelompok sosial terstruktur. Sosiologi mengklasifikasikan kelompok berdasarkan kedekatan ikatan, keanggotaan, dan dinamika jejaring sosial.',
+      readingPassage: {
+        title: 'Teks Kasus Acuan: "Jejaring Paguyuban & Kelompok Kepentingan di Kawasan Industri"',
+        source: 'Adaptasi Buku Sosiologi Kelas XI Kemendikbudristek (Joan Hesti Gita Purwasih & Seli S. Pratiwi)',
+        excerpt:
+          'Di kawasan penyangga industri seperti Sidoarjo, seorang pekerja dapat tergabung serentak dalam beberapa kelompok sosial: ikatan keluarga besar (Gemeinschaft by blood), paguyuban warga RT perumahan (Gemeinschaft of place), serta serikat pekerja pabrik yang diikat oleh kontrak kerja dan tujuan upah layak (Gesellschaft).',
+      },
       numberedPoints: [
         {
           heading: 'Hakikat dan Syarat Kelompok Sosial (Soerjono Soekanto & Merton)',
@@ -46,6 +52,15 @@ export const sosiologiSubject: Subject = {
           detail:
             'Kelompok sosial bersifat dinamis akibat perubahan internal (konflik, pergantian pemimpin, ukuran kelompok) maupun eksternal (bencana, teknologi, kebijakan). Jejaring sosial menghubungkan individu dan kelompok melalui simpul (nodes) dan ikatan (ties) baik tatap muka maupun digital.',
         },
+        {
+          heading: 'Solidaritas Mekanik vs Solidaritas Organik (Emile Durkheim)',
+          detail:
+            'Solidaritas Mekanik mencirikan masyarakat tradisional homogen dengan kesadaran kolektif kuat dan hukum represif (hukuman/pengucilan). Solidaritas Organik mencirikan masyarakat modern dengan spesialisasi kerja tinggi, ketergantungan fungsional, dan hukum restitutif (pemulihan/ganti rugi).',
+        },
+      ],
+      companionNotes: [
+        'Bekal Konteks Sidoarjo: Paguyuban perajin tas Tanggulangin atau kelompok pembudidaya bandeng di Kecamatan Sedati merupakan contoh kelompok sosial dengan ikatan solidaritas tinggi sekaligus kepentingan ekonomi bersama.',
+        'Pada soal SAS, cermati pembeda In-Group ("kami", solidaritas dalam) vs Out-Group ("mereka", pihak luar) yang dicetuskan William Graham Sumner.',
       ],
       visualTables: [
         {
@@ -87,6 +102,12 @@ export const sosiologiSubject: Subject = {
       illustrationId: 'sos-permasalahan-eksklusi',
       summary:
         'Pengelompokan sosial yang disertai prasangka, partikularisme, dan ketimpangan akses sumber daya memicu eksklusi sosial, kemiskinan struktural, kriminalitas, ketidakadilan gender/kelompok rentan, hingga praktik nepotisme.',
+      readingPassage: {
+        title: 'Bacaan Studi Kasus: "Partikularisme vs Universalisme dalam Layanan Publik"',
+        source: 'Buku Paket Sosiologi Kelas XI Kemendikbudristek',
+        excerpt:
+          'Ketika pengelola proyek publik memilih kontraktor hanya karena hubungan keluarga (nepotisme) atau asal golongan yang sama tanpa seleksi terbuka, ia sedang mempraktikkan partikularisme. Akibatnya, pelaku usaha kompeten tersisih, kualitas layanan menurun, dan kelompok rentan mengalami eksklusi sosial dari manfaat pembangunan.',
+      },
       numberedPoints: [
         {
           heading: 'Partikularisme Kelompok vs Universalisme',
@@ -113,6 +134,15 @@ export const sosiologiSubject: Subject = {
           detail:
             'Stereotip (pelabelan kaku), prasangka (penilaian negatif tanpa fakta), dan diskriminasi (perlakuan tidak setara) memperdalam ketidakadilan. Nepotisme (mengutamakan kerabat/keluarga sendiri dalam jabatan atau proyek tanpa meritokrasi) merusak kepercayaan publik dan kualitas layanan.',
         },
+        {
+          heading: 'Konflik Sosial & Bentuk Akomodasi Penyelesaiannya',
+          detail:
+            'Perbedaan kepentingan antarkelompok berpotensi memicu konflik. Penyelesaian konflik secara damai (akomodasi) mencakup Mediasi (pihak ketiga penasihat netral tanpa putusan mengikat), Arbitrasi (pihak ketiga memutuskan secara mengikat), Konsiliasi (lembaga mempertemukan aspirasi), Kompromi (saling mengurangi tuntutan), dan Adjudikasi (jalur pengadilan).',
+        },
+      ],
+      companionNotes: [
+        'Studi Empiris Sosial Sidoarjo: Penanganan warga terdampak alih fungsi lahan industri atau semburan lumpur Porong menuntut kebijakan inklusi sosial (jaminan relokasi, akses sekolah, dan pelatihan kerja baru) agar tidak melahirkan kemiskinan struktural.',
+        'Bedakan Kemiskinan Struktural (akibat ketimpangan sistem/akses) dengan Kemiskinan Kultural (akibat sikap pasrah/kebiasaan).',
       ],
       visualTables: [
         {
@@ -153,6 +183,12 @@ export const sosiologiSubject: Subject = {
       illustrationId: 'sos-penelitian-inklusi',
       summary:
         'Sosiolog meneliti gejala pengelompokan dan ketimpangan sosial melalui observasi, wawancara, sosiometri, serta merancang rekomendasi pemberdayaan masyarakat yang partisipatif dan inklusif.',
+      readingPassage: {
+        title: 'Panduan Analisis Lapangan: "Memetakan Kohesi Kelas Melalui Sosiometri Moreno"',
+        source: 'Adaptasi Bab Penelitian Sosial Buku Sosiologi Kelas XI Kemendikbudristek',
+        excerpt:
+          'Dalam kegiatan proyek P5 SMA, guru meminta setiap siswa menuliskan dua teman yang paling nyaman diajak berdiskusi. Pemetaan panah pilihan tersebut menghasilkan sosiogram yang memperlihatkan simpul bintang (star) yang paling banyak dipilih sekaligus siswa yang terisolasi (isolate) sehingga sekolah dapat merancang kelompok inklusif.',
+      },
       numberedPoints: [
         {
           heading: 'Sosiometri untuk Memetakan Jejaring Kelompok',
@@ -174,6 +210,15 @@ export const sosiologiSubject: Subject = {
           detail:
             'Kerumunan (penonton konser, antrean stasiun) bersifat sementara, spontan, dan tidak berstruktur tetap; berbeda dari kelompok sosial yang terorganisir, berkesinambungan, dan memiliki norma bersama.',
         },
+        {
+          heading: 'Bentuk Integrasi Sosial & Prosedur Penelitian Sosial',
+          detail:
+            'Integrasi sosial terwujud secara Normatif (berdasarkan kesamaan norma/nilai luhur), Fungsional (saling ketergantungan peran profesi/ekonomi), maupun Koersif (paksaan kekuasaan). Rancangan penelitian sosial mengikuti alur: rumusan masalah -> kajian pustaka -> pengumpulan data (observasi, wawancara, angket) -> analisis -> laporan ilmiah.',
+        },
+      ],
+      companionNotes: [
+        'Contoh Lokal Sidoarjo: Keramaian penonton di Alun-alun Sidoarjo saat acara Lelang Bandeng Maulid termasuk Kerumunan (crowd) karena berkumpul fisik sementara, sedangkan Forum Komunikasi UMKM Sidoarjo termasuk Kelompok Sosial Teratur.',
+        'Dalam riset sosiometri, "isolate" bukan berarti siswa bermasalah, melainkan sinyal perlunya kolaborasi lintas kelompok untuk mencegah eksklusi sosial.',
       ],
       visualTables: [
         {
@@ -230,15 +275,27 @@ export const sosiologiSubject: Subject = {
   officialSources: [
     {
       title: 'Sosiologi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Joan Hesti Gita Purwasih & Seli Septiana Pratiwi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Joan Hesti Gita Purwasih & Seli Septiana Pratiwi)',
       description: 'Buku siswa resmi Kurikulum Merdeka mencakup Kelompok Sosial dan Permasalahan Sosial Akibat Pengelompokan.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Pembelajaran Sosiologi SMA Fase F',
-      publisher: 'Kemendikbudristek RI',
-      description: 'Capaian pembelajaran resmi analisis dinamika kelompok, inklusi sosial, dan kohesi masyarakat.',
-      url: 'https://guru.kemdikbud.go.id',
+      title: 'Ruang GTK — Modul Ajar Sosiologi Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Modul ajar, instrumen asesmen sosiometri, dan bank soal latihan guru MGMP Sosiologi SMA.',
+      url: 'https://guru.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Skola Kompas — Materi & Latihan Soal Sosiologi Kelas XI',
+      publisher: 'Kompas.com Skola',
+      description: 'Referensi analisis kasus kelompok sosial, konflik, akomodasi, eksklusi sosial, dan integrasi nasional.',
+      url: 'https://www.kompas.com/skola',
+    },
+    {
+      title: 'BPS Kabupaten Sidoarjo — Statistik Kesejahteraan & Kependudukan',
+      publisher: 'Badan Pusat Statistik Kabupaten Sidoarjo',
+      description: 'Sumber data nyata kependudukan, kemiskinan, dan dinamika sosial masyarakat Kabupaten Sidoarjo.',
+      url: 'https://sidoarjokab.bps.go.id',
     },
   ],
   questions: [
@@ -502,15 +559,15 @@ export const sosiologiSubject: Subject = {
       id: 'sos-q18',
       chapterId: 'sos-bab-2',
       chapterTitle: 'Permasalahan Sosial Akibat Pengelompokan Sosial',
-      prompt: 'Bentuk ketidakadilan sosial yang memandang kelompok minoritas lebih rendah statusnya sehingga hak suara mereka kerap diabaikan dalam musyawarah wilayah disebut ....',
+      prompt: 'Konflik antara pengelola kawasan pergudangan dan serikat pekerja diselesaikan dengan menghadirkan Dinas Tenaga Kerja sebagai pihak ketiga yang berwenang menetapkan keputusan final yang wajib dipatuhi kedua belah pihak. Bentuk akomodasi tersebut adalah ....',
       options: [
-        'Akomodasi sosial',
-        'Marginalisasi kelompok',
-        'Mobilitas horizontal',
-        'Kohesi masyarakat',
+        'Mediasi sukarela',
+        'Arbitrasi mengikat',
+        'Kompromi bilateral',
+        'Toleransi pasif',
       ],
       correctIndex: 1,
-      explanation: 'Marginalisasi merupakan proses peminggiran kelompok tertentu ke posisi pinggir sehingga tidak dilibatkan dalam pengambilan keputusan dan pemerataan kesejahteraan.',
+      explanation: 'Arbitrasi terjadi ketika pihak ketiga berwenang menjatuhkan putusan penyelesaian konflik yang bersifat mengikat kedua belah pihak, berbeda dengan Mediasi yang penasihatnya tidak mengambil keputusan final.',
     },
     {
       id: 'sos-q19',
@@ -600,15 +657,15 @@ export const sosiologiSubject: Subject = {
       id: 'sos-q25',
       chapterId: 'sos-bab-3',
       chapterTitle: 'Penelitian Sosial Sederhana & Penanggulangan Masalah Kelompok',
-      prompt: 'Mengapa penguatan kohesi sosial sangat penting dalam masyarakat Indonesia yang multikultural?',
+      prompt: 'Masyarakat Desa Balongdowo Sidoarjo bersatu padu karena nelayan kupang membutuhkan pedagang pasar, buruh pengolah membutuhkan nelayan, dan pemilik perahu bekerja sama dengan bengkel mesin. Persatuan masyarakat yang terbentuk akibat saling ketergantungan peran ekonomi tersebut merupakan ....',
       options: [
-        'Agar perbedaan suku dan agama tetap harmonis dalam rasa saling percaya',
-        'Agar seluruh bahasa daerah diganti menjadi satu logat perkotaan',
-        'Agar kelompok pendatang tidak diizinkan mendirikan usaha perdagangan',
-        'Agar setiap komunitas hidup terpisah di dalam kawasan tertutup',
+        'Integrasi fungsional antarkelompok',
+        'Integrasi koersif berbasis paksaan',
+        'Segregasi wilayah menurut pekerjaan',
+        'Eksklusi sosial terhadap pedagang pasar',
       ],
       correctIndex: 0,
-      explanation: 'Kohesi sosial adalah perekat solidaritas dan rasa percaya antarwarga lintas identitas yang mencegah segregasi maupun konflik horizontal.',
+      explanation: 'Integrasi fungsional terjadi karena adanya saling ketergantungan fungsi atau pembagian peran sosial-ekonomi di dalam masyarakat.',
     },
     {
       id: 'sos-q26',

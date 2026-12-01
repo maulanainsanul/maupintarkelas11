@@ -42,6 +42,16 @@ export const informatikaSubject: Subject = {
             'Efisiensi algoritma diukur dari pertumbuhan langkah terhadap ukuran masukan n: O(1) konstan, O(log n) pencarian biner, O(n) linear, O(n^2) perulangan bersarang, hingga eksponensial O(2^n) pada rekursi Fibonacci naif tanpa memoization.',
         },
       ],
+      readingPassage: {
+        title: 'Strategi Greedy dan Pemrograman Dinamis dalam Pemilihan Aktivitas',
+        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI (Auzi Asfarian, dkk., Kemendikbudristek, Bab 2)',
+        excerpt:
+          'Dalam kehidupan nyata, seorang kurir sering dihadapkan pada persoalan optimasi: bagaimana memilih rute atau jadwal pengiriman terbanyak dalam batas waktu dan kapasitas tertentu. Pendekatan Greedy langsung memilih kandidat paling menguntungkan sesaat (misalnya aktivitas dengan jam selesai paling awal), sedangkan Pemrograman Dinamis memecah masalah besar menjadi submasalah yang saling tumpang tindih dan menyimpan hasilnya di tabel memoization agar perhitungan optimal global terjamin.',
+      },
+      companionNotes: [
+        'Konteks Logistik Sidoarjo: Kawasan industri Rungkut–Waru–Buduran hingga sentra tas Tanggulangin membutuhkan penjadwalan kurir antarkecamatan yang menerapkan prinsip algoritma Greedy (rute lokal tercepat) dan Pemrograman Dinamis (optimasi muatan paket).',
+        'Pendalaman Modul Siswa: Pastikan membedakan kasus 0/1 Knapsack (barang utuh tidak dapat dipecah -> wajib Pemrograman Dinamis) dengan Fractional Knapsack (barang boleh dipecah rasio nilai/berat -> cukup Greedy).',
+      ],
       visualTables: [
         {
           title: 'Perbandingan Strategi Rekursi, Greedy, dan Pemrograman Dinamis',
@@ -101,6 +111,16 @@ export const informatikaSubject: Subject = {
           detail:
             'Linear Search memeriksa elemen satu per satu dengan kompleksitas O(n) pada data acak maupun terurut. Binary Search membagi dua ruang pencarian secara berulang dengan kompleksitas O(log n), namun SYARAT MUTLAKNYA data harus sudah terurut.',
         },
+      ],
+      readingPassage: {
+        title: 'Penerapan Struktur Data Antrean (Queue) dan Tumpukan (Stack)',
+        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI (Kemendikbudristek, Bab 3 Strategi Algoritmik)',
+        excerpt:
+          'Struktur data menentukan seberapa cepat program mengakses dan memanipulasi himpunan informasi. Struktur Tumpukan (Stack) bekerja seperti tumpukan buku di meja: buku yang paling akhir diletakkan di atas (push) adalah yang pertama diambil kembali (pop), dikenal sebagai prinsip LIFO. Sebaliknya, Antrean (Queue) memproses elemen berdasarkan kedatangan paling awal (FIFO) melalui operasi enqueue di ekor dan dequeue di kepala antrean.',
+      },
+      companionNotes: [
+        'Studi Kasus Layanan Publik Sidoarjo: Sistem nomor antrean elektronik di RSUD RT Notopuro Sidoarjo dan Mal Pelayanan Publik (MPP) Lingkar Timur menerapkan prinsip Queue (FIFO), sedangkan riwayat klik tombol "Back" di portal PPDB Jatim memakai prinsip Stack (LIFO).',
+        'Tips Ujian Pemrograman: Pada Array 2 dimensi M[baris][kolom] berbasis indeks 0, selalu cek indeks baris dulu baru kolom sebelum membaca nilainya.',
       ],
       visualTables: [
         {
@@ -162,6 +182,16 @@ export const informatikaSubject: Subject = {
           detail:
             'Lisensi perangkat lunak meliputi Proprietary (berbayar/tertutup) dan Open Source (kode sumber terbuka seperti GPL/MIT). Di Indonesia, perlindungan data pribadi diatur UU No. 27 Tahun 2022 (UU PDP) yang mewajibkan persetujuan jelas pemilik data.',
         },
+      ],
+      readingPassage: {
+        title: 'Keamanan Informasi, Kriptografi Ringkas, dan Perlindungan Data Pribadi',
+        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI & Ringkasan UU No. 27 Tahun 2022 (UU PDP)',
+        excerpt:
+          'Setiap warga digital wajib menjaga tiga pilar keamanan informasi (CIA Triad): Confidentiality agar data sensitif tidak dibaca pihak tak berhak, Integrity agar data tidak diubah diam-diam, dan Availability agar layanan tetap dapat diakses. Menurut UU PDP, data pribadi spesifik maupun umum (seperti NIK, lokasi, dan rekam kesehatan) tidak boleh diproses atau disebarkan tanpa dasar persetujuan sah dari subjek data.',
+      },
+      companionNotes: [
+        'Konteks Pelajar & UMKM Sidoarjo: Pelajar SMA dan pelaku UMKM digital Sidoarjo perlu mewaspadai penipuan file APK palsu berkedok undangan atau resi paket (social engineering/phishing) serta wajib mengaktifkan autentikasi dua faktor (2FA) pada akun pembelajaran dan toko daring.',
+        'Perbedaan Penting: Enkripsi (HTTPS/AES) bersifat dua arah untuk merahasiakan isi pesan, sedangkan Hash (SHA-256) bersifat satu arah untuk memvalidasi keutuhan dokumen agar tidak dipalsukan.',
       ],
       visualTables: [
         {
@@ -225,8 +255,20 @@ export const informatikaSubject: Subject = {
     {
       title: 'Badan Siber dan Sandi Negara (BSSN) — Literasi Keamanan Siber Nasional',
       publisher: 'BSSN Republik Indonesia',
-      description: 'Panduan resmi pengamanan data pribadi, mitigasi phishing, dan prinsip keamanan informasi.',
+      description: 'Panduan resmi pengamanan data pribadi, mitigasi phishing/APK palsu, dan prinsip keamanan informasi CIA Triad.',
       url: 'https://www.bssn.go.id',
+    },
+    {
+      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar Informatika Fase F',
+      publisher: 'Kemendikbudristek RI',
+      description: 'Kumpulan modul ajar guru SMA Sidoarjo/Jawa Timur berisi latihan penelusuran rekursi, array, stack/queue, dan soal HOTS Informatika.',
+      url: 'https://guru.kemdikbud.go.id',
+    },
+    {
+      title: 'Pusmendik — Asesmen & Latihan Penalaran Komputasi SMA',
+      publisher: 'Pusat Asesmen Pendidikan Kemendikbudristek',
+      description: 'Referensi soal literasi digital dan pemecahan masalah algoritmik tingkat SMA/MA Kurikulum Merdeka.',
+      url: 'https://pusmendik.kemdikbud.go.id',
     },
   ],
   questions: [

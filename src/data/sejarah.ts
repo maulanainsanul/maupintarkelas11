@@ -20,6 +20,12 @@ export const sejarahSubject: Subject = {
       illustrationId: 'sej-kolonialisme-perlawanan',
       summary:
         'Kedatangan bangsa Eropa ke Nusantara bertransformasi dari pencarian rempah-rempah menjadi monopoli VOC, sistem Tanam Paksa (Cultuurstelsel), dan Politik Etis, yang membangkitkan perlawanan heroik di berbagai daerah.',
+      readingPassage: {
+        title: 'Bacaan Kontekstual: "Kritik Multatuli terhadap Cultuurstelsel & Perang Besar Nusantara"',
+        source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek (Martina Safitry dkk.)',
+        excerpt:
+          'Dalam novel "Max Havelaar" (1860), Eduard Douwes Dekker (Multatuli) mengungkap penderitaan petani Jawa akibat penyimpangan Sistem Tanam Paksa yang melebihi seperlima lahan desa dan memicu kelaparan. Sebelumnya, Perang Jawa (1825–1830) pimpinan Pangeran Diponegoro dan Perang Padri (1821–1837) pimpinan Tuanku Imam Bonjol telah menguras kas pemerintah kolonial Belanda.',
+      },
       numberedPoints: [
         {
           heading: 'Jatuhnya Konstantinopel (1453) dan Semboyan 3G',
@@ -46,6 +52,15 @@ export const sejarahSubject: Subject = {
           detail:
             'Perlawanan bersifat kedaerahan dan dipimpin tokoh karismatik: Pattimura di Maluku (1817), Perang Padri pimpinan Tuanku Imam Bonjol (1821–1837), Perang Jawa/Diponegoro (1825–1830), Perang Puputan Bali (1846–1849), Perang Banjar (1859), serta Perang Aceh (1873–1904) pimpinan Cut Nyak Dien dan Teuku Umar.',
         },
+        {
+          heading: 'Masa Daendels, Raffles & Politik Pintu Terbuka (UU Agraria 1870)',
+          detail:
+            'Herman W. Daendels (1808–1811) membangun Jalan Raya Pos Anyer–Panarukan dengan kerja rodi, sedangkan Thomas Stamford Raffles (1811–1816) menerapkan sistem sewa tanah (Landrent). Pasca Tanam Paksa, UU Agraria & UU Gula 1870 membuka ekonomi liberal (modal swasta asing menyewa tanah perkebunan rakyat).',
+        },
+      ],
+      companionNotes: [
+        'Jejak Kolonialisme di Sidoarjo: Pada era Cultuurstelsel dan UU Agraria 1870, wilayah Delta Sidoarjo (seperti Pabrik Gula Candi, Tulangan, Krembung, Wonoayu, dan Buduran) menjadi pusat industri tebu dan gula ekspor utama Hindia Belanda berkat jaringan irigasi Sungai Brantas.',
+        'Bedakan dua tokoh Douwes Dekker: Eduard Douwes Dekker (Multatuli) adalah penulis Belanda pengkritik Tanam Paksa, sedangkan Ernest Douwes Dekker (Danudirdja Setiabudi) adalah pendiri Indische Partij tahun 1912.',
       ],
       visualTables: [
         {
@@ -87,6 +102,12 @@ export const sejarahSubject: Subject = {
       illustrationId: 'sej-pergerakan-1928',
       summary:
         'Sejak 1908 perjuangan berubah menjadi terorganisir melalui organisasi modern lintas suku, partai politik radikal non-kooperatif, organisasi keagamaan dan perempuan, hingga mencapai puncaknya pada Sumpah Pemuda 28 Oktober 1928.',
+      readingPassage: {
+        title: 'Naskah Autentik: "Putusan Kongres Pemuda Indonesia II (Sumpah Pemuda, 28 Oktober 1928)"',
+        source: 'Museum Sumpah Pemuda & Buku Paket Sejarah Kelas XI Kemendikbudristek',
+        excerpt:
+          'Pertama: Kami poetra dan poetri Indonesia, mengakoe bertoempah darah jang satoe, tanah Indonesia.\nKedoea: Kami poetra dan poetri Indonesia, mengakoe berbangsa jang satoe, bangsa Indonesia.\nKetiga: Kami poetra dan poetri Indonesia, mendjoendjoeng bahasa persatoean, bahasa Indonesia.',
+      },
       numberedPoints: [
         {
           heading: 'Budi Utomo (20 Mei 1908) sebagai Tonggak Kebangkitan Nasional',
@@ -113,6 +134,15 @@ export const sejarahSubject: Subject = {
           detail:
             'Dipimpin Sugondo Djojopuspito dan dirumuskan oleh Mohammad Yamin; lagu "Indonesia Raya" ciptaan W.R. Supratman diperdengarkan pertama kali lewat biola. Menghasilkan ikrar Satu Tanah Air, Satu Bangsa, dan Menjunjung Bahasa Persatuan: Indonesia.',
         },
+        {
+          heading: 'Taman Siswa (1922), Petisi Sutarjo (1936) & Aksi GAPI (1939)',
+          detail:
+            'Ki Hadjar Dewantara mendirikan Perguruan Taman Siswa (1922) bersemboyan Ing Ngarsa Sung Tulada, Ing Madya Mangun Karsa, Tut Wuri Handayani. Saat partai radikal dibubarkan tahun 1930-an, tokoh moderat mengajukan Petisi Sutarjo dan membentuk GAPI pimpinan M.H. Thamrin dengan tuntutan "Indonesia Berparlemen".',
+        },
+      ],
+      companionNotes: [
+        'Jejak Tokoh Jawa Timur & Sidoarjo: Tokoh-tokoh kebangkitan nasional asal Jawa Timur seperti dr. Soetomo (pendiri Budi Utomo & PBI), H.O.S. Tjokroaminoto (Sarekat Islam), serta K.H. Hasyim Asy’ari (NU) banyak menggerakkan kesadaran pers dan buruh pabrik gula di kawasan Surabaya–Sidoarjo–Mojokerto.',
+        'Perhatikan ikrar ketiga Sumpah Pemuda memakai kata "menjunjung bahasa persatuan", bukan "berbahasa yang satu", sebagai bentuk penghormatan terhadap bahasa daerah Nusantara.',
       ],
       visualTables: [
         {
@@ -154,6 +184,12 @@ export const sejarahSubject: Subject = {
       illustrationId: 'sej-pendudukan-jepang',
       summary:
         'Masa pendudukan militer Jepang (1942–1945) membawa penderitaan romusha namun sekaligus membuka ruang pelatihan militer pemuda dan pemakaian bahasa Indonesia sebelum Indonesia menyongsong proklamasi.',
+      readingPassage: {
+        title: 'Bacaan Konteks Sejarah: "Dari Kapitulasi Kalijati hingga Pemberontakan PETA Blitar"',
+        source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek',
+        excerpt:
+          'Pada 8 Maret 1942 di Kalijati, Subang, Letjen Ter Poorten menyerah tanpa syarat kepada Jenderal Hitoshi Imamura dari Jepang. Awalnya Jepang memikat rakyat lewat propaganda Gerakan 3A, namun eksploitasi hasil bumi dan pengerahan tenaga kerja paksa (romusha) memicu perlawanan rakyat termasuk pemberontakan tentara PETA di Blitar (14 Februari 1945) yang dipimpin Shodancho Supriyadi.',
+      },
       numberedPoints: [
         {
           heading: 'Kapitulasi Kalijati (8 Maret 1942)',
@@ -180,6 +216,15 @@ export const sejarahSubject: Subject = {
           detail:
             'Menjelang kekalahan Jepang di Perang Pasifik, dibentuk BPUPKI (diketuai dr. Radjiman Wedyodiningrat) yang menggelar sidang perumusan dasar negara Pancasila dan rancangan UUD 1945.',
         },
+        {
+          heading: 'Dari BPUPKI/PPKI ke Peristiwa Rengasdengklok & Proklamasi',
+          detail:
+            'Setelah bom atom Hiroshima–Nagasaki dan menyerahnya Jepang kepada Sekutu (15 Agustus 1945), golongan muda mengamankan Soekarno–Hatta ke Rengasdengklok agar segera memproklamasikan kemerdekaan tanpa campur tangan PPKI bentukan Jepang pada 17 Agustus 1945.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Konteks Jawa Timur: Pemberontakan PETA Blitar (1945) menunjukkan bahwa tentara pribumi didikan Jepang berbalik membela rakyat tertindas; para alumni PETA dan Seinendan di wilayah Karesidenan Surabaya–Sidoarjo kelak menjadi tulang punggung BKR/TKR dalam pertempuran mempertahankan kemerdekaan.',
+        'Hafalkan 4 anggota Empat Serangkai pemimpin Putera: Soekarno, Moh. Hatta, Ki Hadjar Dewantara, dan K.H. Mas Mansyur.',
       ],
       visualTables: [
         {
@@ -237,15 +282,27 @@ export const sejarahSubject: Subject = {
   officialSources: [
     {
       title: 'Sejarah untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Martina Safitry, Indah Wahyu Puji Utami, Zein Ilyas)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Martina Safitry, Indah Wahyu Puji Utami, Zein Ilyas)',
       description: 'Buku siswa resmi Kurikulum Merdeka materi kolonialisme, pergerakan kebangsaan, hingga pendudukan Jepang.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Portal Arsip & Sejarah Nasional Indonesia',
       publisher: 'Arsip Nasional Republik Indonesia (ANRI)',
       description: 'Dokumentasi resmi sejarah pergerakan kebangsaan, Sumpah Pemuda 1928, dan naskah perjuangan bangsa.',
       url: 'https://anri.go.id',
+    },
+    {
+      title: 'Rumah Pendidikan Kemendikdasmen — Materi Sejarah SMA',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Modul pembelajaran digital dan latihan soal evaluasi sejarah periode kolonial hingga pergerakan nasional.',
+      url: 'https://rumah.pendidikan.go.id',
+    },
+    {
+      title: 'Skola Kompas — Rangkuman & Prediksi Soal Sejarah Kelas XI',
+      publisher: 'Kompas.com Skola',
+      description: 'Artikel pendamping terpercaya mengenai kebijakan VOC, Tanam Paksa, Politik Etis, Sumpah Pemuda, dan masa Jepang.',
+      url: 'https://www.kompas.com/skola',
     },
   ],
   questions: [
@@ -624,10 +681,10 @@ export const sejarahSubject: Subject = {
       chapterTitle: 'Pendudukan Jepang & Akar Kebangsaan Menuju Kemerdekaan',
       prompt: 'Badan bentukan Jepang pada awal tahun 1945 yang bertugas menyelidiki dan mempersiapkan dasar negara serta rancangan konstitusi Indonesia merdeka adalah ....',
       options: [
-        'Jawa Hokokai',
+        'Jawa Hokokai (Barisan Kebaktian)',
         'BPUPKI (Dokuritsu Junbi Cosakai)',
-        'Chuo Sangi In',
-        'Kempeitai',
+        'Chuo Sangi In (Dewan Pertimbangan)',
+        'Kempeitai (Polisi Militer Jepang)',
       ],
       correctIndex: 1,
       explanation: 'BPUPKI (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia) dibentuk Maret 1945 dan diketuai dr. Radjiman Wedyodiningrat untuk merumuskan dasar negara & UUD.',

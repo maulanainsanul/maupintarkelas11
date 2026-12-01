@@ -9,8 +9,10 @@ import path from 'node:path';
 import { GoogleGenAI } from '@google/genai';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import { google } from 'googleapis';
-import type { ExamSubmission } from '../src/types';
+import { SUBJECTS, getSubjectById } from '../src/data/subjects';
+import type { ExamSubmission, ReadinessStatus, SubmittedAnswerDetail } from '../src/types';
 import {
+  buildCanonicalSealInput,
   generateSecuritySeal,
   verifySecuritySeal,
 } from '../src/utils/securitySeal';
@@ -22,6 +24,11 @@ const DRIVE_FOLDER_NAME = 'SAS Pintar Kelas 11 IPS - MauPintar';
 const AUTH_SECRET =
   process.env.TEACHER_AUTH_SECRET || randomBytes(32).toString('hex');
 const PASSCODE_SALT = randomBytes(16).toString('hex');
+
+function computeServerAuthSig(input: string): string {
+  const hex = createHmac('sha256', AUTH_SECRET).update(input).digest('hex').toUpperCase();
+  return `SRV-${hex.slice(0, 4)}-${hex.slice(4, 8)}-${hex.slice(8, 12)}`;
+}
 
 function getExpectedPasscode(): string {
   return process.env.TEACHER_PASSCODE || 'mausan9502';
@@ -255,7 +262,7 @@ export function createApp() {
       ok: true,
       app: 'SAS Pintar - MauPintar Bimbingan Belajar',
       grade: 'Kelas 11 IPS',
-      totalSubjects: 14,
+      totalSubjects: SUBJECTS.length,
     });
   });
 
@@ -267,30 +274,108 @@ export function createApp() {
         typeof body.sessionId !== 'string' ||
         typeof body.studentName !== 'string' ||
         typeof body.subjectId !== 'string' ||
-        typeof body.score !== 'number' ||
         typeof body.submittedAt !== 'string'
       ) {
         res.status(400).json({ error: 'Payload pengumpulan ujian tidak lengkap.' });
         return;
       }
 
-      const { sealCode, sealHash } = await generateSecuritySeal({
+      const subject = getSubjectById(body.subjectId);
+      if (!subject) {
+        res.status(400).json({ error: 'Mata pelajaran tidak valid.' });
+        return;
+      }
+
+      const mode: 'full' | 'quick' = body.mode === 'quick' ? 'quick' : 'full';
+      const submittedAnswers = Array.isArray(body.answers) ? body.answers : [];
+      const violations = Array.isArray(body.violations) ? body.violations : [];
+      const questionById = new Map(subject.questions.map((q) => [q.id, q]));
+
+      // Re-grade authoritatively against the official question bank on server
+      let correctCount = 0;
+      const seenQuestionIds = new Set<string>();
+      const authoritativeAnswers: SubmittedAnswerDetail[] = [];
+
+      for (const ans of submittedAnswers) {
+        if (!ans || typeof ans.questionId !== 'string' || seenQuestionIds.has(ans.questionId)) {
+          continue;
+        }
+        const official = questionById.get(ans.questionId);
+        if (!official) continue;
+        seenQuestionIds.add(ans.questionId);
+
+        const selectedIndex =
+          typeof ans.selectedIndex === 'number' &&
+          ans.selectedIndex >= 0 &&
+          ans.selectedIndex <= 3
+            ? ans.selectedIndex
+            : null;
+        const isCorrect = selectedIndex !== null && selectedIndex === official.correctIndex;
+        if (isCorrect) correctCount += 1;
+
+        authoritativeAnswers.push({
+          questionId: official.id,
+          chapterTitle: official.chapterTitle,
+          prompt: official.prompt,
+          questionTable: official.questionTable,
+          options: [...official.options],
+          selectedIndex,
+          correctIndex: official.correctIndex,
+          isCorrect,
+          explanation: official.explanation,
+        });
+      }
+
+      const totalQuestions = authoritativeAnswers.length || (mode === 'quick' ? 10 : subject.questions.length);
+      const wrongCount = Math.max(0, totalQuestions - correctCount);
+      const score = totalQuestions > 0 ? Math.round((correctCount / totalQuestions) * 100) : 0;
+      const violationCount = violations.length;
+      const attemptNumber = Math.max(1, Math.floor(Number(body.attemptNumber ?? 1)));
+      const durationSeconds = Math.max(1, Math.floor(Number(body.durationSeconds ?? 1)));
+      const cleanStudentName = body.studentName.trim().slice(0, 120);
+
+      const readiness: ReadinessStatus =
+        score >= 80 && violationCount === 0
+          ? 'Sudah Siap Ujian Besok'
+          : score >= 65
+            ? 'Nilai Cukup, Jaga Kejujuran Besok'
+            : 'Harus Belajar Lagi';
+
+      const sealPayload = {
         sessionId: body.sessionId,
-        studentName: body.studentName,
-        subjectId: body.subjectId,
-        score: body.score,
-        correctCount: Number(body.correctCount ?? 0),
-        totalQuestions: Number(body.totalQuestions ?? 30),
-        attemptNumber: Number(body.attemptNumber ?? 1),
-        violationCount: Number(body.violationCount ?? 0),
+        studentName: cleanStudentName,
+        subjectId: subject.id,
+        score,
+        correctCount,
+        totalQuestions,
+        attemptNumber,
+        violationCount,
         submittedAt: body.submittedAt,
-      });
+      };
+      const { sealCode, sealHash } = await generateSecuritySeal(sealPayload);
+      const serverAuthSig = computeServerAuthSig(buildCanonicalSealInput(sealPayload));
 
       const record: ExamSubmission = {
-        ...(body as ExamSubmission),
+        sessionId: body.sessionId,
+        studentName: cleanStudentName,
         gradeLabel: 'Kelas 11 IPS',
+        subjectId: subject.id,
+        subjectName: subject.name,
+        mode,
+        score,
+        correctCount,
+        wrongCount,
+        totalQuestions,
+        durationSeconds,
+        attemptNumber,
+        violationCount,
+        violations,
+        readiness,
+        submittedAt: body.submittedAt,
         sealCode,
         sealHash,
+        serverAuthSig,
+        answers: authoritativeAnswers,
       };
 
       const existing = readSubmissions().filter(
@@ -348,13 +433,25 @@ export function createApp() {
         violationCount: number;
         submittedAt: string;
         sealCode: string;
+        serverAuthSig?: string;
       };
       if (!body.sessionId || !body.studentName || !body.sealCode) {
         res.status(400).json({ error: 'Data verifikasi segel belum lengkap.' });
         return;
       }
       const result = await verifySecuritySeal(body, body.sealCode);
-      res.json({ ok: true, ...result });
+      const expectedServerSig = computeServerAuthSig(buildCanonicalSealInput(body));
+      const serverSigMatch = body.serverAuthSig
+        ? body.serverAuthSig.trim().toUpperCase() === expectedServerSig
+        : true;
+      res.json({
+        ok: true,
+        valid: result.valid && serverSigMatch,
+        computedCode: result.computedCode,
+        computedHash: result.computedHash,
+        expectedServerSig,
+        serverSigMatch,
+      });
     } catch (err) {
       res.status(500).json({
         error: err instanceof Error ? err.message : 'Gagal memverifikasi segel.',

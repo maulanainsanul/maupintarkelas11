@@ -42,6 +42,16 @@ export const pkwuSubject: Subject = {
             'Total Biaya (TC) = Biaya Tetap (FC) + Biaya Variabel Total (VC). HPP per unit = Total Biaya Produksi / Jumlah Unit. Titik Impas dalam Unit: BEP (Unit) = FC / (P - VC_unit), di mana P = harga jual per unit dan VC_unit = biaya variabel per unit. BEP Rupiah = FC / [1 - (VC_unit / P)].',
         },
       ],
+      readingPassage: {
+        title: 'Perencanaan Usaha Kerajinan Limbah dan Analisis Titik Impas (BEP)',
+        source: 'Adaptasi Buku Panduan Guru Prakarya dan Kewirausahaan SMA Kelas XI (Kemendikbudristek)',
+        excerpt:
+          'Pemanfaatan bahan limbah berbentuk bangun datar maupun bangun ruang membutuhkan desain yang memenuhi unsur estetika sekaligus ergonomi (kegunaan, kenyamanan, keluwesan, keamanan). Sebelum memulai produksi, wirausahawan muda menyusun analisis SWOT dan menghitung Break Even Point (BEP) agar mengetahui batas minimal unit atau omzet penjualan supaya usaha tidak mengalami kerugian.',
+      },
+      companionNotes: [
+        'Konteks Kriya UMKM Sidoarjo: Limbah sisik ikan bandeng pesisir Sedati–Buduran dan kain perca konveksi di Tanggulangin–Candi banyak diolah menjadi bros, aksesori fesyen, hingga totebag perca batik ramah lingkungan bernilai ekspor.',
+        'Tips Hitung Cepat BEP: Selalu kurangkan Harga Jual per unit (P) dengan Biaya Variabel PER UNIT (VC_unit)—bukan total VC—sebelum membagi Biaya Tetap (FC).',
+      ],
       visualTables: [
         {
           title: 'Panduan Rumus Biaya Usaha & Break Even Point (BEP)',
@@ -103,6 +113,16 @@ export const pkwuSubject: Subject = {
             'Kemasan pangan wajib memenuhi syarat food grade (aman kontak makanan, tidak beracun), melindungi dari kontaminasi mikroba/kelembapan (misal vacuum sealer atau standing pouch alumunium foil), serta mencantumkan label lengkap (nama produk, komposisi, berat bersih, tanggal kedaluwarsa, izin P-IRT/BPOM, dan label Halal).',
         },
       ],
+      readingPassage: {
+        title: 'Inovasi Pengolahan Pangan Khas Daerah dan Standar Kemasan Keamanan Pangan',
+        source: 'Adaptasi Buku Panduan Guru PKWU Pengolahan SMA Kelas XI & Pedoman P-IRT BPOM/KemenKopUKM',
+        excerpt:
+          'Modifikasi makanan khas daerah bertujuan meningkatkan daya tahan simpan, nilai gizi, maupun daya tarik visual bagi konsumen lintas generasi tanpa menghilangkan identitas cita rasa aslinya. Pengemasan modern dengan teknik vakum kedap udara (vacuum pack) serta pelabelan wajib—mencakup komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, dan nomor P-IRT/BPOM—menjadi kunci produk kuliner daerah menembus pasar antarpulau.',
+      },
+      companionNotes: [
+        'Konteks Kuliner Khas Sidoarjo: Sentra oleh-oleh Sidoarjo memodifikasi bandeng presto dan otak-otak bandeng menggunakan kemasan vakum sterilisasi (retort pouch) agar awet berminggu-minggu tanpa pengawet kimia, serta inovasi kerupuk udang dan petis kupang Balongdowo kemasan higienis.',
+        'Pembeda Materi: Panas Basah (boiling, steaming, braising seperti mengungkep/presto); Panas Kering (frying, baking, grilling).',
+      ],
       visualTables: [
         {
           title: 'Contoh Modifikasi Makanan Khas Daerah & Teknologi Kemasannya',
@@ -163,6 +183,16 @@ export const pkwuSubject: Subject = {
           detail:
             'Wirausahawan mengevaluasi umpan balik pembeli, rasio keuntungan (R/C Ratio = Total Penerimaan / Total Biaya; layak jika R/C > 1), serta menjaga etika bisnis (kejujuran takaran, tidak menipu kualitas foto vs barang asli).',
         },
+      ],
+      readingPassage: {
+        title: 'Strategi Bauran Pemasaran 4P, Sistem Konsinyasi, dan Evaluasi R/C Ratio',
+        source: 'Adaptasi Buku Panduan Guru PKWU SMA Kelas XI (Kemendikbudristek, Bab Pemasaran & Evaluasi)',
+        excerpt:
+          'Dalam menjalankan wirausaha pemula, pemilihan saluran distribusi (Place) seperti sistem konsinyasi (titip jual ke koperasi atau gerai oleh-oleh) sangat membantu menekan biaya sewa toko. Penetapan harga (Price) dengan metode cost-plus pricing menjamin HPP tertutup dengan margin terukur, sementara evaluasi akhir semester menggunakan rasio R/C (Total Penerimaan dibagi Total Biaya) untuk memastikan usaha layak dilanjutkan.',
+      },
+      companionNotes: [
+        'Konteks Pemasaran UMKM Sidoarjo: Sentra kerajinan kulit INTIAK Tanggulangin dan sentra makanan ringan Sukodono–Waru menggabungkan penjualan konsinyasi di gerai oleh-oleh bandara Juanda/pusat kota dengan promosi digital (foto katalog estetik & video reels) untuk menjangkau pembeli nasional.',
+        'Rumus Kelayakan: Jika R/C Ratio > 1 berarti usaha untung dan layak; jika R/C = 1 berarti titik impas (BEP); jika R/C < 1 berarti rugi.',
       ],
       visualTables: [
         {
@@ -228,8 +258,20 @@ export const pkwuSubject: Subject = {
     {
       title: 'Kementerian Koperasi dan UKM — Panduan Legalitas P-IRT & Pemasaran UMKM',
       publisher: 'KemenKopUKM Republik Indonesia',
-      description: 'Referensi standar kemasan pangan UMKM, perizinan P-IRT, serta digitalisasi usaha mikro.',
+      description: 'Referensi standar kemasan pangan UMKM, perizinan P-IRT, serta digitalisasi usaha mikro di sentra industri daerah.',
       url: 'https://kemenkopukm.go.id',
+    },
+    {
+      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar PKWU Fase F',
+      publisher: 'Kemendikbudristek RI',
+      description: 'Kumpulan modul ajar guru SMA Sidoarjo/Jatim berisi latihan kasus BEP, analisis SWOT, dan R/C Ratio.',
+      url: 'https://guru.kemdikbud.go.id',
+    },
+    {
+      title: 'BPS Kabupaten Sidoarjo — Statistik UMKM & Industri Pengolahan Daerah',
+      publisher: 'Badan Pusat Statistik Kab. Sidoarjo',
+      description: 'Data resmi potensi industri kreatif dan kuliner daerah Sidoarjo sebagai bahan konteks kewirausahaan lokal.',
+      url: 'https://sidoarjokab.bps.go.id',
     },
   ],
   questions: [
@@ -489,10 +531,10 @@ export const pkwuSubject: Subject = {
       chapterTitle: 'Pengolahan Makanan Khas Daerah yang Dimodifikasi',
       prompt: 'Modifikasi bentuk penyajian kue tradisional "Kue Lumpur" menjadi versi mini dengan aneka topping kekinian (keju, cokelat leleh, pandan) tanpa mengubah adonan kentang dasarnya merupakan modifikasi aspek ....',
       options: [
-        'Legalitas hukum dagang',
-        'Saluran pengiriman kargo',
+        'Legalitas hukum dagang dan izin usaha',
+        'Saluran pengiriman kargo jarak jauh',
         'Tampilan, ukuran porsi, dan variasi rasa',
-        'Struktur pembukuan pajak pusat',
+        'Struktur pembukuan pajak penghasilan pusat',
       ],
       correctIndex: 2,
       explanation: 'Mengubah ukuran lebih praktis dan menambah variasi topping sesuai selera masa kini termasuk modifikasi tampilan dan varian rasa.',
@@ -587,10 +629,10 @@ export const pkwuSubject: Subject = {
       chapterTitle: 'Pemasaran Digital, Bauran Pemasaran (4P) & Evaluasi Usaha',
       prompt: 'Dalam strategi penetapan harga jual produk baru di toko daring, penetapan harga seperti Rp24.900 alih-alih Rp25.000 dikenal sebagai strategi ....',
       options: [
-        'Harga monopoli mutlak',
-        'Harga psikologis (psychological pricing)',
+        'Harga monopoli pasar bebas',
+        'Harga psikologis konsumen',
         'Harga dumping di bawah modal',
-        'Harga lelang tertutup',
+        'Harga lelang pasar terbuka',
       ],
       correctIndex: 1,
       explanation: 'Psychological pricing memanfaatkan persepsi angka awal lebih rendah (24 ribu dibanding 25 ribu) sehingga terasa lebih terjangkau bagi konsumen.',

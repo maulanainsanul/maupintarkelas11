@@ -24,7 +24,12 @@ interface HomePageProps {
   onDownloadHistoryPng: (submission: ExamSubmission) => void;
 }
 
-type CategoryFilter = 'Semua' | 'Wajib' | 'Peminatan IPS' | 'Pilihan / Vokasi';
+type CategoryFilter =
+  | 'Semua'
+  | 'Wajib'
+  | 'Peminatan IPS'
+  | 'Pilihan / Vokasi'
+  | 'Muatan Lokal Jatim';
 
 export function HomePage({
   subjects,
@@ -109,7 +114,7 @@ export function HomePage({
             </div>
 
             <p className="text-sm sm:text-base text-[#3a352c] leading-relaxed">
-              Belajar mandiri terstruktur dari buku resmi Kemendikbudristek &amp; Kemenag, lengkap dengan modul multi-bab, tabel data soal, audio pembaca soal otomatis, pengawas ujian jujur, serta kartu bukti PNG berstempel kriptografi SHA-256.
+              Belajar mandiri terstruktur dari buku resmi Kemendikbudristek, Kemenag, dan Dinas Pendidikan Jawa Timur (Muatan Lokal Sidoarjo &amp; Jatim), lengkap dengan kutipan bacaan asli buku paket, modul pendamping siswa, tabel data soal, audio pembaca soal, pengawas ujian super ketat, serta kartu bukti PNG SHA-256 anti-edit.
             </p>
 
             {/* Student Name Input Box */}
@@ -149,7 +154,7 @@ export function HomePage({
                   className="mc-btn mc-btn-gold px-4 py-2.5 text-xs sm:text-sm shrink-0"
                 >
                   <FileDown className="w-4 h-4 shrink-0" />
-                  <span>Print Out PDF (14 Mapel)</span>
+                  <span>Print Out PDF ({subjects.length} Mapel)</span>
                 </button>
               </div>
               {nameWarning && (
@@ -198,14 +203,22 @@ export function HomePage({
       <section className="mc-panel p-4 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 className="font-display font-extrabold text-lg text-[#181a1f]">
-            Daftar 14 Mata Pelajaran Kelas 11 SMA IPS
+            Daftar {subjects.length} Mata Pelajaran Kelas 11 SMA IPS (Sidoarjo &amp; Nasional)
           </h2>
           <p className="text-xs text-[#524d42]">
-            Pelajari Modul Materi Inti terlebih dahulu atau langsung uji kemampuanmu lewat Simulasi SAS.
+            Pelajari Modul Materi Inti, bacaan buku paket, &amp; catatan pendamping lalu uji kemampuanmu lewat Simulasi SAS.
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          {(['Semua', 'Wajib', 'Peminatan IPS', 'Pilihan / Vokasi'] as CategoryFilter[]).map(
+          {(
+            [
+              'Semua',
+              'Wajib',
+              'Peminatan IPS',
+              'Pilihan / Vokasi',
+              'Muatan Lokal Jatim',
+            ] as CategoryFilter[]
+          ).map(
             (cat) => (
               <button
                 key={cat}
@@ -326,7 +339,7 @@ export function HomePage({
               Belum ada simulasi SAS yang dikerjakan
             </p>
             <p className="text-xs text-[#524d42]">
-              Masukkan namamu di atas lalu pilih salah satu dari 14 mata pelajaran untuk mulai belajar atau simulasi ujian.
+              Masukkan namamu di atas lalu pilih salah satu dari {subjects.length} mata pelajaran untuk mulai belajar atau simulasi ujian.
             </p>
           </div>
         ) : (

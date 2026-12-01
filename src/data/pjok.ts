@@ -42,6 +42,16 @@ export const pjokSubject: Subject = {
             'Pegangan raket meliputi forehand grip dan backhand grip. Pukulan taktis terdiri atas lob (melambung ke belakang lapangan), dropshot (jatuh tipis dekat net), smash (tajam menukik cepat), dan netting.',
         },
       ],
+      readingPassage: {
+        title: 'Strategi Penyerangan dan Pertahanan Permainan Invasi serta Net',
+        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI (Muhajir, dkk., Kemendikbudristek, Unit 1–2)',
+        excerpt:
+          'Pada fase F (Kelas XI), siswa tidak hanya mempraktikkan gerak dasar, melainkan merancang strategi permainan. Dalam bola basket, variasi chest pass dan bounce pass membantu menembus penjagaan zone defense. Dalam permainan net seperti bulu tangkis dan bola voli, pengaturan posisi siap (stance), kerja kaki (footwork), serta kombinasi lob jauh dan dropshot tipis dekat net memaksa lawan keluar dari posisi tengah.',
+      },
+      companionNotes: [
+        'Konteks Pembinaan Olahraga Sidoarjo: GOR Delta Sidoarjo dan berbagai klub pelajar POPDA Jawa Timur di Sidoarjo menjadi pusat latihan cabang bola voli, basket, sepak bola, dan bulu tangkis yang menekankan disiplin taktik formasi serta fair play.',
+        'Tips Soal Taktik: Jika pemain lawan bertahan dengan postur tinggi di depan dada -> pilih bounce pass; jika lawan jauh di garis belakang -> gunakan dropshot dekat net.',
+      ],
       visualTables: [
         {
           title: 'Klasifikasi Permainan & Teknik Kunci PJOK Kelas XI',
@@ -102,6 +112,16 @@ export const pjokSubject: Subject = {
           detail:
             'Meliputi fase: (1) Awalan lari cepat, (2) Tolakan satu kaki terkuat tepat di papan tumpu, (3) Melayang di udara (gaya jongkok, menggantung, atau berjalan di udara), dan (4) Mendarat dengan dua kaki serentak condong ke depan. Lompatan tidak sah jika ujung kaki melewati batas garis plastisin papan tumpu atau berjalan mundur keluar bak pasir.',
         },
+      ],
+      readingPassage: {
+        title: 'Mekanika Lari Estafet 4×100 m dan Keabsahan Pendaratan Lompat Jauh',
+        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI (Muhajir, dkk., Kemendikbudristek, Unit Atletik)',
+        excerpt:
+          'Keberhasilan tim estafet 4×100 meter ditentukan oleh kehalusan pergantian tongkat secara non-visual di dalam zona pergantian (changeover zone) sehingga kecepatan puncak pelari penerima tetap terjaga. Sementara pada lompat jauh, jarak lompatan diukur tegak lurus dari tepi papan tumpu menuju bekas bagian tubuh pelompat yang paling dekat dengan papan tumpu—termasuk jika tangan atau badan terjatuh ke belakang saat mendarat.',
+      },
+      companionNotes: [
+        'Konteks Atletik Pelajar Sidoarjo: Kejuaraan atletik pelajar antar-SMA di Stadion Gelora Delta Sidoarjo rutin melombakan nomor estafet 4×100 m dan lompat jauh sebagai ajang seleksi O2SN dan Porprov Jatim.',
+        'Ingat Kaidah Diskualifikasi: Menoleh saat terima tongkat memperlambat lari; melewati garis plastisin papan tumpu atau berjalan mundur melewati bak pasir membuat lompatan dinyatakan tidak sah (diskualifikasi).',
       ],
       visualTables: [
         {
@@ -168,6 +188,16 @@ export const pjokSubject: Subject = {
             'Remaja wajib menjaga kebersihan organ reproduksi, memenuhi gizi seimbang ("Isi Piringku"), menghindari pergaulan bebas dan IMS/HIV-AIDS melalui pendidikan kesehatan, iman, dan aktivitas positif.',
         },
       ],
+      readingPassage: {
+        title: 'Merancang Program Kebugaran FITT dan Penanganan Cedera Akut PRICE',
+        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI & Panduan GERMAS Kemenkes RI',
+        excerpt:
+          'Latihan kebugaran jasmani yang efektif bagi remaja berpedoman pada prinsip FITT dengan intensitas aerobik berada pada kisaran 60%–85% Denyut Nadi Maksimal (220 dikurangi usia). Jika terjadi cedera terkilir akut di lapangan, hindari memijat keras atau memberi kompres panas karena dapat memperparah pembengkakan; lakukan prosedur PRICE (Protection, Rest, Ice, Compression, Elevation) selama 24–48 jam pertama.',
+      },
+      companionNotes: [
+        'Konteks Pola Hidup Sehat Siswa Sidoarjo: Pemanfaatan ruang terbuka hijau seperti Alun-alun Sidoarjo dan jalur lari pagi bersama asupan gizi seimbang "Isi Piringku" (berbasis pangan lokal bergizi seperti ikan bandeng kaya omega-3) mendukung daya tahan VO2Max pelajar.',
+        'Cek Cepat Rumus: Usia 17 tahun -> DNM = 220 - 17 = 203 denyut/menit; Tes kelincahan = Shuttle Run; Tes VO2Max = Bleep Test / Lari 2,4 km.',
+      ],
       visualTables: [
         {
           title: 'Daftar Komponen Kebugaran Jasmani & Instrumen Tes Pengukurannya',
@@ -232,8 +262,20 @@ export const pjokSubject: Subject = {
     {
       title: 'Portal Gerakan Masyarakat Hidup Sehat (GERMAS) & Isi Piringku',
       publisher: 'Kementerian Kesehatan Republik Indonesia',
-      description: 'Panduan resmi aktivitas fisik remaja, gizi seimbang, dan pencegahan penyakit menular.',
+      description: 'Panduan resmi aktivitas fisik remaja, perhitungan DNM/VO2Max, gizi seimbang, dan pencegahan penyakit menular.',
       url: 'https://ayosehat.kemkes.go.id',
+    },
+    {
+      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar PJOK Fase F',
+      publisher: 'Kemendikbudristek RI',
+      description: 'Referensi modul pembelajaran guru PJOK SMA di Jawa Timur/Sidoarjo beserta rubrik praktik dan soal evaluasi teori.',
+      url: 'https://guru.kemdikbud.go.id',
+    },
+    {
+      title: 'Portal Sumber Belajar — Pendidikan Jasmani, Atletik & Kebugaran',
+      publisher: 'Pusdatin Kemendikbudristek',
+      description: 'Sumber latihan soal analisis taktik permainan bola besar/kecil, estafet, lompat jauh, serta pertolongan pertama cedera.',
+      url: 'https://sumber.belajar.kemdikbud.go.id',
     },
   ],
   questions: [

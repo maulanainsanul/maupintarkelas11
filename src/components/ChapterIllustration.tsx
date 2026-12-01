@@ -388,6 +388,143 @@ export function ChapterIllustration({
           </svg>
         );
 
+      case 'bjawa-geguritan':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            <rect x="26" y="28" width="280" height="134" fill="#8c5a18" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="166" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">STRUKTUR LAIR GEGURITAN</text>
+            <text x="42" y="80" fill="#ffffff" fontSize="11">• Tipografi (Blegere Puisi)</text>
+            <text x="42" y="100" fill="#ffffff" fontSize="11">• Imaji / Panyitra (Panca Indera)</text>
+            <text x="42" y="120" fill="#ffffff" fontSize="11">• Lelewane Basa (Entar, Saroja)</text>
+            <text x="42" y="140" fill="#fff3cc" fontSize="11">• Purwakanthi (Swara, Sastra, Basa)</text>
+
+            <rect x="334" y="28" width="280" height="134" fill="#2f7a24" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="474" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">STRUKTUR BATIN GEGURITAN</text>
+            <text x="350" y="80" fill="#ffffff" fontSize="11">1. Tema (Punika Bakuning Gagasan)</text>
+            <text x="350" y="100" fill="#ffffff" fontSize="11">2. Rasa (Sikap Pangripta/Panggurit)</text>
+            <text x="350" y="120" fill="#ffffff" fontSize="11">3. Nada (Swasana Marang Pamaos)</text>
+            <text x="350" y="140" fill="#d9f0d2" fontSize="11">4. Amanat (Pitutur Luhur)</text>
+          </svg>
+        );
+
+      case 'bjawa-unggah-ungguh':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            {[
+              { x: 24, t: 'NGOKO LUGU', s: 'Sapadha / Luwih Enom', c: '#a85630' },
+              { x: 174, t: 'NGOKO ALUS', s: 'Ngoko + Krama Inggil', c: '#c28e15' },
+              { x: 324, t: 'KRAMA LUGU', s: 'Tepung Anyar / Madya', c: '#1f4896' },
+              { x: 474, t: 'KRAMA ALUS', s: 'Marang Wong Tuwa/Guru', c: '#2f7a24' },
+            ].map((b) => (
+              <g key={b.t}>
+                <rect x={b.x} y="28" width="142" height="84" fill={b.c} stroke="#ffffff" strokeWidth="2" />
+                <text x={b.x + 71} y="62" textAnchor="middle" fill="#ffd84d" fontSize="11.5" fontWeight="bold">{b.t}</text>
+                <text x={b.x + 71} y="88" textAnchor="middle" fill="#ffffff" fontSize="10">{b.s}</text>
+              </g>
+            ))}
+            <rect x="24" y="126" width="592" height="40" fill="#f4f1ea" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="320" y="150" textAnchor="middle" fill="#181a1f" fontSize="11.5" fontWeight="bold">
+              SESORAH (PIDATO): SALAM PAMBUKA -&gt; PURWAKA -&gt; SURASA BASA (ISI) -&gt; DUDUTAN -&gt; WASANA BASA
+            </text>
+          </svg>
+        );
+
+      case 'bjawa-cerkak-aksara':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            <rect x="24" y="28" width="186" height="134" fill="#623787" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="117" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">AKSARA MURDA (8)</text>
+            <text x="117" y="80" textAnchor="middle" fill="#ffffff" fontSize="11">Na · Ka · Ta · Sa</text>
+            <text x="117" y="102" textAnchor="middle" fill="#ffffff" fontSize="11">Pa · Nya · Ga · Ba</text>
+            <text x="117" y="132" textAnchor="middle" fill="#f0dfff" fontSize="10">Tata Tulis Asma, Gelar &amp;</text>
+            <text x="117" y="148" textAnchor="middle" fill="#f0dfff" fontSize="10">Kutha (up. Sidoarjo)</text>
+
+            <rect x="227" y="28" width="186" height="134" fill="#1f4896" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="320" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">AKSARA REKAN (5)</text>
+            <text x="320" y="80" textAnchor="middle" fill="#ffffff" fontSize="11">Kha · Dza · Fa/Va</text>
+            <text x="320" y="102" textAnchor="middle" fill="#ffffff" fontSize="11">Za · Gha (Titik Telu)</text>
+            <text x="320" y="132" textAnchor="middle" fill="#dbe8ff" fontSize="10">Kanggo Tembung Serapan</text>
+            <text x="320" y="148" textAnchor="middle" fill="#dbe8ff" fontSize="10">Arab &amp; Manca</text>
+
+            <rect x="430" y="28" width="186" height="134" fill="#8c5a18" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="523" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">AKSARA SWARA (5)</text>
+            <text x="523" y="80" textAnchor="middle" fill="#ffffff" fontSize="11">A · I · U · E · O</text>
+            <text x="523" y="108" textAnchor="middle" fill="#fff3cc" fontSize="10">Huruf Vokal Kapital</text>
+            <text x="523" y="128" textAnchor="middle" fill="#fff3cc" fontSize="10">Ora Kena Dadi Pasangan</text>
+            <text x="523" y="148" textAnchor="middle" fill="#fff3cc" fontSize="10">+ Cerkak Nilai Budaya</text>
+          </svg>
+        );
+
+      case 'binglanjut-legend':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            {[
+              { x: 24, t: '1. ORIENTATION', s: 'Characters, Time & Setting', c: '#2f436e' },
+              { x: 174, t: '2. COMPLICATION', s: 'Conflict & Rising Crisis', c: '#8f221d' },
+              { x: 324, t: '3. RESOLUTION', s: 'Climax & Problem Solved', c: '#2f7a24' },
+              { x: 474, t: '4. CODA / MORAL', s: 'Cultural Heritage Lesson', c: '#c28e15' },
+            ].map((b) => (
+              <g key={b.t}>
+                <rect x={b.x} y="26" width="142" height="86" fill={b.c} stroke="#ffd84d" strokeWidth="2" />
+                <text x={b.x + 71} y="60" textAnchor="middle" fill="#ffd84d" fontSize="11" fontWeight="bold">{b.t}</text>
+                <text x={b.x + 71} y="86" textAnchor="middle" fill="#ffffff" fontSize="9.5">{b.s}</text>
+              </g>
+            ))}
+            <rect x="24" y="126" width="592" height="40" fill="#f4f1ea" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="320" y="150" textAnchor="middle" fill="#181a1f" fontSize="11.5" fontWeight="bold">
+              LEGEND FEATURES: SIMPLE PAST TENSE (V2) · ACTION VERBS · SAYING VERBS · TIME CONNECTIVES
+            </text>
+          </svg>
+        );
+
+      case 'binglanjut-fantasy':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            <rect x="26" y="28" width="280" height="134" fill="#623787" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="166" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">IMAGINATIVE &amp; FANTASY ELEMENTS</text>
+            <text x="42" y="80" fill="#ffffff" fontSize="11">• Magical Realm &amp; Portal World</text>
+            <text x="42" y="100" fill="#ffffff" fontSize="11">• Supernatural Objects &amp; Creatures</text>
+            <text x="42" y="120" fill="#ffffff" fontSize="11">• Hero&apos;s Quest &amp; Moral Choice</text>
+            <text x="42" y="140" fill="#f0dfff" fontSize="11">• Vivid Adjectives &amp; Similes</text>
+
+            <rect x="334" y="28" width="280" height="134" fill="#2f436e" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="474" y="54" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">GRAMMAR &amp; REPORTING VERBS</text>
+            <text x="350" y="80" fill="#ffffff" fontSize="11">• Past Continuous vs Simple Past</text>
+            <text x="350" y="100" fill="#ffffff" fontSize="11">• Direct &amp; Indirect Speech</text>
+            <text x="350" y="120" fill="#ffffff" fontSize="11">• Sensory Imagery (Sight/Sound)</text>
+            <text x="350" y="140" fill="#dbe8ff" fontSize="11">• Implicit Inference Skills</text>
+          </svg>
+        );
+
+      case 'binglanjut-exposition':
+        return (
+          <svg viewBox="0 0 640 190" className="w-full h-auto" role="img" aria-label={title}>
+            <rect width="640" height="190" fill="#1e2128" />
+            <rect x="30" y="28" width="175" height="134" fill="#2f436e" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="117" y="56" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">1. THESIS</text>
+            <text x="117" y="86" textAnchor="middle" fill="#ffffff" fontSize="11">Introduces Issue &amp;</text>
+            <text x="117" y="104" textAnchor="middle" fill="#ffffff" fontSize="11">Writer&apos;s Clear Stance</text>
+            <text x="117" y="136" textAnchor="middle" fill="#dbe8ff" fontSize="10">Simple Present Tense</text>
+
+            <rect x="232" y="28" width="175" height="134" fill="#2f7a24" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="319" y="56" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">2. ARGUMENTS</text>
+            <text x="319" y="86" textAnchor="middle" fill="#ffffff" fontSize="11">Elaboration + Empirical</text>
+            <text x="319" y="104" textAnchor="middle" fill="#ffffff" fontSize="11">Data &amp; Evidence</text>
+            <text x="319" y="136" textAnchor="middle" fill="#d9f0d2" fontSize="10">Firstly · Moreover · Because</text>
+
+            <rect x="434" y="28" width="176" height="134" fill="#8f221d" stroke="#ffd84d" strokeWidth="2.5" />
+            <text x="522" y="56" textAnchor="middle" fill="#ffd84d" fontSize="12" fontWeight="bold">3. CLOSING</text>
+            <text x="522" y="86" textAnchor="middle" fill="#ffffff" fontSize="11">Analytical: Reiteration</text>
+            <text x="522" y="106" textAnchor="middle" fill="#ffffff" fontSize="11">Hortatory: Recommendation</text>
+            <text x="522" y="136" textAnchor="middle" fill="#ffd84d" fontSize="10">Should / Ought To / Must</text>
+          </svg>
+        );
+
       default:
         // Clean structured MCPE Concept Architecture Diagram tailored with accentHex & title
         return (

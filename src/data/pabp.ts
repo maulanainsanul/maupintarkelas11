@@ -20,6 +20,12 @@ export const pabpSubject: Subject = {
       illustrationId: 'pai-tajwid-iptek',
       summary:
         'Islam memandang penciptaan langit, bumi, dan pergantian siang-malam sebagai tanda kebesaran Allah SWT bagi ulul albab—yakni orang yang berdzikir sekaligus berpikir kritis mengembangkan ilmu pengetahuan dan teknologi.',
+      readingPassage: {
+        title: 'Teks Pokok: Q.S. Ali Imran: 190–191 & Q.S. Ar-Rahman: 33',
+        source: 'Buku Paket PAI & Budi Pekerti Kelas XI Kemendikbudristek & Qur’an Kemenag RI',
+        excerpt:
+          '"Sesungguhnya dalam penciptaan langit dan bumi, serta pergantian malam dan siang terdapat tanda-tanda (kebesaran Allah) bagi orang yang berakal (Ulul Albab), yaitu orang-orang yang mengingat Allah sambil berdiri, duduk, atau dalam keadaan berbaring, dan memikirkan penciptaan langit dan bumi..." (Q.S. Ali Imran: 190–191).\n"Wahai golongan jin dan manusia! Jika kamu sanggup menembus penjuru langit dan bumi, maka tembuslah. Kamu tidak akan mampu menembusnya kecuali dengan kekuatan (sulthan)." (Q.S. Ar-Rahman: 33).',
+      },
       numberedPoints: [
         {
           heading: 'Makna Ulul Albab dalam Q.S. Ali Imran: 190-191',
@@ -46,6 +52,20 @@ export const pabpSubject: Subject = {
           detail:
             'Kemajuan teknologi tanpa iman (dzikir) berpotensi merusak lingkungan dan kemanusiaan, sedangkan ibadah tanpa ilmu membuat umat tertinggal. Keduanya harus berjalan serasi.',
         },
+        {
+          heading: 'Hukum Mim Sukun (Syafawi) & Mad Wajib/Mad Jaiz',
+          detail:
+            'Mim sukun bertemu ba = Ikhfa Syafawi (dengung samar di bibir); mim sukun bertemu mim = Idgham Mimi/Mutamatsilain; mim sukun bertemu selain ba dan mim = Idzhar Syafawi (jelas). Sementara Mad Thabi’i bertemu hamzah dalam satu kata = Mad Wajib Muttashil (4–5 harakat), dan di lain kata = Mad Jaiz Munfashil.',
+        },
+        {
+          heading: 'Kompetisi dalam Kebaikan (Q.S. Al-Maidah: 48) & Etos Kerja (Q.S. At-Taubah: 105)',
+          detail:
+            'Dalam kisi-kisi PAI SMA Semester Ganjil, Q.S. Al-Maidah: 48 menyeru umat Islam berlomba-lomba dalam kebaikan (fastabiqul khairat), sementara Q.S. At-Taubah: 105 memerintahkan bekerja keras dan berkarya nyata karena setiap amal dinilai oleh Allah, Rasul-Nya, dan orang beriman.',
+        },
+      ],
+      companionNotes: [
+        'Bekal LKS MGMP PAI SMA Sidoarjo: Pahami hukum Mad Thabi’i (2 harakat), Ghunnah pada nun tasydid, Idzhar Halqi, Ikhfa Haqiqi, serta perbedaan Qalqalah Sughra (tengah lafal) dan Qalqalah Kubra (waqaf di akhir ayat 190).',
+        'Integrasi IPTEK lokal Sidoarjo: Pelajar SMA di wilayah Delta Brantas didorong meneliti teknologi filtrasi air sungai, biopori anti-banjir, dan pengolahan limbah tambak secara amanah sebagai wujud syukur Ulul Albab.',
       ],
       visualTables: [
         {
@@ -86,6 +106,12 @@ export const pabpSubject: Subject = {
       illustrationId: 'pai-akhlak-remaja',
       summary:
         'Pembentukan karakter pelajar SMA meliputi komitmen menepati janji, bersyukur atas nikmat Allah, memelihara lisan dan menutup aib sesama, serta membentengi diri dari perkelahian pelajar, minuman keras (khamr), dan narkoba.',
+      readingPassage: {
+        title: 'Teks Acuan Dalil Akhlak: Q.S. Al-Isra: 34, Ibrahim: 7 & Al-Maidah: 90',
+        source: 'Buku Paket PAI & Budi Pekerti Kelas XI Kemendikbudristek',
+        excerpt:
+          '"Dan penuhilah janji, karena janji itu pasti diminta pertanggungjawabannya." (Q.S. Al-Isra: 34).\n"Sesungguhnya jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu..." (Q.S. Ibrahim: 7).\n"Wahai orang-orang yang beriman! Sesungguhnya minuman keras, berjudi, berkorban untuk berhala, dan mengundi nasib dengan anak panah adalah perbuatan keji dan termasuk perbuatan setan. Maka jauhilah..." (Q.S. Al-Maidah: 90).',
+      },
       numberedPoints: [
         {
           heading: 'Memenuhi Janji (Al-Wafa bil-Ahdi)',
@@ -112,6 +138,15 @@ export const pabpSubject: Subject = {
           detail:
             'Khamr adalah segala sesuatu yang memabukkan dan merusak akal (Q.S. Al-Maidah: 90), dikategorikan sebagai rijs (kotor/keji) dan perbuatan setan. Narkotika diqiyaskan haram karena sama-sama merusak akal (hifzhul aql) dan jiwa (hifzhun nafs).',
         },
+        {
+          heading: 'Iman kepada Kitab-Kitab Allah SWT (Akidah)',
+          detail:
+            'Umat Islam wajib meyakini empat kitab samawi beserta penerimanya: Taurat (Nabi Musa AS), Zabur (Nabi Daud AS), Injil (Nabi Isa AS), dan Al-Qur’an (Nabi Muhammad SAW), serta suhuf Nabi Ibrahim AS dan Musa AS. Al-Qur’an berfungsi sebagai Muhaimin (penjaga, pembenar, dan penyempurna kitab terdahulu).',
+        },
+      ],
+      companionNotes: [
+        'Pembinaan Karakter Sekolah Aman Sidoarjo: Menolak tawuran antarpelajar, tidak menyebarkan tangkapan layar aib teman di grup obrolan, serta aktif mendukung program anti-narkoba BNN Kabupaten Sidoarjo.',
+        'Hafalkan 3 pilar syukur (hati, lisan, perbuatan) dan Maqashid Syariah menjaga akal (hifzhul aql) sebagai kunci utama menjawab soal cerita kasus.',
       ],
       visualTables: [
         {
@@ -152,6 +187,12 @@ export const pabpSubject: Subject = {
       illustrationId: 'pai-dakwah-modern',
       summary:
         'Penyampaian ajaran Islam melalui khutbah, tablig, dan dakwah mengikuti kaidah hikmah dan keteladanan. Pada masa modern (1800 M–sekarang), muncul tokoh pembaru yang membangkitkan semangat keilmuan dan kemerdekaan umat Islam.',
+      readingPassage: {
+        title: 'Teks Pokok Dakwah & Semangat Pembaruan Islam Jawa Timur',
+        source: 'Buku Paket PAI & Budi Pekerti Kelas XI Kemendikbudristek (Q.S. An-Nahl: 125)',
+        excerpt:
+          '"Serulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik." (Q.S. An-Nahl: 125).\nDi Indonesia, semangat tajdid masa modern tampak nyata melalui gerakan pendidikan K.H. Ahmad Dahlan dan penguatan pesantren serta kebangsaan oleh K.H. Hasyim Asy’ari di Jawa Timur.',
+      },
       numberedPoints: [
         {
           heading: 'Perbedaan Khutbah, Tablig, dan Dakwah',
@@ -178,6 +219,15 @@ export const pabpSubject: Subject = {
           detail:
             'Muhammad Abduh dan Jamaluddin Al-Afghani (Mesir/Pan-Islamisme & rasionalitas pendidikan), Rifa’ah Al-Tahtawi (penerjemahan ilmu modern), Sayyid Ahmad Khan (Aligarh College India), serta di Indonesia melalui K.H. Ahmad Dahlan (Muhammadiyah) dan K.H. Hasyim Asy’ari (Nahdlatul Ulama).',
         },
+        {
+          heading: 'Penyelenggaraan Jenazah (Fardhu Kifayah)',
+          detail:
+            'Kewajiban kolektif umat Islam terhadap jenazah meliputi 4 tahap: memandikan, mengkafani (sunnah 3 lapis kain putih untuk laki-laki dan 5 lapis untuk perempuan), menshalatkan (4 takbir tanpa rukuk dan sujud: Takbir 1 Al-Fatihah, Takbir 2 Shalawat, Takbir 3 Doa jenazah, Takbir 4 Doa penutup + Salam), lalu menguburkan menghadap kiblat.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Konteks Jawa Timur & Sidoarjo: Tradisi pesantren di Sidoarjo dan Jombang mewarisi semangat K.H. Hasyim Asy’ari (Resolusi Jihad & cinta tanah air), memadukan dakwah bil-hal dan pendalaman ilmu umum.',
+        'Bedakan dengan cermat: Khutbah Jumat memiliki syarat dan rukun ibadah (2 khutbah, duduk di antara keduanya, wasiat takwa); Tablig menyampaikan pesan tanpa rukun khutbah.',
       ],
       visualTables: [
         {
@@ -235,15 +285,27 @@ export const pabpSubject: Subject = {
   officialSources: [
     {
       title: 'Pendidikan Agama Islam dan Budi Pekerti SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek & Kemenag RI (Abd. Rahman & Hery Nugroho)',
-      description: 'Buku teks utama Kurikulum Merdeka resmi untuk Kelas XI SMA/SMK.',
-      url: 'https://buku.kemdikbud.go.id',
+      publisher: 'Pusat Perbukuan Kemendikdasmen RI (Abd. Rahman & Hery Nugroho)',
+      description: 'Buku teks utama Kurikulum Merdeka resmi untuk Kelas XI SMA/SMK yang digunakan di Sidoarjo.',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Qur’an Kemenag RI - Teks, Terjemah, dan Tafsir Resmi',
       publisher: 'Lajnah Pentashihan Mushaf Al-Qur’an Kemenag RI',
-      description: 'Rujukan verifikasi teks, terjemahan, dan tafsir Q.S. Ali Imran: 190-191 dan Ar-Rahman: 33.',
+      description: 'Rujukan verifikasi teks, terjemahan, dan tafsir Q.S. Ali Imran: 190-191, Ar-Rahman: 33, dan Al-Maidah: 48.',
       url: 'https://quran.kemenag.go.id',
+    },
+    {
+      title: 'Ruang GTK — Modul Ajar & Perangkat PAI Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Portal resmi modul ajar guru PAI SMA dan latihan tajwid serta fikih terstandar nasional.',
+      url: 'https://guru.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Ruangguru — Rangkuman Materi & Prediksi Soal SAS PAI Kelas 11',
+      publisher: 'Ruangguru Indonesia',
+      description: 'Artikel penjelasan mudah dipahami disertai bank prediksi soal SAS PAI Semester 1.',
+      url: 'https://www.ruangguru.com',
     },
   ],
   questions: [
@@ -372,15 +434,15 @@ export const pabpSubject: Subject = {
       id: 'pabp-q10',
       chapterId: 'pabp-bab-1',
       chapterTitle: 'Berpikir Kritis & Semangat Mencintai IPTEK',
-      prompt: 'Mengapa ilmuwan Muslim abad klasik seperti Ibnu Sina dan Al-Khawarizmi tetap tekun beribadah di sela risetnya?',
+      prompt: 'Siti dan teman-teman kelas XI IPS bersepakat mengikuti kompetisi karya tulis ilmiah secara jujur serta saling berbagi catatan belajar agar seluruh kelas berprestasi. Sikap berlomba dalam kebaikan ini sesuai dengan perintah ....',
       options: [
-        'Karena ibadah menjadi syarat izin laboratorium kerajaan',
-        'Karena iman dan akal dipandang saling menguatkan',
-        'Karena mereka dilarang menulis tanpa izin ulama',
-        'Karena sains hanya dipakai untuk kepentingan istana',
+        'Fastabiqul khairat dalam Q.S. Al-Maidah: 48',
+        'Kadhzmul ghaizh dalam hadis menahan amarah',
+        'Idzhar syafawi pada bacaan mim sukun',
+        'Qalqalah kubra pada huruf waqaf di akhir ayat',
       ],
-      correctIndex: 1,
-      explanation: 'Konsep Ulul Albab menyatukan kekuatan dzikir (iman) dan tafakkur (akal), sehingga sains justru memperkokoh kekaguman kepada Allah SWT.',
+      correctIndex: 0,
+      explanation: 'Q.S. Al-Maidah: 48 memerintahkan umat Islam untuk fastabiqul khairat (berlomba-lomba berbuat kebaikan) dengan sportivitas dan kejujuran.',
     },
     {
       id: 'pabp-q11',
@@ -611,15 +673,15 @@ export const pabpSubject: Subject = {
       id: 'pabp-q26',
       chapterId: 'pabp-bab-3',
       chapterTitle: 'Dakwah, Khutbah, Tablig & Peradaban Islam Modern',
-      prompt: 'Dalam periodisasi sejarah kebudayaan Islam oleh Harun Nasution, masa modern peradaban Islam berlangsung mulai ....',
+      prompt: 'Saat seorang warga muslim meninggal dunia di kampung, warga bergotong royong memandikan, mengkafani, menyalatkan empat takbir tanpa rukuk, hingga memakamkannya. Kewajiban kolektif ini disebut ....',
       options: [
-        'Tahun 650 M sampai 1250 M',
-        'Tahun 1800 M sampai sekarang',
-        'Tahun 1250 M sampai 1500 M',
-        'Tahun 1500 M sampai 1800 M',
+        'Sunnah muakkad yang boleh ditinggalkan',
+        'Fardhu kifayah yang gugur bila terlaksana',
+        'Fardhu ain yang wajib bagi setiap balita',
+        'Syarat sah khutbah Jumat di atas mimbar',
       ],
       correctIndex: 1,
-      explanation: 'Periode Modern sejarah Islam dimulai sejak tahun 1800 M hingga sekarang, ditandai kesadaran kebangkitan intelektual dan perlawanan terhadap kolonialisme Barat.',
+      explanation: 'Penyelenggaraan jenazah berhukum fardhu kifayah: apabila sebagian umat Islam di wilayah tersebut sudah melaksanakannya, kewajiban bagi warga lainnya gugur.',
     },
     {
       id: 'pabp-q27',

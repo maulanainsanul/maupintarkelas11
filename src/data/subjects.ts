@@ -3,6 +3,8 @@ import { pabpSubject } from './pabp';
 import { pancasilaSubject } from './pancasila';
 import { bindoSubject } from './bindo';
 import { binggrisSubject } from './binggris';
+import { binggrisLanjutSubject } from './binggrisLanjut';
+import { bjawaSubject } from './bjawa';
 import { matematikaSubject } from './matematika';
 import { sejarahSubject } from './sejarah';
 import { ekonomiSubject } from './ekonomi';
@@ -19,6 +21,8 @@ export const SUBJECTS: Subject[] = [
   pancasilaSubject,
   bindoSubject,
   binggrisSubject,
+  binggrisLanjutSubject,
+  bjawaSubject,
   matematikaSubject,
   sejarahSubject,
   ekonomiSubject,

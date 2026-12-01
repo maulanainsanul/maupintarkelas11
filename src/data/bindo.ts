@@ -20,6 +20,12 @@ export const bindoSubject: Subject = {
       illustrationId: 'bindo-argumentasi-pangan',
       summary:
         'Pengenalan diversifikasi pangan lokal Nusantara (sagu, singkong, sorgum, jagung, sukun) melalui paragraf argumentasi berbasis fakta-data yang kuat serta poster promosi persuasif sesuai kaidah EYD V.',
+      readingPassage: {
+        title: 'Bacaan Buku Paket: "Ketahanan Pangan Lokal Melalui Sagu dan Sorgum"',
+        source: 'Cerdas Cergas Berbahasa & Bersastra Indonesia Kelas XI Kemendikbudristek (Bab 1)',
+        excerpt:
+          'Indonesia memiliki keanekaragaman sumber karbohidrat nonberas seperti sagu di Indonesia Timur, sorgum di lahan kering Nusa Tenggara, serta singkong dan jagung di Jawa. Berdasarkan kajian ketahanan pangan nasional, ketergantungan tunggal pada impor gandum dan beras perlu diimbangi diversifikasi pangan lokal bernilai gizi tinggi agar petani daerah ikut sejahtera.',
+      },
       numberedPoints: [
         {
           heading: 'Hakikat dan Tujuan Teks Argumentasi',
@@ -46,6 +52,15 @@ export const bindoSubject: Subject = {
           detail:
             'Argumentasi kerap memakai konjungsi sebab-akibat (sebab, karena, oleh karena itu, akibatnya). Poster promosi pangan lokal wajib memadukan kalimat persuasif singkat, visual kontras, serta penulisan ejaan baku sesuai EYD V.',
         },
+        {
+          heading: 'Pola Penalaran Argumentasi & Teks Prosedur',
+          detail:
+            'Pengembangan argumen menggunakan pola sebab-akibat, akibat-sebab, analogi (perbandingan dua hal sejenis), atau generalisasi (menarik simpulan umum dari sampel). Selain itu, promosi pangan lokal sering dilengkapi Teks Prosedur (tujuan, alat/bahan, langkah berkalimat imperatif/perintah, penegasan ulang) memakai konjungsi temporal.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Modul Pendamping Sidoarjo: Dalam proyek poster Bab 1, siswa SMA di Sidoarjo sering mengangkat produk pangan lokal unggulan daerah seperti olahan bandeng asap, kerupuk udang, kue lumpur Sidoarjo, dan jajanan berbahan singkong/kelapa.',
+        'Bedakan Pola Paragraf secara teliti: Deduktif = ide pokok di kalimat pertama; Induktif = ide pokok berupa simpulan di kalimat terakhir ("oleh karena itu", "jadi").',
       ],
       visualTables: [
         {
@@ -86,6 +101,12 @@ export const bindoSubject: Subject = {
       illustrationId: 'bindo-berita-piramida',
       summary:
         'Penulisan dan penyajian berita tentang inovasi anak bangsa mengikuti struktur piramida terbalik dan unsur 5W+1H (ADIKSIMBA), serta diadaptasi menjadi tayangan vlog informatif.',
+      readingPassage: {
+        title: 'Contoh Teras Berita Inovasi (Piramida Terbalik & ADIKSIMBA)',
+        source: 'Adaptasi Bab 2 Cerdas Cergas Berbahasa Kelas XI (Konteks Inovasi Pelajar Jawa Timur)',
+        excerpt:
+          'SIDOARJO — Tim peneliti muda SMAN di Kabupaten Sidoarjo mengembangkan sistem pemilah sampah plastik dan filter air tambak bertenaga surya pada Sabtu (14/10). Inovasi tersebut diluncurkan untuk membantu petambak pesisir menjaga kualitas air payau sebelum musim kemarau tiba. "Alat ini kami rancang dari komponen lokal agar mudah dirawat oleh warga," ujar ketua tim.',
+      },
       numberedPoints: [
         {
           heading: 'Unsur Berita ADIKSIMBA (5W + 1H)',
@@ -112,6 +133,15 @@ export const bindoSubject: Subject = {
           detail:
             'Vlog (video blog) berita memerlukan naskah singkat, artikulasi jelas, kontak mata dengan kamera, dan penyisipan cuplikan B-roll yang relevan tanpa menghilangkan akurasi fakta.',
         },
+        {
+          heading: 'Kata Baku KBBI VI & Kaidah Tanda Baca EYD V Sering Diujikan',
+          detail:
+            'Kata baku resmi sesuai KBBI VI: apotek (bukan apotik), praktik (bukan praktek), risiko (bukan resiko), sistem (bukan sistim), analisis (bukan analisa), efektivitas (bukan efektifitas), kualitas, nasihat, izin, dan jadwal. Kaidah EYD V: huruf miring dipakai untuk judul buku/koran dan istilah asing yang belum diserap, sedangkan tanda koma wajib sebelum kata hubung pertentangan ("melainkan", "sedangkan").',
+        },
+      ],
+      companionNotes: [
+        'Kaidah EYD V Wajib Hafal untuk SAS: Kata depan "di/ke/dari" penunjuk tempat ditulis terpisah ("di Sidoarjo", "ke sekolah"), sedangkan imbuhan pasif ditulis serangkai ("dibuat", "diresmikan").',
+        'Cermati tanda baca kalimat langsung: tanda koma atau titik diletakkan SEBELUM tanda petik penutup ("...", kata narasumber.).',
       ],
       visualTables: [
         {
@@ -152,6 +182,12 @@ export const bindoSubject: Subject = {
       illustrationId: 'bindo-cerpen-sejarah',
       summary:
         'Cerpen bertema sejarah menggabungkan daya imajinasi sastra dengan latar peristiwa perjuangan bangsa untuk mewariskan nilai moral, sosial, budaya, dan kepahlawanan kepada generasi muda.',
+      readingPassage: {
+        title: 'Teks Karya Sastra Buku Paket: Cerpen "Tukang Cukur" Karya Budi Darma',
+        source: 'Cerdas Cergas Berbahasa & Bersastra Indonesia Kelas XI Kemendikbudristek (Bab 3)',
+        excerpt:
+          'Cerpen "Tukang Cukur" karya sastrawan Jawa Timur Budi Darma menghadirkan tokoh Gito—seorang tukang cukur sederhana di sudut jalan reyot bekas jalur Jalan Raya Daendels—yang menyaksikan gejolak sejarah Indonesia mulai dari Peristiwa Madiun 1948, Agresi Militer Belanda II atas Yogyakarta, Konferensi Meja Bundar (KMB), hingga gejolak DI/TII 1949 dengan ketabahan rakyat kecil.',
+      },
       numberedPoints: [
         {
           heading: 'Unsur Intrinsik Cerpen',
@@ -178,6 +214,15 @@ export const bindoSubject: Subject = {
           detail:
             'Penggunaan majas personifikasi (benda mati seolah bernyawa), metafora (perbandingan langsung), hiperbola (melebih-lebihkan), dan simile (perbandingan memakai kata bagai/seperti) memperkuat suasana sejarah.',
         },
+        {
+          heading: 'Jenis Alur (Plot) & Ragam Sudut Pandang (Point of View)',
+          detail:
+            'Alur terbagi menjadi alur maju (progresif/kronologis), alur mundur (regresif/kilas balik), dan alur campuran. Sudut pandang meliputi orang pertama pelaku utama ("aku" sebagai tokoh sentral), orang pertama pelaku sampingan ("aku" hanya menyaksikan tokoh utama), orang ketiga serbatahu (mengetahui isi hati semua tokoh), dan orang ketiga pengamat.',
+        },
+      ],
+      companionNotes: [
+        'Kosakata Khas Cerpen Buku Paket ("Tukang Cukur"): "reyot" (rusak/hampir roboh), "wenter" (pewarna kain), "bungkil" (ampas kacang/kelapa sisa minyak), dan "Grote Postweg" (Jalan Raya Pos Daendels Anyer–Panarukan yang juga melintasi koridor Surabaya–Sidoarjo–Pasuruan).',
+        'Perhatikan tokoh Budi Darma merupakan guru besar dan sastrawan terkemuka Jawa Timur; karya-karyanya memadukan kesederhanaan rakyat kecil dengan refleksi sejarah bangsa.',
       ],
       visualTables: [
         {
@@ -235,15 +280,27 @@ export const bindoSubject: Subject = {
   officialSources: [
     {
       title: 'Cerdas Cergas Berbahasa dan Bersastra Indonesia untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Henny Marwati & K. Waskitaningtyas)',
-      description: 'Buku siswa resmi Kurikulum Merdeka materi teks argumentasi, berita inovasi, dan cerpen sejarah.',
-      url: 'https://buku.kemdikbud.go.id',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Henny Marwati & K. Waskitaningtyas)',
+      description: 'Buku siswa resmi Kurikulum Merdeka materi teks argumentasi pangan lokal, berita inovasi, dan cerpen sejarah.',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'EYD V (Ejaan Yang Disempurnakan Edisi Kelima) & KBBI Daring',
-      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikbudristek',
-      description: 'Pedoman resmi penulisan huruf, tanda baca, kata depan, dan kata baku bahasa Indonesia.',
-      url: 'https://eyd.kemdikbud.go.id',
+      title: 'Pedoman Resmi EYD V (Ejaan Yang Disempurnakan Edisi Kelima)',
+      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen',
+      description: 'Pedoman resmi penulisan huruf kapital, huruf miring, tanda baca, dan kata depan bahasa Indonesia.',
+      url: 'https://ejaan.kemendikdasmen.go.id',
+    },
+    {
+      title: 'KBBI VI Daring (Kamus Besar Bahasa Indonesia Resmi)',
+      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen',
+      description: 'Rujukan resmi pengecekan kata baku dan makna kosakata bahasa Indonesia standar SAS.',
+      url: 'https://kbbi.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Ruangguru — Artikel Materi & Bank Prediksi Soal SAS Bahasa Indonesia XI',
+      publisher: 'Ruangguru Indonesia',
+      description: 'Penjelasan mudah dipahami mengenai teks argumentasi, EYD V, berita, dan cerpen beserta latihan soal.',
+      url: 'https://www.ruangguru.com',
     },
   ],
   questions: [

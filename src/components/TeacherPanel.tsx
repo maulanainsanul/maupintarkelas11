@@ -129,6 +129,7 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
     violationCount: '0',
     submittedAt: '',
     sealCode: '',
+    serverAuthSig: '',
   });
   const [verifyResult, setVerifyResult] = useState<{
     valid: boolean;
@@ -335,9 +336,15 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
         violationCount: Number(verifyForm.violationCount),
         submittedAt: verifyForm.submittedAt,
         sealCode: verifyForm.sealCode,
+        serverAuthSig: verifyForm.serverAuthSig.trim() || undefined,
       }),
     });
-    const data = (await res.json()) as { valid?: boolean; computedCode?: string; error?: string };
+    const data = (await res.json()) as {
+      valid?: boolean;
+      computedCode?: string;
+      serverSigMatch?: boolean;
+      error?: string;
+    };
     if (!res.ok) {
       setVerifyResult({
         valid: false,
@@ -350,8 +357,10 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
       valid: Boolean(data.valid),
       computedCode: data.computedCode || '-',
       message: data.valid
-        ? 'ASLI & TERVERIFIKASI: Kode segel cocok 100% dengan data nilai & kejujuran.'
-        : `TIDAK COCOK / INDIKASI EDITAN: Segel seharusnya ${data.computedCode}.`,
+        ? 'ASLI & TERVERIFIKASI: Kode segel SHA-256 dan tanda tangan server HMAC cocok 100%.'
+        : `TIDAK COCOK / INDIKASI EDITAN: Segel seharusnya ${data.computedCode}${
+            data.serverSigMatch === false ? ' (tanda tangan HMAC server tidak cocok)' : ''
+          }.`,
     });
   };
 
@@ -531,7 +540,7 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
                   onChange={(e) => setSubjectFilter(e.target.value)}
                   className="mc-input py-1.5 text-xs sm:text-sm"
                 >
-                  <option value="ALL">Semua 14 Mata Pelajaran</option>
+                  <option value="ALL">Semua {subjects.length} Mata Pelajaran</option>
                   {subjects.map((s) => (
                     <option key={s.id} value={s.id}>
                       {s.name}
@@ -632,7 +641,10 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
                           )}
                         </td>
                         <td className="p-2.5 border-t border-r border-[#b8ae97] font-mono text-[11px] text-[#1f4896]">
-                          {sub.sealCode}
+                          <div>{sub.sealCode}</div>
+                          {sub.serverAuthSig && (
+                            <div className="text-[10px] text-[#2f6c1e]">{sub.serverAuthSig}</div>
+                          )}
                         </td>
                         <td className="p-2.5 border-t border-[#b8ae97]">
                           <button
@@ -650,6 +662,7 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
                                 violationCount: String(sub.violationCount),
                                 submittedAt: sub.submittedAt,
                                 sealCode: sub.sealCode,
+                                serverAuthSig: sub.serverAuthSig || '',
                               });
                             }}
                             className="mc-btn mc-btn-stone px-2 py-1 text-[10px]"
@@ -759,6 +772,13 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
                 onChange={(e) => setVerifyForm((p) => ({ ...p, sealCode: e.target.value }))}
                 className="mc-input text-xs font-mono"
                 required
+              />
+              <input
+                type="text"
+                placeholder="Tanda Tangan Server (SRV-..., opsional)"
+                value={verifyForm.serverAuthSig}
+                onChange={(e) => setVerifyForm((p) => ({ ...p, serverAuthSig: e.target.value }))}
+                className="mc-input text-xs font-mono sm:col-span-2"
               />
 
               <div className="sm:col-span-2 lg:col-span-5 flex flex-wrap items-center justify-between gap-3">

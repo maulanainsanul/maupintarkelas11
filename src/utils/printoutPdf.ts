@@ -426,6 +426,14 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
           Bab ${ch.number}: ${escapeHtml(ch.title)}
         </h2>
         <p style="margin:6px 0 10px; font-style:italic; color:#333;">${escapeHtml(ch.summary)}</p>
+        ${
+          ch.readingPassage
+            ? `<div style="background:#fffdf6; border:1px solid #3a352c; padding:8px; margin-bottom:10px; font-size:12px;">
+                <strong>${escapeHtml(ch.readingPassage.title)}</strong> <em>(${escapeHtml(ch.readingPassage.source)})</em>
+                <p style="margin:4px 0 0;">${escapeHtml(ch.readingPassage.excerpt)}</p>
+              </div>`
+            : ''
+        }
         <ol style="margin:0 0 10px 18px; padding:0;">
           ${ch.numberedPoints
             .map(
@@ -434,6 +442,16 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
             )
             .join('')}
         </ol>
+        ${
+          ch.companionNotes && ch.companionNotes.length > 0
+            ? `<div style="background:#eef6ea; border:1px solid #2f6c1e; padding:8px; margin-bottom:10px; font-size:12px;">
+                <strong>Catatan Modul Pendamping &amp; Konteks Sidoarjo:</strong>
+                <ul style="margin:4px 0 0 16px; padding:0;">
+                  ${ch.companionNotes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}
+                </ul>
+              </div>`
+            : ''
+        }
         ${ch.visualTables
           .map(
             (t) => `

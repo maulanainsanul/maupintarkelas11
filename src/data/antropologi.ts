@@ -20,6 +20,12 @@ export const antropologiSubject: Subject = {
       illustrationId: 'ant-cabang-antropologi',
       summary:
         'Antropologi adalah ilmu holistik tentang manusia dan kebudayaannya (anthropos = manusia, logos = ilmu) yang memadukan kajian evolusi biologis, arkeologi, linguistik, dan etnografi sosial budaya.',
+      readingPassage: {
+        title: 'Teks Pengantar Etnografi: "Perspektif Emik & Penemuan Fosil Manusia Jawa Timur"',
+        source: 'Buku Paket Antropologi Kelas XI Kemendikbudristek (Okta Hadi Nurcahyono)',
+        excerpt:
+          'Kajian antropologi mencakup dimensi ragawi sekaligus budaya. Di Jawa Timur, temuan arkeologis dan paleoantropologis di sepanjang aliran Bengawan Solo dan Brantas—seperti Homo mojokertensis serta peninggalan Kerajaan Jenggala di wilayah Delta Sidoarjo—membuktikan panjangnya sejarah adaptasi manusia Nusantara.',
+      },
       numberedPoints: [
         {
           heading: 'Hakikat dan Objek Kajian Antropologi',
@@ -41,6 +47,15 @@ export const antropologiSubject: Subject = {
           detail:
             'Relativisme budaya mengajarkan bahwa suatu adat istiadat harus dipahami berdasarkan konteks nilai masyarakat pemiliknya sendiri, bukan dihakimi memakai ukuran budaya pengamat (etnosentrisme).',
         },
+        {
+          heading: 'Pendekatan Holistik & Manfaat Terapan Antropologi',
+          detail:
+            'Antropologi bersifat holistik—mengaitkan aspek ekonomi, kekerabatan, bahasa, dan religi dalam satu kesatuan utuh—sehingga bermanfaat bagi perancang kebijakan pembangunan yang peka terhadap hak masyarakat adat dan kerukunan multikultural.',
+        },
+      ],
+      companionNotes: [
+        'Bekal Konteks Sidoarjo: Dalam kajian Etnolinguistik Jawa Timur, dialek Arekan yang dituturkan warga Sidoarjo-Surabaya menunjukkan keterbukaan sosial, egalitarian, dan akulturasi kosakata pesisir.',
+        'Kunci soal Bab 1: Emik = memahami budaya dari sudut pandang pelaku lokal; Etik = kerangka analisis objektif peneliti dari luar.',
       ],
       visualTables: [
         {
@@ -81,6 +96,12 @@ export const antropologiSubject: Subject = {
       illustrationId: 'ant-wujud-budaya',
       summary:
         'Menurut Koentjaraningrat, kebudayaan hadir dalam tiga wujud (gagasan, aktivitas, artefak) dan tujuh unsur universal, serta terus berubah melalui proses difusi, akulturasi, asimilasi, dan inovasi.',
+      readingPassage: {
+        title: 'Bacaan Tiga Wujud Budaya: "Dari Gagasan Filosofis hingga Artefak Batik Jetis Sidoarjo"',
+        source: 'Adaptasi Buku Antropologi Kelas XI Kemendikbudristek & Konteks Budaya Sidoarjo',
+        excerpt:
+          'Menurut Prof. Koentjaraningrat, kebudayaan memiliki tiga wujud berkesinambungan. Pada tradisi membatik di Kampung Jetis Sidoarjo (sejak abad ke-17), doa ketekunan dan simbol kesuburan agraris-maritim adalah Wujud Gagasan; proses mencanting bersama dan ritual Nyadran nelayan Balongdowo adalah Wujud Aktivitas; sedangkan kain batik motif beras utah dan bandeng-udang adalah Wujud Artefak.',
+      },
       numberedPoints: [
         {
           heading: 'Tiga Wujud Kebudayaan (Koentjaraningrat)',
@@ -102,6 +123,15 @@ export const antropologiSubject: Subject = {
           detail:
             'Discovery adalah penemuan unsur/fakta baru yang sudah ada di alam; Invention adalah penerapan discovery menjadi teknologi baru yang dipakai masyarakat. Enkulturasi (pembudayaan) adalah proses individu mempelajari dan menyesuaikan pikiran serta sikapnya terhadap norma budaya sejak kecil.',
         },
+        {
+          heading: 'Cultural Shock, Cultural Lag & Sinkretisme Budaya',
+          detail:
+            'Cultural Shock (gegar budaya) terjadi saat seseorang kaget memasuki lingkungan budaya baru yang berbeda drastis. Cultural Lag (ketertinggalan budaya, William F. Ogburn) terjadi saat teknologi/budaya material berubah jauh lebih cepat daripada kesiapan norma etika masyarakat. Sinkretisme adalah perpaduan dua tradisi kepercayaan secara harmonis.',
+        },
+      ],
+      companionNotes: [
+        'Contoh Akulturasi Lokal Jawa Timur–Sidoarjo: Ornamen pada Candi Pari (Porong, 1371 M peninggalan Majapahit) dan Masjid Agung/Menara berundak di Jawa Timur memadukan teknik bata terakota lokal dengan kosmologi Nusantara.',
+        'Hafalkan 7 unsur kebudayaan universal Kluckhohn/Koentjaraningrat dan bedakan Discovery (temuan ide awal) vs Invention (produk jadi yang diakui masyarakat).',
       ],
       visualTables: [
         {
@@ -143,6 +173,12 @@ export const antropologiSubject: Subject = {
       illustrationId: 'ant-etnografi-nusantara',
       summary:
         'Masyarakat Nusantara memiliki kekayaan sistem kekerabatan (patrilineal, matrilineal, bilateral), pranata adat, kearifan lokal ekologi, serta strategi merawat integrasi budaya di tengah arus globalisasi.',
+      readingPassage: {
+        title: 'Bacaan Etnografi Lokal: "Tradisi Nyadran Nelayan Kupang Balongdowo & Kekerabatan Bilateral"',
+        source: 'Modul Pendamping Antropologi SMA Sidoarjo & Kemendikbudristek',
+        excerpt:
+          'Setiap menjelang bulan Ruwah (Syaban), masyarakat pesisir Balongdowo dan Kupang di Sidoarjo menggelar tradisi Nyadran laut sebagai ungkapan syukur atas rezeki hasil laut serta pengingat menjaga kebersihan muara. Sebagaimana masyarakat Jawa umumnya, keluarga di Sidoarjo menarik garis keturunan secara Bilateral (Parental) dari pihak ayah maupun ibu secara sejajar.',
+      },
       numberedPoints: [
         {
           heading: 'Sistem Kekerabatan: Patrilineal, Matrilineal, dan Bilateral',
@@ -164,6 +200,15 @@ export const antropologiSubject: Subject = {
           detail:
             'Arus globalisasi memicu glokalisasi (perpaduan nilai global dan lokal) serta ancaman lunturnya bahasa ibu. Revitalisasi budaya dilakukan lewat digitalisasi arsip etnografi, festival budaya, dan penggunaan bahasa daerah di keluarga.',
         },
+        {
+          heading: 'Falsafah Kekerabatan Nusantara & Laporan Etnografi',
+          detail:
+            'Contoh pranata kekerabatan Nusantara ialah Dalihan Na Tolu pada masyarakat Batak (keseimbangan peran Hula-hula, Dongan Tubu, dan Boru) serta adat Basandi Syarak di Minangkabau. Penulisan etnografi merangkum lokasi, bahasa, mata pencaharian, kekerabatan, dan religi secara autentik dan etis.',
+        },
+      ],
+      companionNotes: [
+        'Contoh Glokalisasi Kreatif Sidoarjo: Pelaku UMKM muda di Tanggulangin dan Jetis memadukan desain tas kulit modern serta busana kasual dengan motif Batik Tulis Jetis untuk dipasarkan lewat lokapasar digital.',
+        'Hafalkan perbedaan garis keturunan pada SAS: Patrilineal (Batak, Bali), Matrilineal (Minangkabau), dan Bilateral (Jawa, Sunda, Bugis).',
       ],
       visualTables: [
         {
@@ -222,15 +267,27 @@ export const antropologiSubject: Subject = {
   officialSources: [
     {
       title: 'Antropologi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Okta Hadi Nurcahyono)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Okta Hadi Nurcahyono)',
       description: 'Buku siswa resmi Kurikulum Merdeka materi pengantar antropologi, etnografi, wujud dan unsur kebudayaan, serta dinamika budaya Nusantara.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Pemajuan Kebudayaan & Warisan Budaya Takbenda',
-      publisher: 'Direktorat Jenderal Kebudayaan Kemendikbudristek',
-      description: 'Referensi resmi etnografi kearifan lokal, bahasa daerah, dan warisan budaya Nusantara.',
-      url: 'https://kebudayaan.kemdikbud.go.id',
+      title: 'Ruang GTK — Modul Ajar Antropologi Fase F',
+      publisher: 'Kemendikdasmen RI',
+      description: 'Modul ajar, lembar kerja observasi etnografi sekolah, dan latihan soal SAS Antropologi SMA.',
+      url: 'https://guru.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Skola Kompas — Materi Antropologi Budaya & Etnografi',
+      publisher: 'Kompas.com Skola',
+      description: 'Artikel populer terpercaya mengenai wujud kebudayaan Koentjaraningrat, akulturasi, asimilasi, dan sistem kekerabatan.',
+      url: 'https://www.kompas.com/skola',
+    },
+    {
+      title: 'Gramedia Literasi — Rangkuman Antropologi & Budaya Nusantara',
+      publisher: 'Gramedia Literasi',
+      description: 'Referensi pendamping mudah dipahami untuk cultural lag, glokalisasi, etnografi, dan kearifan lokal Nusantara.',
+      url: 'https://www.gramedia.com/literasi/',
     },
   ],
   questions: [
