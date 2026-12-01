@@ -41,6 +41,11 @@ export const informatikaSubject: Subject = {
           detail:
             'Efisiensi algoritma diukur dari pertumbuhan langkah terhadap ukuran masukan n: O(1) konstan, O(log n) pencarian biner, O(n) linear, O(n^2) perulangan bersarang, hingga eksponensial O(2^n) pada rekursi Fibonacci naif tanpa memoization.',
         },
+        {
+          heading: 'Struktur Data Pohon (Tree) & Graf (Graph)',
+          detail:
+            'Pohon (Tree) adalah struktur data hierarkis berpohon dari akar (root), induk (parent), anak (child), hingga daun (leaf) tanpa siklus. Graf (Graph) terdiri atas himpunan simpul (vertex/node) dan sisi penghubung (edge) berarah/tidak berarah untuk memodelkan jaringan jalan atau relasi.',
+        },
       ],
       readingPassage: {
         title: 'Strategi Greedy dan Pemrograman Dinamis dalam Pemilihan Aktivitas',
@@ -110,6 +115,11 @@ export const informatikaSubject: Subject = {
           heading: 'Algoritma Pencarian (Linear vs Binary Search)',
           detail:
             'Linear Search memeriksa elemen satu per satu dengan kompleksitas O(n) pada data acak maupun terurut. Binary Search membagi dua ruang pencarian secara berulang dengan kompleksitas O(log n), namun SYARAT MUTLAKNYA data harus sudah terurut.',
+        },
+        {
+          heading: 'Sistem Bilangan Digital (Biner & Heksadesimal) & Gerbang Logika',
+          detail:
+            'Komputer memproses instruksi dalam sistem Biner (basis 2: 0 dan 1) dan Heksadesimal (basis 16: 0–9, A–F). Sirkuit digital beroperasi dengan gerbang logika: AND (keluaran 1 jika kedua masukan 1), OR (keluaran 1 jika salah satu masukan 1), dan NOT (pembalik logika).',
         },
       ],
       readingPassage: {
@@ -182,6 +192,11 @@ export const informatikaSubject: Subject = {
           detail:
             'Lisensi perangkat lunak meliputi Proprietary (berbayar/tertutup) dan Open Source (kode sumber terbuka seperti GPL/MIT). Di Indonesia, perlindungan data pribadi diatur UU No. 27 Tahun 2022 (UU PDP) yang mewajibkan persetujuan jelas pemilik data.',
         },
+        {
+          heading: 'Jaringan Komputer, Topologi Jaringan & Protokol Internet',
+          detail:
+            'Jaringan komputer menghubungkan node melalui topologi Star (terpusat pada switch), Bus, Ring, atau Mesh. Komunikasi data diatur protokol TCP/IP, pengalamatan IPv4/IPv6, Domain Name System (DNS penerjemah nama ke IP), serta protokol aman HTTPS dengan sertifikat SSL/TLS.',
+        },
       ],
       readingPassage: {
         title: 'Keamanan Informasi, Kriptografi Ringkas, dan Perlindungan Data Pribadi',
@@ -248,9 +263,9 @@ export const informatikaSubject: Subject = {
   officialSources: [
     {
       title: 'Informatika untuk SMA/MA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Auzi Asfarian, dkk.)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Auzi Asfarian, dkk.)',
       description: 'Buku siswa resmi Kurikulum Merdeka mencakup Berpikir Komputasional, Strategi Algoritmik, Struktur Data, dan Dampak Sosial Informatika.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Badan Siber dan Sandi Negara (BSSN) — Literasi Keamanan Siber Nasional',
@@ -259,16 +274,16 @@ export const informatikaSubject: Subject = {
       url: 'https://www.bssn.go.id',
     },
     {
-      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar Informatika Fase F',
-      publisher: 'Kemendikbudristek RI',
+      title: 'Ruang GTK — Modul Ajar Informatika Fase F',
+      publisher: 'Kemendikdasmen RI',
       description: 'Kumpulan modul ajar guru SMA Sidoarjo/Jawa Timur berisi latihan penelusuran rekursi, array, stack/queue, dan soal HOTS Informatika.',
-      url: 'https://guru.kemdikbud.go.id',
+      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
-      title: 'Pusmendik — Asesmen & Latihan Penalaran Komputasi SMA',
-      publisher: 'Pusat Asesmen Pendidikan Kemendikbudristek',
-      description: 'Referensi soal literasi digital dan pemecahan masalah algoritmik tingkat SMA/MA Kurikulum Merdeka.',
-      url: 'https://pusmendik.kemdikbud.go.id',
+      title: 'Brain Academy / Ruangguru — Materi Informatika SMA Kelas 11',
+      publisher: 'Ruangguru Indonesia',
+      description: 'Artikel ringkas dan bank soal terpercaya materi struktur data, berpikir komputasional, dan keamanan siber.',
+      url: 'https://www.brainacademy.id',
     },
   ],
   questions: [

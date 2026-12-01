@@ -41,6 +41,11 @@ export const pjokSubject: Subject = {
           detail:
             'Pegangan raket meliputi forehand grip dan backhand grip. Pukulan taktis terdiri atas lob (melambung ke belakang lapangan), dropshot (jatuh tipis dekat net), smash (tajam menukik cepat), dan netting.',
         },
+        {
+          heading: 'Permainan Bola Kecil (Tenis Meja) & Bela Diri Pencak Silat',
+          detail:
+            'Tenis meja dimainkan memakai bet dengan pegangan Shakehand Grip (seperti bersalaman, fleksibel pukulan dua sisi) atau Penhold Grip (seperti memegang pena). Bela diri pencak silat melatih kuda-kuda (depan, belakang, tengah, samping), pola langkah, pukulan, tangkisan luar/dalam, dan hindaran/elakan.',
+        },
       ],
       readingPassage: {
         title: 'Strategi Penyerangan dan Pertahanan Permainan Invasi serta Net',
@@ -111,6 +116,11 @@ export const pjokSubject: Subject = {
           heading: 'Empat Fase Lompat Jauh & Pelanggaran Diskualifikasi',
           detail:
             'Meliputi fase: (1) Awalan lari cepat, (2) Tolakan satu kaki terkuat tepat di papan tumpu, (3) Melayang di udara (gaya jongkok, menggantung, atau berjalan di udara), dan (4) Mendarat dengan dua kaki serentak condong ke depan. Lompatan tidak sah jika ujung kaki melewati batas garis plastisin papan tumpu atau berjalan mundur keluar bak pasir.',
+        },
+        {
+          heading: 'Senam Lantai: Guling Depan, Guling Belakang, Kayang & Meroda',
+          detail:
+            'Senam lantai melatih kelenturan dan kekuatan: Guling Depan (forward roll) dengan tengkuk mendarat terlebih dahulu (bukan dahi), Guling Belakang (backward roll) dengan dorongan tangan cepat, Kayang (membusur tumpuan tangan dan kaki), serta Meroda (cartwheel) dengan tumpuan tangan bergantian.',
         },
       ],
       readingPassage: {
@@ -187,6 +197,11 @@ export const pjokSubject: Subject = {
           detail:
             'Remaja wajib menjaga kebersihan organ reproduksi, memenuhi gizi seimbang ("Isi Piringku"), menghindari pergaulan bebas dan IMS/HIV-AIDS melalui pendidikan kesehatan, iman, dan aktivitas positif.',
         },
+        {
+          heading: 'Klasifikasi Bahaya NAPZA Menurut UU No. 35 Tahun 2009',
+          detail:
+            'NAPZA mencakup: Narkotika (zat alami/sintetis pemutus rasa nyeri dan ketergantungan: Golongan I seperti ganja/heroin untuk riset terbatas; Golongan II seperti morfin; Golongan III seperti kodein), Psikotropika (zat psikoaktif mempengaruhi susunan saraf pusat seperti ekstasi dan sabu), serta Zat Adiktif lainnya (alkohol, tembakau, dan inhalan).',
+        },
       ],
       readingPassage: {
         title: 'Merancang Program Kebugaran FITT dan Penanganan Cedera Akut PRICE',
@@ -255,9 +270,9 @@ export const pjokSubject: Subject = {
   officialSources: [
     {
       title: 'Buku Panduan Guru PJOK untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek (Muhajir, dkk.)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Muhajir, dkk.)',
       description: 'Buku panduan resmi Kurikulum Merdeka materi permainan invasi, net, atletik, kebugaran jasmani, dan kesehatan.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Portal Gerakan Masyarakat Hidup Sehat (GERMAS) & Isi Piringku',
@@ -266,16 +281,16 @@ export const pjokSubject: Subject = {
       url: 'https://ayosehat.kemkes.go.id',
     },
     {
-      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar PJOK Fase F',
-      publisher: 'Kemendikbudristek RI',
+      title: 'Ruang GTK — Modul Ajar PJOK Fase F',
+      publisher: 'Kemendikdasmen RI',
       description: 'Referensi modul pembelajaran guru PJOK SMA di Jawa Timur/Sidoarjo beserta rubrik praktik dan soal evaluasi teori.',
-      url: 'https://guru.kemdikbud.go.id',
+      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Sumber Belajar — Pendidikan Jasmani, Atletik & Kebugaran',
-      publisher: 'Pusdatin Kemendikbudristek',
-      description: 'Sumber latihan soal analisis taktik permainan bola besar/kecil, estafet, lompat jauh, serta pertolongan pertama cedera.',
-      url: 'https://sumber.belajar.kemdikbud.go.id',
+      title: 'Skola Kompas — Materi Kebugaran & Olahraga SMA Kelas XI',
+      publisher: 'Kompas.com Skola',
+      description: 'Artikel terpercaya mengenai taktik permainan bola besar/kecil, atletik estafet, lompat jauh, senam lantai, dan pertolongan pertama cedera.',
+      url: 'https://www.kompas.com/skola',
     },
   ],
   questions: [

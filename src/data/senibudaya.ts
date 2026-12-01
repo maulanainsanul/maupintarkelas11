@@ -41,6 +41,11 @@ export const senibudayaSubject: Subject = {
           detail:
             'Seniman bereksperimen menggabungkan media konvensional (cat akrilik, pastel, tinta) dengan bahan non-konvensional (serat alam, kardus, kawat, logam bekas, bubur kertas) untuk melahirkan kebaruan tekstur dan pesan ekologis.',
         },
+        {
+          heading: 'Seni Rupa Murni (Fine Art) vs Seni Rupa Terapan (Applied Art / Kriya)',
+          detail:
+            'Seni Rupa Murni mengutamakan kebebasan ekspresi estetika dan gagasan seniman tanpa fungsi praktis (lukisan kanvas, patung seni murni). Seni Rupa Terapan (Applied Art / Kriya) mengutamakan fungsi praktis pakai sehari-hari dengan sentuhan estetika (busana batik, tas kriya kulit, keramik cangkir, desain mebel).',
+        },
       ],
       readingPassage: {
         title: 'Eksplorasi Media Campuran (Mixed Media) dan Ekspresi Rupa',
@@ -111,6 +116,11 @@ export const senibudayaSubject: Subject = {
           heading: 'Gambar Proyeksi Aksonometri (Isometris) vs Proyeksi Ortogonal',
           detail:
             'Proyeksi Isometris menampilkan tiga sisi benda 3D sekaligus dalam satu gambar dengan kemiringan sumbu 30° kiri dan kanan serta skala 1:1. Proyeksi Ortogonal menampilkan tampak dua dimensi terpisah (tampak depan, atas, samping) secara tegak lurus bidang proyeksi (Kuadran I Eropa & Kuadran III Amerika).',
+        },
+        {
+          heading: 'Garis Proyeksi & Perspektif Interior serta Eksterior Rinci',
+          detail:
+            'Perspektif Interior memakai 1 titik hilang untuk memetakan ruang dalam gedung (dinding, ubin lantai konvergen, dan plafon lampu). Perspektif Eksterior memakai 2 titik hilang untuk sudut pojok luar fasad arsitektur, sedangkan 3 titik hilang mengekspresikan kedalaman gedung pencakar langit dramatis.',
         },
       ],
       readingPassage: {
@@ -183,6 +193,11 @@ export const senibudayaSubject: Subject = {
           detail:
             'Seni kontemporer melampaui batas sekat media konvensional (seni instalasi ruang, video art, street art, seni interaktif digital) untuk merespons isu sosial, ekologi, dan identitas masa kini.',
         },
+        {
+          heading: 'Empat Jenis Kritik Seni & Manajemen Pameran Sekolah',
+          detail:
+            'Kritik Seni terbagi menjadi Jurnalistik (ulasan ringkas aktual media massa), Pedagogik (bimbingan guru untuk siswa), Ilmiah/Akademik (kajian mendalam kurator berlandaskan teori seni), dan Populer (ulasan santai masyarakat). Manajemen pameran sekolah mengatur kepanitiaan, kurasi karya, display/pencahayaan, pembuatan katalog, dan buku tamu.',
+        },
       ],
       readingPassage: {
         title: 'Empat Tahapan Kritik Seni Rupa menurut Edmund Burke Feldman',
@@ -251,9 +266,9 @@ export const senibudayaSubject: Subject = {
   officialSources: [
     {
       title: 'Buku Panduan Guru Seni Rupa untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
+      publisher: 'Pusat Perbukuan Kemendikdasmen',
       description: 'Panduan resmi Kurikulum Merdeka mencakup Eksplorasi Karya 2D/3D, Proyeksi/Perspektif, dan Apresiasi Kritik Seni.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
       title: 'Galeri Nasional Indonesia — Koleksi Seni Rupa Modern & Kontemporer',
@@ -262,16 +277,16 @@ export const senibudayaSubject: Subject = {
       url: 'https://galnas-id.com',
     },
     {
-      title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar Seni Rupa Fase F',
-      publisher: 'Kemendikbudristek RI',
+      title: 'Ruang GTK — Modul Ajar Seni Rupa Fase F',
+      publisher: 'Kemendikdasmen RI',
       description: 'Sumber rujukan perangkat ajar guru Seni Budaya SMA dan bank soal latihan teori warna, perspektif, serta kritik Feldman.',
-      url: 'https://guru.kemdikbud.go.id',
+      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
-      title: 'Portal Sumber Belajar — Seni Rupa Nusantara & Kritik Seni',
-      publisher: 'Pusdatin Kemendikbudristek',
+      title: 'Rumah Pendidikan Kemendikdasmen — Seni Rupa & Budaya Nusantara',
+      publisher: 'Kemendikdasmen RI',
       description: 'Materi pendamping siswa berisi pengayaan ragam kriya Nusantara dan aliran seni rupa modern Indonesia.',
-      url: 'https://sumber.belajar.kemdikbud.go.id',
+      url: 'https://rumah.pendidikan.go.id',
     },
   ],
   questions: [

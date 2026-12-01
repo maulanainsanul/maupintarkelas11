@@ -27,6 +27,11 @@ export const pkwuSubject: Subject = {
             'Limbah bangun datar berdimensi dua (memiliki panjang dan lebar, tidak bervolume besar) seperti kertas koran, kain perca, plastik kemasan, dan kulit jagung. Limbah bangun ruang berdimensi tiga (memiliki ruang/volume) seperti botol plastik, kaleng susu, tempurung kelapa, dan kardus kemasan kotak.',
         },
         {
+          heading: 'Sumber Daya Usaha 6M & Karakteristik Wirausahawan (Bygrave 10D)',
+          detail:
+            'Pengelolaan usaha kriya bertumpu pada 6M: Man (SDM terampil), Money (permodalan), Material (bahan baku limbah pilihan), Machine (peralatan bantu kerja), Method (SOP pembuatan & finishing), dan Market (konsumen sasaran). Karakteristik wirausahawan menurut William D. Bygrave (10D) mencakup Dream (visi masa depan), Decisiveness (kecepatan mengambil keputusan), Doers (tindakan nyata tanpa menunda), Determination (keteguhan hati pantang menyerah), Dedication (komitmen kerja total), Devotion (mencintai pekerjaan), Details (ketelitian faktor kritis), Destiny (keyakinan menentukan nasib sendiri), Dollars (uang sebagai tolok ukur sukses, bukan motif tunggal), dan Distribute (kesediaan membagi wewenang kepada tim kerja).',
+        },
+        {
           heading: 'Unsur Desain Produk Kerajinan (Estetis & Ergonomis)',
           detail:
             'Desain kerajinan berkualitas menggabungkan nilai estetis (keindahan bentuk, warna, tekstur) dengan aspek ergonomis: Kegunaan (utility), Kenyamanan (comfortable), Keluwesan (flexibility), Keamanan (safety), dan Keindahan.',
@@ -82,7 +87,7 @@ export const pkwuSubject: Subject = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1',
       goldenRuleText:
-        'BEP Unit = FC / (P - VC_unit). BEP Rupiah = BEP Unit × Harga Jual (P). SWOT: Internal (Strength-Weakness), Eksternal (Opportunity-Threat).',
+        'BEP Unit = FC / (P - VC_unit). BEP Rupiah = BEP Unit × Harga Jual (P). SWOT: Internal (Strength-Weakness), Eksternal (Opportunity-Threat). 6M = Man, Money, Material, Machine, Method, Market.',
     },
     {
       id: 'pkwu-bab-2',
@@ -108,6 +113,11 @@ export const pkwuSubject: Subject = {
             'Panas Basah memakai air/uap/santan: merebus (boiling), mengukus (steaming), menyetup/mengungkep (braising seperti rendang dan gudeg). Panas Kering: menggoreng (frying), memanggang oven (baking), dan membakar (grilling seperti sate).',
         },
         {
+          heading: 'Metode Pengawetan Makanan (Fisik, Kimiawi, dan Biologis)',
+          detail:
+            'Pengawetan bertujuan menghambat aktivitas mikroorganisme dan enzim pembusuk. Metode Fisik meliputi pendinginan/pembekuan, pemanasan (pasteurisasi pada susu & sterilisasi komersial/retort pouch pada rendang), pengeringan (menurunkan kadar air/Aw), serta pengemasan vakum. Metode Kimiawi memanfaatkan bahan pengawet alami seperti gula berkadar tinggi (pembuatan manisan/selai), garam (penggaraman telur asin/ikan peda), pengasapan (senyawa fenol & formaldehida alami), dan asam cuka. Metode Biologis melibatkan fermentasi terarah menggunakan mikroba menguntungkan (seperti ragi tempe Rhizopus oligosporus, bakteri asam laktat Lactobacillus pada dadih/yoghurt, dan fermentasi asam asetat).',
+        },
+        {
           heading: 'Higiene, Keamanan Pangan & Fungsi Kemasan Modern',
           detail:
             'Kemasan pangan wajib memenuhi syarat food grade (aman kontak makanan, tidak beracun), melindungi dari kontaminasi mikroba/kelembapan (misal vacuum sealer atau standing pouch alumunium foil), serta mencantumkan label lengkap (nama produk, komposisi, berat bersih, tanggal kedaluwarsa, izin P-IRT/BPOM, dan label Halal).',
@@ -115,7 +125,7 @@ export const pkwuSubject: Subject = {
       ],
       readingPassage: {
         title: 'Inovasi Pengolahan Pangan Khas Daerah dan Standar Kemasan Keamanan Pangan',
-        source: 'Adaptasi Buku Panduan Guru PKWU Pengolahan SMA Kelas XI & Pedoman P-IRT BPOM/KemenKopUKM',
+        source: 'Adaptasi Buku Panduan Guru PKWU Pengolahan SMA Kelas XI & Pedoman P-IRT BPOM RI',
         excerpt:
           'Modifikasi makanan khas daerah bertujuan meningkatkan daya tahan simpan, nilai gizi, maupun daya tarik visual bagi konsumen lintas generasi tanpa menghilangkan identitas cita rasa aslinya. Pengemasan modern dengan teknik vakum kedap udara (vacuum pack) serta pelabelan wajib—mencakup komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, dan nomor P-IRT/BPOM—menjadi kunci produk kuliner daerah menembus pasar antarpulau.',
       },
@@ -153,7 +163,7 @@ export const pkwuSubject: Subject = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2',
       goldenRuleText:
-        'Modifikasi Pangan Daerah = Inovasi rasa/bentuk/kemasan tanpa hilangkan ciri khas. Kemasan aman = Food Grade + Kedap + Label Lengkap (Kedaluwarsa & P-IRT).',
+        'Modifikasi Pangan Daerah = Inovasi rasa/bentuk/kemasan tanpa hilangkan ciri khas. Kemasan aman = Food Grade + Kedap + Label Lengkap (Kedaluwarsa & P-IRT). Pengawetan: Fisik, Kimiawi, Biologis.',
     },
     {
       id: 'pkwu-bab-3',
@@ -167,6 +177,11 @@ export const pkwuSubject: Subject = {
           heading: 'Bauran Pemasaran 4P (Marketing Mix)',
           detail:
             'Product (mutu, desain, kemasan produk), Price (strategi penetapan harga berdasarkan HPP + margin atau harga bersaing), Place (saluran distribusi langsung, konsinyasi titip jual, maupun marketplace daring), dan Promotion (iklan, diskon, konten kreator, testimoni).',
+        },
+        {
+          heading: 'Segmentasi Pasar STP (Segmenting, Targeting, Positioning) & Laporan Laba-Rugi',
+          detail:
+            'Strategi pemasaran diawali Segmenting (memetakan pasar berdasarkan demografis usia/pendapatan, geografis perkotaan/pedesaan, dan psikografis gaya hidup peduli lingkungan), Targeting (memilih segmen pasar spesifik yang paling prospektif, misal pelajar SMA dan pekerja kantoran muda), serta Positioning (menanamkan citra produk di benak pembeli, misal kriya perca etnik ramah lingkungan atau kuliner oleh-oleh sehat bebas pengawet). Laporan Laba-Rugi sederhana mencatat Penjualan Bersih dikurangi Harga Pokok Penjualan (HPP) menghasilkan Laba Kotor, kemudian dikurangi Beban Operasional (listrik, kemasan promosi, transportasi) menghasilkan Laba Bersih Usaha.',
         },
         {
           heading: 'Sistem Pemasaran Konsinyasi vs Penjualan Langsung & Daring',
@@ -225,7 +240,7 @@ export const pkwuSubject: Subject = {
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3',
       goldenRuleText:
-        '4P = Product, Price, Place, Promotion. Usaha untung jika Total Penerimaan (TR) > Total Biaya (TC) atau R/C Ratio > 1.0.',
+        '4P = Product, Price, Place, Promotion. Usaha untung jika Total Penerimaan (TR) > Total Biaya (TC) atau R/C Ratio > 1.0. STP = Segmenting, Targeting, Positioning.',
     },
   ],
   quickReviewPoints: [
@@ -251,21 +266,21 @@ export const pkwuSubject: Subject = {
   officialSources: [
     {
       title: 'Buku Panduan Guru Prakarya dan Kewirausahaan: Kerajinan & Pengolahan SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikbudristek',
+      publisher: 'Pusat Perbukuan Kemendikdasmen RI',
       description: 'Buku panduan resmi Kurikulum Merdeka materi kerajinan bahan limbah, analisis BEP, modifikasi pangan daerah, dan pemasaran.',
-      url: 'https://buku.kemdikbud.go.id',
+      url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Kementerian Koperasi dan UKM — Panduan Legalitas P-IRT & Pemasaran UMKM',
-      publisher: 'KemenKopUKM Republik Indonesia',
-      description: 'Referensi standar kemasan pangan UMKM, perizinan P-IRT, serta digitalisasi usaha mikro di sentra industri daerah.',
-      url: 'https://kemenkopukm.go.id',
+      title: 'Badan Pengawas Obat dan Makanan (BPOM RI) — Standar Keamanan Pangan Olahan & Pedoman P-IRT',
+      publisher: 'BPOM Republik Indonesia',
+      description: 'Pedoman resmi pengolahan pangan higienis, Cara Produksi Pangan yang Baik (CPPB), dan syarat label kemasan makanan.',
+      url: 'https://www.pom.go.id',
     },
     {
       title: 'Platform Merdeka Mengajar & Ruang GTK — Modul Ajar PKWU Fase F',
-      publisher: 'Kemendikbudristek RI',
+      publisher: 'Kemendikdasmen RI',
       description: 'Kumpulan modul ajar guru SMA Sidoarjo/Jatim berisi latihan kasus BEP, analisis SWOT, dan R/C Ratio.',
-      url: 'https://guru.kemdikbud.go.id',
+      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
       title: 'BPS Kabupaten Sidoarjo — Statistik UMKM & Industri Pengolahan Daerah',
