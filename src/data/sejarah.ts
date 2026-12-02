@@ -9,9 +9,9 @@ export const sejarahSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-oak',
   accentHex: '#7d5832',
-  bookRef: 'Martina Safitry, Indah Wahyu Puji Utami & Zein Ilyas — Sejarah untuk SMA/SMK Kelas XI (Kemendikbudristek)',
+  bookRef: 'Martina Safitry, Indah Wahyu Puji Utami & Wahyu Djoko Sulistyo — Sejarah SMA/MA/SMK Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mengulas masuknya kolonialisme Eropa, praktik VOC, Tanam Paksa, Politik Etis, perlawanan daerah (Perang Jawa, Padri, Aceh, Pattimura), serta kebangkitan pergerakan nasional Indonesia hingga Sumpah Pemuda 1928.',
+    'Mengulas masuknya kolonialisme Eropa, praktik VOC, Tanam Paksa, Politik Etis, perlawanan daerah (Perang Jawa, Padri, Aceh, Pattimura), serta kebangkitan pergerakan nasional Indonesia hingga pendudukan Jepang.',
   chapters: [
     {
       id: 'sej-bab-1',
@@ -22,7 +22,7 @@ export const sejarahSubject: Subject = {
         'Kolonialisme Eropa berawal dari motif 3G pasca-1453, berlanjut monopoli VOC, Daendels–Raffles, Tanam Paksa, UU Agraria 1870, dan Politik Etis yang memicu perlawanan daerah.',
       readingPassage: {
         title: 'Bacaan Konteks: "Max Havelaar & Perang Besar Abad XIX"',
-        source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek (Martina Safitry dkk.)',
+        source: 'Buku Paket Sejarah Kelas XI Edisi Revisi Kemendikdasmen (Martina Safitry dkk., TA 2026–2027)',
         excerpt:
           'Eduard Douwes Dekker (Multatuli) lewat "Max Havelaar" (1860) membongkar kekejaman Sistem Tanam Paksa yang menyimpang jauh dari aturan. Sebelumnya, Perang Jawa (1825–1830) dan Perang Padri (1821–1837) menguras kas Belanda hingga mendorong pencetusan Cultuurstelsel.',
       },
@@ -100,7 +100,7 @@ export const sejarahSubject: Subject = {
         'Sejak 1908 perjuangan berubah menjadi organisasi modern, melintasi masa awal, masa radikal non-kooperatif, masa moderat-kultural, gerakan perempuan, hingga Sumpah Pemuda 1928.',
       readingPassage: {
         title: 'Naskah Autentik: "Putusan Kongres Pemuda Indonesia II (28 Oktober 1928)"',
-        source: 'Museum Sumpah Pemuda & Buku Sejarah Kelas XI Kemendikbudristek',
+        source: 'Museum Sumpah Pemuda & Buku Sejarah Kelas XI Edisi Revisi Kemendikdasmen',
         excerpt:
           'Pertama: Kami poetra dan poetri Indonesia, mengakoe bertoempah darah jang satoe, tanah Indonesia.\nKedoea: Kami poetra dan poetri Indonesia, mengakoe berbangsa jang satoe, bangsa Indonesia.\nKetiga: Kami poetra dan poetri Indonesia, mendjoendjoeng bahasa persatoean, bahasa Indonesia.',
       },
@@ -177,7 +177,7 @@ export const sejarahSubject: Subject = {
         'Pendudukan Jepang (1942–1945) memicu derita romusha dan perlawanan rakyat, sekaligus membentuk pelatihan militer PETA, memajukan bahasa Indonesia, hingga BPUPKI/PPKI dan Proklamasi.',
       readingPassage: {
         title: 'Bacaan Konteks: "Kapitulasi Kalijati hingga Pemberontakan PETA Blitar"',
-        source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek',
+        source: 'Buku Paket Sejarah Kelas XI Edisi Revisi Kemendikdasmen',
         excerpt:
           'Pada 8 Maret 1942 di Kalijati, Subang, Letjen Ter Poorten menyerah tanpa syarat kepada Jenderal Hitoshi Imamura. Penjajahan Jepang dengan romusha memicu perlawanan rakyat, termasuk pemberontakan tentara PETA Blitar (14 Februari 1945) dipimpin Shodancho Supriyadi.',
       },
@@ -268,9 +268,9 @@ export const sejarahSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Sejarah untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Martina Safitry, Indah Wahyu Puji Utami, Zein Ilyas)',
-      description: 'Buku siswa resmi Kurikulum Merdeka materi kolonialisme, pergerakan kebangsaan, hingga pendudukan Jepang.',
+      title: 'Sejarah untuk SMA/MA/SMK/MAK Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Martina Safitry, Indah Wahyu Puji Utami & Wahyu Djoko Sulistyo)',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi kolonialisme, pergerakan kebangsaan, hingga pendudukan Jepang.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

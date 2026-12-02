@@ -9,7 +9,7 @@ export const pancasilaSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-redstone',
   accentHex: '#8f221d',
-  bookRef: 'Sri Cahyati, Siti Nurjanah & Ali Usman (Kemendikbudristek, Kelas XI)',
+  bookRef: 'Sri Cahyati, Siti Nurjanah & Ali Usman — Pendidikan Pancasila SMA/SMK Kelas XI (Kemendikdasmen & BPIP · TA 2026–2027)',
   description:
     'Mempelajari Pancasila sebagai ideologi terbuka dan kedudukannya dalam kehidupan bernegara, pelaksanaan demokrasi berdasarkan UUD NRI Tahun 1945, serta harmoni keberagaman dan budaya taat hukum.',
   chapters: [
@@ -22,7 +22,7 @@ export const pancasilaSubject: Subject = {
         'Pancasila adalah meja statis dan leitstar dinamis sekaligus ideologi terbuka: nilai dasarnya tetap, namun penjabarannya adaptif menghadapi zaman.',
       readingPassage: {
         title: 'Naskah Inti: Alinea IV Pembukaan UUD NRI 1945 & Pancasila Ideologi Terbuka',
-        source: 'Buku Pendidikan Pancasila Kelas XI Kemendikbudristek & BPIP',
+        source: 'Buku Pendidikan Pancasila Kelas XI Kemendikdasmen & BPIP (TA 2026–2027)',
         excerpt:
           '"...berdasarkan kepada Ketuhanan Yang Maha Esa, Kemanusiaan yang adil dan beradab, Persatuan Indonesia, dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, serta dengan mewujudkan suatu keadilan sosial bagi seluruh rakyat Indonesia." (Pembukaan UUD NRI 1945).\nSoekarno menyebut Pancasila sebagai "meja statis" (pemersatu bangsa) sekaligus "leitstar dinamis" (bintang penuntun cita-cita).',
       },
@@ -178,7 +178,7 @@ export const pancasilaSubject: Subject = {
         'Keberagaman SARA dirawat lewat dialog anti-stereotip, keteguhan menghadapi ATHG Ipoleksosbudhankam, dan ketaatan pada hierarki hukum UU No. 12 Tahun 2011.',
       readingPassage: {
         title: 'Pasal 7 UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022',
-        source: 'Buku Paket Pendidikan Pancasila Kelas XI Kemendikbudristek',
+        source: 'Buku Paket Pendidikan Pancasila Kelas XI Kemendikdasmen & BPIP',
         excerpt:
           'Hierarki Peraturan Perundang-undangan RI: (1) UUD NRI Tahun 1945, (2) Ketetapan MPR, (3) UU/Perppu, (4) Peraturan Pemerintah (PP), (5) Peraturan Presiden (Perpres), (6) Perda Provinsi, dan (7) Perda Kabupaten/Kota.',
       },
@@ -272,7 +272,7 @@ export const pancasilaSubject: Subject = {
     {
       title: 'Pendidikan Pancasila untuk SMA/MA/SMK/MAK Kelas XI',
       publisher: 'Pusat Perbukuan Kemendikdasmen & BPIP (Sri Cahyati, Siti Nurjanah, Ali Usman)',
-      description: 'Buku teks resmi Kurikulum Merdeka materi Pancasila, UUD 1945, Demokrasi, dan Taat Hukum.',
+      description: 'Buku teks resmi Kurikulum Merdeka TA 2026–2027 materi Pancasila, UUD 1945, Demokrasi, Harmoni Keberagaman, dan Keutuhan NKRI.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

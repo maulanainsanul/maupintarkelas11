@@ -9,7 +9,7 @@ export const binggrisSubject: Subject = {
   audioLang: 'en-US',
   texture: 'mc-tex-lapis',
   accentHex: '#1f4896',
-  bookRef: 'Puji Astuti, dkk. — Bahasa Inggris: English for Change SMA/MA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Puji Astuti, dkk. — Bahasa Inggris: English for Change SMA/MA Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
     'Mempelajari Digital Literacies and My Identities (Analytical Exposition & Digital Etiquette), Love Your Environment (Descriptive/Procedural & Eco-awareness), serta Healthy Life for a Healthy Future (Hortatory Exposition). Seluruh soal dan audio berbahasa Inggris (en-US) dengan pembahasan bahasa Indonesia.',
   chapters: [
@@ -266,7 +266,7 @@ export const binggrisSubject: Subject = {
     {
       title: 'Bahasa Inggris: English for Change untuk SMA/MA Kelas XI',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Puji Astuti, dkk.)',
-      description: 'Buku siswa resmi Kurikulum Merdeka mencakup Unit 1 Digital Literacies, Unit 2 Environment, dan Unit 3 Healthy Life.',
+      description: 'Buku siswa resmi Kurikulum Merdeka TA 2026–2027 mencakup Unit 1 Digital Literacies, Unit 2 Environment, dan Unit 3 Healthy Life.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

@@ -488,10 +488,10 @@ export function StudyView({
       <section className="mc-panel p-5 space-y-3">
         <div>
           <h3 className="font-display font-extrabold text-base text-[#181a1f]">
-            Sumber Buku Paket Resmi &amp; Rekomendasi Portal Latihan Soal Terpercaya (Sidoarjo &amp; Nasional)
+            Buku Paket Terbaru Edisi Revisi (Kemendikdasmen) &amp; Arahan Sidoarjo 2026–2027
           </h3>
           <p className="text-xs text-[#524d42] mt-0.5">
-            Gunakan tautan resmi di bawah ini untuk mengunduh buku paket Kemendikbudristek/Kemenag, mengakses modul ajar guru SMA, serta berlatih bank soal terpercaya yang selaras dengan materi sekolah di Sidoarjo.
+            Gunakan tautan resmi di bawah ini untuk mengunduh buku teks utama Edisi Revisi Kemendikdasmen/Kemenag (SIBI), mengakses panduan Pembelajaran Mendalam TA 2026–2027, serta berlatih bank soal terpercaya yang selaras dengan sekolah SMA di Sidoarjo.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

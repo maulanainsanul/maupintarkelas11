@@ -105,7 +105,7 @@ export function HomePage({
               </div>
               <div>
                 <div className="font-mono text-xs font-bold text-[#3b8526] uppercase tracking-wider">
-                  KURIKULUM MERDEKA FASE F · SEMESTER GANJIL
+                  KURIKULUM MERDEKA FASE F · ARAHAN KEMENDIKDASMEN &amp; SIDOARJO 2026–2027
                 </div>
                 <h1 className="font-display font-extrabold text-2xl sm:text-3xl text-[#181a1f] leading-tight">
                   SAS Pintar — Kelas 11 SMA Jurusan IPS
@@ -114,7 +114,7 @@ export function HomePage({
             </div>
 
             <p className="text-sm sm:text-base text-[#3a352c] leading-relaxed">
-              Belajar mandiri terstruktur dari buku resmi Kemendikbudristek, Kemenag, dan Dinas Pendidikan Jawa Timur (Muatan Lokal Sidoarjo &amp; Jatim), lengkap dengan kutipan bacaan asli buku paket, modul pendamping siswa, tabel data soal, audio pembaca soal, pengawas ujian super ketat, serta kartu bukti PNG SHA-256 anti-edit.
+              Belajar mandiri terstruktur dari buku paket terbaru Edisi Revisi Kemendikdasmen (SIBI), Kemenag RI, dan Dinas Pendidikan Jawa Timur / Kabupaten Sidoarjo TA 2026–2027 (Permendikdasmen No. 13/2025 &amp; Pembelajaran Mendalam), lengkap dengan tabel hafalan ringkas, modul pendamping siswa, audio pembaca soal, pengawas ujian super ketat, serta kartu bukti PNG SHA-256 anti-edit.
             </p>
 
             {/* Student Name Input Box */}

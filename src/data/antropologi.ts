@@ -9,9 +9,9 @@ export const antropologiSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-terracotta',
   accentHex: '#8f4734',
-  bookRef: 'Okta Hadi Nurcahyono — Antropologi untuk SMA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Tri Joko Sri Haryono, Suhariyanti & Rizky Sugianto Putri — Antropologi SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mengenal Pengantar Ilmu Antropologi dan cabang-cabangnya (Antropologi Fisik & Budaya, Etnografi), Kebudayaan menurut Koentjaraningrat (3 wujud & 7 unsur universal), Dinamika Kebudayaan (difusi, akulturasi, asimilasi, inovasi), serta Sistem Sosial dan Etnografi Masyarakat Nusantara.',
+    'Mengenal Pengantar Ilmu Antropologi & cabang-cabangnya (Antropologi Ragawi, Prasejarah, Keanekaragaman Bahasa, Etnografi), Kebudayaan (3 wujud & 7 unsur universal), Dinamika Kebudayaan, serta Sistem Sosial dan Etnografi Masyarakat Nusantara.',
   chapters: [
     {
       id: 'ant-bab-1',
@@ -19,20 +19,20 @@ export const antropologiSubject: Subject = {
       title: 'Pengantar Ilmu Antropologi & Ruang Lingkupnya',
       illustrationId: 'ant-cabang-antropologi',
       summary:
-        'Antropologi mengkaji manusia secara biologis dan budaya melalui empat fase perkembangan (Koentjaraningrat), metode etnografi emik–etik, relativisme budaya, dan multikulturalisme.',
+        'Antropologi mengkaji manusia secara ragawi dan budaya melalui empat fase perkembangan (Koentjaraningrat), kajian prasejarah & bahasa, etnografi emik–etik, relativisme budaya, dan multikulturalisme.',
       readingPassage: {
         title: 'Teks Pengantar Etnografi: "Perspektif Emik & Penemuan Fosil Manusia Jawa Timur"',
-        source: 'Buku Paket Antropologi Kelas XI Kemendikbudristek (Okta Hadi Nurcahyono)',
+        source: 'Buku Paket Antropologi SMA/MA Kelas XI Edisi Revisi (Tri Joko Sri Haryono dkk., Kemendikdasmen TA 2026–2027)',
         excerpt:
           'Kajian antropologi mencakup dimensi ragawi sekaligus budaya. Di Jawa Timur, temuan arkeologis dan paleoantropologis di sepanjang aliran Bengawan Solo dan Brantas—seperti Homo mojokertensis serta peninggalan Kerajaan Jenggala di wilayah Delta Sidoarjo—membuktikan panjangnya sejarah adaptasi manusia Nusantara.',
       },
       visualTables: [
         {
-          title: 'Subdisiplin Ilmu Antropologi & Empat Fase Sejarah Perkembangan (Koentjaraningrat)',
+          title: 'Subdisiplin Ilmu (Ragawi, Prasejarah, Bahasa, Budaya) & 4 Fase Sejarah (Koentjaraningrat)',
           headers: ['Rumpun / Fase Sejarah', 'Pengertian (1 Tarikan Napas)', 'Fokus Kajian / Ciri Zaman', 'Contoh / Tokoh'],
           rows: [
-            ['Antropologi Fisik', 'Mempelajari evolusi biologis & keragaman ciri ragawi manusia.', 'Paleoantropologi (fosil purba) & Somatologi (ciri fisik/genetik).', 'Temuan fosil Homo mojokertensis di Jawa Timur.'],
-            ['Antropologi Budaya', 'Mempelajari cipta, rasa, dan karsa manusia dari masa prasejarah.', 'Prehistori/Arkeologi, Etnolinguistik (bahasa), Etnologi (budaya suku).', 'Dialek Arekan di Sidoarjo-Surabaya (etnolinguistik).'],
+            ['Antropologi Fisik / Ragawi', 'Mempelajari evolusi biologis & variasi ciri ragawi manusia.', 'Paleoantropologi (fosil purba) & Somatologi (variasi fisik/genetik).', 'Temuan fosil Homo mojokertensis di Jawa Timur.'],
+            ['Budaya, Prasejarah & Bahasa', 'Mengkaji artefak prasejarah, keanekaragaman bahasa & budaya suku.', 'Prehistori/Arkeologi, Etnolinguistik (kedudukan bahasa), Etnologi.', 'Dialek Arekan di Sidoarjo-Surabaya & artefak prasejarah.'],
             ['Fase 1 & 2 (Abad XV–XIX)', 'Fase 1: catatan musafir/penjelajah; Fase 2: susun teori evolusi budaya.', 'Kumpulkan bahan etnografi awal -> susun tingkatan evolusi suku.', 'Catatan pelayar Eropa & teori evolusionisme klasik.'],
             ['Fase 3 & 4 (Abad XX–Kini)', 'Fase 3: ilmu bantu kolonial; Fase 4: ilmu murni akademik & terapan.', 'Fase 4 fokus kajian holistik masyarakat majemuk & pembangunan.', 'Antropologi terapan merawat multikulturalisme Indonesia.'],
           ],
@@ -99,7 +99,7 @@ export const antropologiSubject: Subject = {
         'Kebudayaan mencakup tiga wujud dan tujuh unsur universal (Koentjaraningrat), lalu bergerak melalui enkulturasi, difusi, akulturasi, asimilasi, inovasi, hingga cultural lag.',
       readingPassage: {
         title: 'Bacaan Tiga Wujud Budaya: "Dari Gagasan Filosofis hingga Artefak Batik Jetis Sidoarjo"',
-        source: 'Adaptasi Buku Antropologi Kelas XI Kemendikbudristek & Konteks Budaya Sidoarjo',
+        source: 'Adaptasi Buku Antropologi Kelas XI Edisi Revisi Kemendikdasmen & Konteks Budaya Sidoarjo',
         excerpt:
           'Menurut Prof. Koentjaraningrat, kebudayaan memiliki tiga wujud berkesinambungan. Pada tradisi membatik di Kampung Jetis Sidoarjo (sejak abad ke-17), doa ketekunan dan simbol kesuburan agraris-maritim adalah Wujud Gagasan; proses mencanting bersama dan ritual Nyadran nelayan Balongdowo adalah Wujud Aktivitas; sedangkan kain batik motif beras utah dan bandeng-udang adalah Wujud Artefak.',
       },
@@ -176,7 +176,7 @@ export const antropologiSubject: Subject = {
         'Masyarakat Nusantara kaya sistem kekerabatan (patrilineal, matrilineal, bilateral), pranata kearifan lokal ekologi (Subak, Sasi, Nyadran), serta strategi glokalisasi di era global.',
       readingPassage: {
         title: 'Bacaan Etnografi Lokal: "Tradisi Nyadran Nelayan Kupang Balongdowo & Kekerabatan Bilateral"',
-        source: 'Modul Pendamping Antropologi SMA Sidoarjo & Kemendikbudristek',
+        source: 'Modul Pendamping Antropologi SMA Sidoarjo & Kemendikdasmen TA 2026–2027',
         excerpt:
           'Setiap menjelang bulan Ruwah (Syaban), masyarakat pesisir Balongdowo dan Kupang di Sidoarjo menggelar tradisi Nyadran laut sebagai ungkapan syukur atas rezeki hasil laut serta pengingat menjaga kebersihan muara. Sebagaimana masyarakat Jawa umumnya, keluarga di Sidoarjo menarik garis keturunan secara Bilateral (Parental) dari pihak ayah maupun ibu secara sejajar.',
       },
@@ -266,15 +266,15 @@ export const antropologiSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Antropologi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Okta Hadi Nurcahyono)',
-      description: 'Buku siswa resmi Kurikulum Merdeka materi pengantar antropologi, etnografi, wujud dan unsur kebudayaan, serta dinamika budaya Nusantara.',
+      title: 'Antropologi untuk SMA/MA Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Tri Joko Sri Haryono, Suhariyanti & Rizky Sugianto Putri)',
+      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) materi pengantar antropologi, antropologi ragawi, budaya prasejarah, keanekaragaman bahasa, dan etnografi.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Ruang GTK — Modul Ajar Antropologi Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Modul ajar, lembar kerja observasi etnografi sekolah, dan latihan soal SAS Antropologi SMA.',
+      title: 'Ruang GTK — Modul Ajar & Pembelajaran Mendalam Antropologi Fase F',
+      publisher: 'Kemendikdasmen RI & Dindik Jawa Timur',
+      description: 'Modul ajar, lembar kerja observasi etnografi sekolah di Sidoarjo, dan latihan soal SAS Antropologi SMA.',
       url: 'https://guru.kemendikdasmen.go.id',
     },
     {

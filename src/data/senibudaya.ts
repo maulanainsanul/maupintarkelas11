@@ -9,9 +9,9 @@ export const senibudayaSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-quartz',
   accentHex: '#545b68',
-  bookRef: 'Buku Panduan Guru Seni Rupa untuk SMA/SMK Kelas XI (Kemendikbudristek)',
+  bookRef: 'Dedy Prabowo & Cholis Mahardhika — Seni Rupa SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Eksplorasi & Eksperimentasi Karya Seni Rupa Dua dan Tiga Dimensi (unsur, prinsip, teknik media campuran), Menggambar Proyeksi & Perspektif (1, 2, dan 3 titik hilang serta proyeksi ortogonal), serta Apresiasi & Kritik Seni Rupa Nusantara dan Kontemporer.',
+    'Mempelajari Perancangan DKV & Eksplorasi Karya Seni Rupa 2D/3D (unsur, prinsip, design thinking, tradisi 2D, media campuran), Menggambar Proyeksi & Perspektif (1–3 titik hilang & ortogonal), serta Publikasi, Ekspresi Personal, Apresiasi & Kritik Seni.',
   chapters: [
     {
       id: 'sen-bab-1',
@@ -19,10 +19,10 @@ export const senibudayaSubject: Subject = {
       title: 'Eksplorasi & Eksperimentasi Seni Rupa Dua dan Tiga Dimensi',
       illustrationId: 'sen-komposisi-rupa',
       summary:
-        'Karya seni rupa 2D dan 3D memadukan 8 unsur visual dan 6 prinsip komposisi dengan eksperimen bahan campuran (mixed media), desain mind-map, serta kepedulian dampak lingkungan.',
+        'Karya seni rupa 2D/3D dan perancangan DKV memadukan 8 unsur visual, 6 prinsip komposisi, design thinking, seni tradisi dua dimensi, serta eksperimen media campuran ramah lingkungan.',
       readingPassage: {
         title: 'Eksplorasi Media Campuran (Mixed Media) dan Ekspresi Rupa',
-        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 1)',
+        source: 'Adaptasi Buku Seni Rupa SMA/MA Kelas XI Edisi Revisi (Dedy Prabowo & Cholis Mahardhika, Kemendikdasmen TA 2026–2027)',
         excerpt:
           'Dalam penciptaan karya seni rupa modern maupun kontemporer, seniman tidak lagi dibatasi oleh satu jenis bahan tunggal. Penggabungan cat akrilik dengan potongan kain perca, serbuk kayu, atau limbah plastik kemasan menghasilkan tekstur nyata sekaligus menguatkan pusat perhatian (focal point) komposisi. Keseimbangan asimetris sering dipilih agar karya terasa dinamis namun tetap memiliki kesatuan visual yang harmonis.',
       },
@@ -44,7 +44,7 @@ export const senibudayaSubject: Subject = {
             ['Karya 2D vs 3D', '2D berdimensi panjang×lebar (1 arah); 3D bervolume (segala arah).', '2D: lukis, grafis, kolase; 3D: patung, keramik, anyaman, instalasi.', 'Lukisan kanvas (2D) vs Patung tanah liat (3D).'],
             ['Seni Murni vs Terapan', 'Murni = ekspresi estetika bebas; Terapan (Kriya) = fungsi pakai praktis.', 'Murni fokus gagasan seniman; Terapan utamakan guna + estetika.', 'Lukisan ekspresionis (Murni) vs Tas kulit & batik pakai (Terapan).'],
             ['4 Teknik Karya 3D', 'Cara membentuk media keras maupun lunak menjadi bangun ruang.', 'Butsir (tambah-kurang lunak), Pahat (kayu/batu), Cor/Cetak, Merakit.', 'Patung plastisin/tanah liat dibentuk dengan teknik Butsir.'],
-            ['Mind-Map & Dampak Lingkungan', 'Pemetaan ide desain + pilih bahan ramah lingkungan/daur ulang.', 'Eksperimen mixed media pakai limbah kertas, kain perca & serat alam.', 'Karya kolase sampah plastik mengkampanyekan laut bersih.'],
+            ['Mind-Map, Design Thinking & Ekologi', 'Pemetaan ide perancangan DKV + pilih bahan ramah lingkungan.', 'Empati–Definisi–Ideasi–Prototipe DKV & mixed media daur ulang.', 'Poster kampanye laut bersih dari kolase plastik bekas.'],
           ],
         },
       ],
@@ -99,7 +99,7 @@ export const senibudayaSubject: Subject = {
         'Menggambar arsitektural dan teknik memakai hukum garis horizon, perspektif 1–3 titik hilang, tiga sudut pandang mata, serta proyeksi isometris 30° dan ortogonal Eropa/Amerika.',
       readingPassage: {
         title: 'Hukum Perspektif Ruang dan Proyeksi Teknik dalam Gambar Arsitektural',
-        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 2)',
+        source: 'Adaptasi Buku Seni Rupa SMA/MA Kelas XI Edisi Revisi (Dedy Prabowo & Cholis Mahardhika, Kemendikdasmen)',
         excerpt:
           'Gambar perspektif meniru cara kerja penglihatan mata manusia: garis-garis yang sejajar di dunia nyata tampak menyatu ke satu atau beberapa titik hilang pada garis horizon. Garis horizon selalu mengikuti tinggi mata pengamat—saat pengamat memotret dari gedung tinggi (sudut mata burung), garis horizon terletak di bagian atas bidang gambar sehingga bagian atap bangunan terlihat jelas. Sebaliknya, proyeksi isometris mempertahankan ukuran sejajar bersudut 30 derajat tanpa titik hilang.',
       },
@@ -176,7 +176,7 @@ export const senibudayaSubject: Subject = {
         'Apresiasi dan kritik seni rupa mengikuti 4 tahap Feldman dan 4 jenis kritik, meliputi seni tradisi Nusantara, maestro modern Indonesia, seni instalasi kontemporer, serta manajemen pameran.',
       readingPassage: {
         title: 'Empat Tahapan Kritik Seni Rupa menurut Edmund Burke Feldman',
-        source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit Apresiasi & Kritik)',
+        source: 'Adaptasi Buku Seni Rupa SMA/MA Kelas XI Edisi Revisi (Unit Publikasi & Apresiasi Seni Rupa)',
         excerpt:
           'Penulisan kritik seni yang objektif mengikuti empat langkah berurutan. Tahap Deskripsi hanya mencatat fakta visual yang kasat mata seperti ukuran, media, warna, dan figur tanpa tafsiran pribadi. Tahap Analisis Formal menelaah bagaimana unsur garis, warna, dan prinsip keseimbangan/irama bekerja bersama. Tahap Interpretasi menggali pesan atau simbol di balik karya, sebelum akhirnya ditutup dengan Evaluasi mengenai kualitas pencapaian artistik karya tersebut.',
       },
@@ -267,9 +267,9 @@ export const senibudayaSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Seni Rupa untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen',
-      description: 'Panduan resmi Kurikulum Merdeka mencakup Eksplorasi Karya 2D/3D, Proyeksi/Perspektif, dan Apresiasi Kritik Seni.',
+      title: 'Seni Rupa untuk SMA/MA Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Dedy Prabowo & Cholis Mahardhika)',
+      description: 'Buku resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Perancangan DKV, Seni Tradisi 2D, Ekspresi Personal, Perspektif, dan Publikasi/Apresiasi.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

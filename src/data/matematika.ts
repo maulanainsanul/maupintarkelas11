@@ -9,7 +9,7 @@ export const matematikaSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-diamond',
   accentHex: '#1f7d86',
-  bookRef: 'Dicky Susanto, dkk. — Matematika untuk SMA/SMK Kelas XI (Kemendikbudristek)',
+  bookRef: 'Dicky Susanto, Savitri K. Sihombing, dkk. — Matematika SMA/SMK Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
     'Menguasai Komposisi Fungsi dan Fungsi Invers (daerah asal/hasil dan aljabar fungsi), Lingkaran (sudut pusat/keliling, tali busur, segiempat tali busur, dan garis singgung persekutuan), serta Statistika Lanjut (diagram pencar/scatter plot, regresi linear, dan korelasi).',
   chapters: [
@@ -22,7 +22,7 @@ export const matematikaSubject: Subject = {
         'Menguasai syarat domain real, aljabar fungsi, sifat komposisi (kanan ke kiri), syarat fungsi bijektif untuk invers, dan rumus cepat invers pecahan linear.',
       readingPassage: {
         title: 'Masalah Kontekstual: "Komposisi Biaya Produksi Kerupuk UMKM"',
-        source: 'Adaptasi Buku Matematika Kelas XI Kemendikbudristek (Dicky Susanto, dkk.)',
+        source: 'Adaptasi Buku Matematika Kelas XI Kemendikdasmen (Dicky Susanto dkk., TA 2026–2027)',
         excerpt:
           'UMKM Sidoarjo mengolah bahan mentah x kg melalui g(x) = 4x + 2 bungkus, lalu biaya produksi dihitung dengan f(m) = 5.000m + 15.000. Biaya langsung dari x kg memakai komposisi (f o g)(x) = f(g(x)), sedangkan melacak bahan dari anggaran memakai fungsi invers.',
       },
@@ -98,7 +98,7 @@ export const matematikaSubject: Subject = {
         'Menguasai unsur lingkaran (busur, juring, tali busur, apotema), teorema sudut pusat-keliling, segiempat tali busur, persamaan lingkaran, serta GSPL dan GSPD.',
       readingPassage: {
         title: 'Aplikasi Buku Paket: "Sabuk Penggerak Dua Katrol Industri"',
-        source: 'Adaptasi Bab Lingkaran Matematika Kelas XI Kemendikbudristek',
+        source: 'Adaptasi Bab Lingkaran Matematika Kelas XI Kemendikdasmen',
         excerpt:
           'Pada mesin pompa tambak atau industri, dua roda berjari-jari R dan r dengan jarak pusat d dihubungkan sabuk menyinggung luar (GSPL) atau menyilang dalam (GSPD). Panjang lintasan sabuk dihitung memakai teorema Pythagoras terhadap selisih atau jumlah jari-jari.',
       },
@@ -174,7 +174,7 @@ export const matematikaSubject: Subject = {
         'Analisis data bivariat X dan Y lewat diagram pencar (scatter plot), regresi linear metode kuadrat terkecil, interpolasi/ekstrapolasi, residu, serta korelasi Pearson r dan determinasi r².',
       readingPassage: {
         title: 'Studi Bivariat: "Jam Belajar & Nilai Ujian serta Korelasi Produk"',
-        source: 'Adaptasi Bab Statistika Regresi Matematika Kelas XI Kemendikbudristek',
+        source: 'Adaptasi Bab Statistika Regresi Matematika Kelas XI Kemendikdasmen',
         excerpt:
           'Variabel bebas (X) diletakkan di sumbu mendatar dan variabel terikat (Y) di sumbu tegak. Persamaan regresi y_topi = a + bx selalu melewati titik pusat rata-rata (x_rata, y_rata). Nilai korelasi r menunjukkan arah dan kekuatan linear, namun korelasi tidak otomatis berarti sebab-akibat.',
       },
@@ -268,7 +268,7 @@ export const matematikaSubject: Subject = {
     {
       title: 'Matematika untuk SMA/SMK Kelas XI',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Dicky Susanto, Savitri K. Sihombing, dkk.)',
-      description: 'Buku siswa resmi Kurikulum Merdeka mencakup Komposisi & Invers Fungsi, Lingkaran, dan Statistika.',
+      description: 'Buku siswa resmi Kurikulum Merdeka TA 2026–2027 mencakup Komposisi & Invers Fungsi, Lingkaran, dan Statistika.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

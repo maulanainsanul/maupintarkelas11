@@ -10,7 +10,7 @@ export const binggrisLanjutSubject: Subject = {
   texture: 'mc-tex-slate',
   accentHex: '#2f436e',
   bookRef:
-    'Rida Afrilyasanti & Anik Muslikah Indriastuti — Bahasa Inggris Tingkat Lanjut SMA Kelas XI (Kemendikbudristek)',
+    'Rida Afrilyasanti & Anik Muslikah Indriastuti — Bahasa Inggris Tingkat Lanjut SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
     'Mata pelajaran pilihan peminatan IPS/Humaniora berdasarkan buku resmi Bahasa Inggris Tingkat Lanjut Kelas XI: menganalisis Legend & Folklore Nusantara, Fantasy Stories (Narrative Complex Past & Reporting Verbs), serta Analytical & Hortatory Exposition dengan soal dan audio standar en-US.',
   chapters: [
@@ -265,9 +265,9 @@ export const binggrisLanjutSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Buku Paket Resmi: Bahasa Inggris Tingkat Lanjut SMA Kelas XI',
+      title: 'Bahasa Inggris Tingkat Lanjut untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen RI (SIBI)',
-      description: 'Buku siswa resmi karya Rida Afrilyasanti & Anik Muslikah Indriastuti mencakup Unit Legend, Fantasy, dan Exposition.',
+      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) karya Rida Afrilyasanti & Anik Muslikah Indriastuti mencakup Unit Legend, Fantasy, dan Exposition.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

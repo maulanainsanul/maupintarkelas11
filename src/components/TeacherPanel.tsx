@@ -486,7 +486,7 @@ export function TeacherPanel({ subjects, localHistory }: TeacherPanelProps) {
             }`}
           >
             <Database className="w-4 h-4" />
-            <span>2. Peta Soal &amp; Pembahasan (420)</span>
+            <span>2. Peta Soal &amp; Pembahasan (480)</span>
           </button>
 
           <button

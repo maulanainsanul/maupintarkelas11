@@ -9,7 +9,7 @@ export const geografiSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-moss',
   accentHex: '#466925',
-  bookRef: 'Budi Handoyo — Geografi untuk SMA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Budi Handoyo & Nisa Maulia — Geografi untuk SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
     'Mempelajari Posisi Strategis Indonesia (letak astronomis, geografis, geologis, dan Poros Maritim Dunia), Klasifikasi & Pengelolaan Sumber Daya Alam Berkelanjutan (UU Kehutanan, Pertambangan, Kelautan), serta Keragaman Hayati di Indonesia dan Dunia (Garis Wallace & Weber, Bioma Dunia, dan Konservasi).',
   chapters: [
@@ -22,7 +22,7 @@ export const geografiSubject: Subject = {
         'Letak astronomis, geografis, dan geologis menjadikan Indonesia beriklim tropis, dilintasi jalur dagang ALKI I–III, kaya tanah vulkanik, dan berperan sebagai Poros Maritim Dunia.',
       readingPassage: {
         title: 'Teks Geografis: "Posisi Silang Indonesia, ALKI II & Koridor Maritim Selat Madura"',
-        source: 'Adaptasi Buku Paket Geografi Kelas XI Kemendikbudristek (Budi Handoyo)',
+        source: 'Adaptasi Buku Paket Geografi Kelas XI Edisi Revisi Kemendikdasmen (Budi Handoyo & Nisa Maulia)',
         excerpt:
           'Posisi geografis Indonesia di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik dilalui tiga Alur Laut Kepulauan Indonesia (ALKI I, II, dan III). Koridor Selat Madura dan Pelabuhan Tanjung Perak–Teluk Lamong terhubung langsung menuju ALKI II (Selat Lombok–Makassar) sebagai urat nadi perdagangan Jawa Timur dan kawasan timur Indonesia.',
       },
@@ -176,7 +176,7 @@ export const geografiSubject: Subject = {
         'Sebaran flora-fauna dipengaruhi empat faktor utama, terbagi oleh Garis Wallace dan Weber di Indonesia, membentuk enam bioma utama dunia, serta dijaga lewat konservasi in-situ dan ex-situ.',
       readingPassage: {
         title: 'Bacaan Flora-Fauna Nusantara: "Garis Wallace–Weber & Kawasan Mangrove Pesisir Timur"',
-        source: 'Buku Paket Geografi Kelas XI Kemendikbudristek & Konteks Ekosistem Jawa Timur',
+        source: 'Buku Paket Geografi Kelas XI Edisi Revisi Kemendikdasmen & Konteks Ekosistem Jawa Timur',
         excerpt:
           'Secara biogeografis, Pulau Jawa (termasuk kawasan pesisir Delta Brantas dan Taman Hutan Raya R. Soerjo di selatan Sidoarjo–Pasuruan) berada di sebelah barat Garis Wallace sehingga tergolong Zona Asiatis (Paparan Sunda). Sabuk hijau mangrove seperti Avicennia dan Rhizophora di pesisir timur Sidoarjo berfungsi menahan abrasi sekaligus habitat burung air migran.',
       },
@@ -266,9 +266,9 @@ export const geografiSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Geografi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Budi Handoyo)',
-      description: 'Buku siswa resmi Kurikulum Merdeka materi Posisi Strategis, Sumber Daya Alam, dan Keragaman Hayati.',
+      title: 'Geografi untuk SMA/MA Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Budi Handoyo & Nisa Maulia)',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi Posisi Strategis, Sumber Daya Alam, Keragaman Hayati, Lingkungan, dan Perubahan Iklim.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

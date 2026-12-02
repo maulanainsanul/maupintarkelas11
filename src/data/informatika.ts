@@ -9,9 +9,9 @@ export const informatikaSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-prismarine',
   accentHex: '#256e67',
-  bookRef: 'Auzi Asfarian, dkk. — Informatika untuk SMA/MA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Dela Chaerani, Solehkun Kodir, Idi Sumardi & Budi Permana — Informatika SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Berpikir Komputasional tingkat lanjut (Rekursi, Algoritma Greedy, Pemrograman Dinamis dasar), Strategi Algoritmik & Pemrograman (Array, Matriks, Struktur Data Antrean/Tumpukan, Modularitas Fungsi), serta Dampak Sosial Informatika & Keamanan Data Digital.',
+    'Mempelajari Berpikir Komputasional & Koding/KA 2026–2027 (Rekursi, Greedy, Pemrograman Dinamis), Strategi Algoritmik & Struktur Data (Array, Matriks, Stack, Queue, Modularitas), serta Informasi Digital (Membaca Lateral, Triangulasi) & Keamanan Data.',
   chapters: [
     {
       id: 'inf-bab-1',
@@ -22,16 +22,16 @@ export const informatikaSubject: Subject = {
         'Berpikir komputasional menyederhanakan optimasi melalui fungsi rekursif, algoritma Greedy, Pemrograman Dinamis (memoization), kompleksitas Big-O, serta struktur data Tree dan Graph.',
       readingPassage: {
         title: 'Strategi Greedy dan Pemrograman Dinamis dalam Pemilihan Aktivitas',
-        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI (Auzi Asfarian, dkk., Kemendikbudristek, Bab 2)',
+        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI Edisi Revisi (Dela Chaerani dkk., Kemendikdasmen TA 2026–2027)',
         excerpt:
           'Dalam kehidupan nyata, seorang kurir sering dihadapkan pada persoalan optimasi: bagaimana memilih rute atau jadwal pengiriman terbanyak dalam batas waktu dan kapasitas tertentu. Pendekatan Greedy langsung memilih kandidat paling menguntungkan sesaat (misalnya aktivitas dengan jam selesai paling awal), sedangkan Pemrograman Dinamis memecah masalah besar menjadi submasalah yang saling tumpang tindih dan menyimpan hasilnya di tabel memoization agar perhitungan optimal global terjamin.',
       },
       visualTables: [
         {
-          title: 'Matriks Peta Informatika XI, Rekursi, Greedy & Dynamic Programming',
+          title: 'Matriks Peta Informatika XI (Edisi Revisi & Koding/KA), Rekursi, Greedy & DP',
           headers: ['Strategi / Konsep', 'Pengertian (1 Tarikan Napas)', 'Syarat / Cara Kerja Inti', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Peta Elemen Informatika XI', 'Tiga fokus Semester Ganjil: Berpikir Komputasional, Algoritma, Dampak Sosial.', 'Integrasi logika pemecahan masalah, struktur data, dan etika siber.', 'Ujian memadukan penelusuran kode & studi kasus keamanan data.'],
+            ['Peta Elemen Revisi 2026/2027', 'Lima fokus: Informasi Digital, Analisis Data, Strategi Algoritmik, Koding/KA, Jaringan.', 'Selaras Panduan Pembelajaran Mendalam & Koding-KA Kemendikdasmen.', 'Integrasi literasi sumber valid, struktur data, dan etika siber.'],
             ['Rekursi', 'Teknik fungsi memanggil dirinya sendiri menuju submasalah lebih kecil.', 'Wajib punya Base Case (kondisi henti) + Recursive Case (langkah maju).', 'Tanpa Base Case -> infinite loop / stack overflow (Faktorial, Hanoi).'],
             ['Algoritma Greedy', 'Memilih opsi paling optimal secara lokal di setiap langkah.', 'Cepat dan tidak mengubah pilihan sebelumnya; cocok untuk sub-kasus bebas.', 'Activity Selection (jam selesai tercepat) & Fractional Knapsack.'],
             ['Pemrograman Dinamis (DP)', 'Menyelesaikan submasalah tumpang tindih sekali lalu simpan hasilnya.', 'Memakai tabel memoization/tabulasi demi hasil optimal global.', '0/1 Knapsack (barang utuh) & Fibonacci cepat.'],
@@ -99,7 +99,7 @@ export const informatikaSubject: Subject = {
         'Pemrograman lanjut menata data memakai Array 1D/2D, Stack (LIFO), Queue (FIFO), modularitas fungsi, pencarian Linear vs Binary Search, serta sistem biner-heksadesimal dan gerbang logika.',
       readingPassage: {
         title: 'Penerapan Struktur Data Antrean (Queue) dan Tumpukan (Stack)',
-        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI (Kemendikbudristek, Bab 3 Strategi Algoritmik)',
+        source: 'Adaptasi Buku Informatika SMA/MA Kelas XI Edisi Revisi (Dela Chaerani dkk., Kemendikdasmen, Bab 3 Strategi Algoritmik)',
         excerpt:
           'Struktur data menentukan seberapa cepat program mengakses dan memanipulasi himpunan informasi. Struktur Tumpukan (Stack) bekerja seperti tumpukan buku di meja: buku yang paling akhir diletakkan di atas (push) adalah yang pertama diambil kembali (pop), dikenal sebagai prinsip LIFO. Sebaliknya, Antrean (Queue) memproses elemen berdasarkan kedatangan paling awal (FIFO) melalui operasi enqueue di ekor dan dequeue di kepala antrean.',
       },
@@ -176,19 +176,19 @@ export const informatikaSubject: Subject = {
         'Literasi digital Kelas XI menuntut kritisme digital anti-hoaks, pengamanan data berdasar CIA Triad, enkripsi-hashing-2FA, jaringan TCP/IP-DNS-HTTPS, serta kepatuhan lisensi dan UU PDP.',
       readingPassage: {
         title: 'Keamanan Informasi, Kriptografi Ringkas, dan Perlindungan Data Pribadi',
-        source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI & Ringkasan UU No. 27 Tahun 2022 (UU PDP)',
+        source: 'Adaptasi Buku Informatika Kelas XI Edisi Revisi (Bab 1 Informasi Digital) & UU No. 27 Tahun 2022 (UU PDP)',
         excerpt:
           'Setiap warga digital wajib menjaga tiga pilar keamanan informasi (CIA Triad): Confidentiality agar data sensitif tidak dibaca pihak tak berhak, Integrity agar data tidak diubah diam-diam, dan Availability agar layanan tetap dapat diakses. Menurut UU PDP, data pribadi spesifik maupun umum (seperti NIK, lokasi, dan rekam kesehatan) tidak boleh diproses atau disebarkan tanpa dasar persetujuan sah dari subjek data.',
       },
       visualTables: [
         {
-          title: 'Matriks Keamanan Informasi (CIA Triad), Ancaman Siber & Kritisme Digital',
+          title: 'Matriks Keamanan Informasi (CIA Triad), Ancaman Siber & Informasi Digital (Revisi)',
           headers: ['Konsep Keamanan / Literasi', 'Pengertian (1 Tarikan Napas)', 'Ciri / Mekanisme Utama', 'Pengaman / Kunci Ulangan'],
           rows: [
             ['CIA Triad', 'Tiga pilar keamanan informasi: Confidentiality, Integrity, Availability.', 'Confidentiality = rahasia; Integrity = utuh asli; Availability = siap akses.', 'Enkripsi (C), Hash SHA-256 (I), Backup & anti-DDoS (A).'],
             ['Phishing, Social Eng. & Ransomware', 'Taktik penipuan tautan palsu, manipulasi psikologi & penyanderaan data.', 'Mencuri sandi/OTP atau mengunci fail demi uang tebusan.', 'Tolak file APK asing, cek domain resmi & aktifkan 2FA.'],
             ['Enkripsi vs Hashing & 2FA', 'Enkripsi = acak dua arah pakai kunci; Hash = segel satu arah.', 'HTTPS/AES bisa didekripsi kunci; SHA-256 tidak bisa dibalik.', '2FA menambah verifikasi OTP/aplikasi selain kata sandi.'],
-            ['Kritisme Digital & Hoaks', 'Sikap cermat mengevaluasi kebenaran berita/informasi daring sebelum berbagi.', 'Cek sumber primer, penulis, tanggal, bias emosi & verifikasi silang.', 'Saring sebelum sharing untuk memutus rantai disinformasi.'],
+            ['Membaca Lateral, Triangulasi & Boolean', 'Menilai kredibilitas informasi digital lintas sumber terpercaya & riset kata kunci.', 'Membaca lateral buka tab baru cek reputasi; Triangulasi bandingkan >=3 sumber; Operator Boolean AND/OR/NOT.', 'Saring sebelum sharing untuk memutus hoaks & bias informasi.'],
           ],
         },
         {
@@ -267,22 +267,22 @@ export const informatikaSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Informatika untuk SMA/MA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Auzi Asfarian, dkk.)',
-      description: 'Buku siswa resmi Kurikulum Merdeka mencakup Berpikir Komputasional, Strategi Algoritmik, Struktur Data, dan Dampak Sosial Informatika.',
+      title: 'Informatika untuk SMA/MA Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Dela Chaerani, Solehkun Kodir, Idi Sumardi & Budi Permana)',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Informasi Digital, Analisis Data, Strategi Algoritmik, dan Jaringan.',
       url: 'https://buku.kemendikdasmen.go.id',
+    },
+    {
+      title: 'Panduan Koding, Kecerdasan Artifisial & Pembelajaran Mendalam SMA',
+      publisher: 'BSKAP Kemendikdasmen & Dindik Prov. Jatim / Sidoarjo',
+      description: 'Acuan resmi arahan 2026–2027 integrasi berpikir komputasional, koding terstruktur, dan literasi AI jenjang SMA.',
+      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
       title: 'Badan Siber dan Sandi Negara (BSSN) — Literasi Keamanan Siber Nasional',
       publisher: 'BSSN Republik Indonesia',
       description: 'Panduan resmi pengamanan data pribadi, mitigasi phishing/APK palsu, dan prinsip keamanan informasi CIA Triad.',
       url: 'https://www.bssn.go.id',
-    },
-    {
-      title: 'Ruang GTK — Modul Ajar Informatika Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Kumpulan modul ajar guru SMA Sidoarjo/Jawa Timur berisi latihan penelusuran rekursi, array, stack/queue, dan soal HOTS Informatika.',
-      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
       title: 'Brain Academy / Ruangguru — Materi Informatika SMA Kelas 11',

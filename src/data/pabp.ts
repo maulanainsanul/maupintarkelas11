@@ -9,7 +9,7 @@ export const pabpSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-emerald',
   accentHex: '#2f7a24',
-  bookRef: 'Abd. Rahman & Hery Nugroho (Kemendikbudristek, Kelas XI)',
+  bookRef: 'Abd. Rahman & Hery Nugroho — PAI & Budi Pekerti SMA/SMK Kelas XI (Kemendikdasmen & Kemenag RI · TA 2026–2027)',
   description:
     'Membahas berpikir kritis dan semangat IPTEK (Q.S. Ali Imran: 190-191 & Ar-Rahman: 33), akhlak mulia (menepati janji, syukur, menjaga lisan, menjauhi kenakalan remaja), dakwah-tablig, serta peradaban Islam masa modern.',
   chapters: [
@@ -22,7 +22,7 @@ export const pabpSubject: Subject = {
         'Islam memadukan dzikir dan pikir (Ulul Albab) untuk menguasai IPTEK (Sulthan) sambil menjaga etika tabayyun dan etos kebaikan.',
       readingPassage: {
         title: 'Dalil Inti: Q.S. Ali Imran: 190–191 & Q.S. Ar-Rahman: 33',
-        source: 'Buku Paket PAI & BP Kelas XI Kemendikbudristek & Qur’an Kemenag RI',
+        source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Qur’an Kemenag RI (TA 2026–2027)',
         excerpt:
           '"Sesungguhnya dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda bagi Ulul Albab, yaitu orang yang mengingat Allah sambil berdiri, duduk, atau berbaring, dan memikirkan penciptaan langit dan bumi..." (Q.S. Ali Imran: 190–191).\n"Wahai golongan jin dan manusia! Jika kamu sanggup menembus penjuru langit dan bumi, tembuslah; kamu tidak mampu menembusnya kecuali dengan kekuatan (sulthan)." (Q.S. Ar-Rahman: 33).',
       },
@@ -102,7 +102,7 @@ export const pabpSubject: Subject = {
         'Karakter pelajar bertumpu pada amanah janji, syukur tiga dimensi, menjaga lisan (anti-ghibah/tajassus), iman kitab Allah, dan menolak tawuran serta khamr/narkoba.',
       readingPassage: {
         title: 'Dalil Akhlak: Q.S. Al-Isra: 34, Ibrahim: 7 & Al-Maidah: 90',
-        source: 'Buku Paket PAI & BP Kelas XI Kemendikbudristek',
+        source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Kemenag RI',
         excerpt:
           '"Dan penuhilah janji, karena janji itu pasti diminta pertanggungjawabannya." (Q.S. Al-Isra: 34).\n"Jika kamu bersyukur, niscaya Aku akan menambah (nikmat) kepadamu..." (Q.S. Ibrahim: 7).\n"Sesungguhnya minuman keras, berjudi, berkorban untuk berhala, dan mengundi nasib adalah perbuatan keji dan termasuk perbuatan setan. Maka jauhilah..." (Q.S. Al-Maidah: 90).',
       },
@@ -180,7 +180,7 @@ export const pabpSubject: Subject = {
         'Khutbah terikat rukun ibadah, tablig menyampaikan pesan, dakwah mengajak lewat lisan-tulisan-aksi, diperkuat kiprah ulama mendunia dan pembaru modern serta fikih jenazah.',
       readingPassage: {
         title: 'Dalil Dakwah & Kebangkitan Ulama Nusantara',
-        source: 'Buku Paket PAI & BP Kelas XI Kemendikbudristek (Q.S. An-Nahl: 125)',
+        source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Kemenag RI (Q.S. An-Nahl: 125)',
         excerpt:
           '"Serulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik." (Q.S. An-Nahl: 125).\nSebelum era pembaruan modern, ulama Nusantara seperti Syekh Nawawi al-Bantani dan Syekh Muhammad Arsyad al-Banjari telah menorehkan karya ilmiah mendunia, dilanjutkan K.H. Ahmad Dahlan dan K.H. Hasyim Asy’ari.',
       },
@@ -273,8 +273,8 @@ export const pabpSubject: Subject = {
   officialSources: [
     {
       title: 'Pendidikan Agama Islam dan Budi Pekerti SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen RI (Abd. Rahman & Hery Nugroho)',
-      description: 'Buku teks utama Kurikulum Merdeka resmi untuk Kelas XI SMA/SMK yang digunakan di Sidoarjo.',
+      publisher: 'Pusat Perbukuan Kemendikdasmen RI & Kemenag RI (Abd. Rahman & Hery Nugroho)',
+      description: 'Buku teks utama Kurikulum Merdeka TA 2026–2027 untuk Kelas XI SMA/SMK yang digunakan di Sidoarjo.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

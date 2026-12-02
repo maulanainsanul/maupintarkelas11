@@ -325,7 +325,7 @@ export function buildAllSubjectsStudyPdf(subjects: Subject[]): jsPDF {
     doc.setFontSize(8.5);
     doc.setTextColor(95, 95, 95);
     doc.text(
-      `SAS Pintar - MauPintar Bimbingan Belajar | Kelas 11 SMA IPS | 11pt Spasi 1 | Halaman ${p}/${totalPages}`,
+      `SAS Pintar - MauPintar | Kelas 11 IPS TA 2026-2027 (Kemendikdasmen & Sidoarjo) | 11pt Spasi 1 | Hal ${p}/${totalPages}`,
       MARGIN,
       PAGE_H - 6
     );

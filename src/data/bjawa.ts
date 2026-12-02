@@ -10,7 +10,7 @@ export const bjawaSubject: Subject = {
   texture: 'mc-tex-amber',
   accentHex: '#8c5a18',
   bookRef:
-    'Tim Penyusun Dindik Jatim — Sastri Basa Kanggo SMA/SMK/MA Kelas XI (Dinas Pendidikan Provinsi Jawa Timur)',
+    'Tim Penyusun Dindik Jatim — Sastri Basa & Modul CP Fase F Bahasa Jawa SMA Kelas XI (Dindik Jatim & Cabdin Sidoarjo · TA 2026–2027)',
   description:
     'Muatan lokal wajib SMA di Sidoarjo dan Jawa Timur berdasarkan buku Sastri Basa Kelas XI: menganalisis struktur lair-batin Geguritan, menerapkan Unggah-Ungguh Basa & Sesorah (pidato), mengkaji Cerkak bermuatan budaya lokal, serta menulis Aksara Jawa (Murda, Rekan, dan Swara).',
   chapters: [
@@ -269,9 +269,9 @@ export const bjawaSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Portal Resmi Dinas Pendidikan Provinsi Jawa Timur',
+      title: 'Portal Resmi Dinas Pendidikan Provinsi Jawa Timur & Cabdin Wilayah Sidoarjo',
       publisher: 'Dindik Provinsi Jawa Timur',
-      description: 'Rujukan kebijakan kurikulum muatan lokal Bahasa Jawa (Sastri Basa) SMA/SMK seluruh kabupaten/kota di Jawa Timur termasuk Sidoarjo.',
+      description: 'Rujukan kebijakan kurikulum muatan lokal Bahasa Jawa (Sastri Basa & Modul CP Fase F TA 2026–2027) SMA/SMK seluruh kabupaten/kota di Jawa Timur termasuk Sidoarjo.',
       url: 'https://dindik.jatimprov.go.id',
     },
     {

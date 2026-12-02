@@ -9,7 +9,7 @@ export const pkwuSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-obsidian',
   accentHex: '#3c2e59',
-  bookRef: 'Buku Panduan Guru Prakarya & Kewirausahaan (Kerajinan & Pengolahan) SMA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Dessy Rachma Waryanti dkk. (Kerajinan) & Muktiarni dkk. (Pengolahan) — PKWU SMA/MA Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
     'Mempelajari Wirausaha Kerajinan dari Bahan Limbah Berbentuk Bangun Datar dan Bangun Ruang (analisis SWOT, desain ergonomis, dan perhitungan BEP / Titik Impas) serta Wirausaha Pengolahan Makanan Khas Daerah yang Dimodifikasi beserta strategi pemasaran digital.',
   chapters: [
@@ -22,7 +22,7 @@ export const pkwuSubject: Subject = {
         'Mengubah limbah bangun datar dan bangun ruang menjadi kriya estetis-ergonomis melalui 4 elemen PKWU, sumber daya 6M, jiwa 10D Bygrave, SWOT, serta perhitungan HPP dan BEP.',
       readingPassage: {
         title: 'Perencanaan Usaha Kerajinan Limbah dan Analisis Titik Impas (BEP)',
-        source: 'Adaptasi Buku Panduan Guru Prakarya dan Kewirausahaan SMA Kelas XI (Kemendikbudristek)',
+        source: 'Adaptasi Buku PKWU Kerajinan SMA/MA Kelas XI (Dessy Rachma Waryanti dkk., Kemendikdasmen TA 2026–2027)',
         excerpt:
           'Pemanfaatan bahan limbah berbentuk bangun datar maupun bangun ruang membutuhkan desain yang memenuhi unsur estetika sekaligus ergonomi (kegunaan, kenyamanan, keluwesan, keamanan). Sebelum memulai produksi, wirausahawan muda menyusun analisis SWOT dan menghitung Break Even Point (BEP) agar mengetahui batas minimal unit atau omzet penjualan supaya usaha tidak mengalami kerugian.',
       },
@@ -98,7 +98,7 @@ export const pkwuSubject: Subject = {
         'Inovasi hidangan lauk-pauk dan pangan khas daerah berbahan nabati-hewani memadukan teknik panas basah/kering, pengawetan fisik-kimiawi-biologis, serta kemasan food grade berizin P-IRT/Halal.',
       readingPassage: {
         title: 'Inovasi Pengolahan Pangan Khas Daerah dan Standar Kemasan Keamanan Pangan',
-        source: 'Adaptasi Buku Panduan Guru PKWU Pengolahan SMA Kelas XI & Pedoman P-IRT BPOM RI',
+        source: 'Adaptasi Buku PKWU Pengolahan SMA/MA Kelas XI (Muktiarni dkk., Kemendikdasmen) & Pedoman P-IRT BPOM RI',
         excerpt:
           'Modifikasi makanan khas daerah bertujuan meningkatkan daya tahan simpan, nilai gizi, maupun daya tarik visual bagi konsumen lintas generasi tanpa menghilangkan identitas cita rasa aslinya. Pengemasan modern dengan teknik vakum kedap udara (vacuum pack) serta pelabelan wajib—mencakup komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, dan nomor P-IRT/BPOM—menjadi kunci produk kuliner daerah menembus pasar antarpulau.',
       },
@@ -175,7 +175,7 @@ export const pkwuSubject: Subject = {
         'Pemasaran wirausaha menggabungkan analisis STP, bauran 4P, saluran konsinyasi dan digital, penetapan harga cost-plus/psikologis, serta evaluasi Laporan Laba-Rugi dan R/C Ratio.',
       readingPassage: {
         title: 'Strategi Bauran Pemasaran 4P, Sistem Konsinyasi, dan Evaluasi R/C Ratio',
-        source: 'Adaptasi Buku Panduan Guru PKWU SMA Kelas XI (Kemendikbudristek, Bab Pemasaran & Evaluasi)',
+        source: 'Adaptasi Buku PKWU SMA/MA Kelas XI Kemendikdasmen (Bab Pemasaran & Evaluasi Usaha)',
         excerpt:
           'Dalam menjalankan wirausaha pemula, pemilihan saluran distribusi (Place) seperti sistem konsinyasi (titip jual ke koperasi atau gerai oleh-oleh) sangat membantu menekan biaya sewa toko. Penetapan harga (Price) dengan metode cost-plus pricing menjamin HPP tertutup dengan margin terukur, sementara evaluasi akhir semester menggunakan rasio R/C (Total Penerimaan dibagi Total Biaya) untuk memastikan usaha layak dilanjutkan.',
       },
@@ -265,9 +265,9 @@ export const pkwuSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru Prakarya dan Kewirausahaan: Kerajinan & Pengolahan SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen RI',
-      description: 'Buku panduan resmi Kurikulum Merdeka materi kerajinan bahan limbah, analisis BEP, modifikasi pangan daerah, dan pemasaran.',
+      title: 'Prakarya dan Kewirausahaan: Kerajinan & Pengolahan SMA/MA Kelas XI',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Dessy Rachma Waryanti dkk. & Muktiarni dkk.)',
+      description: 'Buku resmi Kurikulum Merdeka (TA 2026–2027) materi kerajinan bahan limbah, analisis BEP, modifikasi pangan daerah, dan pemasaran.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

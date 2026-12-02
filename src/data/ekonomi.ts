@@ -9,7 +9,7 @@ export const ekonomiSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-gold',
   accentHex: '#b38010',
-  bookRef: 'Yeni Fitriani & Aisyah Nurjanah — Ekonomi untuk SMA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Aisyah Nurjanah & Yeni Fitriani — Ekonomi untuk SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
     'Mempelajari Badan Usaha dalam Perekonomian (BUMN, BUMD, BUMS, Koperasi & perhitungan SHU), Pendapatan Nasional (PDB, PNB, NNP, NNI, PI, DI, 3 pendekatan perhitungan, pendapatan per kapita & Koefisien Gini), Ketenagakerjaan (TPAK, pengangguran, sistem upah), serta Teori Uang, Indeks Harga & Inflasi.',
   chapters: [
@@ -22,7 +22,7 @@ export const ekonomiSubject: Subject = {
         'Pelaku ekonomi nasional mencakup BUMN/BUMD, BUMS, dan Koperasi (sokoguru Pasal 33 UUD NRI 1945) yang dikelola lewat fungsi manajemen POAC dan pembagian SHU.',
       readingPassage: {
         title: 'Bacaan Kontekstual: "Koperasi Perajin Tas Tanggulangin & Peran BUMD Jawa Timur"',
-        source: 'Adaptasi Buku Ekonomi Kelas XI Kemendikbudristek (Yeni Fitriani & Aisyah Nurjanah)',
+        source: 'Adaptasi Buku Ekonomi Kelas XI Edisi Revisi Kemendikdasmen (Aisyah Nurjanah & Yeni Fitriani)',
         excerpt:
           'Di sentra kerajinan kulit Tanggulangin, Sidoarjo, banyak perajin menggabungkan kekuatan permodalan dan pemasaran melalui Koperasi Usaha Mikro agar memperoleh bahan baku kulit dengan harga terjangkau. Sesuai UU No. 25 Tahun 1992, pemegang kekuasaan tertinggi koperasi adalah Rapat Anggota dan keuntungan (SHU) dibagikan adil berdasar jasa modal serta jasa usaha anggota.',
       },
@@ -184,7 +184,7 @@ export const ekonomiSubject: Subject = {
         'Ketenagakerjaan membedakan angkatan kerja dan bukan angkatan kerja beserta jenis pengangguran, sedangkan kebijakan moneter menjaga nilai uang serta mengendalikan inflasi lewat IHK, Laspeyres, dan Paasche.',
       readingPassage: {
         title: 'Bacaan Moneter & Tenaga Kerja: "Menjaga Daya Beli & Serapan Kerja Daerah Industri"',
-        source: 'Buku Paket Ekonomi Kelas XI Kemendikbudristek & Edukasi Bank Indonesia',
+        source: 'Buku Paket Ekonomi Kelas XI Edisi Revisi Kemendikdasmen & Edukasi Bank Indonesia',
         excerpt:
           'Kawasan industri Buduran, Waru, dan Gedangan di Sidoarjo menyerap puluhan ribu tenaga kerja terampil. Ketika otomasi pabrik menggantikan tenaga manual, pekerja tanpa keterampilan baru berisiko mengalami pengangguran struktural. Sementara itu, kenaikan harga pangan diukur lewat Indeks Harga Konsumen (IHK) untuk menentukan kebijakan moneter Bank Indonesia.',
       },
@@ -293,9 +293,9 @@ export const ekonomiSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Ekonomi untuk SMA Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Yeni Fitriani & Aisyah Nurjanah)',
-      description: 'Buku teks siswa resmi Kurikulum Merdeka materi Badan Usaha, Pendapatan Nasional, Ketenagakerjaan, dan Inflasi.',
+      title: 'Ekonomi untuk SMA/MA Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Aisyah Nurjanah & Yeni Fitriani)',
+      description: 'Buku teks siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi Badan Usaha, Pendapatan Nasional, Ketenagakerjaan, dan Inflasi.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

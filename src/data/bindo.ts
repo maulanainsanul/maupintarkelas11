@@ -9,7 +9,7 @@ export const bindoSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-copper',
   accentHex: '#a85630',
-  bookRef: 'Henny Marwati & K. Waskitaningtyas — Cerdas Cergas Berbahasa dan Bersastra Indonesia Kelas XI (Kemendikbudristek)',
+  bookRef: 'K. Waskitaningtyas & Heny Marwati — Cerdas Cergas Berbahasa dan Bersastra Indonesia SMA/SMK Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
     'Menguasai teks argumentasi dan poster promosi pangan lokal Indonesia, menyajikan teks berita inovasi beserta unsur ADIKSIMBA dan vlog, serta menggali nilai sejarah bangsa melalui cerita pendek.',
   chapters: [
@@ -269,9 +269,9 @@ export const bindoSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Cerdas Cergas Berbahasa dan Bersastra Indonesia untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Henny Marwati & K. Waskitaningtyas)',
-      description: 'Buku siswa resmi Kurikulum Merdeka materi teks argumentasi pangan lokal, berita inovasi, dan cerpen sejarah.',
+      title: 'Cerdas Cergas Berbahasa dan Bersastra Indonesia untuk SMA/MA/SMK/MAK Kelas XI (Edisi Revisi)',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (K. Waskitaningtyas & Heny Marwati)',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi teks argumentasi pangan lokal, berita inovasi, dan cerpen sejarah.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

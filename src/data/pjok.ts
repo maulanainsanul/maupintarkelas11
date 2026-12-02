@@ -9,9 +9,9 @@ export const pjokSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-iron',
   accentHex: '#4f5761',
-  bookRef: 'Muhajir, dkk. — Buku Panduan Guru PJOK SMA/SMK Kelas XI (Kemendikbudristek)',
+  bookRef: 'Anggara Aditya Kurniawan & Damar Pamungkas — PJOK untuk SMA/MA/SMK Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Keterampilan Gerak Permainan Invasi, Net & Lapangan (bola basket, sepak bola, bola voli, bulu tangkis), Atletik (lari estafet 4×100 m & lompat jauh), serta Kebugaran Jasmani (VO2Max, komponen kelincahan/daya tahan) & Pola Hidup Sehat Remaja.',
+    'Mempelajari Pengoptimalan Keterampilan Gerak & Strategi Taktis Permainan Invasi/Net/Lapangan, Dampak Konsep Gerak pada Atletik (estafet 4×100 m & lompat jauh), Fair Play, serta Advokasi Kebugaran Jasmani (VO2Max) & Gaya Hidup Aktif Sehat.',
   chapters: [
     {
       id: 'pjok-bab-1',
@@ -19,10 +19,10 @@ export const pjokSubject: Subject = {
       title: 'Keterampilan Gerak Permainan Invasi, Net, dan Lapangan',
       illustrationId: 'pjok-permainan-bola',
       summary:
-        'Penguasaan teknik dan taktik permainan invasi (basket, sepak bola), permainan net (voli, bulu tangkis, tenis meja), permainan lapangan (sofbol), serta bela diri pencak silat.',
+        'Pengoptimalan keterampilan gerak, taktik, dan fair play permainan invasi (basket, sepak bola), permainan net (voli, bulu tangkis, tenis meja), lapangan (sofbol), serta pencak silat.',
       readingPassage: {
         title: 'Strategi Penyerangan dan Pertahanan Permainan Invasi serta Net',
-        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI (Muhajir, dkk., Kemendikbudristek, Unit 1–2)',
+        source: 'Adaptasi Buku PJOK SMA/MA/SMK Kelas XI (Anggara Aditya Kurniawan & Damar Pamungkas, Kemendikdasmen TA 2026–2027)',
         excerpt:
           'Pada fase F (Kelas XI), siswa tidak hanya mempraktikkan gerak dasar, melainkan merancang strategi permainan. Dalam bola basket, variasi chest pass dan bounce pass membantu menembus penjagaan zone defense. Dalam permainan net seperti bulu tangkis dan bola voli, pengaturan posisi siap (stance), kerja kaki (footwork), serta kombinasi lob jauh dan dropshot tipis dekat net memaksa lawan keluar dari posisi tengah.',
       },
@@ -98,7 +98,7 @@ export const pjokSubject: Subject = {
         'Atletik melatih kecepatan, pergantian tongkat estafet 4×100 m (non-visual), pacing lari jarak menengah, empat fase lompat jauh yang sah, serta gerak senam lantai.',
       readingPassage: {
         title: 'Mekanika Lari Estafet 4×100 m dan Keabsahan Pendaratan Lompat Jauh',
-        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI (Muhajir, dkk., Kemendikbudristek, Unit Atletik)',
+        source: 'Adaptasi Buku PJOK SMA/MA/SMK Kelas XI (Anggara Aditya Kurniawan & Damar Pamungkas, Kemendikdasmen)',
         excerpt:
           'Keberhasilan tim estafet 4×100 meter ditentukan oleh kehalusan pergantian tongkat secara non-visual di dalam zona pergantian (changeover zone) sehingga kecepatan puncak pelari penerima tetap terjaga. Sementara pada lompat jauh, jarak lompatan diukur tegak lurus dari tepi papan tumpu menuju bekas bagian tubuh pelompat yang paling dekat dengan papan tumpu—termasuk jika tangan atau badan terjatuh ke belakang saat mendarat.',
       },
@@ -173,7 +173,7 @@ export const pjokSubject: Subject = {
         'Kebugaran jasmani diukur lewat tes VO2Max dan komponen kebugaran dengan prinsip latihan FITT–DNM, pertolongan cedera PRICE, serta pencegahan pergaulan bebas dan NAPZA.',
       readingPassage: {
         title: 'Merancang Program Kebugaran FITT dan Penanganan Cedera Akut PRICE',
-        source: 'Adaptasi Buku Panduan Guru PJOK SMA/SMK Kelas XI & Panduan GERMAS Kemenkes RI',
+        source: 'Adaptasi Buku PJOK Kelas XI Kemendikdasmen (Bab 5–6 Kebugaran & Gaya Hidup Aktif) & GERMAS Kemenkes RI',
         excerpt:
           'Latihan kebugaran jasmani yang efektif bagi remaja berpedoman pada prinsip FITT dengan intensitas aerobik berada pada kisaran 60%–85% Denyut Nadi Maksimal (220 dikurangi usia). Jika terjadi cedera terkilir akut di lapangan, hindari memijat keras atau memberi kompres panas karena dapat memperparah pembengkakan; lakukan prosedur PRICE (Protection, Rest, Ice, Compression, Elevation) selama 24–48 jam pertama.',
       },
@@ -264,9 +264,9 @@ export const pjokSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Buku Panduan Guru PJOK untuk SMA/SMK Kelas XI',
-      publisher: 'Pusat Perbukuan Kemendikdasmen (Muhajir, dkk.)',
-      description: 'Buku panduan resmi Kurikulum Merdeka materi permainan invasi, net, atletik, kebugaran jasmani, dan kesehatan.',
+      title: 'Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMA/MA/SMK/MAK Kelas XI',
+      publisher: 'Pusat Perbukuan Kemendikdasmen (Anggara Aditya Kurniawan & Damar Pamungkas)',
+      description: 'Buku siswa resmi Kurikulum Merdeka terbaru (TA 2026–2027) mencakup Pengoptimalan Gerak, Taktik, Konsep Gerak, Fair Play, Kebugaran Jasmani, dan Gaya Hidup Aktif.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {

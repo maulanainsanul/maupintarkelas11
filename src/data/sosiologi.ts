@@ -9,7 +9,7 @@ export const sosiologiSubject: Subject = {
   audioLang: 'id-ID',
   texture: 'mc-tex-amethyst',
   accentHex: '#623787',
-  bookRef: 'Joan Hesti Gita Purwasih & Seli Septiana Pratiwi — Sosiologi untuk SMA Kelas XI (Kemendikbudristek)',
+  bookRef: 'Joan Hesti Gita Purwasih & Seli Septiana Pratiwi — Sosiologi SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
     'Mempelajari Kelompok Sosial dalam Masyarakat (syarat Robert K. Merton & Soerjono Soekanto, Gemeinschaft/Gesellschaft, In-group/Out-group, Kelompok Primer/Sekunder, Dinamika & Jejaring Sosial) serta Permasalahan Sosial Akibat Pengelompokan Sosial (Eksklusi Sosial, Partikularisme, Kemiskinan, Kriminalitas, Ketidakadilan, dan Nepotisme).',
   chapters: [
@@ -22,7 +22,7 @@ export const sosiologiSubject: Subject = {
         'Kelompok sosial lahir dari kesadaran bersama dan interaksi berstruktur (Soekanto & Merton), terklasifikasi menurut ikatan sosial serta bergerak dinamis lewat kepemimpinan, konformitas, dan jejaring.',
       readingPassage: {
         title: 'Teks Kasus Acuan: "Jejaring Paguyuban & Kelompok Kepentingan di Kawasan Industri"',
-        source: 'Adaptasi Buku Sosiologi Kelas XI Kemendikbudristek (Joan Hesti Gita Purwasih & Seli S. Pratiwi)',
+        source: 'Adaptasi Buku Sosiologi Kelas XI Edisi Revisi Kemendikdasmen (Joan Hesti G.P. & Seli S.P.)',
         excerpt:
           'Di kawasan penyangga industri seperti Sidoarjo, seorang pekerja dapat tergabung serentak dalam beberapa kelompok sosial: ikatan keluarga besar (Gemeinschaft by blood), paguyuban warga RT perumahan (Gemeinschaft of place), serta serikat pekerja pabrik yang diikat oleh kontrak kerja dan tujuan upah layak (Gesellschaft).',
       },
@@ -100,7 +100,7 @@ export const sosiologiSubject: Subject = {
         'Pengelompokan sosial yang disertai partikularisme dan prasangka memicu eksklusi sosial, kemiskinan struktural, kriminalitas, nepotisme, serta konflik yang butuh akomodasi damai.',
       readingPassage: {
         title: 'Bacaan Studi Kasus: "Partikularisme vs Universalisme dalam Layanan Publik"',
-        source: 'Buku Paket Sosiologi Kelas XI Kemendikbudristek',
+        source: 'Buku Paket Sosiologi Kelas XI Edisi Revisi Kemendikdasmen',
         excerpt:
           'Ketika pengelola proyek publik memilih kontraktor hanya karena hubungan keluarga (nepotisme) atau asal golongan yang sama tanpa seleksi terbuka, ia sedang mempraktikkan partikularisme. Akibatnya, pelaku usaha kompeten tersisih, kualitas layanan menurun, dan kelompok rentan mengalami eksklusi sosial dari manfaat pembangunan.',
       },
@@ -177,7 +177,7 @@ export const sosiologiSubject: Subject = {
         'Sosiolog memetakan kohesi dan isolasi kelompok memakai sosiometri Moreno, membedakan kelompok teratur dari kerumunan/publik, serta merancang integrasi sosial dan riset partisipatif.',
       readingPassage: {
         title: 'Panduan Analisis Lapangan: "Memetakan Kohesi Kelas Melalui Sosiometri Moreno"',
-        source: 'Adaptasi Bab Penelitian Sosial Buku Sosiologi Kelas XI Kemendikbudristek',
+        source: 'Adaptasi Bab Penelitian Sosial Buku Sosiologi Kelas XI Edisi Revisi Kemendikdasmen',
         excerpt:
           'Dalam kegiatan proyek P5 SMA, guru meminta setiap siswa menuliskan dua teman yang paling nyaman diajak berdiskusi. Pemetaan panah pilihan tersebut menghasilkan sosiogram yang memperlihatkan simpul bintang (star) yang paling banyak dipilih sekaligus siswa yang terisolasi (isolate) sehingga sekolah dapat merancang kelompok inklusif.',
       },
@@ -267,9 +267,9 @@ export const sosiologiSubject: Subject = {
   ],
   officialSources: [
     {
-      title: 'Sosiologi untuk SMA Kelas XI',
+      title: 'Sosiologi untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Joan Hesti Gita Purwasih & Seli Septiana Pratiwi)',
-      description: 'Buku siswa resmi Kurikulum Merdeka mencakup Kelompok Sosial dan Permasalahan Sosial Akibat Pengelompokan.',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Kelompok Sosial dan Permasalahan Sosial Akibat Pengelompokan.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
