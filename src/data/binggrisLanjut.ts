@@ -20,161 +20,151 @@ export const binggrisLanjutSubject: Subject = {
       title: 'Unit 1: Legend — Exploring Cultural Heritage & Narrative Structure',
       illustrationId: 'binglanjut-legend',
       summary:
-        'Unit 1 explores Nusantara and world legends to understand how past narratives preserve moral values, cultural origins, and local wisdom through Orientation, Complication, Resolution, and Coda.',
+        'Unit 1 explores Nusantara legends through Orientation–Complication–Resolution–Coda, Simple Past, action/saying verbs, adverbial time clauses, and moral inference.',
       readingPassage: {
-        title: 'Excerpt: "The Legend of the Holy Stone" (Kemendikbudristek Textbook Unit 1)',
-        source: 'Bahasa Inggris Tingkat Lanjut Kelas XI — Rida Afrilyasanti & Anik M. Indriastuti',
+        title: 'Excerpt: "The Legend of the Holy Stone" (Textbook Unit 1)',
+        source: 'Bahasa Inggris Tingkat Lanjut Kelas XI (Rida Afrilyasanti & Anik M. Indriastuti)',
         excerpt:
-          'Long ago in Papua, a shepherd named Irimiami and his wife Isoray lived peacefully near a forest. One day, after hunting, they rested near a warm glowing stone. When they accidentally dropped a grasshopper and a slice of meat onto it, the food cooked quickly. Realizing its miraculous heat, they kept the sacred stone carefully—until greed among villagers tested their wisdom.',
+          'Long ago in Papua, Irimiami and Isoray lived peacefully near a forest. After hunting, they found a warm glowing stone that cooked meat quickly. Realizing its miraculous heat, they kept it safely—until greed among villagers tested their wisdom.',
       },
-      numberedPoints: [
-        {
-          heading: 'Social Function of a Legend',
-          detail:
-            'A legend is a traditional narrative handed down through generations that tells about the origin of a place, natural object, or cultural hero, designed to entertain readers and transmit moral lessons.',
-        },
-        {
-          heading: 'Generic Structure of Legend Text',
-          detail:
-            '1) Orientation: introduces characters, time, and setting ("Long ago in Papua..."). 2) Complication: presents the rising conflict or crisis. 3) Resolution: shows how the crisis is solved (happy or tragic ending). 4) Coda (optional): states the moral value.',
-        },
-        {
-          heading: 'Simple Past Tense & Action Verbs',
-          detail:
-            'Legends rely heavily on Simple Past Tense (lived, found, dropped, realized) to recount completed events and action verbs (hunted, climbed, escaped) to drive the storyline forward.',
-        },
-        {
-          heading: 'Saying Verbs, Thinking Verbs & Time Connectives',
-          detail:
-            'Authors use saying verbs (whispered, warned, declared), thinking verbs (believed, realized, regretted), and sequence markers (once upon a time, one day, suddenly, finally) to keep coherence.',
-        },
-        {
-          heading: 'Explicit vs Implicit Information & Moral Inference',
-          detail:
-            'Reading comprehension in Kurikulum Merdeka Fase F tests not only stated facts (explicit details) but also unstated motives, character traits, and universal lessons (implicit meaning).',
-        },
-        {
-          heading: 'Adverbial Time Clauses & Subordinating Conjunctions',
-          detail:
-            'Complex narrative sentences join events smoothly with subordinating time conjunctions such as "when", "while", "before", "after", "as soon as", and "until" to clarify cause and sequence.',
-        },
-      ],
-      companionNotes: [
-        'Bekal Siswa Sidoarjo & Jawa Timur: Selain "The Legend of the Holy Stone" di buku paket, guru SMA Sidoarjo kerap membandingkannya dengan legenda Jawa Timur seperti "The Legend of Surabaya (Sura and Baya)" dan asal-usul Delta Brantas.',
-        'Perhatikan perubahan kata kerja tak beraturan (irregular verbs V2) yang sering diujikan: teach -> taught, seek -> sought, forbid -> forbade, sink -> sank.',
-      ],
       visualTables: [
         {
-          title: 'Linguistic Features of Legend Narratives (Unit 1)',
-          headers: ['Feature', 'Grammar Function', 'Examples from Legends'],
+          title: 'Master Table Unit 1: Legend Structure, Purpose & Reading Comprehension',
+          headers: ['Concept', 'Core Meaning (1 Breath)', 'Key Elements / Clues', 'Sample / Exam Tip'],
           rows: [
-            ['Simple Past (V2)', 'Completed historical/legendary actions', 'lived, discovered, realized, protected'],
-            ['Time Connectives', 'Sequence of narrative stages', 'Long ago, One day, Suddenly, In the end'],
-            ['Saying / Mental Verbs', 'Dialogue and inner thoughts', 'warned, promised, realized, feared'],
-            ['Expanded Noun Phrase', 'Vivid description of people/objects', 'a warm glowing sacred stone'],
+            ['Social Function of Legend', 'Traditional story explaining origins & moral lessons.', 'Cultural hero, sacred object, origin of places.', 'The Legend of Holy Stone (Papua) & Sura-Baya (Jatim).'],
+            ['Generic Structure', 'Orientation -> Complication -> Resolution -> Coda.', 'Setting/Who -> Crisis -> Outcome -> Moral.', '"Long ago..." = Orientation; crisis = Complication.'],
+            ['Explicit vs Implicit Info', 'Explicit = stated directly; Implicit = inferred.', 'Character motives, traits, universal moral.', 'Infer greed caused conflict among villagers.'],
+            ['Adverbial Time Clauses', 'Dependent clauses linking events chronologically.', 'when, while, before, after, as soon as, until.', 'As soon as they touched the stone, it glowed warmly.'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 1: Legend Tenses, Verbs & Irregular V2 List',
+          headers: ['Language Feature', 'Grammar Function', 'High-Frequency Exam Words', 'Sample Usage'],
+          rows: [
+            ['Simple Past (V2)', 'Completed past narrative actions', 'lived, dropped, found, protected', 'The shepherd discovered a warm glowing stone.'],
+            ['Irregular Verbs V1 -> V2', 'Frequently tested past tense forms', 'teach->taught, seek->sought, forbid->forbade, sink->sank', 'The elders forbade villagers from fighting.'],
+            ['Action Verbs', 'Physical movements driving the plot', 'hunted, climbed, escaped, gathered', 'They climbed the mossy hill before dusk.'],
+            ['Saying & Thinking Verbs', 'Dialogue delivery & internal thoughts', 'warned, whispered, realized, believed', 'He realized that greed destroys harmony.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Identifying Orientation vs Complication',
-          caseText:
-            '"Long ago, a kind shepherd and his wife lived peacefully near a quiet forest."',
-          sasKey:
-            'Because it introduces characters, time ("Long ago"), and setting before any problem occurs, it belongs to Orientation.',
+          heading: 'Four Stages of Legend Text',
+          detail: 'Orientation (who/when/where) -> Complication (rising crisis) -> Resolution (solution) -> Coda (optional moral message).',
         },
         {
-          title: 'Inferring Moral Value from a Legend',
-          caseText:
-            'Villagers who argued selfishly over the sacred stone lost peace, whereas humble keepers shared its benefits.',
-          sasKey:
-            'Implicit moral inference: greed destroys community harmony, while wisdom and sharing bring lasting peace.',
+          heading: 'Past Tense & Irregular Verbs',
+          detail: 'Master V2 forms common in legends: teach-taught, seek-sought, forbid-forbade, sink-sank, choose-chose.',
+        },
+        {
+          heading: 'Action, Saying & Thinking Verbs',
+          detail: 'Action verbs show plot steps; saying verbs mark speech ("warned"); thinking verbs reveal motives ("regretted").',
+        },
+        {
+          heading: 'Adverbial Time Clauses',
+          detail: 'Connect events cleanly with "when, while, before, after, as soon as, until".',
+        },
+        {
+          heading: 'Moral & Implicit Inference',
+          detail: 'Compare character motives across the Complication to infer implied lessons accurately.',
         },
       ],
-      goldenRuleTitle: 'Golden Rule Unit 1',
-      goldenRuleText:
-        'Legend Structure = Orientation -> Complication -> Resolution -> Coda. Core Grammar = Simple Past Tense (V2), Action/Saying Verbs, and Time Connectives.',
+      companionNotes: [
+        'Konteks Jatim/Sidoarjo: Selain "The Legend of the Holy Stone", bandingkan dengan legenda lokal "Sura and Baya" serta asal-usul Delta Brantas.',
+        'Cek apakah pertanyaan menanyakan informasi tersurat (explicit) atau simpulan tersirat (implicit moral).',
+      ],
+      examples: [
+        {
+          title: 'Spotting Orientation',
+          caseText: '"Long ago, a humble couple lived peacefully near a quiet forest in Papua."',
+          sasKey: 'Introduces time, characters, and setting before conflict -> Orientation.',
+        },
+        {
+          title: 'Inferring Moral Value',
+          caseText: 'Villagers who fought selfishly lost peace, while wise keepers shared benefits.',
+          sasKey: 'Implied moral: wisdom and sharing preserve harmony, whereas greed destroys it.',
+        },
+      ],
+      goldenRuleTitle: 'Unit 1 Golden Rule',
+      goldenRuleText: 'Legend = Orientation -> Complication -> Resolution -> Coda | Core Grammar = Simple Past V2 + Adverbial Time Clauses.',
     },
     {
       id: 'binglanjut-bab-2',
       number: 2,
-      title: 'Unit 2: Fantasy Stories — Imaginative Worlds, Imagery & Direct/Indirect Speech',
+      title: 'Unit 2: Fairy Tale & Fantasy — Imaginative Worlds, Clauses & Reported Speech',
       illustrationId: 'binglanjut-fantasy',
       summary:
-        'Unit 2 develops creative reading of fantasy narratives featuring magical realms, Past Continuous vs Simple Past contrast, sensory imagery, and Direct–Indirect (Reported) Speech transformations.',
+        'Unit 2 examines fairy tales and fantasy stories using Past Continuous vs Simple Past, expanded noun phrases, adverbs of time/place/manner, adjective clause reductions, and reported speech.',
       readingPassage: {
         title: 'Excerpt: "The Whispering Clock of Delta Mist"',
-        source: 'Adapted Companion Reading Module — Bahasa Inggris Tingkat Lanjut Kelas XI',
+        source: 'Companion Module — Bahasa Inggris Tingkat Lanjut Kelas XI Unit 2',
         excerpt:
-          'While Elena was crossing the old wooden bridge over the misty river, a silver pocket watch began chiming inside her satchel. "Do not open the gate before midnight," warned the tiny engraving on its lid. Suddenly, the river fog parted, revealing a floating library guarded by stone owls.',
+          'While Elena was crossing the old wooden bridge, a silver watch chimed softly inside her satchel. "Do not open the gate before midnight," warned the guardian standing beside the tower. Suddenly, the mist parted, revealing a floating library.',
       },
-      numberedPoints: [
-        {
-          heading: 'Characteristics of Fantasy Fiction',
-          detail:
-            'Fantasy narratives construct non-realistic settings (enchanted forests, hidden portals, floating libraries), supernatural objects, heroic quests, and clear contrasts between courage and selfishness.',
-        },
-        {
-          heading: 'Past Continuous vs Simple Past ("While" & "When")',
-          detail:
-            'Use Past Continuous (was/were + V-ing) for an ongoing background action and Simple Past (V2) for a shorter interrupting event: "While Elena was crossing the bridge, the watch began chiming."',
-        },
-        {
-          heading: 'Direct vs Indirect (Reported) Speech',
-          detail:
-            'Direct speech quotes exact words inside quotation marks. Indirect speech shifts tense one step back (present -> past, will -> would) and changes imperatives into "told/warned + object + (not) to + V1".',
-        },
-        {
-          heading: 'Sensory Imagery & Figurative Language',
-          detail:
-            'Fantasy relies on visual, auditory, and tactile imagery plus similes ("sparkled like stars") and metaphors to help readers visualize magical scenes.',
-        },
-        {
-          heading: 'Analyzing Character Arc & Internal Conflict',
-          detail:
-            'Unlike simple fables, Grade XI Advanced English asks students to trace how a protagonist grows from fear or doubt toward bravery and wisdom across the plot.',
-        },
-        {
-          heading: 'Adjective (Relative) Clauses in Fantasy Descriptions',
-          detail:
-            'Textbook Unit 2 highlights Adjective Clauses using relative pronouns "who" (people subject), "whom" (people object), "whose" (possession), "which/that" (things), and "where" (place) to pack rich detail into noun phrases.',
-        },
-      ],
-      companionNotes: [
-        'Fokus Ujian SAS SMA Sidoarjo: Transformasi kalimat perintah negatif pada Direct Speech ("Do not open the gate," he warned -> He warned her not to open the gate) adalah tipe soal yang hampir selalu muncul!',
-        'Pastikan pembedaan "While + Past Continuous" (kegiatan berlangsung berdurasi) vs "When + Simple Past" (kejadian sesaat memotong).',
-      ],
       visualTables: [
         {
-          title: 'Direct to Indirect Speech Rules in Narrative Texts',
-          headers: ['Sentence Type', 'Direct Speech Example', 'Indirect (Reported) Speech'],
+          title: 'Master Table Unit 2: Fairy Tale, Fantasy & Descriptive Modifiers',
+          headers: ['Concept', 'Core Meaning (1 Breath)', 'Key Pattern / Indicators', 'Sample Phrase / Clause'],
           rows: [
-            ['Statement', 'She said, "I see a golden key."', 'She said that she saw a golden key.'],
-            ['Modal Future', 'He whispered, "We will return safely."', 'He whispered that they would return safely.'],
-            ['Positive Command', 'The owl said, "Follow the lantern."', 'The owl told her to follow the lantern.'],
-            ['Negative Warning', '"Do not touch the mirror," he warned.', 'He warned her not to touch the mirror.'],
+            ['Fairy Tale & Fantasy', 'Magical non-realistic fiction with heroic quests.', 'Enchanted realms, supernatural items, moral growth.', 'A floating library guarded by wise stone owls.'],
+            ['Expanded Noun Phrase', 'Packed noun description for vivid imagery.', 'Determiner + Opinion/Size/Age/Material + Noun.', 'an ancient silver pocket watch.'],
+            ['Adverbs (Time/Place/Manner)', 'Clarifies when, where, and how actions occur.', 'Time (midnight), Place (beside the tower), Manner (-ly).', 'The watch chimed softly before midnight.'],
+            ['Adjective Clause -> Phrase', 'Shortens relative clauses for concise style.', 'Omit who/which + be (or use V-ing / V3 participle).', '"the guard who stood" -> "the guard standing...".'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 2: Past Continuous vs Simple Past & Reported Speech',
+          headers: ['Sentence Type', 'Exact Transformation Rule', 'Direct / Prompt', 'Correct Target Form'],
+          rows: [
+            ['Past Background vs Event', 'While + was/were + V-ing, S + V2', 'Cross bridge (ongoing) + chime (sudden)', 'While she was crossing, the watch chimed.'],
+            ['Reported Statement', 'Shift tense back (V1->V2, will->would)', 'She said, "I see a golden key."', 'She said that she saw a golden key.'],
+            ['Reported Modal / Future', 'can->could, will->would, may->might', 'He whispered, "We will return safely."', 'He whispered that they would return safely.'],
+            ['Reported Command/Warning', 'reporting verb + Object + (not) to + V1', '"Do not open the gate," he warned her.', 'He warned her not to open the gate.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Combining Ongoing and Interrupting Past Events',
-          caseText:
-            '"While the apprentice ____ (study) the ancient map, a lantern ____ (fall) beside the door."',
-          sasKey:
-            'Ongoing background uses Past Continuous ("was studying"); sudden interruption uses Simple Past ("fell").',
+          heading: 'Fairy Tale & Fantasy Traits',
+          detail: 'Feature enchanted settings, magical helpers/objects, internal character growth, and sensory imagery (visual, auditory, tactile).',
         },
         {
-          title: 'Converting Negative Warning to Reported Speech',
-          caseText:
-            'Direct: "Do not cross the bridge alone," the guardian told Maya.',
-          sasKey:
-            'Indirect: "The guardian told Maya not to cross the bridge alone." Notice "not to" comes before V1.',
+          heading: 'Past Continuous vs Simple Past',
+          detail: '"While + was/were + V-ing" shows an ongoing background action; Simple Past (V2) expresses the interrupting event.',
+        },
+        {
+          heading: 'Direct to Indirect Speech',
+          detail: 'Backshift tenses one step back (present -> past, will -> would) and convert negative orders to "warned/told + Object + not to + V1".',
+        },
+        {
+          heading: 'Adjective Clauses & Reduction',
+          detail: 'Use "who, whom, whose, which, where" to modify nouns; reduce active clauses by dropping pronoun + be into V-ing ("standing beside the gate").',
+        },
+        {
+          heading: 'Adverbs of Time, Place & Manner',
+          detail: 'Combine manner ("softly"), place ("inside her satchel"), and time ("before midnight") smoothly to build atmosphere.',
         },
       ],
-      goldenRuleTitle: 'Golden Rule Unit 2',
-      goldenRuleText:
-        'Background action = was/were + V-ing; Interrupting action = V2. Reported Imperative = reporting verb + object + (not) to + V1.',
+      companionNotes: [
+        'Langganan Soal SAS: Mengubah peringatan negatif ("Do not touch..." -> "warned her not to touch...") — perhatikan posisi "not to" sebelum V1.',
+        'Ingat perbedaan "who" (subjek orang), "whom" (objek orang), "whose" (kepemilikan), dan "which/that" (benda).',
+      ],
+      examples: [
+        {
+          title: 'Ongoing vs Interrupting Action',
+          caseText: '"While the apprentice was studying the map, a lantern fell beside the door."',
+          sasKey: 'Background duration uses Past Continuous ("was studying"); sudden event uses V2 ("fell").',
+        },
+        {
+          title: 'Converting Negative Warning',
+          caseText: 'Direct: "Do not cross the bridge alone," the owl warned Maya.',
+          sasKey: 'Indirect: "The owl warned Maya not to cross the bridge alone."',
+        },
+      ],
+      goldenRuleTitle: 'Unit 2 Golden Rule',
+      goldenRuleText: 'While + was/were V-ing, S + V2 | Reported Warning = told/warned + Obj + not to + V1 | Reduced Clause = drop who/which + be.',
     },
     {
       id: 'binglanjut-bab-3',
@@ -182,113 +172,96 @@ export const binggrisLanjutSubject: Subject = {
       title: 'Unit 3: Analytical & Hortatory Exposition — Critical Arguments & Civic Voice',
       illustrationId: 'binglanjut-exposition',
       summary:
-        'Unit 3 deepens argumentative literacy in Advanced English, contrasting Analytical Exposition (Thesis–Arguments–Reiteration) with Hortatory Exposition (Thesis–Arguments–Recommendation) using authentic ecological and social data.',
+        'Unit 3 contrasts Analytical vs Hortatory Exposition using PEEL paragraphs, concession markers (although/despite), passive modals, nominalization, and civic voice.',
       readingPassage: {
         title: 'Excerpt: "Restoring Coastal Mangroves Around the Brantas Estuary"',
-        source: 'Sidoarjo Environmental Literacy Companion Text — English Grade XI Advanced',
+        source: 'Sidoarjo Environmental Literacy Module — English Grade XI Advanced',
         excerpt:
-          'Coastal mangrove forests play a vital role in protecting delta communities from tidal erosion and extreme waves. First, dense mangrove roots trap sediment and shelter young fish and shrimp that sustain local pond farmers. Second, mangroves absorb carbon far more effectively than terrestrial forests. Therefore, protecting coastal mangrove belts is crucial for long-term ecological resilience.',
+          'Coastal mangrove forests protect delta communities from tidal erosion. First, dense roots trap sediment and shelter shrimp sustaining local pond farmers. Second, mangroves absorb carbon rapidly. Therefore, protecting coastal mangrove belts is crucial for ecological resilience.',
       },
+      visualTables: [
+        {
+          title: 'Master Table Unit 3: Analytical vs Hortatory, PEEL & Nominalization',
+          headers: ['Concept', 'Core Meaning (1 Breath)', 'Structure / Mechanism', 'Exam Clue / Sample'],
+          rows: [
+            ['Analytical Exposition', 'Argues an issue is true or important.', 'Thesis -> Arguments -> Reiteration (restatement).', 'Ends with "is crucial / essential" (no "should").'],
+            ['Hortatory Exposition', 'Urges readers to do/avoid an action.', 'Thesis -> Arguments -> Recommendation.', 'Ends with "should / ought to / must".'],
+            ['PEEL Argument Method', 'Four-step academic paragraph structure.', 'Point -> Evidence -> Explanation -> Link.', 'Supports claims with data before linking to thesis.'],
+            ['Nominalization', 'Turns verbs/adjectives into abstract nouns.', 'erode->erosion; conserve->conservation.', 'Creates formal, objective academic tone.'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 3: Concession, Cause-Effect & Passive Modality',
+          headers: ['Grammar Item', 'Syntactic Rule', 'Key Difference', 'Academic Sample'],
+          rows: [
+            ['Although / Even though', 'Followed by full Clause (S + V)', 'Concession linking two finite clauses', 'Although coastal waves are strong, mangroves absorb them.'],
+            ['Despite / In spite of', 'Followed by Noun Phrase / V-ing', 'No finite verb after connector', 'Despite strong coastal waves, mangroves thrive.'],
+            ['Passive Modal', 'Modal (must/should/can) + be + V3', 'Focuses objectively on policy action', 'Wetland habitats must be preserved strictly.'],
+            ['Modality Strength', 'must/ought to (strong) vs may/could (tentative)', 'Matches urgency of Recommendation', 'Schools ought to plant coastal mangroves yearly.'],
+          ],
+        },
+      ],
       numberedPoints: [
         {
-          heading: 'Analytical Exposition vs Hortatory Exposition',
-          detail:
-            'Analytical Exposition argues that an issue is true or important, ending with a Reiteration (restating the thesis). Hortatory Exposition persuades readers to take action, ending with a Recommendation using should, ought to, or must.',
+          heading: 'Analytical vs Hortatory Ending',
+          detail: 'Analytical closes with Reiteration (restates importance); Hortatory closes with Recommendation (urges action via should/ought to).',
         },
         {
-          heading: 'Constructing Evidence-Based Arguments',
-          detail:
-            'Strong body paragraphs follow the PEEL method: Point (topic sentence), Evidence (data/research), Explanation (causal reasoning), and Link back to the thesis.',
+          heading: 'PEEL Paragraph Design',
+          detail: 'Build persuasive paragraphs via Point (claim), Evidence (data), Explanation (reasoning), and Link (back to thesis).',
         },
         {
-          heading: 'Passive Voice in Formal Exposition',
-          detail:
-            'Academic exposition uses Passive Voice (be + V3) to emphasize processes and facts objectively, such as "Wetlands are protected by coastal regulations" or "Waste must be sorted properly."',
+          heading: 'Although vs Despite',
+          detail: '"Although / Even though" require Subject + Verb; "Despite / In spite of" require Noun Phrase or Gerund (V-ing).',
         },
         {
-          heading: 'Cohesive Devices: Concession & Cause-Effect',
-          detail:
-            'Compare concession markers (although + clause; despite / in spite of + noun phrase) with cause-effect markers (consequently, therefore, due to + noun phrase).',
+          heading: 'Passive Voice & Modality',
+          detail: 'Use "modal + be + V3" for formal policy proposals and calibrate urgency ("must/ought to" vs "may/could").',
         },
         {
-          heading: 'Evaluating Tone, Bias & Claim Validity',
-          detail:
-            'Critical readers distinguish empirical statistics from emotional exaggeration, checking whether the writer’s conclusion logically matches the evidence presented.',
-        },
-        {
-          heading: 'Nominalization & Modality Degree in Civic Arguments',
-          detail:
-            'Academic exposition converts verbs/adjectives into abstract nouns ("erode" -> "erosion", "conserve" -> "conservation") and selects precise modal strength ("must/ought to" for urgency vs "may/could" for possibility).',
+          heading: 'Nominalization & Bias Check',
+          detail: 'Nominalization ("conserve" -> "conservation") raises formality while checking whether conclusions match empirical evidence.',
         },
       ],
       companionNotes: [
-        'Teks konteks pesisir timur Sidoarjo (mangrove Wonorejo–Kalanganyar–Jabone) sering diangkat dalam soal HOTS Bahasa Inggris Lanjut kelas 11 di Jawa Timur.',
-        'Hafalkan perbedaan pola kata sambung pertentangan: "Although / Even though + Subject + Verb", sedangkan "Despite / In spite of + Noun Phrase / V-ing".',
-      ],
-      visualTables: [
-        {
-          title: 'Advanced Grammar Markers in Exposition Essays',
-          headers: ['Connector / Structure', 'Syntactic Pattern', 'Academic Example'],
-          rows: [
-            ['Although / Even though', 'Followed by complete clause (S + V)', 'Although coastal waves are strong, mangrove roots absorb the impact.'],
-            ['Despite / In spite of', 'Followed by Noun Phrase / Gerund', 'Despite strong coastal waves, mangrove roots absorb the impact.'],
-            ['Passive Modal', 'Modal + be + V3 (Past Participle)', 'Coastal ecosystems must be preserved for future generations.'],
-            ['Hortatory Closing', 'We should / ought to + V1', 'Local schools should organize annual mangrove planting programs.'],
-          ],
-        },
+        'Konteks Pesisir Sidoarjo: Ekosistem mangrove Wonorejo–Kalanganyar–Jabone sering diangkat dalam bacaan HOTS SAS Bahasa Inggris Lanjut.',
+        'Jebakan klasik: jangan gunakan koma atau kata kerja setelah "despite"; pastikan hanya Noun Phrase atau V-ing.',
       ],
       examples: [
         {
           title: 'Spotting Reiteration vs Recommendation',
-          caseText:
-            'Paragraph A: "Therefore, urban green spaces are essential for public health." Paragraph B: "Thus, city planners ought to expand public parks immediately."',
-          sasKey:
-            'Paragraph A is Reiteration (Analytical: states importance); Paragraph B is Recommendation (Hortatory: uses "ought to" for action).',
+          caseText: 'A: "Thus, green parks are vital." | B: "Thus, planners ought to build green parks."',
+          sasKey: 'A = Reiteration (Analytical); B = Recommendation with "ought to" (Hortatory).',
         },
         {
           title: 'Choosing "Although" vs "Despite"',
-          caseText:
-            '"____ heavy rainfall in January, farmers maintained the irrigation channels."',
-          sasKey:
-            '"Heavy rainfall in January" has no finite verb (it is a Noun Phrase), so the correct connector is "Despite" or "In spite of".',
+          caseText: '"___ heavy rainfall in January, farmers kept irrigation canals clear."',
+          sasKey: '"Heavy rainfall in January" is a Noun Phrase -> choose "Despite" or "In spite of".',
         },
       ],
-      goldenRuleTitle: 'Golden Rule Unit 3',
-      goldenRuleText:
-        'Analytical ends with Reiteration (is crucial/important). Hortatory ends with Recommendation (should/ought to/must do). "Although" + S+V; "Despite" + Noun Phrase.',
+      goldenRuleTitle: 'Unit 3 Golden Rule',
+      goldenRuleText: 'Analytical = Reiteration | Hortatory = Recommendation (should/ought to) | Although + S+V; Despite + NP/V-ing.',
     },
   ],
   quickReviewPoints: [
-    'Legend Generic Structure: Orientation (setting/characters) -> Complication (conflict) -> Resolution (outcome) -> Coda (moral value).',
-    'Legends primarily use Simple Past Tense (V2), Action Verbs, Saying Verbs, and Time Connectives (long ago, suddenly, finally).',
-    'Past Continuous (was/were + V-ing) describes ongoing background actions interrupted by Simple Past (V2).',
-    'Reported Commands & Warnings follow: reporting verb + object + (not) to + V1.',
-    'Analytical Exposition closes with Reiteration (importance); Hortatory Exposition closes with Recommendation (action with should/ought to).',
-    'Use "Although/Even though" before a full clause (S+V), and "Despite/In spite of" before a Noun Phrase or V-ing.',
+    'Legend = Orientation -> Complication -> Resolution -> Coda; uses Simple Past (V2) and Adverbial Time Clauses.',
+    'Irregular Past V2 traps: teach->taught, seek->sought, forbid->forbade, sink->sank.',
+    'Past Continuous (was/were + V-ing) = ongoing background action; Simple Past (V2) = interrupting event.',
+    'Adjective Clauses (who/whom/whose/which) can be reduced cleanly; Reported Warnings use "verb + Obj + (not) to + V1".',
+    'Analytical ends with Reiteration; Hortatory ends with Recommendation (should/ought to/must) using PEEL paragraphs.',
+    'Although / Even though + Clause (S+V) | Despite / In spite of + Noun Phrase / Gerund (V-ing).',
   ],
   coreRules: [
-    {
-      title: 'Past Interruption Contrast',
-      formula: 'While + S + was/were + V-ing, S + V2 (Simple Past)',
-    },
-    {
-      title: 'Reported Warning Transformation',
-      formula: '"Don\'t + V1" -> Subject + warned/told + Object + not to + V1',
-    },
-    {
-      title: 'Exposition Ending Rule',
-      formula: 'Analytical -> Reiteration (Restates Thesis) | Hortatory -> Recommendation (Should / Ought to)',
-    },
-    {
-      title: 'Concession Connector Rule',
-      formula: 'Although + Clause (S + V) | Despite / In spite of + Noun Phrase / Gerund',
-    },
+    { title: 'Past Interruption', formula: 'While + S + was/were + V-ing, S + V2 (Simple Past)' },
+    { title: 'Reported Imperative', formula: '"Don\'t + V1" -> S + warned/told + Obj + not to + V1' },
+    { title: 'Exposition Closing', formula: 'Analytical -> Reiteration | Hortatory -> Recommendation (Should)' },
+    { title: 'Concession Connectors', formula: 'Although + Clause (S+V) | Despite / In spite of + NP / V-ing' },
   ],
   sasTips: [
-    'Always read the final paragraph of an exposition passage first to distinguish Analytical (Reiteration) from Hortatory (Recommendation).',
-    'Check whether a blank is followed by a Subject+Verb or a Noun Phrase before selecting "because/although" versus "because of/despite".',
-    'For inference questions in legends and fantasy, eliminate choices that contradict character motives stated in the Complication.',
-    'In Direct-to-Indirect speech items, verify backshifting of tenses (present -> past) and correct placement of "not to".',
+    'Read the closing paragraph first: "is essential/crucial" = Analytical Reiteration; "should/ought to" = Hortatory Recommendation.',
+    'Check what follows the blank: Subject+Verb -> "although/because"; Noun Phrase -> "despite/because of".',
+    'For legend moral inference, focus on how character choices in Complication lead to the Resolution.',
+    'In Reported Speech, verify tense backshift AND correct placement of "not to" before V1.',
   ],
   officialSources: [
     {

@@ -20,161 +20,154 @@ export const bjawaSubject: Subject = {
       title: 'Geguritan (Puisi Jawa Gagrag Anyar): Struktur Lair, Batin & Teknik Maca',
       illustrationId: 'bjawa-geguritan',
       summary:
-        'Geguritan minangka puisi Jawa modern kang ora kaiket guru gatra, guru wilangan, lan guru lagu, nanging ngutamakake endahing basa (purwakanthi, lelewane basa), panyitra, sarta amanat moral.',
+        'Geguritan iku puisi Jawa modern tanpa pathokan guru gatra/wilangan/lagu sing ngutamakake struktur lair, batin, purwakanthi, tanda andhegan, lan teknik 4W.',
       readingPassage: {
         title: 'Kutipan Geguritan: "Kali Porong ing Wayah Esuk"',
-        source: 'Adaptasi Model Pembelajaran Geguritan Buku Sastri Basa Kelas XI (Konteks Delta Sidoarjo)',
+        source: 'Adaptasi Buku Sastri Basa Kelas XI (Konteks Delta Sidoarjo)',
         excerpt:
-          'Banyu bening mili ngliwati tanggul tuwa,\nNggawa pangarep-arep para among tani tambak ing pesisir wetan.\nSwara angin esuk ngelus godhong pring ori,\nNgelingake ati supaya tansah syukur lan ngreksa bumi delta.\nAja nganti lali marang asal-usul lan budi pekerti luhur.',
+          'Banyu bening mili ngliwati tanggul tuwa,\nNggawa pangarep-arep para among tani tambak ing pesisir wetan.\nSwara angin esuk ngelus godhong pring ori,\nNgelingake ati supaya tansah syukur lan ngreksa bumi delta.',
       },
-      numberedPoints: [
-        {
-          heading: 'Pangerten Geguritan Gagrag Anyar vs Tembang Macapat',
-          detail:
-            'Berbeda dari tembang macapat (gagrag lawas) yang terikat ketat oleh guru gatra (jumlah baris), guru wilangan (jumlah suku kata), dan guru lagu (rima akhir vokal), geguritan bersifat bebas bentuknya namun tetap menjaga kepadatan makna dan keindahannya.',
-        },
-        {
-          heading: 'Struktur Lair (Fisik) Geguritan',
-          detail:
-            'Mencakup (1) Tipografi (tampilan tata letak bait), (2) Diksi/Pamilihing Tembung (kata entar/kiasan, saroja/dua kata sinonim, garba/gabungan), (3) Imaji/Panyitra (penglihatan, pendengaran, perabaan), (4) Lelewane Basa (majas pepindhan, personifikasi), dan (5) Purwakanthi.',
-        },
-        {
-          heading: 'Tiga Jenis Purwakanthi (Rima dan Aliterasi Jawa)',
-          detail:
-            'Purwakanthi guru swara mengulang bunyi vokal (contoh: ana dina ana upa), purwakanthi guru sastra mengulang konsonan (contoh: tata titi tentrem), dan purwakanthi guru basa/lumaksita mengulang kata pada akhir baris menjadi awal baris berikutnya.',
-        },
-        {
-          heading: 'Struktur Batin Geguritan',
-          detail:
-            'Mencakup (1) Tema (gagasan pokok puisi), (2) Rasa/Wirasa (sikap batin panggurit terhadap objek, misal sedih, bangga, prihatin), (3) Nada (sikap panggurit kepada pembaca, misal menasihati atau mengajak), dan (4) Amanat/Pitutur Luhur.',
-        },
-        {
-          heading: '4 Teknik Dasar Maca Geguritan (Wicara, Wirama, Wirasa, Wiraga)',
-          detail:
-            'Pembacaan geguritan dinilai lewat Wicara (kejelasan vokal/pelafalan d/dh, t/th), Wirama (intonasi, jeda, cepat-lambat tempo), Wirasa (penghayatan emosi sesuai isi teks), dan Wiraga (ekspresi mimik serta gerak tubuh yang wajar).',
-        },
-        {
-          heading: 'Tanda Andhegan (Jeda) lan Teknik Parafrase Geguritan',
-          detail:
-            'Saat membaca geguritan digunakan tanda jeda: (/) mandheg sedhela (sebentar, setara koma), (//) mandheg rada suwe (agak lama, akhir kalimat/bait), dan (///) mandheg pungkasan (tamat). Parafrase mengubah bait puisi menjadi paragraf prosa tanpa mengubah makna asli.',
-        },
-      ],
-      companionNotes: [
-        'Bekal LKS MGMP Bahasa Jawa SMA Sidoarjo: Panggurit di Jawa Timur sering memadukan dialek Arekan/Sidoarjan yang lugas dalam geguritan bertema lingkungan Delta Brantas dan pelestarian tambak pesisir.',
-        'Bedakan pelafalan aksara Jawa konsonan dental "t/d" (ujung lidah menyentuh gigi atas) dengan retrofleks "th/dh" (ujung lidah ditekuk ke langit-langit) saat praktik Wicara.',
-      ],
       visualTables: [
         {
-          title: 'Klasifikasi Purwakanthi & Lelewane Basa dalam Buku Sastri Basa XI',
-          headers: ['Unsur Kebahasaan', 'Ciri Khas', 'Contoh dalam Kalimat Jawa'],
+          title: 'Matriks Struktur Lair-Batin, Teknik 4W & Andhegan Geguritan',
+          headers: ['Aspek Geguritan', 'Pengertian (1 Tarikan Napas)', 'Unsur / Rincian Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Purwakanthi Guru Swara', 'Pengulangan bunyi vokal akhir sama', 'Sapa jujur bakal luhur; ana awan ana pangan.'],
-            ['Purwakanthi Guru Sastra', 'Pengulangan huruf konsonan awal sama', 'Sluman slumun slamet; bobot bibit bebet.'],
-            ['Purwakanthi Lumaksita', 'Kata akhir baris diulang di awal baris baru', 'Asung bekti, bektine kawula marang praja.'],
-            ['Tembung Saroja', 'Dua kata bersinonim dipakai bersama', 'Gagah prakosa, peteng ndhedhet, adhem ayem.'],
+            ['Geguritan vs Macapat', 'Puisi Jawa modern bebas aturan baris, suku kata, rima.', 'Ora kaiket guru gatra, wilangan, lan guru lagu.', 'Tetep ngutamakake endahing diksi lan amanat.'],
+            ['Struktur Lair (Fisik)', 'Unsur wujud puisi yang tampak dan terdengar.', 'Tipografi, Diksi (entar/saroja/garba), Panyitra, Lelewane Basa, Purwakanthi.', '"Ngelus godhong" = personifikasi + panyitra pangrungu/paningal.'],
+            ['Struktur Batin (Makna)', 'Hakikat makna batin yang disampaikan panggurit.', 'Tema, Rasa/Wirasa, Nada (sikap ke pembaca), Amanat.', 'Rasa syukur dan ajakan menjaga sungai Delta Brantas.'],
+            ['Teknik Maca 4W', 'Empat patokan penilaian membaca indah geguritan.', 'Wicara (pelafalan), Wirama (intonasi), Wirasa (penghayatan), Wiraga (gerak).', 'Bedakan konsonan dental t/d vs retrofleks th/dh.'],
+            ['Andhegan & Parafrase', 'Tanda jeda baca & pengubahan puisi menjadi prosa.', '(/)=mandheg sedhela; (//)=rada suwe; (///)=tamat.', 'Parafrase menambah kata hubung tanpa ubah makna puisi.'],
+          ],
+        },
+        {
+          title: 'Tabel Jenis Purwakanthi & Tembung Rinengga (Sastri Basa XI)',
+          headers: ['Jenis Unsur', 'Aturan / Pola Bunyi & Kata', 'Ciri Pembeda', 'Contoh Baku Jawa'],
+          rows: [
+            ['Purwakanthi Guru Swara', 'Pengulangan bunyi vokal yang sama', 'Cek vokal akhir suku kata', 'Ana dina ana upa; sapa jujur bakal luhur.'],
+            ['Purwakanthi Guru Sastra', 'Pengulangan huruf konsonan yang sama', 'Cek konsonan awal beruntun', 'Tata titi tentrem; bobot bibit bebet; sluman slumun slamet.'],
+            ['Purwakanthi Lumaksita', 'Pengulangan kata akhir baris ke awal baris baru', 'Kata sambung antarlarik', 'Asung bekti, bektine kawula marang praja.'],
+            ['Tembung Saroja', 'Dua kata bersinonim dipakai berpasangan', 'Menguatkan arti harfiah', 'Gagah prakosa, adhem ayem, peteng ndhedhet.'],
+            ['Tembung Entar & Garba', 'Entar = kata kiasan; Garba = gabungan 2 kata', 'Bukan arti sebenarnya / menyingkat vokal', 'Entar: dawa tangane (suka mencuri); Garba: narendra (nara+indra).'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Analisis Unsur Panyitra (Imaji) dan Rasa',
-          caseText:
-            'Larik "Swara angin esuk ngelus godhong pring ori" pada kutipan geguritan Kali Porong.',
-          sasKey:
-            'Menghadirkan panyitra pangrungu (pendengaran: swara angin), paningal (penglihatan: godhong pring), dan majas personifikasi ("ngelus").',
+          heading: 'Bebas Pathokan Macapat',
+          detail: 'Geguritan gagrag anyar ora kaiket guru gatra, wilangan, lan guru lagu kaya tembang macapat.',
         },
         {
-          title: 'Membedakan Guru Swara dan Guru Sastra',
-          caseText:
-            'Ukara "Katresnan sejati dadi tali suci ing ati" mengulang vokal "i".',
-          sasKey:
-            'Termasuk Purwakanthi Guru Swara karena kesamaan bunyi vokal akhir "i" pada kata sejati, tali, suci, ati.',
+          heading: 'Struktur Lair (5 Unsur)',
+          detail: 'Tipografi, Diksi (entar/saroja/garba), Panyitra (imaji indra), Lelewane Basa (majas), lan Purwakanthi.',
+        },
+        {
+          heading: 'Tiga Purwakanthi',
+          detail: 'Guru Swara (vokal), Guru Sastra (konsonan), lan Guru Basa/Lumaksita (ngulang tembung antarbaris).',
+        },
+        {
+          heading: 'Struktur Batin & 4W',
+          detail: 'Batin = Tema, Rasa, Nada, Amanat; Teknik maca = Wicara, Wirama, Wirasa, Wiraga.',
+        },
+        {
+          heading: 'Tanda Andhegan & Parafrase',
+          detail: '(/) mandheg sedhela, (//) rada suwe, (///) rampung; parafrase ngowahi geguritan dadi gancaran (prosa).',
+        },
+      ],
+      companionNotes: [
+        'LKS MGMP Sidoarjo: Panggurit Jawa Timur kerep nggunakake tema kali/tambak Delta kanthi pelafalan cetha antarane d/dh lan t/th.',
+        'Ati-ati mbedakake Guru Swara (vokal pada) karo Guru Sastra (konsonan pada).',
+      ],
+      examples: [
+        {
+          title: 'Analisis Panyitra & Lelewane Basa',
+          caseText: '"Swara angin esuk ngelus godhong pring ori"',
+          sasKey: 'Panyitra pangrungu + paningal sarta majas personifikasi ("ngelus").',
+        },
+        {
+          title: 'Nentokake Purwakanthi',
+          caseText: 'Ukara "Sluman slumun slamet" ngulang konsonan s-l-m.',
+          sasKey: 'Kalebu Purwakanthi Guru Sastra.',
         },
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 1',
-      goldenRuleText:
-        'Struktur Lair = Tipografi, Diksi, Panyitra, Lelewane Basa, Purwakanthi (Swara/Sastra/Lumaksita). Struktur Batin = Tema, Rasa, Nada, Amanat. Maca Geguritan = 4W (Wicara, Wirama, Wirasa, Wiraga).',
+      goldenRuleText: 'Lair = Tipografi, Diksi, Panyitra, Majas, Purwakanthi | Batin = Tema, Rasa, Nada, Amanat | Maca = 4W | Jeda: /, //, ///.',
     },
     {
       id: 'bjawa-bab-2',
       number: 2,
-      title: 'Unggah-Ungguh Basa Jawa & Teks Sesorah (Pidato Resmi)',
+      title: 'Unggah-Ungguh Basa Jawa, Sesorah & Upacara Adat Jawa',
       illustrationId: 'bjawa-unggah-ungguh',
       summary:
-        'Penguasaan undha-usuk basa (Ngoko Lugu, Ngoko Alus, Krama Lugu, Krama Alus) yang tepat konteks sosial serta penyusunan dan penyampaian sesorah (pidato resmi) sesuai tata krama Jawa Timur.',
+        'Penguasaan undha-usuk basa (Ngoko/Krama Lugu-Alus), struktur teks Sesorah vs Pranatacara, sarta makna filosofis lan ubarampe Upacara Adat Jawa (Tedhak Siten, Mitoni, Mantenan, Ruwatan).',
       readingPassage: {
-        title: 'Kutipan Pambuka Sesorah Pengetan Hari Lingkungan Sidoarjo',
-        source: 'Adaptasi Bab Sesorah Buku Sastri Basa Kelas XI (Konteks SMAN Sidoarjo)',
+        title: 'Pambuka Sesorah & Filosofi Upacara Adat Jawa (Sastri Basa XI)',
+        source: 'Adaptasi Buku Sastri Basa Kelas XI Dindik Jawa Timur',
         excerpt:
-          'Assalamualaikum warahmatullahi wabarakatuh.\nNuwun, Bapak Kepala Sekolah ingkang kinurmatan, Bapak saha Ibu Guru ingkang kula urmati, sarta para kanca siswa-siswi SMAN ingkang kula tresnani.\nLangkung rumiyin sumangga kita ngaturaken puji syukur dhumateng Gusti Ingkang Maha Agung awit saking sih rahmat-Ipun, kita saged makempal ing adicara sarasehan njagi karesikan kali lan tambak ing Kabupaten Sidoarjo.',
+          'Nuwun, Bapak Kepala Sekolah ingkang kinurmatan saha para tamu ingkang kula urmati. Upacara adat Jawa kados dene Tingkeban (Mitoni) lan Tedhak Siten mujudaken pandonga dhumateng Gusti supados jabang bayi pinaringan keslametan, kemandirian, saha budi pekerti luhur.',
       },
-      numberedPoints: [
-        {
-          heading: 'Ngoko Lugu lan Ngoko Alus',
-          detail:
-            'Ngoko Lugu memakai leksikon ngoko seutuhnya tanpa campuran krama, dipakai antar-teman sebaya akrab atau orang tua kepada anak. Ngoko Alus memadukan kata dasar ngoko dengan tembung krama inggil untuk menghormati orang yang dibicarakan atau diajak bicara namun tetap akrab.',
-        },
-        {
-          heading: 'Krama Lugu lan Krama Alus (Inggil)',
-          detail:
-            'Krama Lugu memakai kosakata krama biasa (madya) tanpa krama inggil, dipakai kepada orang yang baru dikenal atau sederajat secara formal. Krama Alus memakai kata krama + krama inggil untuk orang kedua/ketiga (penghormatan tinggi, misal siswa kepada guru/orang tua) serta krama andhap untuk diri sendiri.',
-        },
-        {
-          heading: 'Struktur Baku Teks Sesorah (5 Bagian)',
-          detail:
-            '1) Salam Pambuka, 2) Purwaka Basa (ucapan penghormatan/atur pakurmatan dan puji syukur), 3) Surasa Basa / Isi (inti maksud pidato), 4) Dudutan / Pangarep-arep (simpulan dan harapan), 5) Wasana Basa (permohonan maaf atas kesalahan tutur dan salam panutup).',
-        },
-        {
-          heading: '4 Metode Penyampaian Sesorah',
-          detail:
-            '1) Ekstemporan: membawa kerangka catatan poin penting (paling dianjurkan dalam lomba). 2) Manuskrip: membaca naskah lengkap (untuk pidato resmi kenegaraan). 3) Memoriter: menghafal naskah. 4) Impromptu: berbicara spontan tanpa persiapan.',
-        },
-        {
-          heading: 'Etika Penuturan Krama Andhap vs Krama Inggil',
-          detail:
-            'Kata "tindak" (pergi), "kondur" (pulang), "dhahar" (makan), "ngendika" (berbicara) adalah Krama Inggil hanya untuk orang yang dihormati, BUKAN untuk diri sendiri. Untuk diri sendiri gunakan "kesah/bidhal", "wangsul", "nedha", dan "matur".',
-        },
-        {
-          heading: 'Pranatacara (Pambiwara) lan Subasita / Patrap Sesorah',
-          detail:
-            'Berbeda dengan sesorah (pidato menyampaikan gagasan), pranatacara (MC Jawa) bertugas memandu jalannya acara (rantaman adicara). Sikap (patrap) wajib menjaga ajeging raga (berdiri tegak santun), busana Jawa rapi, olah swara lantang, dan basa rinengga (paribasan/bebasan).',
-        },
-      ],
-      companionNotes: [
-        'Aturan ketat Ujian SAS Jatim: Banyak soal jebakan menukar kata krama inggil untuk diri sendiri (salah besar menulis "kula dhahar" atau "kula kondur"; yang benar adalah "kula nedha" dan "kula wangsul").',
-        'Dalam konteks acara sekolah di Sidoarjo (seperti lomba sesorah MGMP atau sambutan OSIS), pembicara wajib menyapa hadirin urut dari jabatan tertinggi ke terendah di bagian Purwaka Basa.',
-      ],
       visualTables: [
         {
-          title: 'Matriks Undha-Usuk Basa Jawa (Ngoko vs Krama)',
-          headers: ['Ragam Basa', 'Komposisi Kosakata', 'Contoh Kalimat Baku'],
+          title: 'Matriks Undha-Usuk Basa Jawa & Struktur Sesorah / Pranatacara',
+          headers: ['Ragam / Konsep', 'Pengertian & Aturan (1 Tarikan Napas)', 'Ciri / Struktur Kunci', 'Contoh Baku / Pantangan'],
           rows: [
-            ['Ngoko Lugu', '100% tembung ngoko', 'Kowe sesuk arep lunga menyang Sidoarjo jam pira?'],
-            ['Ngoko Alus', 'Ngoko + Krama Inggil (ater-ater/panambang tetap ngoko)', 'Panjenengan sesuk arep tindak menyang Sidoarjo jam pira?'],
-            ['Krama Lugu', 'Krama madya, tanpa krama inggil (penghormatan sedang)', 'Sampeyan benjing badhe kesah dhateng Sidoarjo jam pinten?'],
-            ['Krama Alus', 'Krama + Krama Inggil penuh (santun tertinggi)', 'Panjenengan benjing badhe tindak dhateng Sidoarjo tabuh pinten?'],
+            ['Ngoko Lugu', '100% tembung ngoko tanpa campuran krama.', 'Kanggo kanca raket utawa wong tuwa marang bocah.', '"Kowe sesuk arep lunga menyang Sidoarjo?"'],
+            ['Ngoko Alus', 'Ngoko + Krama Inggil ing tembung kriya/ganti.', 'Kanggo ngurmati wong liya nanging tetep akrab.', '"Panjenengan sesuk arep tindak menyang Sidoarjo?"'],
+            ['Krama Lugu', 'Krama madya tanpa krama inggil.', 'Kanggo wong anyar utawa sadrajat kanthi resmi.', '"Sampeyan benjing badhe kesah dhateng Sidoarjo?"'],
+            ['Krama Alus (Inggil)', 'Krama + Krama Inggil (wong liya) + Krama Andhap (awak dhewe).', 'Santun paling dhuwur (murid marang guru/tiyang sepuh).', 'Aja nganti: "kula dhahar/kondur" -> Bener: "kula nedha/wangsul".'],
+            ['Sesorah vs Pranatacara', 'Sesorah = pidato gagasan; Pranatacara = MC pemandu acara.', 'Sesorah: Salam -> Purwaka -> Surasa -> Dudutan -> Wasana.', 'Metode terbaik: Ekstemporan (catatan garis besar).'],
+          ],
+        },
+        {
+          title: 'Tabel Upacara Adat Jawa (Sastri Basa XI): Tujuan, Ubarampe & Pralambang',
+          headers: ['Upacara Adat', 'Waktu / Tujuan Utama', 'Urutan / Ubarampe Khas', 'Pralambang / Nilai Luhur'],
+          rows: [
+            ['Mitoni / Tingkeban', 'Usia kandungan 7 bulan anak pertama (doa selamat ibu-bayi)', 'Siraman, pecah cengkir gading (gambar Kamajaya/Ratih), rujak', 'Kesucian lahir-batin & harapan anak rupawan/saleh'],
+            ['Tedhak Siten', 'Bayi usia 7 lapan (±8 bulan) pertama menginjak tanah', 'Injak jadah 7 warna, naik tangga tebu wulung, masuk kurungan ayam', 'Kemandirian meniti hidup, pilihan profesi & syukur rezeki'],
+            ['Mantenan (Panggih)', 'Pernikahan adat menyatukan kedua mempelai', 'Balang gantal, ngidak endhog, kacar-kucur, sungkeman', 'Kesetiaan, tanggung jawab nafkah, bakti kepada orang tua'],
+            ['Ruwatan (Sukerta)', 'Membersihkan kesialan/sukerta (misal anak ontang-anting)', 'Pagelaran wayang kulit Lakon Murwakala oleh dalang sejati', 'Mohon perlindungan Tuhan dari bala & keselarasan hidup'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Mengoreksi Kesalahan Krama Inggil untuk Diri Sendiri',
-          caseText:
-            'Kalimat salah: "Kula badhe kondur rumiyin amargi Ibu sampun nengga."',
-          sasKey:
-            'Kata "kondur" adalah krama inggil untuk orang yang dihormati; untuk diri sendiri harus diganti "wangsul" ("Kula badhe wangsul rumiyin...").',
+          heading: 'Pantangan Krama Inggil',
+          detail: 'Tindak, kondur, dhahar, sare, ngendika HANYA untuk orang dihormati; diri sendiri wajib pakai kesah, wangsul, nedha, tilem, matur.',
         },
         {
-          title: 'Mengidentifikasi Bagian Wasana Basa Sesorah',
-          caseText:
-            '"Mekaten atur kula, mbok bilih wonten klenta-klentuning atur kula nyuwun agunging pangaksama."',
-          sasKey:
-            'Kalimat penutup yang berisi permohonan maaf atas kekurangan bahasa merupakan ciri khas bagian Wasana Basa.',
+          heading: 'Lima Bagian Baku Sesorah',
+          detail: 'Salam Pambuka -> Purwaka Basa (pakurmatan & syukur) -> Surasa Basa (isi) -> Dudutan/Pangarep-arep -> Wasana Basa (nyuwun pangapura).',
+        },
+        {
+          heading: 'Empat Metode Sesorah',
+          detail: 'Ekstemporan (catatan poin), Manuskrip (baca naskah), Memoriter (hafalan), lan Impromptu (dadakan).',
+        },
+        {
+          heading: 'Pranatacara vs Pamedharsabda',
+          detail: 'Pranatacara (MC) ngatur rantaman adicara kanthi patrap tegak lan busana rapi; Pamedharsabda/Sesorah ngandharake isi pidato.',
+        },
+        {
+          heading: 'Filosofi Upacara Adat Jawa',
+          detail: 'Mitoni (7 bulan hamil), Tedhak Siten (7 jadah + kurungan + tebu wulung), Mantenan (balang gantal-kacar kucur), Ruwatan (Murwakala).',
+        },
+      ],
+      companionNotes: [
+        'Jebakan Langganan SAS Jatim: "Kula badhe kondur/dhahar" = SALAH. Jawaban baku = "Kula badhe wangsul / nedha".',
+        'Tedhak Siten sering ditanyakan makna jadah 7 warna (simbol rintangan hidup) dan tangga tebu wulung (antebing kalbu/keteguhan hati).',
+      ],
+      examples: [
+        {
+          title: 'Mbenerake Ukara Krama',
+          caseText: 'Salah: "Kula badhe kondur rumiyin amargi sampun sonten."',
+          sasKey: 'Ganti "kondur" dadi "wangsul" ("Kula badhe wangsul rumiyin...").',
+        },
+        {
+          title: 'Makna Ubarampe Tedhak Siten',
+          caseText: 'Bayi dituntun menaiki tangga dari tebu wulung (tebu ungu) lalu masuk kurungan.',
+          sasKey: 'Tangga tebu melambangkan keteguhan hati ("antebing kalbu") menggapai cita-cita tinggi.',
         },
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 2',
-      goldenRuleText:
-        'Krama Inggil (dhahar, tindak, kondur, sare, ngendika) HANYA untuk orang yang dihormati; diri sendiri pakai Krama/Krama Andhap (nedha, kesah, wangsul, tilem, matur). Urutan Sesorah: Salam -> Purwaka -> Surasa -> Dudutan -> Wasana.',
+      goldenRuleText: 'Krama Inggil = Kanggo Wong Liya | Sesorah = Salam-Purwaka-Surasa-Dudutan-Wasana | Mitoni = 7 bln hamil; Tedhak Siten = 7 lapan injak tanah.',
     },
     {
       id: 'bjawa-bab-3',
@@ -182,113 +175,97 @@ export const bjawaSubject: Subject = {
       title: 'Cerkak (Crita Cekak) Budaya Lokal & Aksara Jawa (Murda, Rekan, Swara)',
       illustrationId: 'bjawa-cerkak-aksara',
       summary:
-        'Analisis unsur intrinsik lan ekstrinsik cerkak bermuatan kearifan lokal Jawa Timur sarta kaidah panulisan Aksara Murda, Aksara Rekan, Aksara Swara, lan Angka Jawa.',
+        'Kajian unsur intrinsik-ekstrinsik cerkak kearifan lokal Jawa Timur sarta kaidah panulisan 8 Aksara Murda, 5 Aksara Rekan, 5 Aksara Swara, Angka Jawa, lan Sandhangan.',
       readingPassage: {
         title: 'Pethilan Cerkak: "Canthing ing Kampung Jetis"',
-        source: 'Adaptasi Bab Cerkak Buku Sastri Basa Kelas XI (Latar Industri Batik Jetis Sidoarjo)',
+        source: 'Adaptasi Bab Cerkak Sastri Basa Kelas XI (Batik Jetis Sidoarjo)',
         excerpt:
-          'Saben esuk ing Kampung Jetis, Sidoarjo, Mbah Sarmi wis nyumet kompor cilik lan nyiapake malam kanggo mbatik motif beras utah. Senajan akeh kain cap pabrikan kang regane luwih murah, Rini—putune sing sekolah ing SMA—ora gelem ninggalake warisan canthing tulis iku. "Batik tulis iku dudu mung kain, Nduk, nanging donga lan kesabaran," ngendikane Mbah Sarmi kanthi swara alon nanging antep.',
+          'Saben esuk ing Kampung Jetis, Sidoarjo, Mbah Sarmi nyumet kompor cilik lan nyiapake malam kanggo mbatik motif beras utah. Rini, putune sing sekolah ing SMA, tetep njaga warisan canthing tulis iku. "Batik tulis iku dudu mung kain, Nduk, nanging donga lan kesabaran," ngendikane Mbah Sarmi.',
       },
-      numberedPoints: [
-        {
-          heading: 'Unsur Intrinsik lan Ekstrinsik Cerkak',
-          detail:
-            'Unsur intrinsik meliputi tema, paraga lan watak (protagonis, antagonis, tritagonis), alur (maju, mundur, campuran), latar (panggonan, wektu, swasana), sudut pandang/panyawang (wong kapisan "aku", wong katelu "dheweke"), lelewane basa, lan amanat. Ekstrinsik meliputi nilai budaya, sosial, ekonomi, lan religi.',
-        },
-        {
-          heading: '8 Aksara Murda (Huruf Kapital Khusus)',
-          detail:
-            'Aksara Murda berjumlah 8 huruf: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba. Digunakan hanya untuk menuliskan nama orang penting/tokoh, gelar kehormatan, nama lembaga, atau nama tempat geografis (contoh: Sidoarjo memakai Aksara Murda Sa, Surabaya memakai Sa dan Ba). Dalam satu kata cukup satu aksara Murda di depan; bila huruf depan tidak punya Murda, geser ke suku kata berikutnya.',
-        },
-        {
-          heading: 'Aturan Khusus Aksara Murda (Tidak Boleh di Pangkon)',
-          detail:
-            'Aksara Murda TIDAK BOLEH dimatikan dengan pangkon (sigeg) di akhir kata, namun masih bisa diberi pasangan atau sandhangan swara. Contoh kata "Bagas": Aksara Murda dipakai pada "Ba", sedangkan "s" di akhir memakai aksara nglegena Sa + pangkon.',
-        },
-        {
-          heading: '5 Aksara Rekan (Serapan Bahasa Asing/Arab)',
-          detail:
-            'Aksara Rekan ditandai tiga titik di atasnya untuk melafalkan bunyi serapan non-Jawa: Kha (ka + titik telu), Dza (da + titik telu), Fa/Va (pa + titik telu), Za (ja + titik telu), dan Gha (ga + titik telu). Contoh: "Zakat", "Fajar", "Khatib", "Ghazal".',
-        },
-        {
-          heading: '5 Aksara Swara lan Angka Jawa',
-          detail:
-            'Aksara Swara (A, I, U, E, O) digunakan menulis vokal kapital pada nama tempat/orang asing/bulan (contoh: Agustus, Eropa, Umar). Aksara Swara tidak boleh menjadi pasangan. Angka Jawa (1 s.d. 0) wajib diapit oleh tanda Pada Pangkat (titik dua) agar tidak tertukar dengan aksara carakan.',
-        },
-        {
-          heading: 'Sandhangan Aksara Jawa (Swara, Panyigeg Wanda & Wyanjana)',
-          detail:
-            '1) Sandhangan Swara: wulu (i), suku (u), taling (e/é), pepet (ê), taling tarung (o). 2) Panyigeg Wanda (konsonan penutup): wignyan (-h), layar (-r), cecak (-ng), pangkon (mati di akhir kalimat). 3) Wyanjana (konsonan rangkap tengah): cakra (-ra-), keret (-re-), pengkal (-ya-).',
-        },
-      ],
-      companionNotes: [
-        'Latihan rutin Aksara Jawa MGMP Sidoarjo sering mengujikan penulisan nama kabupaten/tokoh Jawa Timur memakai Aksara Murda (contoh: "Sidoarjo", "Surabaya", "Gajah Mada") serta istilah Arab/Islami memakai Aksara Rekan (contoh: "Zaman", "Fitrah", "Khusyuk").',
-        'Ingat prinsip Aksara Murda: tidak pernah berlaku aturan 1 huruf Murda per kalimat, melainkan 1 aksara Murda pada setiap kata khusus (atau semuanya sesuai pedoman Sriwedari, namun standar Sastri Basa cukup 1 aksara Murda terdepan per kata).',
-      ],
       visualTables: [
         {
-          title: 'Ringkasan Aksara Khusus dalam Tata Tulis Jawa (Sastri Basa XI)',
-          headers: ['Jenis Aksara', 'Jumlah & Daftar Huruf', 'Aturan Pemakaian Kunci'],
+          title: 'Matriks Aksara Jawa Khusus & Sandhangan Wajib Hafal (Sastri Basa XI)',
+          headers: ['Jenis Aksara / Sandhangan', 'Daftar / Jumlah', 'Aturan Pemakaian Kunci', 'Contoh Penerapan'],
           rows: [
-            ['Aksara Murda', '8 huruf: Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba', 'Nama tokoh, gelar, kota; tidak boleh dipangkon; cukup 1 per kata'],
-            ['Aksara Rekan', '5 huruf: Kha, Dza, Fa/Va, Za, Gha', 'Kata serapan Arab/asing; bertanda cecek telu di atas aksara dasar'],
-            ['Aksara Swara', '5 huruf: A, I, U, E, O', 'Vokal awal nama asing/bulan; tidak boleh dijadikan pasangan'],
-            ['Angka Jawa', '10 lambang (1–9 dan 0)', 'Wajib diapit Pada Pangkat (: ... :) di awal dan akhir angka'],
+            ['Aksara Murda (8)', 'Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba', 'Nama tokoh/kota/gelar; haram dipangkon; cukup 1 di depan per kata.', 'Sidoarjo -> Murda Sa; Surabaya -> Murda Sa.'],
+            ['Aksara Rekan (5)', 'Kha, Dza, Fa/Va, Za, Gha', 'Kata serapan Arab/asing; tanda 3 cecek di atas aksara dasar.', 'Zakat (Ja+3 titik), Fajar (Pa+3 titik), Khatib.'],
+            ['Aksara Swara (5)', 'A, I, U, E, O', 'Vokal awal nama bulan/negara/orang asing; haram jadi pasangan.', 'Agustus, Eropa, Umar, Indonesia.'],
+            ['Angka Jawa (10)', '1 s.d. 9 lan 0', 'Wajib diapit Pada Pangkat (: ... :) supaya ora diwaca carakan.', ': 17 : Agustus : 1945 :'],
+            ['Sandhangan Jawa', 'Swara, Panyigeg, Wyanjana', 'Swara (i/u/e/ê/o); Panyigeg (-h wignyan, -r layar, -ng cecak, pangkon); Wyanjana (-ra cakra, -re keret, -ya pengkal).', 'Kraton (cakra), Kreta (keret), Kyai (pengkal).'],
+          ],
+        },
+        {
+          title: 'Tabel Unsur Intrinsik-Ekstrinsik Cerkak Budaya Lokal',
+          headers: ['Unsur Cerkak', 'Pengertian (1 Tarikan Napas)', 'Ragam / Komponen', 'Contoh ing Cerkak Jetis'],
+          rows: [
+            ['Paraga & Watak', 'Tokoh cerita dan sifat batinnya.', 'Protagonis, Antagonis, Tritagonis; Analitik/Dramatik.', 'Rini setia melestarikan batik tulis bersama Mbah Sarmi.'],
+            ['Alur & Latar', 'Rangkaian konflik dan ruang-waktu kisah.', 'Alur Maju/Mundur/Campuran; Latar Panggonan/Wektu/Swasana.', 'Kampung Batik Jetis Sidoarjo ing wayah esuk.'],
+            ['Panyawang (POV)', 'Posisi pencerita dalam cerkak.', 'Wong kapisan ("aku") vs Wong katelu ("dheweke/jeneng").', 'Nyebut jeneng "Mbah Sarmi lan Rini" = Wong katelu.'],
+            ['Nilai Ekstrinsik', 'Pesan budaya, sosial, ekonomi, religi.', 'Nglestarekake budaya daerah lan etos sabar.', 'Batik Tulis Jetis wujud warisan budaya leluhur Sidoarjo.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menulis Kata "Fajar" lan "Zakat" dalam Aksara Jawa',
-          caseText:
-            'Kata serapan berfonem /f/ dan /z/ hendak ditransliterasi ke aksara Jawa.',
-          sasKey:
-            'Wajib memakai Aksara Rekan Fa (aksara Pa bertitik tiga) untuk "Fajar" dan Aksara Rekan Za (aksara Ja bertitik tiga) untuk "Zakat".',
+          heading: 'Daftar 8 Aksara Murda',
+          detail: 'Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba — dipakai pada huruf awal nama tokoh/kota/lembaga dan TIDAK BOLEH dipangkon di akhir kata.',
         },
         {
-          title: 'Menganalisis Nilai Budaya dalam Cerkak Kampung Jetis',
-          caseText:
-            'Rini memilih tetap belajar membatik canthing tulis bersama Mbah Sarmi di tengah gempuran kain pabrikan.',
-          sasKey:
-            'Amanat dan nilai budaya cerkak menekankan pelestarian kearifan lokal Batik Tulis Jetis Sidoarjo dan ketekunan generasi muda.',
+          heading: '5 Aksara Rekan (Titik Tiga)',
+          detail: 'Kha (ka+titik3), Dza (da+titik3), Fa/Va (pa+titik3), Za (ja+titik3), Gha (ga+titik3) untuk kata serapan asing/Arab.',
+        },
+        {
+          heading: '5 Aksara Swara & Angka Jawa',
+          detail: 'A, I, U, E, O untuk vokal kapital nama asing/bulan (tidak boleh menjadi pasangan); Angka Jawa wajib diapit Pada Pangkat (:).',
+        },
+        {
+          heading: 'Tiga Kelompok Sandhangan',
+          detail: 'Swara (wulu-suku-taling-pepet-taling tarung), Panyigeg (wignyan -h, layar -r, cecak -ng, pangkon), Wyanjana (cakra -ra-, keret -re-, pengkal -ya-).',
+        },
+        {
+          heading: 'Analisis Cerkak Jawa Timur',
+          detail: 'Pahami paraga, latar, alur, sudut pandang (wong kapisan/katelu), serta nilai budaya kearifan lokal.',
+        },
+      ],
+      companionNotes: [
+        'Latihan MGMP Sidoarjo: Praktik menulis "Sidoarjo", "Surabaya", "Gajah Mada" memakai Murda serta "Zakat/Fitrah/Khusyuk" memakai Rekan.',
+        'Aturan wajib: bila huruf depan nama tidak punya Aksara Murda, geser ke suku kata berikutnya yang punya Aksara Murda.',
+      ],
+      examples: [
+        {
+          title: 'Transliterasi "Fajar" lan "Zakat"',
+          caseText: 'Kata berfonem /f/ dan /z/ ditulis ke aksara Jawa.',
+          sasKey: 'Gunakan Aksara Rekan Fa (Pa + titik tiga) dan Aksara Rekan Za (Ja + titik tiga).',
+        },
+        {
+          title: 'Nilai Budaya Cerkak Kampung Jetis',
+          caseText: 'Rini tetap menekuni batik canthing tulis di tengah murahnya kain cap pabrikan.',
+          sasKey: 'Amanat pelestarian warisan Batik Tulis Jetis Sidoarjo dan ketekunan generasi muda.',
         },
       ],
       goldenRuleTitle: 'Kaidah Emas Bab 3',
-      goldenRuleText:
-        'Murda = 8 (Na-Ka-Ta-Sa-Pa-Nya-Ga-Ba, haram dipangkon). Rekan = 5 (Kha-Dza-Fa-Za-Gha, tanda 3 titik). Swara = 5 (A-I-U-E-O, bukan pasangan). Angka Jawa diapit Pada Pangkat.',
+      goldenRuleText: 'Murda = 8 (haram pangkon) | Rekan = 5 (3 titik) | Swara = 5 (bukan pasangan) | Angka = diapit Pada Pangkat (: ... :).',
     },
   ],
   quickReviewPoints: [
-    'Geguritan ora kaiket guru gatra, wilangan, lan lagu; unsurnya terbagi atas Struktur Lair (tipografi, diksi, imaji, lelewane basa, purwakanthi) dan Struktur Batin (tema, rasa, nada, amanat).',
-    'Purwakanthi terdiri atas Guru Swara (vokal), Guru Sastra (konsonan), dan Lumaksita/Guru Basa (pengulangan kata antarbaris).',
-    'Teknik membaca geguritan dinilai dari 4W: Wicara (pelafalan), Wirama (intonasi/jeda), Wirasa (penghayatan), dan Wiraga (ekspresi/gerak).',
-    'Unggah-ungguh basa terbagi menjadi Ngoko Lugu, Ngoko Alus, Krama Lugu, dan Krama Alus; kata Krama Inggil pantang dipakai untuk diri sendiri.',
-    'Urutan baku Sesorah: Salam Pambuka -> Purwaka Basa -> Surasa Basa -> Dudutan -> Wasana Basa; metode ekstemporan memakai kerangka catatan.',
-    'Aksara Murda berjumlah 8 (Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba); Aksara Rekan 5 (Kha, Dza, Fa/Va, Za, Gha); Aksara Swara 5 (A, I, U, E, O).',
+    'Geguritan bebas guru gatra/wilangan/lagu; unsur Lair (Tipografi, Diksi, Panyitra, Majas, Purwakanthi) & Batin (Tema, Rasa, Nada, Amanat).',
+    'Purwakanthi = Guru Swara (vokal), Guru Sastra (konsonan), Lumaksita (kata sambung); Baca = 4W; Jeda = /, //, ///.',
+    'Krama Inggil (dhahar, tindak, kondur, sare, ngendika) haram untuk diri sendiri; diri sendiri pakai nedha, kesah, wangsul, tilem, matur.',
+    'Sesorah = Salam -> Purwaka -> Surasa -> Dudutan -> Wasana; Upacara Adat: Mitoni (7 bln hamil), Tedhak Siten (7 lapan), Ruwatan.',
+    '8 Aksara Murda (Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba) tidak boleh dipangkon; 5 Aksara Rekan (Kha, Dza, Fa/Va, Za, Gha) bertitik tiga.',
+    '5 Aksara Swara (A, I, U, E, O) tidak boleh jadi pasangan; Angka Jawa wajib diapit Pada Pangkat (:).',
   ],
   coreRules: [
-    {
-      title: 'Struktur & Penilaian Geguritan',
-      formula: 'Lair (Tipografi, Diksi, Panyitra, Purwakanthi) + Batin (Tema, Rasa, Nada, Amanat) · 4W',
-    },
-    {
-      title: 'Rumus Tata Krama Undha-Usuk',
-      formula: 'Orang Tua/Guru -> Krama Alus (dhahar, tindak, kondur) | Diri Sendiri -> Krama Andhap/Lugu (nedha, kesah, wangsul)',
-    },
-    {
-      title: 'Daftar 8 Aksara Murda & 5 Rekan',
-      formula: 'Murda = Na, Ka, Ta, Sa, Pa, Nya, Ga, Ba | Rekan = Kha, Dza, Fa/Va, Za, Gha',
-    },
-    {
-      title: 'Tanda Pengapit Angka Jawa',
-      formula: 'Pada Pangkat ( : ) wajib mengapit angka Jawa agar tidak dibaca huruf carakan',
-    },
+    { title: 'Geguritan & Purwakanthi', formula: '4W (Wicara-Wirama-Wirasa-Wiraga) | Swara (Vokal), Sastra (Konsonan), Lumaksita' },
+    { title: 'Krama Inggil vs Andhap', formula: 'Wong Liya: tindak-kondur-dhahar | Diri Sendiri: kesah-wangsul-nedha' },
+    { title: 'Aksara Khusus Jawa', formula: '8 Murda (No Pangkon) | 5 Rekan (3 Titik) | 5 Swara (No Pasangan)' },
+    { title: 'Upacara Adat Jawa', formula: 'Mitoni (7 bln hamil) | Tedhak Siten (jadah 7 warna, kurungan, tebu wulung)' },
   ],
   sasTips: [
-    'Saat menentukan ragam basa (Ngoko Alus vs Krama Alus), cek kata kerja dan kata ganti ("kowe" = Ngoko, "panjenengan" + krama = Krama Alus).',
-    'Periksa jebakan krama inggil pada subjek "kula" (salah: "kula sare/dhahar"; benar: "kula tilem/nedha").',
-    'Pada soal purwakanthi, tandai bunyi huruf akhir berulang (guru swara) vs konsonan awal berulang (guru sastra) vs kata sambung antarbaris (lumaksita).',
-    'Untuk soal Aksara Murda, ingat daftar 8 huruf (Na Ka Ta Sa Pa Nya Ga Ba) dan pastikan huruf di akhir kata yang dipangkon tidak boleh memakai Murda.',
+    'Cek kata kerja dan subjek pada soal Unggah-Ungguh: tolak opsi memakai "kula kondur / kula dhahar / kula sare".',
+    'Pada soal Tedhak Siten, ingat makna jadah 7 warna (rintangan hidup), tangga tebu wulung (antebing kalbu), dan kurungan (pilihan profesi).',
+    'Pada soal Purwakanthi, cek bunyi akhir sama (Swara), konsonan awal sama (Sastra), atau pengulangan kata antarlarik (Lumaksita).',
+    'Pada soal Aksara Murda, pastikan huruf terakhir mati tidak pernah ditulis memakai Aksara Murda + pangkon.',
   ],
   officialSources: [
     {

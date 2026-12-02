@@ -19,80 +19,75 @@ export const matematikaSubject: Subject = {
       title: 'Komposisi Fungsi dan Fungsi Invers',
       illustrationId: 'mat-fungsi-invers',
       summary:
-        'Fungsi memetakan setiap anggota daerah asal (domain) tepat satu ke daerah kawan (kodomain). Dua fungsi dapat digabungkan lewat operasi aljabar maupun komposisi (f o g)(x) = f(g(x)), serta dibalik melalui fungsi invers f^-1(x) jika bersifat bijektif.',
+        'Menguasai syarat domain real, aljabar fungsi, sifat komposisi (kanan ke kiri), syarat fungsi bijektif untuk invers, dan rumus cepat invers pecahan linear.',
       readingPassage: {
-        title: 'Masalah Kontekstual Buku Paket: "Komposisi Biaya Produksi Batik & Kerupuk UMKM"',
+        title: 'Masalah Kontekstual: "Komposisi Biaya Produksi Kerupuk UMKM"',
         source: 'Adaptasi Buku Matematika Kelas XI Kemendikbudristek (Dicky Susanto, dkk.)',
         excerpt:
-          'Sebuah rumah produksi UMKM di Sidoarjo memproses bahan mentah x (kg) menjadi adonan kerupuk melalui fungsi g(x) = 4x + 2 (bungkus), lalu total biaya pengemasan dan penggorengan mengikuti fungsi f(m) = 5.000m + 15.000 (rupiah). Untuk mengetahui biaya langsung dari berat bahan mentah x, digunakan fungsi komposisi (f o g)(x) = f(g(x)), sedangkan untuk melacak kebutuhan bahan mentah dari total anggaran dipakai fungsi invers.',
+          'UMKM Sidoarjo mengolah bahan mentah x kg melalui g(x) = 4x + 2 bungkus, lalu biaya produksi dihitung dengan f(m) = 5.000m + 15.000. Biaya langsung dari x kg memakai komposisi (f o g)(x) = f(g(x)), sedangkan melacak bahan dari anggaran memakai fungsi invers.',
       },
-      numberedPoints: [
-        {
-          heading: 'Domain, Kodomain, dan Range Fungsi',
-          detail:
-            'Fungsi pecahan f(x) = p(x)/q(x) terdefinisi bila penyebut q(x) != 0. Fungsi akar kuadrat f(x) = akar(g(x)) terdefinisi pada bilangan real bila g(x) >= 0. Himpunan semua keluaran nyata disebut daerah hasil (range).',
-        },
-        {
-          heading: 'Operasi Aljabar Fungsi',
-          detail:
-            'Penjumlahan (f+g)(x) = f(x)+g(x), pengurangan (f-g)(x) = f(x)-g(x), perkalian (f·g)(x) = f(x)·g(x), dan pembagian (f/g)(x) = f(x)/g(x) dengan syarat g(x) != 0. Domain hasilnya adalah irisan domain f dan g.',
-        },
-        {
-          heading: 'Komposisi Fungsi & Sifatnya',
-          detail:
-            'Komposisi (f o g)(x) = f(g(x)) berarti g bekerja lebih dulu, lalu hasilnya dimasukkan ke f. Komposisi tidak bersifat komutatif ((f o g)(x) != (g o f)(x) secara umum), namun bersifat asosiatif ((f o g) o h = f o (g o h)).',
-        },
-        {
-          heading: 'Syarat dan Cara Menentukan Fungsi Invers',
-          detail:
-            'Fungsi f memiliki invers f^-1 yang juga merupakan fungsi hanya jika f berkorespondensi satu-satu (bijektif). Langkah menentukan invers: ubah y = f(x), nyatakan x dalam y, lalu tukar y menjadi x.',
-        },
-        {
-          heading: 'Rumus Cepat Invers Pecahan Linear & Sifat Invers Komposisi',
-          detail:
-            'Untuk f(x) = (ax + b)/(cx + d), inversnya adalah f^-1(x) = (-dx + b)/(cx - a) dengan x != a/c. Untuk invers komposisi berlaku aturan sepatu-kaus kaki: (f o g)^-1(x) = (g^-1 o f^-1)(x).',
-        },
-        {
-          heading: 'Klasifikasi Fungsi: Injektif, Surjektif, dan Bijektif',
-          detail:
-            'Fungsi Injektif (satu-satu) memetakan domain berbeda ke hasil berbeda. Fungsi Surjektif (onto) memastikan setiap anggota kodomain punya pasangan. Gabungan keduanya adalah Bijektif—syarat mutlak agar fungsi punya invers.',
-        },
-      ],
-      companionNotes: [
-        'Bekal Soal Cerita SAS SMA Sidoarjo: Pada soal fungsi komposisi dua tahap, selalu cek urutan proses: tahap pertama adalah fungsi yang di dalam (sebelah kanan pada f o g), lalu hasilnya dimasukkan ke fungsi luar (sebelah kiri).',
-        'Jangan lupa syarat domain real: di dalam tanda akar kuadrat wajib >= 0, dan penyebut pecahan wajib != 0.',
-      ],
       visualTables: [
         {
-          title: 'Ringkasan Rumus Fungsi Komposisi & Fungsi Invers',
-          headers: ['Bentuk Fungsi', 'Aturan / Rumus Invers', 'Syarat Domain / Catatan'],
+          title: 'Matriks Hafalan Inti Bab 1: Sifat Fungsi, Syarat Domain & Komposisi',
+          headers: ['Konsep Fungsi', 'Pengertian (1 Tarikan Napas)', 'Aturan / Syarat Mutlak', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['f(x) = ax + b', 'f^-1(x) = (x - b) / a', 'a != 0'],
-            ['f(x) = (ax + b)/(cx + d)', 'f^-1(x) = (-dx + b)/(cx - a)', 'x != a/c; nilai a dan d bertukar tempat & tanda'],
-            ['Komposisi (f o g)(x)', 'f(g(x))', 'Range g harus beririsan dengan Domain f'],
-            ['Invers Komposisi', '(f o g)^-1(x) = (g^-1 o f^-1)(x)', 'Urutan invers dibalik'],
+            ['Domain Pecahan & Akar', 'Batas nilai x agar fungsi bernilai bilangan real.', 'Pecahan q(x) != 0; Akar g(x) >= 0; Penyebut akar > 0.', 'f(x)=akar(x-3) -> syarat x >= 3.'],
+            ['Injektif-Surjektif-Bijektif', 'Jenis pemetaan menentukan punya tidaknya invers.', 'Injektif (1-1), Surjektif (kodomain habis), Bijektif (keduanya).', 'Hanya fungsi Bijektif yang punya invers fungsi.'],
+            ['Komposisi (f o g)(x)', 'Fungsi g bekerja dulu lalu hasilnya masuk ke f.', '(f o g)(x) = f(g(x)); tidak komutatif, tapi asosiatif.', 'Jika g(2)=7 dan f(7)=17, maka (f o g)(2) = 17.'],
+            ['Aljabar Fungsi', 'Penjumlahan, pengurangan, kali, dan bagi fungsi.', 'Domain hasil = Df ∩ Dg (khusus f/g wajib g(x) != 0).', '(f+g)(x) = f(x) + g(x).'],
+          ],
+        },
+        {
+          title: 'Tabel Rumus Cepat Fungsi Invers & Sifat Komposisi Invers',
+          headers: ['Bentuk Fungsi Awal', 'Rumus Invers f^-1(x)', 'Syarat / Trik Hitung Cepat', 'Contoh Singkat'],
+          rows: [
+            ['Linear: f(x) = ax + b', 'f^-1(x) = (x - b) / a', 'a != 0 (lawan operasi & urutannya)', 'f(x)=3x-6 -> f^-1(x)=(x+6)/3'],
+            ['Pecahan: (ax + b)/(cx + d)', 'f^-1(x) = (-dx + b)/(cx - a)', 'x != a/c; tukar posisi & ubah tanda a dengan d', 'f(x)=(2x+1)/(x-3) -> (3x+1)/(x-2)'],
+            ['Kuadrat: f(x) = ax^2 + c', 'f^-1(x) = akar((x - c)/a)', 'Domain harus dibatasi x >= 0 atau x <= 0 agar bijektif', 'f(x)=x^2+4 (x>=0) -> akar(x-4)'],
+            ['Invers Komposisi', '(f o g)^-1(x) = (g^-1 o f^-1)(x)', 'Aturan sepatu-kaus kaki: urutan invers dibalik', 'f^-1 o f(x) = x (fungsi identitas)'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menghitung Komposisi & Invers Secara Tepat',
-          caseText:
-            'Diketahui f(x) = 2x + 3 dan g(x) = x^2 - 1. Tentukan (f o g)(3).',
-          sasKey:
-            'Hitung g(3) = 3^2 - 1 = 8, lalu masukkan ke f(8) = 2(8) + 3 = 19.',
+          heading: 'Syarat Domain Real',
+          detail: 'Penyebut pecahan != 0; isi akar kuadrat >= 0; isi akar di penyebut wajib > 0.',
         },
         {
-          title: 'Penerapan Fungsi Komposisi Biaya Produksi',
-          caseText:
-            'Jumlah barang N(t) = 10t (t jam) dan biaya C(N) = 5.000N + 20.000.',
-          sasKey:
-            'Biaya sebagai fungsi waktu adalah (C o N)(t) = 5.000(10t) + 20.000 = 50.000t + 20.000.',
+          heading: 'Urutan Kerja Komposisi',
+          detail: '(f o g)(x) = f(g(x)) bekerja dari kanan ke kiri; umumnya (f o g)(x) != (g o f)(x).',
+        },
+        {
+          heading: 'Syarat Punya Invers',
+          detail: 'Suatu fungsi memiliki invers fungsi hanya jika bersifat bijektif (korespondensi satu-satu: injektif + surjektif).',
+        },
+        {
+          heading: 'Rumus Cepat Invers Pecahan',
+          detail: 'Untuk f(x) = (ax+b)/(cx+d), langsung tukar-balik tanda a dan d menjadi (-dx+b)/(cx-a).',
+        },
+        {
+          heading: 'Sifat Invers Komposisi',
+          detail: '(f o g)^-1(x) = (g^-1 o f^-1)(x) dan (f o f^-1)(x) = x.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1',
-      goldenRuleText:
-        '(f o g)(x) = f(g(x)) [kerja dari kanan ke kiri]. Invers komposisi (f o g)^-1 = g^-1 o f^-1. Invers pecahan (ax+b)/(cx+d) = (-dx+b)/(cx-a).',
+      companionNotes: [
+        'Trik SAS: Saat mencari nilai angka (f o g)^-1(k), cukup selesaikan f(g(x)) = k atau gunakan g^-1(f^-1(k)) agar jauh lebih cepat.',
+        'Ingat syarat irisan domain: operasi (f + g)(x) hanya terdefinisi di daerah irisan Df dan Dg.',
+      ],
+      examples: [
+        {
+          title: 'Hitung Cepat (f o g)(3)',
+          caseText: 'f(x) = 2x + 3 dan g(x) = x^2 - 1.',
+          sasKey: 'g(3) = 8 -> f(8) = 2(8) + 3 = 19.',
+        },
+        {
+          title: 'Komposisi Biaya Produksi',
+          caseText: 'Jumlah N(t) = 10t dan biaya C(N) = 5.000N + 20.000.',
+          sasKey: '(C o N)(t) = 5.000(10t) + 20.000 = 50.000t + 20.000.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 1',
+      goldenRuleText: '(f o g)(x) = f(g(x)) | Invers Pecahan = (-dx+b)/(cx-a) | (f o g)^-1 = g^-1 o f^-1 | Akar >= 0, Penyebut != 0.',
     },
     {
       id: 'mat-bab-2',
@@ -100,80 +95,75 @@ export const matematikaSubject: Subject = {
       title: 'Lingkaran: Sudut, Tali Busur & Garis Singgung',
       illustrationId: 'mat-lingkaran-singgung',
       summary:
-        'Lingkaran memiliki sifat geometris simetris antara sudut pusat dan sudut keliling, segiempat tali busur, serta garis singgung persekutuan luar dan dalam antara dua lingkaran.',
+        'Menguasai unsur lingkaran (busur, juring, tali busur, apotema), teorema sudut pusat-keliling, segiempat tali busur, persamaan lingkaran, serta GSPL dan GSPD.',
       readingPassage: {
-        title: 'Aplikasi Geometri Buku Paket: "Sabuk Penggerak Dua Katrol Mesin Industri"',
+        title: 'Aplikasi Buku Paket: "Sabuk Penggerak Dua Katrol Industri"',
         source: 'Adaptasi Bab Lingkaran Matematika Kelas XI Kemendikbudristek',
         excerpt:
-          'Pada mesin penggilingan atau pompa air tambak di kawasan industri Sidoarjo, dua buah roda katrol berjari-jari berbeda R dan r dihubungkan dengan sabuk (belt) yang menyinggung sisi luar kedua roda (GSPL) atau menyilang di antara kedua roda (GSPD). Panjang lintasan lurus sabuk antara titik singgung ditentukan dengan teorema Pythagoras terhadap jarak kedua pusat.',
+          'Pada mesin pompa tambak atau industri, dua roda berjari-jari R dan r dengan jarak pusat d dihubungkan sabuk menyinggung luar (GSPL) atau menyilang dalam (GSPD). Panjang lintasan sabuk dihitung memakai teorema Pythagoras terhadap selisih atau jumlah jari-jari.',
       },
-      numberedPoints: [
-        {
-          heading: 'Hubungan Sudut Pusat dan Sudut Keliling',
-          detail:
-            'Bila sudut pusat dan sudut keliling menghadap busur yang sama, maka besar Sudut Pusat = 2 × Sudut Keliling. Semua sudut keliling yang menghadap busur yang sama memiliki besar yang sama.',
-        },
-        {
-          heading: 'Sudut Keliling Menghadap Diameter & Segiempat Tali Busur',
-          detail:
-            'Sudut keliling yang menghadap diameter lingkaran selalu bernilai 90 derajat (siku-siku). Pada segiempat tali busur (keempat titik sudut berada pada keliling lingkaran), jumlah dua sudut yang berhadapan selalu 180 derajat.',
-        },
-        {
-          heading: 'Sifat Garis Singgung Lingkaran',
-          detail:
-            'Garis singgung lingkaran selalu tegak lurus (90 derajat) terhadap jari-jari lingkaran di titik singgungnya. Dua garis singgung dari satu titik di luar lingkaran memiliki panjang yang sama.',
-        },
-        {
-          heading: 'Garis Singgung Persekutuan Luar (GSPL)',
-          detail:
-            'Jika jarak kedua pusat lingkaran = d, jari-jari besar = R, dan jari-jari kecil = r, maka panjang garis singgung persekutuan luar dirumuskan: l = akar(d^2 - (R - r)^2).',
-        },
-        {
-          heading: 'Garis Singgung Persekutuan Dalam (GSPD)',
-          detail:
-            'Garis singgung persekutuan dalam memotong segmen penghubung kedua pusat dan dirumuskan: p = akar(d^2 - (R + r)^2), dengan syarat d > R + r.',
-        },
-        {
-          heading: 'Panjang Busur, Luas Juring, dan Persamaan Lingkaran Analitik',
-          detail:
-            'Panjang busur = (alpha/360) x 2*pi*r dan Luas juring = (alpha/360) x pi*r^2. Persamaan lingkaran berpusat (a,b) berjari-jari r adalah (x - a)^2 + (y - b)^2 = r^2 (khusus pusat (0,0): x^2 + y^2 = r^2).',
-        },
-      ],
-      companionNotes: [
-        'Trik Cepat Hitung SAS: Hafalkan tripel Pythagoras populer (3-4-5, 5-12-13, 8-15-17, 7-24-25) beserta kelipatannya (6-8-10, 9-12-15, 10-24-26) agar mencari GSPL/GSPD jauh lebih cepat dan akurat.',
-        'Ingat juga sifat segiempat tali busur: dua sudut yang saling berhadapan selalu berjumlah tepat 180 derajat.',
-      ],
       visualTables: [
         {
-          title: 'Kumpulan Teorema & Rumus Lingkaran Kelas XI',
-          headers: ['Konsep Lingkaran', 'Hubungan / Rumus Matematis', 'Keterangan'],
+          title: 'Matriks Unsur, Teorema Sudut & Persamaan Lingkaran',
+          headers: ['Konsep Lingkaran', 'Pengertian / Rumus Inti (1 Tarikan Napas)', 'Syarat / Sifat Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Sudut Pusat (alpha) & Keliling (beta)', 'alpha = 2 x beta', 'Menghadap busur yang sama'],
-            ['Segiempat Tali Busur ABCD', 'Sudut A + Sudut C = 180 derajat', 'Berlaku juga Sudut B + Sudut D = 180 derajat'],
-            ['GSPL (l)', 'l = akar(d^2 - (R - r)^2)', 'Jari-jari dikurangkan (R - r)'],
-            ['GSPD (p)', 'p = akar(d^2 - (R + r)^2)', 'Jari-jari dijumlahkan (R + r)'],
+            ['Busur & Juring', 'Busur = (α/360°)×2πr | Juring = (α/360°)×πr²', 'Sebanding dengan sudut pusat α; Tembereng = Juring - Segitiga.', 'Sudut 90° -> luas juring = 1/4 luas lingkaran.'],
+            ['Sudut Pusat vs Keliling', 'Sudut Pusat (α) = 2 × Sudut Keliling (β)', 'Menghadap busur yang sama; menghadap diameter = 90°.', 'Jika sudut keliling 35°, sudut pusatnya 70°.'],
+            ['Segiempat Tali Busur', 'Keempat titik sudut terletak di keliling lingkaran.', 'Jumlah dua sudut berhadapan = 180°.', 'Jika sudut P = 78°, sudut R (hadapannya) = 102°.'],
+            ['Garis Singgung Tunggal', 'Garis yang memotong lingkaran tepat di 1 titik.', 'Selalu tegak lurus (90°) terhadap jari-jari di titik singgung.', 'Dua garis singgung dari 1 titik luar sama panjang.'],
+            ['Persamaan Lingkaran', '(x - a)² + (y - b)² = r² | Pusat (0,0): x² + y² = r²', 'Pusat P(a, b) dan jari-jari r.', 'Pusat (2, -3) jari-jari 5 -> (x-2)²+(y+3)² = 25.'],
+          ],
+        },
+        {
+          title: 'Tabel Garis Singgung Persekutuan Luar (GSPL) & Dalam (GSPD) + Tripel Cepat',
+          headers: ['Jenis / Alat Bantu', 'Rumus Matematis', 'Operasi Jari-Jari', 'Tripel Pythagoras Cepat'],
+          rows: [
+            ['GSPL (Sabuk Terbuka)', 'l = akar(d² - (R - r)²)', 'Jari-jari DIKURANGI (R - r)', '3-4-5 (6-8-10, 9-12-15, 12-16-20)'],
+            ['GSPD (Sabuk Menyilang)', 'p = akar(d² - (R + r)²)', 'Jari-jari DIJUMLAHKAN (R + r)', '5-12-13 (10-24-26)'],
+            ['Mencari Jarak Pusat (d)', 'd = akar(l² + (R - r)²) atau akar(p² + (R + r)²)', 'Sisi miring (d) selalu paling panjang', '8-15-17 dan 7-24-25'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menghitung Panjang GSPL Dua Roda',
-          caseText:
-            'Dua lingkaran berpusat P dan Q berjarak d = 15 cm dengan jari-jari R = 11 cm dan r = 2 cm.',
-          sasKey:
-            'R - r = 11 - 2 = 9 cm. GSPL = akar(15^2 - 9^2) = akar(225 - 81) = akar(144) = 12 cm.',
+          heading: 'Sudut Pusat = 2 × Keliling',
+          detail: 'Jika menghadap busur sama, sudut pusat = 2× sudut keliling; sudut keliling menghadap diameter selalu 90°.',
         },
         {
-          title: 'Sudut Segiempat Tali Busur',
-          caseText:
-            'Pada segiempat tali busur PQRS, besar sudut P = 78 derajat.',
-          sasKey:
-            'Sudut R berhadapan dengan sudut P, sehingga sudut R = 180 - 78 = 102 derajat.',
+          heading: 'Segiempat Tali Busur',
+          detail: 'Pada segiempat tali busur ABCD, sudut A + sudut C = 180° dan sudut B + sudut D = 180°.',
+        },
+        {
+          heading: 'Panjang Busur & Luas Juring',
+          detail: 'Busur = (α/360°) × keliling (2πr); Juring = (α/360°) × luas (πr²).',
+        },
+        {
+          heading: 'Beda GSPL vs GSPD',
+          detail: 'GSPL mengurangkan jari-jari: akar(d² - (R - r)²); GSPD menjumlahkan jari-jari: akar(d² - (R + r)²).',
+        },
+        {
+          heading: 'Persamaan Lingkaran Analitik',
+          detail: 'Pusat (a,b) jari-jari r berbentuk (x - a)² + (y - b)² = r².',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2',
-      goldenRuleText:
-        'Sudut Pusat = 2 × Sudut Keliling. Berhadapan segiempat tali busur = 180°. Luar (GSPL) pakai (R - r)^2; Dalam (GSPD) pakai (R + r)^2.',
+      companionNotes: [
+        'Trik Hitung Cepat SAS: Cek tripel Pythagoras 3-4-5, 5-12-13, 8-15-17, 7-24-25 sebelum menghitung kuadrat besar.',
+        'Perhatikan jenis singgung: LUAR pakai selisih (R - r), DALAM pakai jumlah (R + r).',
+      ],
+      examples: [
+        {
+          title: 'Hitung Cepat GSPL',
+          caseText: 'd = 15 cm, R = 11 cm, r = 2 cm.',
+          sasKey: 'R - r = 9 cm. Tripel 9-12-15 -> GSPL = akar(15² - 9²) = 12 cm.',
+        },
+        {
+          title: 'Segiempat Tali Busur PQRS',
+          caseText: 'Besar sudut P = 78° pada segiempat tali busur PQRS.',
+          sasKey: 'Sudut R berhadapan dengan P = 180° - 78° = 102°.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 2',
+      goldenRuleText: 'Pusat = 2×Keliling | Berhadapan = 180° | GSPL pakai (R-r); GSPD pakai (R+r) | Pusat (a,b): (x-a)²+(y-b)²=r².',
     },
     {
       id: 'mat-bab-3',
@@ -181,102 +171,98 @@ export const matematikaSubject: Subject = {
       title: 'Statistika Lanjut: Diagram Pencar, Regresi Linear & Korelasi',
       illustrationId: 'mat-statistika-regresi',
       summary:
-        'Analisis data bivariat (dua variabel kuantitatif X dan Y) menggunakan diagram pencar (scatter plot), persamaan garis regresi linear metode kuadrat terkecil, serta koefisien korelasi Pearson (r) dan determinasi (r^2).',
+        'Analisis data bivariat X dan Y lewat diagram pencar (scatter plot), regresi linear metode kuadrat terkecil, interpolasi/ekstrapolasi, residu, serta korelasi Pearson r dan determinasi r².',
       readingPassage: {
-        title: 'Studi Data Bivariat: "Korelasi Suhu Air Tambak & Hasil Panen Bandeng Delta"',
+        title: 'Studi Bivariat: "Jam Belajar & Nilai Ujian serta Korelasi Produk"',
         source: 'Adaptasi Bab Statistika Regresi Matematika Kelas XI Kemendikbudristek',
         excerpt:
-          'Dalam Statistika Kelas XI Kurikulum Merdeka, siswa belajar menganalisis hubungan dua variabel kuantitatif (X = variabel bebas/independen, Y = variabel terikat/dependen) melalui diagram pencar (scatter plot), menentukan garis regresi y_topi = a + bx, serta menafsirkan koefisien korelasi r dan determinasi r^2 secara hati-hati tanpa menyamakan korelasi dengan sebab-akibat langsung.',
+          'Variabel bebas (X) diletakkan di sumbu mendatar dan variabel terikat (Y) di sumbu tegak. Persamaan regresi y_topi = a + bx selalu melewati titik pusat rata-rata (x_rata, y_rata). Nilai korelasi r menunjukkan arah dan kekuatan linear, namun korelasi tidak otomatis berarti sebab-akibat.',
       },
-      numberedPoints: [
-        {
-          heading: 'Variabel Bebas (X) dan Variabel Terikat (Y)',
-          detail:
-            'Dalam diagram pencar, sumbu horizontal (X) menempatkan variabel bebas/independen (faktor penyebab atau prediktor), sedangkan sumbu vertikal (Y) menempatkan variabel terikat/dependen (hasil yang diamati).',
-        },
-        {
-          heading: 'Membaca Arah Pola Diagram Pencar (Scatter Plot)',
-          detail:
-            'Korelasi positif terbentuk jika titik-titik data naik dari kiri bawah ke kanan atas (X naik, Y naik). Korelasi negatif jika titik turun dari kiri atas ke kanan bawah (X naik, Y turun). Jika tersebar acak, tidak ada korelasi linear.',
-        },
-        {
-          heading: 'Garis Regresi Linear (Metode Kuadrat Terkecil)',
-          detail:
-            'Persamaan garis terbaik (line of best fit) berbentuk y_topi = a + bx, di mana gradien b = SSxy / SSxx = [n·Sigma(xy) - Sigma(x)·Sigma(y)] / [n·Sigma(x^2) - (Sigma x)^2], dan konstanta a = y_rata - b·x_rata.',
-        },
-        {
-          heading: 'Interpretasi Gradien (b) & Prediksi (Interpolasi vs Ekstrapolasi)',
-          detail:
-            'Gradien b menunjukkan perubahan rata-rata nilai Y setiap kenaikan 1 satuan X. Prediksi nilai Y di dalam rentang data X disebut interpolasi (lebih akurat), sedangkan di luar rentang data disebut ekstrapolasi.',
-        },
-        {
-          heading: 'Koefisien Korelasi Pearson (r) & Koefisien Determinasi (r^2)',
-          detail:
-            'Nilai r berada pada selang -1 <= r <= 1. Mendekati +1 berarti korelasi positif sangat kuat; mendekati -1 korelasi negatif sangat kuat; mendekati 0 sangat lemah. Koefisien determinasi r^2 (dalam %) menyatakan proporsi variasi Y yang dijelaskan oleh X. Korelasi bukan berarti kausalitas langsung!',
-        },
-        {
-          heading: 'Rumus Pearson & Nilai Residu Model Regresi',
-          detail:
-            'Secara aljabar r = SSxy / akar(SSxx · SSyy) dan gradien b = SSxy / SSxx. Selisih nilai pengamatan aktual dengan prediksi garis disebut residu (e = y_aktual - y_topi); metode kuadrat terkecil meminimalkan jumlah kuadrat residu.',
-        },
-      ],
-      companionNotes: [
-        'Bekal Modul Pendamping Matematika IPS: Perhatikan sumbu diagram pencar—variabel penyebab/prediktor (misal lama belajar atau biaya promosi) diletakkan di sumbu mendatar X, sedangkan variabel hasil di sumbu tegak Y.',
-        'Selalu ingat: garis regresi linear selalu melalui titik rata-rata (x_rata, y_rata), dan tanda gradien b (+ atau -) selalu sama dengan tanda korelasi r.',
-      ],
       visualTables: [
         {
-          title: 'Panduan Interpretasi Koefisien Korelasi Pearson (r)',
-          headers: ['Rentang Nilai |r|', 'Tingkat Kekuatan Hubungan', 'Makna Arah Tanda (+/-)'],
+          title: 'Matriks Rumus Regresi Linear, Korelasi Pearson (r) & Determinasi (r²)',
+          headers: ['Komponen Statistika', 'Rumus Matematis Inti', 'Makna & Sifat Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['0,00 – 0,19', 'Sangat Lemah / Tidak Berkorelasi', 'Titik menyebar acak di grafik'],
-            ['0,20 – 0,39', 'Lemah', 'Pola garis mulai samar terlihat'],
-            ['0,40 – 0,59', 'Sedang', 'Titik cukup mengikuti tren linear'],
-            ['0,60 – 0,79', 'Kuat', 'Titik rapat di sekitar garis regresi'],
-            ['0,80 – 1,00', 'Sangat Kuat (1 = Sempurna)', 'Positif (+) searah; Negatif (-) berlawanan arah'],
+            ['Variabel X vs Y', 'X = Bebas (sumbu mendatar) | Y = Terikat (sumbu tegak)', 'X memengaruhi/memprediksi Y.', 'X = jam belajar, Y = skor ujian.'],
+            ['Gradien Regresi (b)', 'b = SSxy / SSxx = [nΣxy - (Σx)(Σy)] / [nΣx² - (Σx)²]', 'Perubahan rata-rata Y tiap X naik 1 satuan; tanda b = tanda r.', 'b = +6 artinya tiap +1 jam belajar, nilai naik 6 poin.'],
+            ['Konstanta (a)', 'a = y_rata - b · x_rata', 'Garis regresi WAJIB melalui titik (x_rata, y_rata).', 'Jika x_rata=5, y_rata=75, b=6 -> a = 45.'],
+            ['Interpolasi vs Ekstrapolasi', 'Prediksi memakai y_topi = a + bx', 'Interpolasi = di dalam rentang data (akurat); Ekstrapolasi = di luar.', 'Data X=2..8 lalu prediksi X=5 -> Interpolasi.'],
+            ['Residu (e)', 'e = y_aktual - y_topi (prediksi)', 'Kuadrat terkecil meminimalkan total kuadrat residu.', 'Aktual 80, prediksi 75 -> residu = +5.'],
+          ],
+        },
+        {
+          title: 'Tabel Interpretasi Koefisien Korelasi Pearson (r) & Determinasi (r²)',
+          headers: ['Nilai |r| / Rumus', 'Kategori Kekuatan', 'Pola Diagram Pencar (Scatter Plot)', 'Koefisien Determinasi r² (%)'],
+          rows: [
+            ['0,00 – 0,19', 'Sangat Lemah / Tak Berkorelasi', 'Titik menyebar acak tidak membentuk pola garis', '0% – 3,6% variasi Y dijelaskan X'],
+            ['0,20 – 0,59', 'Lemah hingga Sedang', 'Pola garis mulai terlihat namun titik masih renggang', '4% – 34,8% variasi Y dijelaskan X'],
+            ['0,60 – 0,79', 'Kuat', 'Titik berkumpul cukup rapat mengikuti garis tren', '36% – 62,4% variasi Y dijelaskan X'],
+            ['0,80 – 1,00', 'Sangat Kuat (1 = Sempurna)', 'r (+) naik kiri-bawah ke kanan-atas; r (-) turun', 'r = 0,8 -> r² = 0,64 = 64%'],
+            ['Rumus Pearson r', 'r = SSxy / akar(SSxx · SSyy)', 'Selang nilai mutlak: -1 <= r <= +1', 'Korelasi tinggi belum tentu sebab-akibat langsung'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Prediksi Menggunakan Persamaan Regresi',
-          caseText:
-            'Diperoleh persamaan regresi jam belajar (X) terhadap nilai ujian (Y) adalah y_topi = 45 + 6x.',
-          sasKey:
-            'Jika siswa belajar 5 jam (X = 5), prediksi nilai adalah 45 + 6(5) = 75. Gradien +6 artinya tiap tambah 1 jam belajar, nilai rata-rata naik 6 poin.',
+          heading: 'Sumbu Diagram Pencar',
+          detail: 'Sumbu X = variabel bebas (prediktor/penyebab); sumbu Y = variabel terikat (respons/hasil).',
         },
         {
-          title: 'Menghitung Koefisien Determinasi',
-          caseText:
-            'Diketahui koefisien korelasi antara biaya promosi dan penjualan adalah r = 0,8.',
-          sasKey:
-            'Koefisien determinasi r^2 = (0,8)^2 = 0,64 = 64%, artinya 64% variasi penjualan dapat dijelaskan oleh biaya promosi.',
+          heading: 'Arah Tren Diagram Pencar',
+          detail: 'Naik kiri-bawah ke kanan-atas = korelasi positif (+); turun kiri-atas ke kanan-bawah = korelasi negatif (-).',
+        },
+        {
+          heading: 'Titik Pusat & Gradien Regresi',
+          detail: 'Garis y_topi = a + bx selalu lewat (x_rata, y_rata), dengan tanda gradien b selalu sama dengan tanda r.',
+        },
+        {
+          heading: 'Interpolasi, Ekstrapolasi & Residu',
+          detail: 'Interpolasi (dalam rentang data) lebih akurat daripada ekstrapolasi (di luar rentang); residu = y_aktual - y_topi.',
+        },
+        {
+          heading: 'Rentang r dan Makna r²',
+          detail: '-1 <= r <= +1; determinasi r² menyatakan persentase pengaruh/penjelasan variasi X terhadap Y.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3',
-      goldenRuleText:
-        'Regresi: y_topi = a + bx dengan a = y_rata - b·x_rata (garis selalu lewat titik (x_rata, y_rata)). Rentang r: -1 <= r <= +1; Determinasi = r^2.',
+      companionNotes: [
+        'Trik cepat soal regresi: jika soal memberi y_topi = a + bx dan x_rata, langsung cari y_rata = a + b·x_rata.',
+        'Ingat batas nilai korelasi Pearson r adalah -1 sampai +1; nilai seperti r = 1,25 pasti mustahil.',
+      ],
+      examples: [
+        {
+          title: 'Prediksi Nilai Regresi',
+          caseText: 'Persamaan regresi y_topi = 45 + 6x untuk jam belajar X.',
+          sasKey: 'Untuk X = 5 jam -> y_topi = 45 + 6(5) = 75.',
+        },
+        {
+          title: 'Menghitung Determinasi r²',
+          caseText: 'Korelasi biaya iklan dan omzet r = 0,8.',
+          sasKey: 'Determinasi r² = (0,8)² = 0,64 = 64%.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 3',
+      goldenRuleText: 'y_topi = a + bx selalu lewat (x_rata, y_rata) | b = SSxy/SSxx | a = y_rata - b·x_rata | -1 <= r <= 1 | Determinasi = r².',
     },
   ],
   quickReviewPoints: [
-    'Syarat domain akar kuadrat f(x) = akar(g(x)) adalah g(x) >= 0; syarat penyebut pecahan adalah penyebut != 0.',
-    'Komposisi (f o g)(x) berarti menghitung g(x) terlebih dahulu lalu mensubstitusikannya ke fungsi f.',
-    'Invers fungsi pecahan f(x) = (ax + b)/(cx + d) adalah f^-1(x) = (-dx + b)/(cx - a).',
-    'Sudut pusat sama dengan dua kali sudut keliling bila menghadap busur yang sama; sudut menghadap diameter = 90 derajat.',
-    'Panjang GSPL memakai selisih jari-jari (R - r), sedangkan GSPD memakai jumlah jari-jari (R + r).',
-    'Garis regresi linear selalu melewati titik rata-rata (x_rata, y_rata) dan koefisien korelasi r berada pada [-1, 1].',
+    'Syarat domain real: penyebut != 0, isi akar kuadrat >= 0; fungsi punya invers hanya jika bijektif.',
+    'Komposisi (f o g)(x) = f(g(x)) [dari kanan ke kiri]; (f o g)^-1 = g^-1 o f^-1.',
+    'Invers pecahan f(x) = (ax+b)/(cx+d) adalah (-dx+b)/(cx-a).',
+    'Sudut Pusat = 2 × Sudut Keliling (busur sama); sudut menghadap diameter = 90°; hadapan segiempat tali busur = 180°.',
+    'GSPL = akar(d² - (R - r)²); GSPD = akar(d² - (R + r)²); Persamaan lingkaran = (x-a)² + (y-b)² = r².',
+    'Regresi y_topi = a + bx selalu lewat (x_rata, y_rata); tanda b = tanda r; determinasi = r².',
   ],
   coreRules: [
-    { title: 'Invers Komposisi', formula: '(f o g)^-1(x) = (g^-1 o f^-1)(x)' },
-    { title: 'GSPL vs GSPD', formula: 'l = akar(d^2 - (R-r)^2) | p = akar(d^2 - (R+r)^2)' },
-    { title: 'Segiempat Tali Busur', formula: 'Sudut Berhadapan Jumlah = 180 derajat' },
-    { title: 'Regresi & Determinasi', formula: 'y_topi = a + bx; a = y_rata - b*x_rata; R^2 = r^2' },
+    { title: 'Invers Pecahan & Komposisi', formula: '(-dx+b)/(cx-a) | (f o g)^-1(x) = (g^-1 o f^-1)(x)' },
+    { title: 'GSPL vs GSPD', formula: 'Luar: akar(d^2 - (R-r)^2) | Dalam: akar(d^2 - (R+r)^2)' },
+    { title: 'Sudut & Lingkaran', formula: 'Pusat = 2×Keliling | Berhadapan = 180° | (x-a)^2+(y-b)^2=r^2' },
+    { title: 'Regresi & Pearson', formula: 'a = y_rata - b·x_rata | r = SSxy/akar(SSxx·SSyy) | R^2 = r^2' },
   ],
   sasTips: [
-    'Gunakan tripel Pythagoras (3-4-5, 5-12-13, 8-15-17, 7-24-25) dan kelipatannya untuk menghitung cepat GSPL dan GSPD tanpa kalkulator.',
-    'Saat mencari nilai (f o g)^-1(k), lebih cepat memakai sifat f(g(x)) = k atau mencari invers per langkah daripada menyusun aljabar panjang.',
-    'Ingat bahwa gradien regresi (b) bertanda sama dengan koefisien korelasi (r): jika b negatif, maka r juga negatif.',
-    'Periksa apakah garis singgung menanyakan persekutuan LUAR (kurangi jari-jari) atau DALAM (jumlahkan jari-jari).',
+    'Hafalkan tripel Pythagoras (3-4-5, 5-12-13, 8-15-17, 7-24-25) untuk mempercepat hitungan GSPL dan GSPD.',
+    'Cek apakah soal menanyakan garis singgung LUAR (R - r) atau DALAM (R + r) sebelum memasukkan angka.',
+    'Untuk soal (f o g)^-1(k), langsung balik step: cari f^-1(k) lalu masukkan ke g^-1.',
+    'Ingat gradien regresi b bertanda sama dengan korelasi r, dan garis regresi pasti lewat titik rata-rata (x_rata, y_rata).',
   ],
   officialSources: [
     {

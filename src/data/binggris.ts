@@ -19,78 +19,75 @@ export const binggrisSubject: Subject = {
       title: 'Digital Literacies and My Identities (Analytical Exposition)',
       illustrationId: 'binggris-digital-literacy',
       summary:
-        'Unit 1 membahas identitas digital pelajar, etika berkomunikasi di media sosial, verifikasi fakta daring, serta struktur kebahasaan teks Analytical Exposition untuk menyampaikan argumen logis.',
+        'Unit 1 integrates Analytical Exposition essays, digital footprint etiquette, Subject Questions, Transitional Words, and polite opinion/offer expressions.',
       readingPassage: {
-        title: 'Unit 1 Reading Excerpt: "Why Digital Etiquette Matters for High School Students"',
-        source: 'Adapted from English for Change Grade XI (Puji Astuti, dkk. — Kemendikbudristek)',
+        title: 'Unit 1 Excerpt: "Why Digital Etiquette Matters for High School Students"',
+        source: 'Adapted from English for Change Grade XI (Puji Astuti, dkk.)',
         excerpt:
-          'In the era of rapid social media sharing, students actively construct their digital identities every day. Firstly, polite communication online prevents cyberbullying and preserves mutual respect among classmates. Secondly, checking sources before reposting news builds digital trustworthiness. In conclusion, practicing responsible digital etiquette is essential for every young citizen.',
+          'Students construct digital identities daily on social media. Firstly, polite interaction prevents cyberbullying and preserves mutual respect. Secondly, verifying sources builds trustworthiness. In conclusion, practicing responsible digital etiquette is essential for young citizens.',
       },
-      numberedPoints: [
-        {
-          heading: 'Social Function of Analytical Exposition',
-          detail:
-            'Analytical Exposition bertujuan meyakinkan pembaca (persuade the readers) bahwa suatu topik atau fenomena digital penting diperhatikan melalui argumen logis tanpa ajakan paksa (berbeda dari Hortatory).',
-        },
-        {
-          heading: 'Generic Structure: Thesis – Arguments – Reiteration',
-          detail:
-            '1) Thesis: memperkenalkan topik dan sudut pandang penulis. 2) Arguments: menyajikan rangkaian alasan dan bukti pendukung (firstly, secondly, furthermore). 3) Reiteration: menegaskan kembali tesis di akhir teks (therefore, in conclusion).',
-        },
-        {
-          heading: 'Language Features of Analytical Exposition',
-          detail:
-            'Menggunakan Simple Present Tense (fakta/kebenaran umum), internal conjunctions (firstly, moreover, in addition), causal conjunctions (because, therefore, consequently), serta mental/relational verbs (believe, think, is, are).',
-        },
-        {
-          heading: 'Digital Footprint & Digital Etiquette (Netiquette)',
-          detail:
-            'Jejak digital (digital footprint) bersifat permanen. Pelajar wajib menjaga privasi data, menghindari cyberbullying, menghargai hak cipta (copyright), dan memverifikasi informasi (fact-checking) sebelum membagikan unggahan.',
-        },
-        {
-          heading: 'Expressing Opinions Respectfully',
-          detail:
-            'Ungkapan menyatakan pendapat dalam diskusi: "In my opinion...", "From my perspective...", "I strongly believe that...", dan ungkapan menyetujui/menyanggah secara santun: "I see your point, however..."',
-        },
-        {
-          heading: 'Suggestions and Offers (Memberi Saran & Tawaran)',
-          detail:
-            'Memberi saran memakai: "Why don\'t you + V1?", "How about + V-ing?", "You had better + V1". Memberi tawaran memakai: "Would you like me to + V1?", "Shall I + V1?", "May I help you...?" beserta respons menerima ("Thank you, that would be helpful") atau menolak halus ("No, thank you, I can manage").',
-        },
-      ],
-      companionNotes: [
-        'Modul Pendamping Sidoarjo: Siswa SMA di Sidoarjo sering berdiskusi dalam bahasa Inggris mengenai etika bermedia sosial saat mengomentari berita lokal Delta Brantas, promosi UMKM Batik Tulis Jetis, maupun review tempat wisata Lumpur Porong secara objektif dan bebas hoaks.',
-        'Tips Penguasaan Kosa Kata: Bedakan "opinion/stance" (Thesis), "evidence/data" (Arguments), dan "restatement" (Reiteration) agar tidak tertukar dengan Recommendation pada teks Hortatory.',
-      ],
       visualTables: [
         {
-          title: 'Generic Structure & Language Features: Analytical vs Hortatory Exposition',
-          headers: ['Text Type', 'Social Function', 'Final Paragraph', 'Key Markers'],
+          title: 'Master Table Unit 1: Analytical Exposition & Digital Literacy',
+          headers: ['Concept', 'Core Meaning (1 Breath)', 'Structure / Rule', 'Exam Clue / Sample'],
           rows: [
-            ['Analytical Exposition', 'Persuade that an issue is important', 'Reiteration (restating thesis)', 'Simple Present, Firstly, Therefore, In conclusion'],
-            ['Hortatory Exposition', 'Persuade readers to do or not do something', 'Recommendation (should / ought to)', 'Simple Present, Modal should/must, Imperative sense'],
+            ['Analytical Exposition', 'Essay persuading readers an issue is important.', 'Thesis -> Arguments -> Reiteration (restatement).', 'Ends with "In conclusion / Therefore" without "should".'],
+            ['Hortatory Exposition (Compare)', 'Essay persuading readers to act/not act.', 'Thesis -> Arguments -> Recommendation.', 'Ends with modal "should / ought to / must".'],
+            ['Digital Footprint & Netiquette', 'Permanent online trace & polite online conduct.', 'Verify news (fact-check), use 2FA, respect copyright.', 'Check official portals before reposting school rumors.'],
+            ['Agreeing & Disagreeing', 'Expressing opinions politely in discussion.', 'Agree: "I couldn’t agree more"; Disagree: "I see your point, however..."', 'Avoid rude remarks when debating digital ethics.'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 1: Subject Questions, Transitional Words & Suggestions',
+          headers: ['Grammar Item', 'Formula / Pattern', 'Key Function', 'Sample Sentence'],
+          rows: [
+            ['Subject Questions', 'Who / What + Verb (NO do/does/did)', 'Asks who/what performs the action', 'Who manages the school privacy campaign?'],
+            ['Transitional Sequence Words', 'Firstly, Secondly, Moreover, Furthermore, In conclusion', 'Connects logical arguments in sequence', 'Firstly, check the URL; moreover, verify the author.'],
+            ['Suggestions', 'Why don’t you + V1? / How about + V-ing? / had better + V1', 'Giving practical advice politely', 'How about enabling two-factor authentication?'],
+            ['Offers', 'Would you like me to + V1? / Shall I + V1?', 'Offering help + polite acceptance/refusal', 'Shall I help you verify that news source?'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Identifying Reiteration in an Essay',
-          caseText:
-            '"In conclusion, verifying online news protects students from misinformation and builds a responsible digital community."',
-          sasKey:
-            'Kalimat penutup yang merangkum kembali pendapat awal tanpa kata "should/must" adalah Reiteration pada Analytical Exposition.',
+          heading: 'Analytical Exposition Structure',
+          detail: 'Thesis (writer stance) -> Arguments (reasons + evidence) -> Reiteration (restating thesis without giving commands).',
         },
         {
-          title: 'Protecting Digital Identity',
-          caseText:
-            'Mengaktifkan two-factor authentication (2FA) dan tidak mengunggah kartu identitas di akun publik.',
-          sasKey:
-            'Langkah praktis menjaga keamanan akun dan jejak digital dalam materi Digital Literacies.',
+          heading: 'Subject Questions Rule',
+          detail: 'When "Who" or "What" is the subject, place the conjugated verb directly after it without auxiliary "do/does/did".',
+        },
+        {
+          heading: 'Transitional & Causal Markers',
+          detail: 'Use "firstly, moreover, in addition" to order points and "therefore, because, consequently" to show reasoning.',
+        },
+        {
+          heading: 'Digital Identity Safety',
+          detail: 'Never post personal IDs publicly, activate 2FA, cite sources properly, and avoid cyberbullying.',
+        },
+        {
+          heading: 'Expressing Opinions & Offers',
+          detail: 'State views via "From my perspective..." and soften disagreement using "I respect your view, yet...".',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Unit 1',
-      goldenRuleText:
-        'Analytical Exposition = Thesis + Arguments + Reiteration (menegaskan opini). Fokus tata bahasa: Simple Present Tense & Causal Conjunctions.',
+      companionNotes: [
+        'Konteks Sidoarjo: Siswa membahas literasi digital saat mempromosikan UMKM Batik Tulis Jetis maupun memeriksa validitas berita lokal.',
+        'Pembeda cepat SAS: Analytical berakhir di Reiteration (penegasan); Hortatory berakhir di Recommendation (saran pakai should/ought to).',
+      ],
+      examples: [
+        {
+          title: 'Spotting Reiteration',
+          caseText: '"In conclusion, checking facts protects students from digital misinformation."',
+          sasKey: 'Restates thesis without modal "should/must" -> Reiteration in Analytical Exposition.',
+        },
+        {
+          title: 'Forming Subject Questions',
+          caseText: 'Question asking for the subject of "Nia reports the fake account."',
+          sasKey: 'Correct form: "Who reports the fake account?" (No "does").',
+        },
+      ],
+      goldenRuleTitle: 'Unit 1 Golden Rule',
+      goldenRuleText: 'Analytical = Thesis + Arguments + Reiteration | Subject Question = Who/What + Verb (no do/does) | Suggestion: How about + V-ing.',
     },
     {
       id: 'binggris-bab-2',
@@ -98,80 +95,75 @@ export const binggrisSubject: Subject = {
       title: 'Love Your Environment (Descriptive, Procedural & Eco-Awareness)',
       illustrationId: 'binggris-love-environment',
       summary:
-        'Unit 2 memadukan teks deskriptif kondisi lingkungan dan teks prosedur (mengelola sampah, daur ulang, hemat energi) dengan penggunaan Noun Phrase, Imperative Verbs, dan Sequence Connectors.',
+        'Unit 2 covers environmental Descriptive and Procedure texts using Noun Phrases, Imperatives, Passive Voice, Degrees of Comparison, and Cause-Effect.',
       readingPassage: {
-        title: 'Unit 2 Reading Excerpt: "How to Make Eco-Bricks from Plastic Bottle Waste"',
-        source: 'Adapted from English for Change Grade XI Unit 2 (Love Your Environment)',
+        title: 'Unit 2 Excerpt: "How to Make Eco-Bricks from Plastic Waste"',
+        source: 'Adapted from English for Change Grade XI Unit 2',
         excerpt:
-          'Plastic packaging waste often clogs local drainage channels due to careless disposal. To turn waste into useful building blocks, first collect clean, dry plastic bottles and non-recyclable wrappers. Next, cut the wrappers into small pieces and press them tightly inside the bottle using a wooden stick. Finally, seal the cap securely once the bottle feels rock-solid.',
+          'Plastic waste clogs drainage channels because of careless disposal. First, collect clean, dry plastic bottles and wrappers. Next, cut wrappers into small pieces and press them tightly using a wooden stick. Finally, seal the cap securely once the bottle feels rock-solid.',
       },
-      numberedPoints: [
-        {
-          heading: 'Descriptive Text for Environmental Issues',
-          detail:
-            'Descriptive Text terdiri atas Identification (pengenalan objek/lokasi) dan Description (rincian ciri, warna, ukuran, kondisi lingkungan) menggunakan Simple Present Tense dan vivid adjectives.',
-        },
-        {
-          heading: 'Procedure Text for Eco-Friendly Actions',
-          detail:
-            'Procedure Text memaparkan langkah terurut mencapai tujuan (misal membuat kompos atau ecobrick): Goal/Aim -> Materials/Tools -> Steps. Menggunakan imperative verbs (separate, wash, press, dry) dan sequence words (first, next, then, finally).',
-        },
-        {
-          heading: 'Expanded Noun Phrases',
-          detail:
-            'Frasa nomina deskriptif memperkaya teks lingkungan, seperti "clean plastic bottles", "overflowing coastal waste", atau "renewable solar energy".',
-        },
-        {
-          heading: '3R Principle (Reduce, Reuse, Recycle)',
-          detail:
-            'Reduce mengurangi pemakaian plastik sekali pakai; Reuse memakai ulang wadah yang masih layak; Recycle mengolah kembali limbah menjadi produk baru bernilai guna.',
-        },
-        {
-          heading: 'Cause-Effect Connectors for Climate Action',
-          detail:
-            'Menghubungkan perilaku manusia dan dampak ekologis memakai "due to", "because of" (diikuti noun phrase), serta "because", "as a result" (diikuti klausa lengkap).',
-        },
-        {
-          heading: 'Passive Voice & Degrees of Comparison in Environmental Texts',
-          detail:
-            'Kalimat pasif menekankan objek/tindakan: Simple Present Passive (am/is/are + V3, misal "Plastic waste is sorted by students"), Simple Past Passive (was/were + V3), dan Modal Passive (should/must + be + V3). Perbandingan dampak lingkungan memakai Comparative (-er/more) dan Superlative (-est/the most).',
-        },
-      ],
-      companionNotes: [
-        'Keterkaitan Lingkungan Sidoarjo (Sekolah Adiwiyata): Banyak SMAN di Sidoarjo menerapkan program 3R (ecobrick, kompos daun sekolah, pemilahan sampah kantin) sebagai wujud nyata materi Unit 2 Love Your Environment.',
-        'Ingat kaidah tata bahasa sasaran ujian: "because + Subject + Verb", sedangkan "because of / due to + Noun Phrase".',
-      ],
       visualTables: [
         {
-          title: 'Grammar Focus: Procedural Imperatives & Cause-Effect Connectors',
-          headers: ['Feature', 'Rule / Pattern', 'Environmental Example'],
+          title: 'Master Table Unit 2: Descriptive, Procedure & 3R Eco-Actions',
+          headers: ['Text / Concept', 'Core Meaning (1 Breath)', 'Structure / Features', 'Exam Clue / Sample'],
           rows: [
-            ['Imperative Verb', 'Base verb (V1) at sentence start', 'Separate organic waste from plastic containers.'],
-            ['Sequence Adverb', 'Order of steps', 'First, rinse the bottle; next, dry it completely; finally, fill it tightly.'],
-            ['Because vs Because of', 'Because + Clause; Because of + Noun Phrase', 'Rivers flood because people litter. / Rivers flood because of plastic litter.'],
-            ['Noun Phrase', 'Modifier + Head Noun', 'biodegradable organic kitchen waste'],
+            ['Descriptive Text', 'Describes a specific place, object, or issue.', 'Identification -> Description (Simple Present + adjectives).', 'Portrays polluted riverbanks or green Adiwiyata yard.'],
+            ['Procedure Text', 'Shows step-by-step actions to achieve a goal.', 'Goal -> Materials/Tools -> Steps (Imperative V1 + sequence).', '"How to Make Organic Compost": First, wash; next, mix.'],
+            ['3R Principle', 'Reduce (cut use), Reuse (use again), Recycle (reprocess).', 'Practical waste hierarchy for schools and homes.', 'Making eco-bricks from wrappers = Recycle/Reuse.'],
+            ['Expanded Noun Phrase', 'Modifier(s) + Head Noun describing details.', 'Opinion/Size/Condition/Material + Noun.', '"clean dry plastic bottles" / "biodegradable kitchen waste".'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 2: Cause-Effect, Passive Voice & Comparison',
+          headers: ['Grammar Feature', 'Exact Formula', 'Key Trap to Watch', 'Correct Example'],
+          rows: [
+            ['Because vs Because of', 'because + Clause (S+V) | because of / due to + Noun Phrase', 'Never put Verb phrase directly after "due to"', 'Floods happen because people litter / due to plastic litter.'],
+            ['Simple Present Passive', 'S + am/is/are + V3 (+ by Agent)', 'Use V3 past participle, not V1', 'Organic waste is sorted by students every Friday.'],
+            ['Simple Past & Modal Passive', 'S + was/were + V3 | S + should/must + be + V3', 'Always insert "be" after modal', 'Plastic bottles must be rinsed before pressing.'],
+            ['Degrees of Comparison', 'Adj-er / more + Adj (Comp) | Adj-est / most + Adj (Super)', 'One-syllable uses -er/-est; long adjectives more/most', 'Glass jars are cleaner and more durable than thin bags.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Distinguishing "Because" and "Because of"',
-          caseText:
-            '"Marine animals suffer because of microplastic pollution in the ocean."',
-          sasKey:
-            '"Microplastic pollution in the ocean" adalah Noun Phrase (tanpa kata kerja), sehingga wajib menggunakan "because of" atau "due to".',
+          heading: 'Descriptive vs Procedure',
+          detail: 'Descriptive describes qualities (Identification-Description); Procedure guides actions (Goal-Materials-Steps with imperative verbs).',
         },
         {
-          title: 'Goal of Eco-Procedure Text',
-          caseText:
-            '"How to Turn Kitchen Scraps into Organic Compost at Home."',
-          sasKey:
-            'Judul berpola "How to..." dan daftar bahan + langkah-langkah menandai Procedure Text.',
+          heading: 'Imperatives & Sequence Words',
+          detail: 'Start steps with base verb V1 ("Separate, press, seal") ordered by "first, next, then, finally".',
+        },
+        {
+          heading: 'Because vs Because of / Due to',
+          detail: '"Because" takes a complete clause (S+V); "because of" and "due to" take a Noun Phrase.',
+        },
+        {
+          heading: 'Passive Voice Rules',
+          detail: 'Present Passive = am/is/are + V3; Past Passive = was/were + V3; Modal Passive = modal + be + V3.',
+        },
+        {
+          heading: 'Degrees of Comparison',
+          detail: 'Compare two impacts with "-er / more ... than", and peak level with "the -est / the most ...".',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Unit 2',
-      goldenRuleText:
-        'Procedure Text = Goal + Materials + Steps (Imperative V1 + Sequence words). "Because" + S+V; "Because of / Due to" + Noun Phrase.',
+      companionNotes: [
+        'Program Adiwiyata Sidoarjo: Sekolah menerapkan pemilahan sampah kantin, biopori, dan kompos organik selaras dengan teks Unit 2.',
+        'Periksa selalu kata setelah rumpang pada soal "because vs because of": ada kata kerja -> "because"; hanya benda -> "because of/due to".',
+      ],
+      examples: [
+        {
+          title: 'Choosing "Because of" Correctly',
+          caseText: '"Coastal habitats suffer ___ microplastic pollution."',
+          sasKey: '"Microplastic pollution" is a Noun Phrase (no verb) -> use "because of" or "due to".',
+        },
+        {
+          title: 'Active to Passive Transformation',
+          caseText: 'Active: "Students recycle old paper."',
+          sasKey: 'Present Passive: "Old paper is recycled by students."',
+        },
+      ],
+      goldenRuleTitle: 'Unit 2 Golden Rule',
+      goldenRuleText: 'Procedure = Goal + Materials + Steps (V1) | Because + S+V; Due to + NP | Passive = to be / modal be + V3.',
     },
     {
       id: 'binggris-bab-3',
@@ -179,101 +171,96 @@ export const binggrisSubject: Subject = {
       title: 'Healthy Life for a Healthy Future (Hortatory Exposition)',
       illustrationId: 'binggris-healthy-life',
       summary:
-        'Unit 3 membahas pola hidup sehat fisik dan mental remaja (nutrisi seimbang, tidur cukup, olahraga, manajemen stres) melalui teks Hortatory Exposition yang ditutup dengan saran/rekomendasi.',
+        'Unit 3 examines teen physical-mental health through Hortatory Exposition (ending in Recommendation), Conditional Type 1 & 2, and Formal Invitations.',
       readingPassage: {
-        title: 'Unit 3 Reading Excerpt: "Why Teenagers Should Maintain Balanced Nutrition and Sleep"',
-        source: 'Adapted from English for Change Grade XI Unit 3 (Healthy Life for a Healthy Future)',
+        title: 'Unit 3 Excerpt: "Why Teens Should Maintain Balanced Nutrition and Sleep"',
+        source: 'Adapted from English for Change Grade XI Unit 3',
         excerpt:
-          'Many high school students skip breakfast and stay awake past midnight scrolling on smartphones. If adolescents keep this sedentary routine, their concentration and immunity will decline sharply. Therefore, students should prioritize nutrient-rich meals, drink sufficient water, and switch off screens before sleeping.',
+          'Many teenagers skip breakfast and scroll phones past midnight. If students continue this sedentary habit, their concentration will drop sharply. Therefore, adolescents should choose nutrient-rich meals, stay hydrated, and switch off screens before bed.',
       },
-      numberedPoints: [
-        {
-          heading: 'Social Function of Hortatory Exposition',
-          detail:
-            'Hortatory Exposition bertujuan membujuk pembaca agar melakukan atau tidak melakukan suatu tindakan nyata demi kebaikan bersama, misalnya rutin sarapan sehat dan mengurangi minuman tinggi gula.',
-        },
-        {
-          heading: 'Generic Structure: Thesis – Arguments – Recommendation',
-          detail:
-            '1) Thesis: pengenalan isu kesehatan. 2) Arguments: alasan logis dan data kesehatan. 3) Recommendation: ajakan atau saran praktis bagi pembaca di bagian akhir.',
-        },
-        {
-          heading: 'Modal Verbs of Recommendation & Obligation',
-          detail:
-            'Hortatory Exposition ditandai penggunaan modal "should", "ought to", "must", "had better", serta ekspresi "It is strongly recommended that..." atau "We had better..."',
-        },
-        {
-          heading: 'Mental Health & Sleep Hygiene Vocabulary',
-          detail:
-            'Kosakata penting Unit 3 antara lain: "balanced diet", "mental well-being", "screen time", "sedentary lifestyle", "adequate sleep", dan "hydration".',
-        },
-        {
-          heading: 'Conditional Sentence Type 1 for Health Consequences',
-          detail:
-            'Menjelaskan akibat nyata yang mungkin terjadi di masa depan: If + Simple Present, S + will/can/should + V1 (contoh: "If teenagers sleep eight hours nightly, they will concentrate better at school.").',
-        },
-        {
-          heading: 'Conditional Type 2 & Formal Invitation Structure (Pengayaan SAS)',
-          detail:
-            'Conditional Type 2 untuk pengandaian kini/saran imajinatif berpola: If + Simple Past (were/V2), S + would + V1 (contoh: "If students slept earlier, they would feel fresher"). Pada soal teks fungsional, Formal Invitation memuat Invitee, Body (Occasion, Day/Date, Time, Venue), RSVP, dan Inviter.',
-        },
-      ],
-      companionNotes: [
-        'Fokus Ujian SAS B. Inggris Kelas XI: Identifikasi kata modal "should / ought to / had better" di paragraf terakhir sebagai penanda Recommendation pada Hortatory Exposition.',
-        'Perhatikan Conditional Type 1: jangan memakai "will" di dalam anak kalimat "If...", melainkan pada klausa akibat (main clause).',
-      ],
       visualTables: [
         {
-          title: 'Key Vocabulary & Grammar Structures for Healthy Life (Unit 3)',
-          headers: ['Concept', 'Target Pattern / Term', 'Sample Sentence'],
+          title: 'Master Table Unit 3: Hortatory Exposition & Healthy Life Terms',
+          headers: ['Concept / Term', 'Core Meaning (1 Breath)', 'Markers / Elements', 'Exam Clue / Sample'],
           rows: [
-            ['Recommendation', 'should / ought to + V1', 'Students should limit sugary drinks during school breaks.'],
-            ['Sedentary Lifestyle', 'Inactive daily routine', 'Sitting too long without stretching harms posture and blood flow.'],
-            ['Conditional Type 1', 'If + Present, will + V1', 'If you exercise regularly, your stamina will improve significantly.'],
-            ['Mental Well-being', 'Emotional balance', 'Taking breaks from social media supports teenage mental well-being.'],
+            ['Hortatory Exposition', 'Persuades readers to take or avoid an action.', 'Thesis -> Arguments -> Recommendation.', 'Final paragraph uses "should / ought to / must".'],
+            ['Balanced Diet & Hydration', 'Proportionate nutrients + adequate water daily.', 'Carbs, protein, fiber, vitamins, low sugar.', 'Eating whole foods prevents afternoon fatigue.'],
+            ['Sedentary Lifestyle', 'Routine with too much sitting and low activity.', 'Long screen time, lack of daily exercise.', 'Needs regular stretching and active breaks.'],
+            ['Sleep Hygiene & Mental Well-being', 'Healthy sleep habits + balanced emotional state.', 'Adequate sleep (7–9 hrs), screen-free bedtime.', 'Switching off phones early improves mood & focus.'],
+          ],
+        },
+        {
+          title: 'Grammar Matrix Unit 3: Conditionals (Type 1 & 2) & Formal Invitation',
+          headers: ['Structure', 'Exact Formula / Parts', 'Meaning / Usage', 'Sample Sentence / Layout'],
+          rows: [
+            ['Conditional Type 1', 'If + S + V1(s/es), S + will/can/should + V1', 'Real possible future result', 'If teens sleep well, they will focus better.'],
+            ['Conditional Type 2', 'If + S + V2 / were, S + would/could + V1', 'Unreal present / polite advice', 'If students slept earlier, they would feel fresher.'],
+            ['Modals of Advice', 'S + should / ought to / had better + V1', 'Signal for Hortatory Recommendation', 'We had better limit sugary bottled drinks.'],
+            ['Formal Invitation', 'Invitee -> Body (Occasion, Day/Date, Time, Venue) -> RSVP -> Inviter', 'Polite official event request', '"You are cordially invited to Health Seminar (RSVP: 081...)"'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Spotting Hortatory Recommendation',
-          caseText:
-            '"Therefore, teenagers ought to switch off digital screens 45 minutes before bedtime to ensure deep sleep."',
-          sasKey:
-            'Kehadiran "ought to" sebagai ajakan tindakan di akhir esai menjadi ciri khas bagian Recommendation pada Hortatory Exposition.',
+          heading: 'Hortatory Exposition Purpose',
+          detail: 'Membujuk pembaca bertindak lewat urutan Thesis -> Arguments -> Recommendation (memakai should, ought to, had better, must).',
         },
         {
-          title: 'Applying Conditional Type 1',
-          caseText:
-            '"If Nia drinks enough water every day, she will stay focused during afternoon classes."',
-          sasKey:
-            'Klausa syarat memakai Present Simple ("drinks"), sedangkan klausa utama memakai "will stay".',
+          heading: 'Conditional Type 1 (Real Future)',
+          detail: 'If-clause memakai Present Simple (jangan pakai "will" setelah "if"); main clause memakai will/can + V1.',
+        },
+        {
+          heading: 'Conditional Type 2 (Unreal Present)',
+          detail: 'If-clause memakai Past Simple (V2 atau "were" untuk semua subjek); main clause memakai would/could + V1.',
+        },
+        {
+          heading: 'Health Literacy Vocabulary',
+          detail: 'Pahami arti "sedentary lifestyle", "balanced diet", "adequate sleep", "hydration", dan "mental well-being".',
+        },
+        {
+          heading: 'Formal Invitation Parts',
+          detail: 'Wajib memuat Invitee (penerima), Occasion (acara), Day/Date, Time, Venue, RSVP (konfirmasi), dan Inviter (pengundang).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Unit 3',
-      goldenRuleText:
-        'Hortatory = Thesis + Arguments + Recommendation (should / ought to / must). Conditional Type 1: If + Present, S + will + V1.',
+      companionNotes: [
+        'Trik SAS Kelas XI: Pada soal menentukan Recommendation, cari paragraf penutup bermodal "should / ought to / must / recommended".',
+        'Jangan lupa RSVP = "Répondez s’il vous plaît" (permohonan konfirmasi kehadiran pada Formal Invitation).',
+      ],
+      examples: [
+        {
+          title: 'Spotting Recommendation Paragraph',
+          caseText: '"Therefore, teenagers ought to switch off screens 45 minutes before sleeping."',
+          sasKey: 'Modals "ought to" di paragraf akhir menandai Recommendation pada Hortatory Exposition.',
+        },
+        {
+          title: 'Applying Conditional Type 1 vs 2',
+          caseText: 'Type 1: "If Nia drinks water, she will stay fresh." | Type 2: "If Nia were taller, she would join."',
+          sasKey: 'Type 1 = V1 + will; Type 2 = V2/were + would.',
+        },
+      ],
+      goldenRuleTitle: 'Unit 3 Golden Rule',
+      goldenRuleText: 'Hortatory = Thesis + Arguments + Recommendation (should) | Type 1: If + V1, will + V1 | Type 2: If + V2/were, would + V1.',
     },
   ],
   quickReviewPoints: [
-    'Analytical Exposition ends with Reiteration (restating the thesis); Hortatory Exposition ends with Recommendation (advice/action).',
-    'Both Exposition genres primarily use Simple Present Tense, mental verbs, and causal/internal conjunctions.',
-    'Because + Subject + Verb (clause); Because of / Due to + Noun Phrase.',
-    'Procedure Text uses imperative verbs (V1) and sequence connectors (first, next, then, finally).',
-    'Digital Literacy emphasizes fact-checking, protecting personal privacy, and maintaining a positive digital footprint.',
-    'Conditional Sentence Type 1 expresses realistic future outcomes: If + Present Simple, S + will + V1.',
+    'Analytical Exposition ends with Reiteration (restatement); Hortatory Exposition ends with Recommendation (should/ought to).',
+    'Subject Questions use "Who/What + Verb" directly without auxiliary do/does/did.',
+    'Because + Clause (S+V) | Because of / Due to + Noun Phrase.',
+    'Passive Voice always requires to be / modal be + V3 (Past Participle).',
+    'Conditional Type 1: If + Present, will + V1 | Type 2: If + V2/were, would + V1.',
+    'Formal Invitation must state Invitee, Occasion, Date, Time, Venue, RSVP, and Inviter.',
   ],
   coreRules: [
     { title: 'Analytical vs Hortatory', formula: 'Analytical -> Reiteration | Hortatory -> Recommendation (should)' },
-    { title: 'Cause & Effect', formula: 'because + Clause (S+V) | because of / due to + Noun Phrase' },
-    { title: 'Conditional Type 1', formula: 'If + S + V1(s/es), S + will/can + V1' },
-    { title: 'Procedure Imperative', formula: 'Sequence adverb + Base Verb (V1) + Object' },
+    { title: 'Cause & Passive', formula: 'due to + NP | Passive = am/is/are/was/were/modal be + V3' },
+    { title: 'Conditionals 1 & 2', formula: 'Type 1: If + V1, will + V1 | Type 2: If + V2/were, would + V1' },
+    { title: 'Subject Questions', formula: 'Who/What + Main Verb (NO do/does/did)' },
   ],
   sasTips: [
-    'Untuk soal menentukan jenis teks (Analytical vs Hortatory), langsung baca paragraf terakhir: apakah sekadar menegaskan ulang (Analytical) atau menyuruh/menyarankan pakai "should/ought to" (Hortatory).',
-    'Pada soal "because" vs "because of", periksa kata setelah rumpang: jika ada kata kerja (S+V), pilih "because"; jika hanya frasa benda, pilih "because of" atau "due to".',
-    'Dalam soal sinonim/antonim kosakata bacaan, perhatikan konteks kalimat sebelum dan sesudahnya.',
-    'Perhatikan pertanyaan "main idea" (ide pokok paragraf) yang umumnya terletak di kalimat pertama paragraf berbahasa Inggris.',
+    'Cek paragraf terakhir untuk membedakan Analytical (menegaskan kembali) vs Hortatory (saran dengan should/ought to/must).',
+    'Cek kata setelah rumpang pada soal because/because of: ada kata kerja -> because; frasa benda -> because of/due to.',
+    'Pada soal Conditional, jangan pernah memilih "will" atau "would" di dalam klausa "If...".',
+    'Main idea paragraf berbahasa Inggris umumnya berada pada kalimat pertama (deduktif) setiap paragraf.',
   ],
   officialSources: [
     {

@@ -19,75 +19,75 @@ export const pkwuSubject: Subject = {
       title: 'Wirausaha Kerajinan Limbah Bangun Datar & Bangun Ruang',
       illustrationId: 'pkwu-kerajinan-bep',
       summary:
-        'Pemanfaatan bahan limbah berbentuk bangun datar (kain perca, kardus, kulit jagung, sisik ikan, daun kering) dan bangun ruang (botol kaca/plastik, kaleng, batok kelapa) menjadi produk kriya bernilai ekonomi tinggi melalui perencanaan usaha dan analisis BEP.',
-      numberedPoints: [
-        {
-          heading: 'Klasifikasi Limbah Bangun Datar vs Bangun Ruang',
-          detail:
-            'Limbah bangun datar berdimensi dua (memiliki panjang dan lebar, tidak bervolume besar) seperti kertas koran, kain perca, plastik kemasan, dan kulit jagung. Limbah bangun ruang berdimensi tiga (memiliki ruang/volume) seperti botol plastik, kaleng susu, tempurung kelapa, dan kardus kemasan kotak.',
-        },
-        {
-          heading: 'Sumber Daya Usaha 6M & Karakteristik Wirausahawan (Bygrave 10D)',
-          detail:
-            'Pengelolaan usaha kriya bertumpu pada 6M: Man (SDM terampil), Money (permodalan), Material (bahan baku limbah pilihan), Machine (peralatan bantu kerja), Method (SOP pembuatan & finishing), dan Market (konsumen sasaran). Karakteristik wirausahawan menurut William D. Bygrave (10D) mencakup Dream (visi masa depan), Decisiveness (kecepatan mengambil keputusan), Doers (tindakan nyata tanpa menunda), Determination (keteguhan hati pantang menyerah), Dedication (komitmen kerja total), Devotion (mencintai pekerjaan), Details (ketelitian faktor kritis), Destiny (keyakinan menentukan nasib sendiri), Dollars (uang sebagai tolok ukur sukses, bukan motif tunggal), dan Distribute (kesediaan membagi wewenang kepada tim kerja).',
-        },
-        {
-          heading: 'Unsur Desain Produk Kerajinan (Estetis & Ergonomis)',
-          detail:
-            'Desain kerajinan berkualitas menggabungkan nilai estetis (keindahan bentuk, warna, tekstur) dengan aspek ergonomis: Kegunaan (utility), Kenyamanan (comfortable), Keluwesan (flexibility), Keamanan (safety), dan Keindahan.',
-        },
-        {
-          heading: 'Analisis Peluang Usaha SWOT',
-          detail:
-            'SWOT memetakan faktor internal perusahaan: Strengths (Kekuatan) dan Weaknesses (Kelemahan), serta faktor eksternal: Opportunities (Peluang pasar) dan Threats (Ancaman pesaing/bahan baku).',
-        },
-        {
-          heading: 'Perhitungan Harga Pokok Produksi (HPP) & Break Even Point (BEP)',
-          detail:
-            'Total Biaya (TC) = Biaya Tetap (FC) + Biaya Variabel Total (VC). HPP per unit = Total Biaya Produksi / Jumlah Unit. Titik Impas dalam Unit: BEP (Unit) = FC / (P - VC_unit), di mana P = harga jual per unit dan VC_unit = biaya variabel per unit. BEP Rupiah = FC / [1 - (VC_unit / P)].',
-        },
-      ],
+        'Mengubah limbah bangun datar dan bangun ruang menjadi kriya estetis-ergonomis melalui 4 elemen PKWU, sumber daya 6M, jiwa 10D Bygrave, SWOT, serta perhitungan HPP dan BEP.',
       readingPassage: {
         title: 'Perencanaan Usaha Kerajinan Limbah dan Analisis Titik Impas (BEP)',
         source: 'Adaptasi Buku Panduan Guru Prakarya dan Kewirausahaan SMA Kelas XI (Kemendikbudristek)',
         excerpt:
           'Pemanfaatan bahan limbah berbentuk bangun datar maupun bangun ruang membutuhkan desain yang memenuhi unsur estetika sekaligus ergonomi (kegunaan, kenyamanan, keluwesan, keamanan). Sebelum memulai produksi, wirausahawan muda menyusun analisis SWOT dan menghitung Break Even Point (BEP) agar mengetahui batas minimal unit atau omzet penjualan supaya usaha tidak mengalami kerugian.',
       },
-      companionNotes: [
-        'Konteks Kriya UMKM Sidoarjo: Limbah sisik ikan bandeng pesisir Sedati–Buduran dan kain perca konveksi di Tanggulangin–Candi banyak diolah menjadi bros, aksesori fesyen, hingga totebag perca batik ramah lingkungan bernilai ekspor.',
-        'Tips Hitung Cepat BEP: Selalu kurangkan Harga Jual per unit (P) dengan Biaya Variabel PER UNIT (VC_unit)—bukan total VC—sebelum membagi Biaya Tetap (FC).',
-      ],
       visualTables: [
         {
-          title: 'Panduan Rumus Biaya Usaha & Break Even Point (BEP)',
-          headers: ['Komponen Keuangan', 'Rumus Matematis', 'Makna Bagi Wirausahawan'],
+          title: 'Matriks Limbah 2D/3D, 4 Elemen PKWU, 6M, Bygrave 10D, Ergonomi & SWOT',
+          headers: ['Konsep Kewirausahaan', 'Pengertian (1 Tarikan Napas)', 'Unsur / Klasifikasi Inti', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Biaya Tetap (Fixed Cost / FC)', 'Sewa tempat + penyusutan alat + gaji tetap', 'Biaya yang jumlahnya tetap meski volume produksi berubah'],
-            ['Biaya Variabel (VC)', 'VC_unit × Jumlah Produksi (Q)', 'Biaya bahan baku, kemasan, listrik per unit produk'],
-            ['BEP (Unit)', 'FC / (Harga Jual P - VC_unit)', 'Jumlah minimal unit terjual agar balik modal (Laba = 0)'],
-            ['BEP (Rupiah)', 'FC / (1 - VC_unit / P) atau BEP Unit × P', 'Omzet penjualan minimal agar tidak rugi maupun untung'],
+            ['Limbah Bangun Datar vs Ruang', 'Datar = berdimensi panjang×lebar (2D); Ruang = bervolume (3D).', '2D: kain perca, koran, kulit jagung, sisik; 3D: botol, kaleng, batok.', 'Bros sisik ikan bandeng Sedati = limbah bangun datar.'],
+            ['4 Elemen PKWU & 6M', 'Alur belajar PKWU (Observasi–Desain–Produksi–Evaluasi) + 6 sumber daya.', '6M: Man, Money, Material, Machine, Method (SOP), Market.', 'Riset peluang pasar di awal usaha termasuk tahap Observasi.'],
+            ['Bygrave 10D & 5 Unsur Ergonomi', '10 karakter wirausaha sukses & syarat produk layak pakai nyaman.', '10D: Dream, Decisiveness, Doers, Determination, Dedication, Devotion, Details, Destiny, Dollars, Distribute.', 'Ergonomi: Kegunaan, Kenyamanan, Keluwesan, Keamanan, Keindahan.'],
+            ['Analisis SWOT', 'Pemetaan kekuatan-kelemahan internal vs peluang-ancaman eksternal.', 'Internal: Strength (S) & Weakness (W); Eksternal: Opportunity (O) & Threat (T).', 'Tren belanja hijau = Opportunity; pesaing baru = Threat.'],
+          ],
+        },
+        {
+          title: 'Tabel Rumus Biaya Produksi, HPP & Break Even Point (BEP)',
+          headers: ['Komponen Keuangan', 'Rumus Matematis Baku', 'Pengertian (1 Tarikan Napas)', 'Contoh / Anti-Jebakan'],
+          rows: [
+            ['Total Biaya (TC) & HPP', 'TC = FC + VC | HPP/unit = Total Biaya / Jumlah Unit (Q)', 'FC = sewa/gaji tetap; VC = bahan baku/kemasan ikut jumlah Q.', 'Sewa tempat bulanan tetap dibayar meski produksi 0 = FC.'],
+            ['BEP (Unit)', 'BEP (Unit) = FC / (Harga Jual P - VC_unit)', 'Batas minimal unit terjual agar usaha balik modal (Laba = 0).', 'Kurangkan P dengan VC PER UNIT, bukan VC total.'],
+            ['BEP (Rupiah)', 'BEP (Rp) = BEP Unit × P  atau  FC / [1 - (VC_unit / P)]', 'Nilai omzet penjualan minimal agar tidak untung maupun rugi.', 'Jika FC 1,5 jt, P 55 rb, VC 25 rb -> BEP = 50 unit (Rp2,75 jt).'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menghitung BEP Unit & BEP Rupiah Lampu Hias Botol',
-          caseText:
-            'Usaha kerajinan lampu hias dari botol bekas memiliki Biaya Tetap (FC) Rp1.500.000, Biaya Variabel per unit (VC) Rp25.000, dan Harga Jual (P) Rp55.000 per buah.',
-          sasKey:
-            'BEP Unit = 1.500.000 / (55.000 - 25.000) = 1.500.000 / 30.000 = 50 unit. BEP Rupiah = 50 × Rp55.000 = Rp2.750.000.',
+          heading: 'Limbah Bangun Datar (2D) vs Bangun Ruang (3D)',
+          detail: 'Limbah bangun datar berdimensi panjang×lebar (perca, koran, kulit jagung, sisik), sedangkan bangun ruang bervolume (botol kaca/plastik, kaleng, batok kelapa).',
         },
         {
-          title: 'Menilai Aspek Ergonomis Kerajinan Tas Perca',
-          caseText:
-            'Tali tas dibuat lebar dan empuk agar tidak melukai bahu serta ritsleting tidak memiliki ujung logam tajam.',
-          sasKey:
-            'Mengutamakan aspek Kenyamanan (comfortable) dan Keamanan (safety) dalam unsur ergonomis.',
+          heading: '4 Elemen PKWU, 6M & Karakteristik Bygrave 10D',
+          detail: 'Alur Observasi–Desain–Produksi–Evaluasi menggerakkan 6M (Man, Money, Material, Machine, Method, Market) dengan jiwa wirausaha 10D Bygrave.',
+        },
+        {
+          heading: 'Unsur Desain Estetis & 5 Aspek Ergonomis',
+          detail: 'Produk kriya harus indah sekaligus ergonomis: berguna (utility), nyaman (comfortable), luwes (flexibility), aman (safety), dan estetis.',
+        },
+        {
+          heading: 'Analisis SWOT (Internal vs Eksternal)',
+          detail: 'Faktor internal yang bisa dikendalikan adalah Strength dan Weakness; faktor eksternal di luar kendali adalah Opportunity dan Threat.',
+        },
+        {
+          heading: 'Rumus HPP, BEP Unit & BEP Rupiah',
+          detail: 'HPP/unit = (FC + VC) / Q; BEP Unit = FC / (P - VC_unit); BEP Rupiah = BEP Unit × Harga Jual (P).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1',
+      companionNotes: [
+        'Konteks Sidoarjo: Limbah sisik ikan bandeng Sedati dan kain perca Tanggulangin diolah menjadi bros serta totebag kriya bernilai ekspor.',
+        'Jebakan Hitung BEP: Selalu bagi FC dengan (P - VC PER UNIT), jangan pernah pakai total VC.',
+      ],
+      examples: [
+        {
+          title: 'Hitung BEP Unit & BEP Rupiah',
+          caseText: 'Biaya Tetap FC Rp1.500.000, Biaya Variabel per unit Rp25.000, dan Harga Jual P Rp55.000.',
+          sasKey: 'BEP Unit = 1.500.000 / (55.000 - 25.000) = 50 unit -> BEP Rupiah = 50 × Rp55.000 = Rp2.750.000.',
+        },
+        {
+          title: 'Aspek Ergonomis Tas Perca',
+          caseText: 'Tali tas dilapisi busa empuk dan ujung kawat logam ditutup rapat agar tidak melukai.',
+          sasKey: 'Memenuhi unsur Kenyamanan (comfortable) dan Keamanan (safety).',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 1',
       goldenRuleText:
-        'BEP Unit = FC / (P - VC_unit). BEP Rupiah = BEP Unit × Harga Jual (P). SWOT: Internal (Strength-Weakness), Eksternal (Opportunity-Threat). 6M = Man, Money, Material, Machine, Method, Market.',
+        'BEP Unit = FC/(P - VC_unit) | BEP Rp = BEP Unit × P | SWOT: Internal (S-W), Eksternal (O-T) | 5 Ergonomi: Guna-Nyaman-Luwes-Aman-Indah.',
     },
     {
       id: 'pkwu-bab-2',
@@ -95,75 +95,76 @@ export const pkwuSubject: Subject = {
       title: 'Pengolahan Makanan Khas Daerah yang Dimodifikasi',
       illustrationId: 'pkwu-pengolahan-makanan',
       summary:
-        'Inovasi makanan khas daerah melalui modifikasi bahan baku, rasa, teknik pengolahan, atau kemasan modern agar lebih tahan lama, higienis, dan diminati pasar lintas usia tanpa menghilangkan identitas cita rasa asli.',
-      numberedPoints: [
-        {
-          heading: 'Tujuan dan Bentuk Modifikasi Makanan Khas Daerah',
-          detail:
-            'Modifikasi dilakukan untuk memperpanjang daya simpan, meningkatkan variasi rasa/tampilan, menambah nilai gizi, serta menyesuaikan tren pasar (contoh: rendang daging dikemas vakum siap saji, mochi isi matcha/keju, atau klepon cake).',
-        },
-        {
-          heading: 'Klasifikasi Bahan Pangan Nabati vs Hewani',
-          detail:
-            'Bahan nabati berasal dari tumbuhan (beras ketan, singkong, kelapa, nangka muda, rempah), sedangkan bahan hewani berasal dari hewan (daging sapi rendang, ikan patin tempoyak, telur asin, udang pempek).',
-        },
-        {
-          heading: 'Teknik Pengolahan Panas Basah (Moist Heat) vs Panas Kering (Dry Heat)',
-          detail:
-            'Panas Basah memakai air/uap/santan: merebus (boiling), mengukus (steaming), menyetup/mengungkep (braising seperti rendang dan gudeg). Panas Kering: menggoreng (frying), memanggang oven (baking), dan membakar (grilling seperti sate).',
-        },
-        {
-          heading: 'Metode Pengawetan Makanan (Fisik, Kimiawi, dan Biologis)',
-          detail:
-            'Pengawetan bertujuan menghambat aktivitas mikroorganisme dan enzim pembusuk. Metode Fisik meliputi pendinginan/pembekuan, pemanasan (pasteurisasi pada susu & sterilisasi komersial/retort pouch pada rendang), pengeringan (menurunkan kadar air/Aw), serta pengemasan vakum. Metode Kimiawi memanfaatkan bahan pengawet alami seperti gula berkadar tinggi (pembuatan manisan/selai), garam (penggaraman telur asin/ikan peda), pengasapan (senyawa fenol & formaldehida alami), dan asam cuka. Metode Biologis melibatkan fermentasi terarah menggunakan mikroba menguntungkan (seperti ragi tempe Rhizopus oligosporus, bakteri asam laktat Lactobacillus pada dadih/yoghurt, dan fermentasi asam asetat).',
-        },
-        {
-          heading: 'Higiene, Keamanan Pangan & Fungsi Kemasan Modern',
-          detail:
-            'Kemasan pangan wajib memenuhi syarat food grade (aman kontak makanan, tidak beracun), melindungi dari kontaminasi mikroba/kelembapan (misal vacuum sealer atau standing pouch alumunium foil), serta mencantumkan label lengkap (nama produk, komposisi, berat bersih, tanggal kedaluwarsa, izin P-IRT/BPOM, dan label Halal).',
-        },
-      ],
+        'Inovasi hidangan lauk-pauk dan pangan khas daerah berbahan nabati-hewani memadukan teknik panas basah/kering, pengawetan fisik-kimiawi-biologis, serta kemasan food grade berizin P-IRT/Halal.',
       readingPassage: {
         title: 'Inovasi Pengolahan Pangan Khas Daerah dan Standar Kemasan Keamanan Pangan',
         source: 'Adaptasi Buku Panduan Guru PKWU Pengolahan SMA Kelas XI & Pedoman P-IRT BPOM RI',
         excerpt:
           'Modifikasi makanan khas daerah bertujuan meningkatkan daya tahan simpan, nilai gizi, maupun daya tarik visual bagi konsumen lintas generasi tanpa menghilangkan identitas cita rasa aslinya. Pengemasan modern dengan teknik vakum kedap udara (vacuum pack) serta pelabelan wajib—mencakup komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, dan nomor P-IRT/BPOM—menjadi kunci produk kuliner daerah menembus pasar antarpulau.',
       },
-      companionNotes: [
-        'Konteks Kuliner Khas Sidoarjo: Sentra oleh-oleh Sidoarjo memodifikasi bandeng presto dan otak-otak bandeng menggunakan kemasan vakum sterilisasi (retort pouch) agar awet berminggu-minggu tanpa pengawet kimia, serta inovasi kerupuk udang dan petis kupang Balongdowo kemasan higienis.',
-        'Pembeda Materi: Panas Basah (boiling, steaming, braising seperti mengungkep/presto); Panas Kering (frying, baking, grilling).',
-      ],
       visualTables: [
         {
-          title: 'Contoh Modifikasi Makanan Khas Daerah & Teknologi Kemasannya',
-          headers: ['Makanan Asli (Daerah)', 'Bentuk Modifikasi', 'Tujuan Inovasi & Kemasan'],
+          title: 'Matriks Modifikasi Pangan Daerah, Bahan Nabati/Hewani & Teknik Masak',
+          headers: ['Aspek Pengolahan', 'Pengertian (1 Tarikan Napas)', 'Jenis / Pembagian Inti', 'Contoh Produk Daerah'],
           rows: [
-            ['Rendang (Sumatra Barat)', 'Rendang kemasan kaleng/vakum & bumbu instan', 'Tahan simpan berbulan-bulan, praktis untuk ekspor'],
-            ['Pempek (Palembang)', 'Pempek beku (frozen) kemasan vakum + cuko botol', 'Memperluas pengiriman antarpulau tanpa basi'],
-            ['Telur Asin (Brebes)', 'Telur asin asap & telur asin panggang aneka rasa', 'Mengurangi kadar air sehingga lebih awet & gurih'],
-            ['Mochi / Klepon (Jawa)', 'Mochi isi cokelat/buah & klepon dessert box', 'Menarik selera generasi muda dengan tampilan modern'],
+            ['Modifikasi Pangan & Lauk Daerah', 'Inovasi rasa, bahan, bentuk, atau kemasan tanpa hilangkan ciri khas.', 'Perpanjang umur simpan, tambah gizi, dan jangkau pasar luas.', 'Rendang kaleng/vakum, pempek frozen, klepon cake.'],
+            ['Bahan Nabati vs Hewani', 'Nabati berasal dari tumbuhan; Hewani berasal dari ternak/ikan.', 'Nabati: ketan, nangka, tempe, rempah; Hewani: daging, ikan, telur.', 'Bandeng presto & telur asin (Hewani) vs Mochi/gudeg (Nabati).'],
+            ['Teknik Panas Basah (Moist Heat)', 'Memasak memakai perantara air, kaldu, uap, atau santan.', 'Merebus (boiling), mengukus (steaming), mengungkep/presto (braising).', 'Memasak rendang, gudeg, dan bandeng presto lunak duri.'],
+            ['Teknik Panas Kering (Dry Heat)', 'Memasak tanpa media air langsung memakai udara panas atau minyak.', 'Menggoreng (frying), memanggang oven (baking), membakar (grilling).', 'Otak-otak panggang, sate ayam & telur asin asap/panggang.'],
+          ],
+        },
+        {
+          title: 'Tabel 3 Metode Pengawetan Pangan & Syarat Kemasan Modern (P-IRT/Halal)',
+          headers: ['Metode / Standar', 'Pengertian (1 Tarikan Napas)', 'Contoh Agen / Teknologi', 'Fungsi / Kunci Ulangan'],
+          rows: [
+            ['Pengawetan Fisik', 'Menghambat pembusuk lewat suhu, pengurangan air, atau kedap udara.', 'Pembekuan (frozen), pasteurisasi susu, retort pouch, vakum, pengeringan.', 'Pempek beku vakum aman dikirim ke luar pulau 3 hari.'],
+            ['Pengawetan Kimiawi', 'Memakai pengawet alami pangan (gula tinggi, garam, asap, cuka).', 'Penggaraman (telur asin/peda), gula manisan, pengasapan (fenol).', 'Menurunkan kadar air bebas (Aw) sehingga mikroba mati.'],
+            ['Pengawetan Biologis', 'Fermentasi terkendali memanfaatkan mikroba menguntungkan.', 'Ragi tempe (Rhizopus), bakteri asam laktat (Lactobacillus pada dadih).', 'Memecah nutrisi kompleks sekaligus mengawetkan alami.'],
+            ['Kemasan Food Grade & Label', 'Wadah aman pangan bebas racun yang memuat informasi legal lengkap.', 'Vacuum pack / standing pouch foil + label: komposisi, neto, kedaluwarsa, P-IRT, Halal.', 'Menjamin higienitas dan membangun kepercayaan pembeli.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Memilih Kemasan Pengiriman Jarak Jauh',
-          caseText:
-            'Produsen pempek Palembang ingin menjual produknya lewat toko daring ke luar pulau dengan waktu kirim 3 hari.',
-          sasKey:
-            'Produk direbus/divakum kedap udara dalam kondisi beku (frozen vacuum pack) agar menghambat pertumbuhan bakteri pembusuk.',
+          heading: 'Tujuan & Bentuk Modifikasi Hidangan Khas Daerah',
+          detail: 'Mengembangkan hidangan lauk-pauk dan pangan daerah agar tahan lama, bernilai gizi tinggi, dan menarik generasi muda tanpa kehilangan cita rasa asli.',
         },
         {
-          title: 'Informasi Wajib Label Kemasan Pangan',
-          caseText:
-            'Pelaku UMKM melengkapi kemasan keripik tempe dengan komposisi bahan, berat bersih, kode produksi, dan tanggal kedaluwarsa.',
-          sasKey:
-            'Pencantuman informasi jelas meningkatkan kepercayaan konsumen serta memenuhi standar keamanan pangan P-IRT/BPOM.',
+          heading: 'Bahan Pangan Nabati vs Hewani',
+          detail: 'Nabati bersumber dari tumbuhan (ketan, singkong, rempah), sedangkan hewani bersumber dari hewan (daging rendang, ikan bandeng, udang pempek, telur).',
+        },
+        {
+          heading: 'Teknik Panas Basah vs Panas Kering',
+          detail: 'Panas basah memakai air/uap/santan (boiling, steaming, braising); panas kering memakai minyak/oven/bara (frying, baking, grilling).',
+        },
+        {
+          heading: 'Pengawetan Fisik, Kimiawi & Biologis',
+          detail: 'Fisik (beku, vakum, pasteurisasi, retort), Kimiawi alami (garam, gula, asap, cuka), dan Biologis (fermentasi ragi/bakteri baik).',
+        },
+        {
+          heading: 'Kemasan Food Grade & Kelengkapan Label',
+          detail: 'Kemasan aman pangan (vacuum pack / standing pouch) wajib mencantumkan nama produk, komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, izin P-IRT/BPOM, dan Halal.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2',
+      companionNotes: [
+        'Konteks Kuliner Sidoarjo: Bandeng presto/otak-otak bandeng kemasan vakum sterilisasi (retort) serta kerupuk udang dan petis kupang Balongdowo kemasan modern.',
+        'Hafal 3 Pengawetan: Fisik (vakum/suhu/kering), Kimiawi (garam/gula/asap/cuka), Biologis (fermentasi mikroba baik).',
+      ],
+      examples: [
+        {
+          title: 'Kemasan Pengiriman Jarak Jauh',
+          caseText: 'Produsen pempek ingin mengirim paket ke luar pulau dalam waktu tempuh 3 hari.',
+          sasKey: 'Dikemas beku kedap udara (frozen vacuum pack) untuk menghambat pertumbuhan bakteri pembusuk.',
+        },
+        {
+          title: 'Kelengkapan Label Kemasan Pangan',
+          caseText: 'UMKM mencetak komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, P-IRT, dan logo Halal.',
+          sasKey: 'Memenuhi standar keamanan pangan BPOM sekaligus menaikkan kepercayaan konsumen.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 2',
       goldenRuleText:
-        'Modifikasi Pangan Daerah = Inovasi rasa/bentuk/kemasan tanpa hilangkan ciri khas. Kemasan aman = Food Grade + Kedap + Label Lengkap (Kedaluwarsa & P-IRT). Pengawetan: Fisik, Kimiawi, Biologis.',
+        'Panas Basah (boil-steam-braise) vs Kering (fry-bake-grill) | Awet: Fisik (vakum/beku), Kimiawi (garam/gula), Biologis (fermentasi) | Label = P-IRT & Kedaluwarsa.',
     },
     {
       id: 'pkwu-bab-3',
@@ -171,97 +172,96 @@ export const pkwuSubject: Subject = {
       title: 'Pemasaran Digital, Bauran Pemasaran (4P) & Evaluasi Usaha',
       illustrationId: 'pkwu-pemasaran-4p',
       summary:
-        'Keberhasilan wirausaha SMA Kelas XI bergantung pada strategi Bauran Pemasaran (Product, Price, Place, Promotion), pemanfaatan e-commerce dan media sosial, pelayanan pelanggan prima, serta evaluasi laporan laba-rugi.',
-      numberedPoints: [
-        {
-          heading: 'Bauran Pemasaran 4P (Marketing Mix)',
-          detail:
-            'Product (mutu, desain, kemasan produk), Price (strategi penetapan harga berdasarkan HPP + margin atau harga bersaing), Place (saluran distribusi langsung, konsinyasi titip jual, maupun marketplace daring), dan Promotion (iklan, diskon, konten kreator, testimoni).',
-        },
-        {
-          heading: 'Segmentasi Pasar STP (Segmenting, Targeting, Positioning) & Laporan Laba-Rugi',
-          detail:
-            'Strategi pemasaran diawali Segmenting (memetakan pasar berdasarkan demografis usia/pendapatan, geografis perkotaan/pedesaan, dan psikografis gaya hidup peduli lingkungan), Targeting (memilih segmen pasar spesifik yang paling prospektif, misal pelajar SMA dan pekerja kantoran muda), serta Positioning (menanamkan citra produk di benak pembeli, misal kriya perca etnik ramah lingkungan atau kuliner oleh-oleh sehat bebas pengawet). Laporan Laba-Rugi sederhana mencatat Penjualan Bersih dikurangi Harga Pokok Penjualan (HPP) menghasilkan Laba Kotor, kemudian dikurangi Beban Operasional (listrik, kemasan promosi, transportasi) menghasilkan Laba Bersih Usaha.',
-        },
-        {
-          heading: 'Sistem Pemasaran Konsinyasi vs Penjualan Langsung & Daring',
-          detail:
-            'Konsinyasi adalah sistem titip jual produk ke toko/kantin dengan pembayaran sesuai barang yang laku terjual. Pemasaran digital memakai media sosial (foto produk estetik, video singkat storytelling) dan marketplace untuk menjangkau pasar luas berbiaya hemat.',
-        },
-        {
-          heading: 'Menghitung Laba Bersih & Margin Keuntungan',
-          detail:
-            'Total Pendapatan (TR) = Harga Jual (P) × Unit Terjual (Q). Laba Kotor/Operasional = TR - Total Biaya (FC + VC). Harga Jual (cost-plus pricing) = HPP per unit + (% Margin × HPP).',
-        },
-        {
-          heading: 'Analisis Kelayakan & Evaluasi Berkelanjutan',
-          detail:
-            'Wirausahawan mengevaluasi umpan balik pembeli, rasio keuntungan (R/C Ratio = Total Penerimaan / Total Biaya; layak jika R/C > 1), serta menjaga etika bisnis (kejujuran takaran, tidak menipu kualitas foto vs barang asli).',
-        },
-      ],
+        'Pemasaran wirausaha menggabungkan analisis STP, bauran 4P, saluran konsinyasi dan digital, penetapan harga cost-plus/psikologis, serta evaluasi Laporan Laba-Rugi dan R/C Ratio.',
       readingPassage: {
         title: 'Strategi Bauran Pemasaran 4P, Sistem Konsinyasi, dan Evaluasi R/C Ratio',
         source: 'Adaptasi Buku Panduan Guru PKWU SMA Kelas XI (Kemendikbudristek, Bab Pemasaran & Evaluasi)',
         excerpt:
           'Dalam menjalankan wirausaha pemula, pemilihan saluran distribusi (Place) seperti sistem konsinyasi (titip jual ke koperasi atau gerai oleh-oleh) sangat membantu menekan biaya sewa toko. Penetapan harga (Price) dengan metode cost-plus pricing menjamin HPP tertutup dengan margin terukur, sementara evaluasi akhir semester menggunakan rasio R/C (Total Penerimaan dibagi Total Biaya) untuk memastikan usaha layak dilanjutkan.',
       },
-      companionNotes: [
-        'Konteks Pemasaran UMKM Sidoarjo: Sentra kerajinan kulit INTIAK Tanggulangin dan sentra makanan ringan Sukodono–Waru menggabungkan penjualan konsinyasi di gerai oleh-oleh bandara Juanda/pusat kota dengan promosi digital (foto katalog estetik & video reels) untuk menjangkau pembeli nasional.',
-        'Rumus Kelayakan: Jika R/C Ratio > 1 berarti usaha untung dan layak; jika R/C = 1 berarti titik impas (BEP); jika R/C < 1 berarti rugi.',
-      ],
       visualTables: [
         {
-          title: 'Bauran Pemasaran 4P & Indikator Evaluasi Keuangan Wirausaha',
-          headers: ['Elemen 4P / Rasio', 'Fokus Pengelolaan', 'Contoh Praktis Siswa SMA'],
+          title: 'Bauran Pemasaran 4P, Segmentasi STP & Saluran Konsinyasi',
+          headers: ['Konsep Pemasaran', 'Pengertian (1 Tarikan Napas)', 'Strategi / Unsur Kunci', 'Contoh Praktis'],
           rows: [
-            ['Product (Produk)', 'Kualitas, keunikan, keamanan, kemasan', 'Totebag perca batik dengan jahitan ganda rapi'],
-            ['Price (Harga)', 'HPP + margin wajar, harga psikologis', 'HPP Rp20.000 + margin 35% = Harga Jual Rp27.000'],
-            ['Place (Distribusi)', 'Kantin, bazar, konsinyasi, marketplace', 'Titip jual (konsinyasi) di 4 kedai oleh-oleh daerah'],
-            ['Promotion (Promosi)', 'Storytelling, video reels, sampel gratis', 'Video proses daur ulang ramah lingkungan di media sosial'],
-            ['R/C Ratio (Kelayakan)', 'TR / TC (> 1 berarti untung/layak)', 'Penerimaan Rp3.000.000 / Biaya Rp2.000.000 = 1,5 (Layak)'],
+            ['Strategi STP', 'Segmenting (bagi pasar), Targeting (pilih sasaran), Positioning (citra produk).', 'Segmenting: demografis, geografis, psikografis.', 'Kriya perca diposisikan sebagai fesyen etnik ramah lingkungan.'],
+            ['Product & Price (4P)', 'Product = mutu-kemasan; Price = cost-plus & harga psikologis.', 'Cost-plus = HPP + (% Margin × HPP); Psikologis = Rp19.900.', 'HPP Rp20.000 + margin 35% = Rp27.000/unit.'],
+            ['Place & Konsinyasi', 'Saluran distribusi langsung, daring, maupun titip jual.', 'Konsinyasi: bayar sebatas barang laku & sisa ditarik kembali.', 'Titip 30 kotak di koperasi sekolah -> hemat biaya sewa toko.'],
+            ['Promotion (4P)', 'Komunikasi persuasif agar pembeli tertarik membeli ulang.', 'Video storytelling reels, sampel gratis, diskon bazar, testimoni.', 'Video proses daur ulang kriya di media sosial sekolah.'],
+          ],
+        },
+        {
+          title: 'Tabel Evaluasi Keuangan: Laporan Laba-Rugi & R/C Ratio Kelayakan',
+          headers: ['Indikator Evaluasi', 'Rumus / Alur Hitung', 'Kriteria Pengambilan Keputusan', 'Contoh / Kunci Ulangan'],
+          rows: [
+            ['Total Penerimaan (TR)', 'TR = Harga Jual (P) × Jumlah Terjual (Q)', 'Mengukur pendapatan kotor sebelum dikurangi biaya produksi.', 'Terjual 100 unit × Rp30.000 = TR Rp3.000.000.'],
+            ['Laporan Laba-Rugi', 'Penjualan - HPP = Laba Kotor -> - Beban Usaha = Laba Bersih', 'Mengukur kinerja keuntungan bersih dalam satu periode.', 'Laba kotor Rp1 jt - listrik/kemasan Rp200 rb = Laba Bersih Rp800 rb.'],
+            ['R/C Ratio (Kelayakan)', 'R/C = Total Penerimaan (TR) / Total Biaya (TC)', 'R/C > 1 (Untung/Layak); R/C = 1 (Impas/BEP); R/C < 1 (Rugi).', 'TR Rp3.000.000 / TC Rp2.000.000 = 1,5 (Usaha Layak).'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menentukan Harga Jual dengan Cost-Plus Pricing',
-          caseText:
-            'HPP satu kotak klepon modifikasi Rp10.000 dan wirausaha menetapkan target laba (markup) 40% dari HPP.',
-          sasKey:
-            'Harga Jual = 10.000 + (40% × 10.000) = Rp14.000 per kotak.',
+          heading: 'Strategi STP (Segmenting, Targeting, Positioning)',
+          detail: 'Membagi pasar berdasar demografi-geografi-psikografi (Segmenting), memilih sasaran utama (Targeting), lalu menanamkan citra unik produk (Positioning).',
         },
         {
-          title: 'Keuntungan Sistem Konsinyasi Bagi Pemula',
-          caseText:
-            'Siswa menitipkan 30 kemasan keripik pisang modifikasi di koperasi sekolah; akhir pekan laku 24 buah dan 6 buah ditarik kembali.',
-          sasKey:
-            'Pembayaran dilakukan untuk 24 unit yang terjual (mengurangi risiko sewa ruko mahal bagi wirausaha pemula).',
+          heading: 'Bauran Pemasaran 4P (Product, Price, Place, Promotion)',
+          detail: 'Menyelaraskan mutu produk, harga cost-plus/psikologis, saluran distribusi luring-daring, dan promosi storytelling yang jujur.',
+        },
+        {
+          heading: 'Sistem Konsinyasi vs Pemasaran Digital',
+          detail: 'Konsinyasi (titip jual bayar sesuai barang laku) menekan risiko sewa tempat bagi pemula, dipadukan foto katalog dan video singkat di media sosial.',
+        },
+        {
+          heading: 'Laporan Laba-Rugi & Harga Cost-Plus Pricing',
+          detail: 'Harga Jual = HPP + (% Margin × HPP); Penjualan - HPP = Laba Kotor, lalu dikurangi Beban Operasional menjadi Laba Bersih.',
+        },
+        {
+          heading: 'Rasio Kelayakan R/C Ratio & Etika Bisnis',
+          detail: 'Usaha layak dilanjutkan jika R/C = TR/TC > 1,0 disertai etika jujur soal takaran, kualitas asli sesuai foto, dan umpan balik pembeli.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3',
+      companionNotes: [
+        'Konteks UMKM Sidoarjo: Perajin INTIAK Tanggulangin dan sentra oleh-oleh Sukodono memadukan konsinyasi gerai Bandara Juanda dengan promosi reels.',
+        'Patokan R/C Ratio: > 1 = Untung/Layak; = 1 = Impas (BEP); < 1 = Rugi.',
+      ],
+      examples: [
+        {
+          title: 'Harga Jual Cost-Plus Pricing',
+          caseText: 'HPP sekotak klepon modifikasi Rp10.000 dan target markup 40% dari HPP.',
+          sasKey: 'Harga Jual = 10.000 + (40% × 10.000) = Rp14.000 per kotak.',
+        },
+        {
+          title: 'Keuntungan Sistem Konsinyasi',
+          caseText: 'Siswa menitipkan 30 keripik di koperasi sekolah; akhir pekan laku 24 dan 6 ditarik kembali.',
+          sasKey: 'Koperasi membayar sebatas 24 unit terjual sehingga siswa bebas biaya sewa kios.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 3',
       goldenRuleText:
-        '4P = Product, Price, Place, Promotion. Usaha untung jika Total Penerimaan (TR) > Total Biaya (TC) atau R/C Ratio > 1.0. STP = Segmenting, Targeting, Positioning.',
+        'STP (Segment-Target-Position) | 4P (Product-Price-Place-Promotion) | Konsinyasi = titip jual | R/C = TR/TC (>1 Layak).',
     },
   ],
   quickReviewPoints: [
-    'Limbah bangun datar berdimensi 2D (kertas, kain perca, kulit jagung); limbah bangun ruang berdimensi 3D bervolume (botol, kaleng, batok).',
-    'Faktor internal analisis SWOT adalah Strength (kekuatan) dan Weakness (kelemahan); eksternal adalah Opportunity (peluang) dan Threat (ancaman).',
-    'Titik impas BEP Unit = Biaya Tetap (FC) / (Harga Jual - Biaya Variabel per unit).',
-    'Modifikasi makanan khas daerah bertujuan memperpanjang daya simpan, memperkaya varian rasa/kemasan, dan memperluas pasar.',
-    'Kemasan makanan harus food grade, higienis, melindungi mutu, dan memuat label komposisi, berat bersih, P-IRT, halal, dan kedaluwarsa.',
-    'Bauran Pemasaran 4P terdiri atas Product, Price, Place, dan Promotion; sistem titip jual disebut Konsinyasi.',
+    'Limbah bangun datar berdimensi 2D (perca, koran, kulit jagung, sisik); bangun ruang bervolume 3D (botol, kaleng, batok).',
+    'Empat elemen PKWU (Observasi, Desain, Produksi, Evaluasi), sumber daya 6M, jiwa 10D Bygrave, dan SWOT (S-W internal vs O-T eksternal).',
+    'BEP Unit = FC / (P - VC_unit); BEP Rupiah = BEP Unit × P; pastikan mengurangi P dengan biaya variabel PER UNIT.',
+    'Modifikasi lauk/pangan daerah memakai bahan nabati-hewani, teknik panas basah/kering, serta pengawetan fisik, kimiawi, dan biologis.',
+    'Kemasan food grade wajib memuat komposisi, berat bersih, kode produksi, tanggal kedaluwarsa, P-IRT/BPOM, dan label Halal.',
+    'STP + Bauran 4P + Konsinyasi (titip jual) dievaluasi lewat Laporan Laba-Rugi dan R/C Ratio (TR/TC > 1 berarti layak).',
   ],
   coreRules: [
-    { title: 'Rumus BEP Unit', formula: 'BEP (Unit) = Fixed Cost / (Harga Jual - Variable Cost/unit)' },
-    { title: 'Rumus BEP Rupiah', formula: 'BEP (Rp) = BEP Unit × Harga Jual = FC / (1 - VC/P)' },
-    { title: 'Harga Jual (Markup)', formula: 'Harga Jual = HPP + (% Margin × HPP)' },
-    { title: 'R/C Ratio Kelayakan', formula: 'R/C = Total Revenue / Total Cost (Untung jika > 1)' },
+    { title: 'Rumus BEP Unit & Rupiah', formula: 'BEP(Unit) = FC/(P - VC_unit) | BEP(Rp) = BEP(Unit) × P' },
+    { title: '6M & Unsur Ergonomis', formula: 'Man-Money-Material-Machine-Method-Market | Guna-Nyaman-Luwes-Aman-Indah' },
+    { title: 'Harga Jual (Cost-Plus)', formula: 'Harga Jual = HPP + (% Margin × HPP)' },
+    { title: 'R/C Ratio & Laba Bersih', formula: 'R/C = TR / TC (>1 Layak) | Laba Bersih = Laba Kotor - Beban' },
   ],
   sasTips: [
-    'Saat menghitung BEP Unit, pastikan mengurangi Harga Jual dengan Biaya Variabel PER UNIT (bukan total biaya variabel seluruh produksi).',
-    'Bedakan kategori SWOT dengan cermat: hal yang bisa dikendalikan pemilik usaha (modal, kualitas tim) adalah Strength/Weakness; kondisi luar (tren pasar, kompetitor, cuaca) adalah Opportunity/Threat.',
-    'Pada soal pengolahan makanan, perhatikan metode pengawetan modern paling tepat: pembekuan & pengemasan vakum menjaga kualitas tanpa pengawet kimia berlebih.',
-    'Pahami arti kata Konsinyasi (titip jual) yang sering keluar dalam soal distribusi produk UMKM.',
+    'Pada hitungan BEP, bagi Biaya Tetap (FC) dengan selisih Harga Jual dan Biaya Variabel PER UNIT (bukan VC total).',
+    'Pisahkan SWOT: kendali internal perusahaan = Strength/Weakness; tren atau pesaing dari luar = Opportunity/Threat.',
+    'Metode pengawetan jarak jauh tanpa pengawet kimia paling tepat pada soal pangan daerah adalah frozen vacuum pack.',
+    'Ingat arti Konsinyasi = titip jual bayar sesuai jumlah yang laku terjual.',
   ],
   officialSources: [
     {

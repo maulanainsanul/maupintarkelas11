@@ -19,81 +19,77 @@ export const sejarahSubject: Subject = {
       title: 'Kolonialisme dan Perlawanan Bangsa Indonesia',
       illustrationId: 'sej-kolonialisme-perlawanan',
       summary:
-        'Kedatangan bangsa Eropa ke Nusantara bertransformasi dari pencarian rempah-rempah menjadi monopoli VOC, sistem Tanam Paksa (Cultuurstelsel), dan Politik Etis, yang membangkitkan perlawanan heroik di berbagai daerah.',
+        'Kolonialisme Eropa berawal dari motif 3G pasca-1453, berlanjut monopoli VOC, Daendels–Raffles, Tanam Paksa, UU Agraria 1870, dan Politik Etis yang memicu perlawanan daerah.',
       readingPassage: {
-        title: 'Bacaan Kontekstual: "Kritik Multatuli terhadap Cultuurstelsel & Perang Besar Nusantara"',
+        title: 'Bacaan Konteks: "Max Havelaar & Perang Besar Abad XIX"',
         source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek (Martina Safitry dkk.)',
         excerpt:
-          'Dalam novel "Max Havelaar" (1860), Eduard Douwes Dekker (Multatuli) mengungkap penderitaan petani Jawa akibat penyimpangan Sistem Tanam Paksa yang melebihi seperlima lahan desa dan memicu kelaparan. Sebelumnya, Perang Jawa (1825–1830) pimpinan Pangeran Diponegoro dan Perang Padri (1821–1837) pimpinan Tuanku Imam Bonjol telah menguras kas pemerintah kolonial Belanda.',
+          'Eduard Douwes Dekker (Multatuli) lewat "Max Havelaar" (1860) membongkar kekejaman Sistem Tanam Paksa yang menyimpang jauh dari aturan. Sebelumnya, Perang Jawa (1825–1830) dan Perang Padri (1821–1837) menguras kas Belanda hingga mendorong pencetusan Cultuurstelsel.',
       },
-      numberedPoints: [
-        {
-          heading: 'Jatuhnya Konstantinopel (1453) dan Semboyan 3G',
-          detail:
-            'Jatuhnya Konstantinopel ke Turki Utsmani mendorong bangsa Eropa mencari jalur laut langsung ke Nusantara dengan motivasi Gold (kekayaan/rempah), Glory (kejayaan), dan Gospel (penyebaran agama).',
-        },
-        {
-          heading: 'Hak Oktroi VOC (1602–1799) & Kebangkrutannya',
-          detail:
-            'VOC memiliki hak istimewa (Oktroi) seperti mencetak uang, membentuk tentara, dan memonopoli dagang (pelayaran Hongi & hak Ekstirpasi di Maluku). VOC bubar 31 Desember 1799 akibat korupsi internal dan beban utang.',
-        },
-        {
-          heading: 'Sistem Tanam Paksa (Cultuurstelsel, 1830–1870)',
-          detail:
-            'Digagas Johannes van den Bosch untuk menutup kas kosong Belanda pasca Perang Jawa. Dalam pelaksanaannya terjadi penyimpangan berat (tanah dipakai melebihi 1/5, petani menanggung gagal panen, kerja melebihi 66 hari) hingga dikritik Eduard Douwes Dekker (Multatuli) lewat buku Max Havelaar.',
-        },
-        {
-          heading: 'Politik Etis (Trilogi Van Deventer, 1901)',
-          detail:
-            'Usulan C.Th. van Deventer untuk membayar "utang budi" meliputi Irigasi, Migrasi (transmigrasi), dan Edukasi. Meski tetap ditujukan menopang industri kolonial, jalur Edukasi justru melahirkan kaum terpelajar penggerak kemerdekaan.',
-        },
-        {
-          heading: 'Perlawanan Kedaerahan Abad XVII–XIX',
-          detail:
-            'Perlawanan bersifat kedaerahan dan dipimpin tokoh karismatik: Pattimura di Maluku (1817), Perang Padri pimpinan Tuanku Imam Bonjol (1821–1837), Perang Jawa/Diponegoro (1825–1830), Perang Puputan Bali (1846–1849), Perang Banjar (1859), serta Perang Aceh (1873–1904) pimpinan Cut Nyak Dien dan Teuku Umar.',
-        },
-        {
-          heading: 'Masa Daendels, Raffles & Politik Pintu Terbuka (UU Agraria 1870)',
-          detail:
-            'Herman W. Daendels (1808–1811) membangun Jalan Raya Pos Anyer–Panarukan dengan kerja rodi, sedangkan Thomas Stamford Raffles (1811–1816) menerapkan sistem sewa tanah (Landrent). Pasca Tanam Paksa, UU Agraria & UU Gula 1870 membuka ekonomi liberal (modal swasta asing menyewa tanah perkebunan rakyat).',
-        },
-      ],
-      companionNotes: [
-        'Jejak Kolonialisme di Sidoarjo: Pada era Cultuurstelsel dan UU Agraria 1870, wilayah Delta Sidoarjo (seperti Pabrik Gula Candi, Tulangan, Krembung, Wonoayu, dan Buduran) menjadi pusat industri tebu dan gula ekspor utama Hindia Belanda berkat jaringan irigasi Sungai Brantas.',
-        'Bedakan dua tokoh Douwes Dekker: Eduard Douwes Dekker (Multatuli) adalah penulis Belanda pengkritik Tanam Paksa, sedangkan Ernest Douwes Dekker (Danudirdja Setiabudi) adalah pendiri Indische Partij tahun 1912.',
-      ],
       visualTables: [
         {
-          title: 'Kronologi Kebijakan Kolonial & Perlawanan Besar Bangsa Indonesia',
-          headers: ['Kebijakan / Perang', 'Tahun / Tokoh Kunci', 'Fakta Penting Sejarah'],
+          title: 'Matriks Kebijakan Kolonial Eropa di Nusantara (1602–1901)',
+          headers: ['Kebijakan / Periode', 'Tokoh & Tahun', 'Inti Praktik (1 Tarikan Napas)', 'Dampak / Kunci Ulangan'],
           rows: [
-            ['VOC (Vereenigde Oostindische Compagnie)', '1602–1799 (J.P. Coen)', 'Hak Oktroi, Pelayaran Hongi, Ekstirpasi; bubar akibat korupsi'],
-            ['Perang Jawa (Diponegoro)', '1825–1830 (P. Diponegoro)', 'Menguras kas Belanda hingga memicu sistem Tanam Paksa; taktik Benteng Stelsel'],
-            ['Perang Padri (Sumatra Barat)', '1821–1837 (Tuanku Imam Bonjol)', 'Kaum Padri & Adat bersatu melawan Belanda lewat Plakat Panjang'],
-            ['Cultuurstelsel (Tanam Paksa)', '1830–1870 (Van den Bosch)', 'Wajib tanam komoditas ekspor (kopi, tebu, nila); dikritik Multatuli'],
-            ['Politik Etis', '1901 (C.Th. van Deventer)', 'Irigasi, Emigrasi/Migrasi, Edukasi; memunculkan golongan terpelajar'],
+            ['Motif 3G & VOC', '1453 & 1602–1799 (J.P. Coen)', 'Jatuh Konstantinopel -> 3G; VOC pegang Hak Oktroi.', 'Pelayaran Hongi, Ekstirpasi Maluku; bubar karena korupsi.'],
+            ['Daendels & Raffles', '1808–1811 & 1811–1816', 'Daendels: Jalan Pos Anyer–Panarukan; Raffles: Sewa Tanah (Landrent).', 'Kerja rodi jalan pos & perkenalan pajak sewa tanah.'],
+            ['Tanam Paksa (Cultuurstelsel)', '1830–1870 (Van den Bosch)', 'Wajib tanam ekspor (tebu, kopi, nila) ganti kas perang.', 'Tanah >1/5 & gagal panen ditanggung petani; dikritik Multatuli.'],
+            ['Politik Pintu Terbuka', '1870 (UU Agraria & UU Gula)', 'Modal swasta asing sewa tanah perkebunan rakyat.', 'Pabrik gula Delta Brantas/Sidoarjo tumbuh pesat.'],
+            ['Politik Etis (Trilogi)', '1901 (C.Th. van Deventer)', 'Balas budi lewat Irigasi, Migrasi, dan Edukasi.', 'Edukasi melahirkan kaum terpelajar penggerak 1908.'],
+          ],
+        },
+        {
+          title: 'Tabel Perlawanan Kedaerahan Nusantara Abad XVII–XIX',
+          headers: ['Perlawanan / Perang', 'Tahun & Wilayah', 'Pemimpin Utama', 'Taktik & Ciri Khusus'],
+          rows: [
+            ['Perlawanan Pattimura', '1817 · Saparua, Maluku', 'Thomas Matulessy (Pattimura) & Christina M. Tiahahu', 'Merebut Benteng Duurstede menolak monopoli'],
+            ['Perang Padri', '1821–1837 · Sumatra Barat', 'Tuanku Imam Bonjol', 'Kaum Padri & Adat bersatu lewat Plakat Panjang'],
+            ['Perang Jawa (Diponegoro)', '1825–1830 · Jawa Tengah-Timur', 'Pangeran Diponegoro', 'Menguras kas Belanda; dipatahkan Benteng Stelsel'],
+            ['Puputan Bali & Perang Banjar', '1846–1849 & 1859', 'I Gusti Ketut Jelantik (Bali) & P. Antasari (Banjar)', 'Semangat perang habis-habisan (Puputan) tolak Tawan Karang'],
+            ['Perang Aceh', '1873–1904 · Aceh', 'Cut Nyak Dien, Teuku Umar, Panglima Polim', 'Gerilya terlama; Belanda pakai siasat Snouck Hurgronje'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Dampak Tak Terduga Politik Etis',
-          caseText:
-            'Pemerintah kolonial membuka sekolah STOVIA dan HIS untuk mencetak pegawai rendahan berupah murah.',
-          sasKey:
-            'Golongan terpelajar lulusan sekolah kolonial seperti dr. Soetomo justru mendirikan organisasi pergerakan nasional pertama (Budi Utomo).',
+          heading: 'Jatuhnya Konstantinopel (1453) & 3G',
+          detail: 'Mendorong penjelajahan laut Eropa mencari rempah dengan misi Gold (harta), Glory (kejayaan), Gospel (agama).',
         },
         {
-          title: 'Mengapa Perlawanan Abad XIX Mudah Dipatahkan?',
-          caseText:
-            'Perang Diponegoro, Perang Padri, dan Perang Aceh berlangsung heroik namun terpisah waktu dan wilayah.',
-          sasKey:
-            'Kelemahan perjuangan sebelum 1908 adalah bersifat kedaerahan, bergantung pada satu pemimpin karismatik, dan mudah dipecah belah (devide et impera).',
+          heading: 'Hak Oktroi VOC hingga Bubar (1799)',
+          detail: 'VOC berhak cetak uang, bentuk tentara, dan monopoli (Hongi & Ekstirpasi), lalu bangkrut 31 Desember 1799.',
+        },
+        {
+          heading: 'Daendels, Raffles, Tanam Paksa & UU Agraria',
+          detail: 'Daendels (kerja rodi Anyer–Panarukan), Raffles (Landrent), Tanam Paksa (1830–1870, dikritik Multatuli), lalu liberalisme UU Agraria 1870.',
+        },
+        {
+          heading: 'Trilogi Politik Etis (1901)',
+          detail: 'Irigasi, Migrasi, Edukasi (Van Deventer); jalur pendidikan melahirkan elite terpelajar modern.',
+        },
+        {
+          heading: 'Kelemahan Perlawanan Pra-1908',
+          detail: 'Bersifat lokal/kedaerahan, fisik bersenjata, bergantung tokoh karismatik, dan mudah dipecah belah (devide et impera).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1',
-      goldenRuleText:
-        'Perjuangan sebelum 1908 bersifat fisik, lokal/kedaerahan, dan bergantung tokoh. Politik Etis (Edukasi) memicu lahirnya kaum terpelajar nasional.',
+      companionNotes: [
+        'Jejak Kolonial Sidoarjo: Pada era Tanam Paksa dan UU Agraria 1870, berdiri pabrik gula tua di Delta Sidoarjo (Candi, Tulangan, Krembung, Wonoayu).',
+        'Beda dua Douwes Dekker: Eduard Douwes Dekker (Multatuli) = penulis Max Havelaar; Ernest Douwes Dekker (Setiabudi) = pendiri Indische Partij.',
+      ],
+      examples: [
+        {
+          title: 'Dampak Edukasi Politik Etis',
+          caseText: 'Belanda mendirikan STOVIA dan HIS untuk mencetak pegawai negeri rendahan.',
+          sasKey: 'Lulusannya seperti dr. Soetomo justru mendirikan Budi Utomo sebagai pergerakan modern.',
+        },
+        {
+          title: 'Mengapa Perlawanan Abad XIX Gagal?',
+          caseText: 'Perang Diponegoro, Padri, dan Aceh terjadi terpisah dan padam setelah pemimpinnya tertangkap.',
+          sasKey: 'Sifat kedaerahan dan ketergantungan pada satu tokoh karismatik memudahkan devide et impera.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 1',
+      goldenRuleText: 'Pra-1908 = Fisik + Lokal + Bergantung Tokoh | Politik Etis = Irigasi-Migrasi-Edukasi | Multatuli = kritik Tanam Paksa.',
     },
     {
       id: 'sej-bab-2',
@@ -101,81 +97,76 @@ export const sejarahSubject: Subject = {
       title: 'Pergerakan Kebangsaan Indonesia (1908–1942)',
       illustrationId: 'sej-pergerakan-1928',
       summary:
-        'Sejak 1908 perjuangan berubah menjadi terorganisir melalui organisasi modern lintas suku, partai politik radikal non-kooperatif, organisasi keagamaan dan perempuan, hingga mencapai puncaknya pada Sumpah Pemuda 28 Oktober 1928.',
+        'Sejak 1908 perjuangan berubah menjadi organisasi modern, melintasi masa awal, masa radikal non-kooperatif, masa moderat-kultural, gerakan perempuan, hingga Sumpah Pemuda 1928.',
       readingPassage: {
-        title: 'Naskah Autentik: "Putusan Kongres Pemuda Indonesia II (Sumpah Pemuda, 28 Oktober 1928)"',
-        source: 'Museum Sumpah Pemuda & Buku Paket Sejarah Kelas XI Kemendikbudristek',
+        title: 'Naskah Autentik: "Putusan Kongres Pemuda Indonesia II (28 Oktober 1928)"',
+        source: 'Museum Sumpah Pemuda & Buku Sejarah Kelas XI Kemendikbudristek',
         excerpt:
           'Pertama: Kami poetra dan poetri Indonesia, mengakoe bertoempah darah jang satoe, tanah Indonesia.\nKedoea: Kami poetra dan poetri Indonesia, mengakoe berbangsa jang satoe, bangsa Indonesia.\nKetiga: Kami poetra dan poetri Indonesia, mendjoendjoeng bahasa persatoean, bahasa Indonesia.',
       },
-      numberedPoints: [
-        {
-          heading: 'Budi Utomo (20 Mei 1908) sebagai Tonggak Kebangkitan Nasional',
-          detail:
-            'Digagas oleh dr. Wahidin Sudirohusodo dan didirikan mahasiswa STOVIA pimpinan Soetomo di Jakarta. Fokus awal pada bidang pendidikan dan kebudayaan Jawa-Madura, lalu tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional.',
-        },
-        {
-          heading: 'Sarekat Islam (1911/1912) & Indische Partij (1912)',
-          detail:
-            'Sarekat Dagang Islam (H. Samanhudi) berubah menjadi Sarekat Islam (H.O.S. Tjokroaminoto) yang beranggotakan massa luas rakyat Indonesia. Indische Partij didirikan Tiga Serangkai (Douwes Dekker/Danudirdja Setiabudi, Tjipto Mangoenkoesoemo, Suwardi Suryaningrat) sebagai partai politik pertama yang menuntut kemerdekaan Hindia.',
-        },
-        {
-          heading: 'Perhimpunan Indonesia & PNI (Kooperatif vs Non-Kooperatif)',
-          detail:
-            'Perhimpunan Indonesia di Belanda (Mohammad Hatta dkk.) mempopulerkan nama "Indonesia" dan asas non-kooperasi (kemandirian tanpa bekerja sama dengan pemerintah kolonial). PNI (1927, Ir. Soekarno) mengusung paham Marhaenisme dan kemerdekaan penuh.',
-        },
-        {
-          heading: 'Organisasi Perempuan, Keagamaan & Pers Pergerakan',
-          detail:
-            'Muhammadiyah (1912, K.H. Ahmad Dahlan) dan Nahdlatul Ulama (1926, K.H. Hasyim Asy’ari) memajukan pendidikan serta kesadaran umat. Kongres Perempuan Indonesia I (22 Desember 1928 di Yogyakarta) menyatukan gerakan perempuan (Poetri Mardika, Aisyiyah, dll.) yang diperingati sebagai Hari Ibu.',
-        },
-        {
-          heading: 'Kongres Pemuda II & Sumpah Pemuda (28 Oktober 1928)',
-          detail:
-            'Dipimpin Sugondo Djojopuspito dan dirumuskan oleh Mohammad Yamin; lagu "Indonesia Raya" ciptaan W.R. Supratman diperdengarkan pertama kali lewat biola. Menghasilkan ikrar Satu Tanah Air, Satu Bangsa, dan Menjunjung Bahasa Persatuan: Indonesia.',
-        },
-        {
-          heading: 'Taman Siswa (1922), Petisi Sutarjo (1936) & Aksi GAPI (1939)',
-          detail:
-            'Ki Hadjar Dewantara mendirikan Perguruan Taman Siswa (1922) bersemboyan Ing Ngarsa Sung Tulada, Ing Madya Mangun Karsa, Tut Wuri Handayani. Saat partai radikal dibubarkan tahun 1930-an, tokoh moderat mengajukan Petisi Sutarjo dan membentuk GAPI pimpinan M.H. Thamrin dengan tuntutan "Indonesia Berparlemen".',
-        },
-      ],
-      companionNotes: [
-        'Jejak Tokoh Jawa Timur & Sidoarjo: Tokoh-tokoh kebangkitan nasional asal Jawa Timur seperti dr. Soetomo (pendiri Budi Utomo & PBI), H.O.S. Tjokroaminoto (Sarekat Islam), serta K.H. Hasyim Asy’ari (NU) banyak menggerakkan kesadaran pers dan buruh pabrik gula di kawasan Surabaya–Sidoarjo–Mojokerto.',
-        'Perhatikan ikrar ketiga Sumpah Pemuda memakai kata "menjunjung bahasa persatuan", bukan "berbahasa yang satu", sebagai bentuk penghormatan terhadap bahasa daerah Nusantara.',
-      ],
       visualTables: [
         {
-          title: 'Peta Organisasi Pergerakan Nasional Indonesia',
-          headers: ['Organisasi', 'Tahun & Pendiri', 'Corak / Strategi Perjuangan'],
+          title: 'Peta Organisasi Pergerakan Nasional: Awal, Radikal & Moderat',
+          headers: ['Organisasi & Tahun', 'Pendiri / Tokoh Kunci', 'Corak & Strategi (1 Tarikan Napas)', 'Warisan / Kunci Ulangan'],
           rows: [
-            ['Budi Utomo', '1908 · dr. Soetomo (gagasan Wahidin S.)', 'Sosial-pendidikan; pelopor organisasi modern'],
-            ['Sarekat Islam', '1911/1912 · Samanhudi & Tjokroaminoto', 'Ekonomi-politik Islam; organisasi massa terbesar awal abad XX'],
-            ['Indische Partij', '1912 · Tiga Serangkai', 'Politik nasionalisme inklusif pertama ("Hindia untuk orang Hindia")'],
-            ['Perhimpunan Indonesia', '1922/1925 · Moh. Hatta dkk.', 'Non-kooperatif di Belanda; pelopor istilah Indonesia merdeka'],
-            ['PNI', '1927 · Ir. Soekarno', 'Non-kooperatif radikal menuntut Indonesia merdeka penuh'],
+            ['Budi Utomo (20 Mei 1908)', 'dr. Soetomo (gagasan Wahidin S.)', 'Organisasi modern pertama berbasis pendidikan.', 'Tanggal lahirnya jadi Hari Kebangkitan Nasional.'],
+            ['Sarekat Islam (1911/1912)', 'H. Samanhudi & HOS Tjokroaminoto', 'Ekonomi-politik rakyat berbasis Islam massa besar.', 'Memobilisasi buruh & pedagang pribumi.'],
+            ['Indische Partij (1912)', 'Tiga Serangkai (Setiabudi, Tjipto, Suwardi)', 'Partai politik nasionalis inklusif pertama.', 'Artikel "Als ik eens Nederlander was" -> pengasingan.'],
+            ['PI (1922/25) & PNI (1927)', 'Moh. Hatta (PI) & Ir. Soekarno (PNI)', 'Masa Radikal Non-Kooperatif (mandiri tanpa Belanda).', 'Mempopulerkan nama Indonesia & Marhaenisme.'],
+            ['Taman Siswa, Petisi Sutarjo & GAPI', 'Ki Hadjar Dewantara (1922), Sutarjo (1936), M.H. Thamrin (1939)', 'Masa Bertahan/Moderat & Pendidikan Nasional.', 'Semboyan Taman Siswa; GAPI tuntut Indonesia Berparlemen.'],
+          ],
+        },
+        {
+          title: 'Tabel Faktor Pendorong, Organisasi Keagamaan, Perempuan & Sumpah Pemuda',
+          headers: ['Kategori / Peristiwa', 'Tahun / Tokoh', 'Isi / Faktor Inti', 'Makna Kebangsaan'],
+          rows: [
+            ['Faktor Internal & Eksternal', 'Abad XX Awal', 'Internal: derita penjajahan, terpelajar, kenangan kejayaan; Eksternal: Jepang menang Rusia 1905, pergerakan Asia.', 'Menyatukan kesadaran senasib sebagai satu bangsa.'],
+            ['Muhammadiyah & NU', '1912 (K.H. Ahmad Dahlan) & 1926 (K.H. Hasyim Asy’ari)', 'Pembaruan sekolah modern & jaringan pesantren kebangsaan.', 'Membentuk karakter umat berilmu & cinta tanah air.'],
+            ['Sumpah Pemuda (Kongres II)', '28 Okt 1928 · Sugondo Dj., M. Yamin, W.R. Supratman', 'Ikrar 1 Tanah Air, 1 Bangsa, Menjunjung Bahasa Indonesia.', 'Pertama kali lagu Indonesia Raya dikumandangkan (biola).'],
+            ['Kongres Perempuan Indonesia I', '22 Des 1928 · Yogyakarta', 'Penyatuan organisasi perempuan (Poetri Mardika, Aisyiyah).', 'Diperingati setiap tahun sebagai Hari Ibu Nasional.'],
           ],
         },
       ],
+      numberedPoints: [
+        {
+          heading: 'Faktor Internal & Eksternal Kebangkitan',
+          detail: 'Internal: derita kolonial & lahirnya terpelajar; Eksternal: kemenangan Jepang atas Rusia (1905) dan nasionalisme Asia.',
+        },
+        {
+          heading: 'Tonggak 1908–1912',
+          detail: 'Budi Utomo (20 Mei 1908), Sarekat Islam (massa luas), dan Indische Partij (Tiga Serangkai: partai politik kemerdekaan pertama).',
+        },
+        {
+          heading: 'Radikal Non-Kooperatif vs Moderat',
+          detail: 'PI & PNI menolak bekerja sama (non-kooperatif); masa 1930-an GAPI dan Petisi Sutarjo berjuang lewat parlemen (kooperatif).',
+        },
+        {
+          heading: 'Keagamaan, Pendidikan & Perempuan',
+          detail: 'Muhammadiyah (1912), Taman Siswa (1922), NU (1926), dan Kongres Perempuan I (22 Desember 1928 -> Hari Ibu).',
+        },
+        {
+          heading: 'Sumpah Pemuda (28 Oktober 1928)',
+          detail: 'Menyatukan identitas Satu Tanah Air, Satu Bangsa, dan Menjunjung Bahasa Persatuan (menghormati bahasa daerah).',
+        },
+      ],
+      companionNotes: [
+        'Tokoh Jatim: dr. Soetomo, H.O.S. Tjokroaminoto, dan K.H. Hasyim Asy’ari berperan besar menggerakkan pers dan serikat buruh di koridor Surabaya–Sidoarjo.',
+        'Perhatikan kata ikrar ketiga: "menjunjung bahasa persatuan" bukan "berbahasa satu".',
+      ],
       examples: [
         {
-          title: 'Tulisan Kritis "Als ik eens Nederlander was"',
-          caseText:
-            'Pada tahun 1913 Suwardi Suryaningrat (Ki Hadjar Dewantara) menulis artikel menyindir perayaan 100 tahun kemerdekaan Belanda di tanah jajahan.',
-          sasKey:
-            'Akibatnya Tiga Serangkai diasingkan ke Belanda; ini menjadi bukti radikalisme politik Indische Partij.',
+          title: 'Artikel "Als ik eens Nederlander was"',
+          caseText: 'Suwardi Suryaningrat menyindir perayaan kemerdekaan Belanda di tanah jajahan (1913).',
+          sasKey: 'Tiga Serangkai Indische Partij diasingkan -> bukti sikap politik radikal non-kooperatif.',
         },
         {
           title: 'Makna "Menjunjung Bahasa Persatuan"',
-          caseText:
-            'Kongres Pemuda II merumuskan ikrar ketiga dengan kata "menjunjung bahasa persatuan, bahasa Indonesia", bukan "satu bahasa".',
-          sasKey:
-            'Pilihan kata "menjunjung" menghormati bahasa-bahasa daerah di Nusantara sekaligus mengangkat bahasa Indonesia sebagai lingua franca pemersatu.',
+          caseText: 'Kongres Pemuda II memakai frasa "menjunjung", bukan "satu bahasa".',
+          sasKey: 'Mengangkat bahasa Indonesia sebagai pemersatu sambil menghormati bahasa daerah.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2',
-      goldenRuleText:
-        'Pergeseran Pasca-1908: Diplomasi & organisasi modern, cakupan nasional, terstruktur lewat pers, kongres, pendidikan, hingga Sumpah Pemuda 1928.',
+      goldenRuleTitle: 'Kunci Hafalan Bab 2',
+      goldenRuleText: '20 Mei 1908: Budi Utomo | 28 Okt 1928: Sumpah Pemuda | 22 Des 1928: Kongres Perempuan I | Radikal = Non-kooperatif (PI/PNI).',
     },
     {
       id: 'sej-bab-3',
@@ -183,101 +174,97 @@ export const sejarahSubject: Subject = {
       title: 'Pendudukan Jepang & Akar Kebangsaan Menuju Kemerdekaan',
       illustrationId: 'sej-pendudukan-jepang',
       summary:
-        'Masa pendudukan militer Jepang (1942–1945) membawa penderitaan romusha namun sekaligus membuka ruang pelatihan militer pemuda dan pemakaian bahasa Indonesia sebelum Indonesia menyongsong proklamasi.',
+        'Pendudukan Jepang (1942–1945) memicu derita romusha dan perlawanan rakyat, sekaligus membentuk pelatihan militer PETA, memajukan bahasa Indonesia, hingga BPUPKI/PPKI dan Proklamasi.',
       readingPassage: {
-        title: 'Bacaan Konteks Sejarah: "Dari Kapitulasi Kalijati hingga Pemberontakan PETA Blitar"',
+        title: 'Bacaan Konteks: "Kapitulasi Kalijati hingga Pemberontakan PETA Blitar"',
         source: 'Buku Paket Sejarah Kelas XI Kemendikbudristek',
         excerpt:
-          'Pada 8 Maret 1942 di Kalijati, Subang, Letjen Ter Poorten menyerah tanpa syarat kepada Jenderal Hitoshi Imamura dari Jepang. Awalnya Jepang memikat rakyat lewat propaganda Gerakan 3A, namun eksploitasi hasil bumi dan pengerahan tenaga kerja paksa (romusha) memicu perlawanan rakyat termasuk pemberontakan tentara PETA di Blitar (14 Februari 1945) yang dipimpin Shodancho Supriyadi.',
+          'Pada 8 Maret 1942 di Kalijati, Subang, Letjen Ter Poorten menyerah tanpa syarat kepada Jenderal Hitoshi Imamura. Penjajahan Jepang dengan romusha memicu perlawanan rakyat, termasuk pemberontakan tentara PETA Blitar (14 Februari 1945) dipimpin Shodancho Supriyadi.',
       },
-      numberedPoints: [
-        {
-          heading: 'Kapitulasi Kalijati (8 Maret 1942)',
-          detail:
-            'Belanda menyerah tanpa syarat kepada tentara ke-16 Jepang pimpinan Letjen Hitoshi Imamura di Kalijati, Subang, Jawa Barat. Jepang awalnya disambut sebagai "Saudara Tua" lewat propaganda Gerakan 3A.',
-        },
-        {
-          heading: 'Organisasi Bentukan Jepang: Putera, Jawa Hokokai, PETA',
-          detail:
-            'Putera (Pusat Tenaga Rakyat) dipimpin Empat Serangkai (Soekarno, Hatta, Ki Hadjar Dewantara, K.H. Mas Mansyur) dimanfaatkan tokoh nasional untuk membangkitkan kesadaran merdeka rakyat. PETA (Pembela Tanah Air) melatih militer pemuda Indonesia seperti Soedirman.',
-        },
-        {
-          heading: 'Eksploitasi Ekonomi, Romusha, dan Perlawanan Rakyat',
-          detail:
-            'Jepang mewajibkan penyerahan hasil padi serta kerja paksa (romusha). Penderitaan rakyat memicu pemberontakan bersenjata seperti perlawanan K.H. Zainal Mustafa di Singaparna (1944) dan pemberontakan PETA Blitar pimpinan Supriyadi (Februari 1945).',
-        },
-        {
-          heading: 'Pelarangan Bahasa Belanda & Penguatan Bahasa Indonesia',
-          detail:
-            'Untuk menghapus pengaruh Barat, Jepang melarang penggunaan bahasa Belanda sehingga bahasa Indonesia resmi dipakai di sekolah, kantor pemerintahan, dan media massa.',
-        },
-        {
-          heading: 'Pembentukan BPUPKI (Dokuritsu Junbi Cosakai)',
-          detail:
-            'Menjelang kekalahan Jepang di Perang Pasifik, dibentuk BPUPKI (diketuai dr. Radjiman Wedyodiningrat) yang menggelar sidang perumusan dasar negara Pancasila dan rancangan UUD 1945.',
-        },
-        {
-          heading: 'Dari BPUPKI/PPKI ke Peristiwa Rengasdengklok & Proklamasi',
-          detail:
-            'Setelah bom atom Hiroshima–Nagasaki dan menyerahnya Jepang kepada Sekutu (15 Agustus 1945), golongan muda mengamankan Soekarno–Hatta ke Rengasdengklok agar segera memproklamasikan kemerdekaan tanpa campur tangan PPKI bentukan Jepang pada 17 Agustus 1945.',
-        },
-      ],
-      companionNotes: [
-        'Bekal Konteks Jawa Timur: Pemberontakan PETA Blitar (1945) menunjukkan bahwa tentara pribumi didikan Jepang berbalik membela rakyat tertindas; para alumni PETA dan Seinendan di wilayah Karesidenan Surabaya–Sidoarjo kelak menjadi tulang punggung BKR/TKR dalam pertempuran mempertahankan kemerdekaan.',
-        'Hafalkan 4 anggota Empat Serangkai pemimpin Putera: Soekarno, Moh. Hatta, Ki Hadjar Dewantara, dan K.H. Mas Mansyur.',
-      ],
       visualTables: [
         {
-          title: 'Dampak Kebijakan Pendudukan Militer Jepang di Indonesia (1942–1945)',
-          headers: ['Bidang', 'Kebijakan Jepang', 'Dampak bagi Bangsa Indonesia'],
+          title: 'Matriks Organisasi Bentukan Jepang: Sosial-Politik vs Semi-Militer/Militer',
+          headers: ['Organisasi / Lembaga', 'Kategori & Pimpinan', 'Tujuan Resmi Jepang', 'Fungsi / Dampak bagi Indonesia'],
           rows: [
-            ['Militer & Pemuda', 'Pembentukan PETA, Heiho, Seinendan, Keibodan', 'Pemuda Indonesia menguasai taktik & disiplin militer untuk mempertahankan kemerdekaan'],
-            ['Sosial-Ekonomi', 'Romusha & setoran wajib hasil panen', 'Kelaparan, kemiskinan meluas, memicu perlawanan Singaparna & PETA Blitar'],
-            ['Budaya & Bahasa', 'Pelarangan bahasa Belanda & pendirian Keimin Bunka Shidosho', 'Bahasa Indonesia berkembang pesat menjadi bahasa resmi pemerintahan & pendidikan'],
-            ['Politik Menuju Merdeka', 'Pembentukan Putera & BPUPKI (1945)', 'Sarana diplomasi Empat Serangkai dan perumusan dasar negara'],
+            ['Gerakan 3A & Putera (1943)', 'Sosial-Politik (Empat Serangkai)', 'Propaganda Saudara Tua & dukung perang', 'Putera dimanfaatkan menanam semangat merdeka lewat radio'],
+            ['Jawa Hokokai (1944)', 'Kebaktian Rakyat (langsung militer)', 'Gantikan Putera demi kontrol total', 'Mobilisasi massa dan pengumpulan logistik/padi'],
+            ['Seinendan, Keibodan, Fujinkai', 'Semi-Militer (Pemuda, Polisi, Wanita)', 'Barisan pemuda, pembantu polisi, perempuan', 'Disiplin organisasi dan kesiapsiagaan pertahanan'],
+            ['Heiho & PETA (1943)', 'Militer (Supriyadi, Soedirman)', 'Pembantu prajurit & pembela tanah air', 'Cikal bakal perwira BKR/TKR; PETA Blitar memberontak 1945'],
+          ],
+        },
+        {
+          title: 'Tabel Kronologi Pendudukan Jepang & Jalan Menuju Proklamasi 1945',
+          headers: ['Peristiwa / Kebijakan', 'Tanggal / Tokoh', 'Fakta Kunci (1 Tarikan Napas)', 'Dampak / Peran Sejarah'],
+          rows: [
+            ['Kapitulasi Kalijati', '8 Maret 1942 · Ter Poorten & Imamura', 'Belanda menyerah tanpa syarat di Subang.', 'Berakhirnya Hindia Belanda; mulai kekuasaan Jepang.'],
+            ['Romusha & Perlawanan', '1943–1945 · Zainal Mustafa, Supriyadi', 'Kerja paksa & rampas padi picu pemberontakan.', 'Perlawanan Singaparna (1944) & PETA Blitar (14 Feb 1945).'],
+            ['Kebijakan Bahasa & Budaya', '1942–1945 · Keimin Bunka Shidosho', 'Bahasa Belanda dilarang total di ruang publik.', 'Bahasa Indonesia berkembang pesat jadi bahasa resmi.'],
+            ['BPUPKI & PPKI', 'Mei–Agt 1945 · dr. Radjiman, Soekarno-Hatta', 'Rumuskan Pancasila dasar negara & UUD 1945.', 'Persiapan konstitusional kemerdekaan Indonesia.'],
+            ['Rengasdengklok -> Proklamasi', '15–17 Agustus 1945 · Golongan Muda & Tua', 'Desakan proklamasi bebas dari PPKI bentukan Jepang.', 'Proklamasi Kemerdekaan RI 17 Agustus 1945.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Pemberontakan PETA di Blitar (14 Februari 1945)',
-          caseText:
-            'Shodancho Supriyadi memimpin tentara PETA memberontak terhadap Jepang di Blitar.',
-          sasKey:
-            'Dipicu oleh rasa iba dan kemarahan melihat penderitaan pekerja romusha yang mati kelaparan di sekitar proyek militer Jepang.',
+          heading: 'Kapitulasi Kalijati (8 Maret 1942)',
+          detail: 'Belanda (Ter Poorten) menyerah tanpa syarat kepada Jepang (Imamura) di Subang; disambut propaganda Gerakan 3A.',
         },
         {
-          title: 'Strategi Kooperatif Tokoh Nasional Masa Jepang',
-          caseText:
-            'Ir. Soekarno dan Moh. Hatta bersedia memimpin Putera meski berada di bawah pengawasan militer Jepang.',
-          sasKey:
-            'Merupakan taktik memanfaatkan saluran radio dan rapat resmi untuk menanamkan semangat kemerdekaan ke seluruh pelosok negeri.',
+          heading: 'Empat Serangkai Putera vs PETA',
+          detail: 'Putera dipimpin Soekarno, Hatta, Ki Hadjar Dewantara, K.H. Mas Mansyur; PETA & Heiho melatih kemiliteran pemuda.',
+        },
+        {
+          heading: 'Romusha & Perlawanan Bersenjata',
+          detail: 'Kerja paksa romusha dan setoran padi memicu perlawanan K.H. Zainal Mustafa (Singaparna) serta PETA Blitar (Supriyadi, Feb 1945).',
+        },
+        {
+          heading: 'Larangan Bahasa Belanda',
+          detail: 'Penghapusan bahasa Belanda mendorong bahasa Indonesia dipakai resmi di sekolah, kantor, dan media massa.',
+        },
+        {
+          heading: 'BPUPKI, Rengasdengklok & Proklamasi',
+          detail: 'BPUPKI merancang Pancasila/UUD; pasca Jepang menyerah (15 Agt 1945), golongan muda amankan Soekarno-Hatta ke Rengasdengklok.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3',
-      goldenRuleText:
-        '8 Maret 1942: Kapitulasi Kalijati. PETA melahirkan cikal bakal TNI; Romusha memicu pemberontakan rakyat; BPUPKI merumuskan dasar negara.',
+      companionNotes: [
+        'Jawa Timur: Pemberontakan PETA Blitar (14 Februari 1945) dipimpin Shodancho Supriyadi; alumni PETA Sidoarjo-Surabaya kelak memperkuat BKR/TKR.',
+        'Hafal wajib: Empat Serangkai Putera = Soekarno, Hatta, Ki Hadjar Dewantara, K.H. Mas Mansyur.',
+      ],
+      examples: [
+        {
+          title: 'Pemicu Pemberontakan PETA Blitar',
+          caseText: 'Shodancho Supriyadi memimpin prajurit PETA memberontak pada 14 Februari 1945.',
+          sasKey: 'Dipicu kepedihan melihat derita rakyat dan pekerja romusha akibat kekejaman Jepang.',
+        },
+        {
+          title: 'Taktik Kooperatif Putera',
+          caseText: 'Soekarno–Hatta bersedia memimpin Putera di bawah pengawasan militer Jepang.',
+          sasKey: 'Memanfaatkan fasilitas radio dan rapat resmi untuk menanamkan semangat kemerdekaan.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 3',
+      goldenRuleText: '8 Mar 1942 = Kalijati | Putera = Empat Serangkai | Militer = Seinendan-Keibodan-Heiho-PETA | 14 Feb 1945 = PETA Blitar.',
     },
   ],
   quickReviewPoints: [
-    'VOC berdiri tahun 1602 dengan hak Oktroi dan dibubarkan tahun 1799 karena korupsi dan kerugian perang.',
-    'Cultuurstelsel (Tanam Paksa, 1830) digagas Van den Bosch; penyimpangannya dikritik Multatuli dalam Max Havelaar.',
-    'Politik Etis (Irigasi, Migrasi, Edukasi) digagas C.Th. van Deventer dan melahirkan kaum terpelajar Indonesia.',
-    'Budi Utomo (20 Mei 1908) menjadi pelopor organisasi modern sehingga diperingati sebagai Hari Kebangkitan Nasional.',
-    'Kongres Pemuda II menghasilkan Sumpah Pemuda (28 Oktober 1928) dan Kongres Perempuan I melahirkan Hari Ibu (22 Desember 1928).',
-    'Belanda menyerah kepada Jepang pada 8 Maret 1942 melalui Perjanjian Kalijati.',
+    'VOC (1602–1799) memegang Hak Oktroi (Hongi & Ekstirpasi); Daendels bangun Jalan Raya Pos; Raffles terapkan Landrent.',
+    'Tanam Paksa (1830, Van den Bosch) dikritik Multatuli (Max Havelaar); UU Agraria 1870 buka modal swasta; Politik Etis (1901) = Irigasi-Migrasi-Edukasi.',
+    'Perlawanan pra-1908 (Pattimura, Padri, Diponegoro, Bali, Banjar, Aceh) masih kedaerahan dan bergantung tokoh.',
+    'Budi Utomo (20 Mei 1908), Indische Partij (Tiga Serangkai), PI & PNI (non-kooperatif), serta GAPI (Indonesia Berparlemen).',
+    'Sumpah Pemuda (28 Okt 1928) & Kongres Perempuan I (22 Des 1928) menyatukan gerakan pemuda dan perempuan.',
+    '8 Maret 1942 Kapitulasi Kalijati; PETA/Heiho latih militer; Romusha picu PETA Blitar; BPUPKI/Rengasdengklok antar ke Proklamasi.',
   ],
   coreRules: [
-    { title: 'Motivasi Penjelajahan', formula: '3G: Gold (kekayaan), Glory (kejayaan), Gospel (agama)' },
-    { title: 'Trilogi Van Deventer', formula: 'Politik Etis = Irigasi + Migrasi + Edukasi' },
-    { title: 'Tiga Serangkai IP', formula: 'Douwes Dekker + Tjipto Mangoenkoesoemo + Suwardi Suryaningrat' },
-    { title: 'Empat Serangkai Putera', formula: 'Soekarno + Moh. Hatta + Ki Hadjar Dewantara + K.H. Mas Mansyur' },
+    { title: '3G & Politik Etis', formula: '3G: Gold-Glory-Gospel | Etis (Van Deventer): Irigasi-Migrasi-Edukasi' },
+    { title: 'Tiga vs Empat Serangkai', formula: '3S IP: Setiabudi-Tjipto-Suwardi | 4S Putera: Soekarno-Hatta-KHD-Mas Mansyur' },
+    { title: 'Tanggal Kunci Pergerakan', formula: '20 Mei 1908 (BU) | 28 Okt 1928 (SP) | 22 Des 1928 (KPI I) | 8 Mar 1942 (Kalijati)' },
+    { title: 'Organisasi Masa Jepang', formula: 'Politik: 3A-Putera-Hokokai | Militer: Seinendan-Keibodan-Fujinkai-Heiho-PETA' },
   ],
   sasTips: [
     'Bedakan "Eduard Douwes Dekker (Multatuli)" penulis Max Havelaar dengan "Ernest Douwes Dekker (Setiabudi)" pendiri Indische Partij.',
-    'Bandingkan ciri perjuangan sebelum 1908 (bersenjata, lokal, tokoh karismatik) vs sesudah 1908 (organisasi modern, terpelajar, nasional).',
-    'Hafalkan tanggal kunci: 20 Mei 1908 (Budi Utomo), 28 Okt 1928 (Sumpah Pemuda), 22 Des 1928 (Kongres Perempuan I), 8 Mar 1942 (Kalijati).',
-    'Perhatikan peran taktik Benteng Stelsel Belanda dalam menjebak perlawanan Diponegoro dan Imam Bonjol.',
+    'Bandingkan perjuangan Pra-1908 (fisik, lokal, tokoh karismatik) vs Pasca-1908 (organisasi modern, terpelajar, nasional).',
+    'Cermati perbedaan organisasi semi-militer (Seinendan/Keibodan/Fujinkai) vs militer tempur resmi (Heiho/PETA).',
+    'Hafalkan tahun & lokasi kunci: Kalijati Subang (1942), Singaparna (1944), PETA Blitar (Feb 1945), Rengasdengklok (Agt 1945).',
   ],
   officialSources: [
     {

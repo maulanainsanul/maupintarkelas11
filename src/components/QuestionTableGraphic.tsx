@@ -3,9 +3,14 @@ import type { QuestionTable } from '../types';
 interface QuestionTableGraphicProps {
   table: QuestionTable;
   compact?: boolean;
+  badgeLabel?: string;
 }
 
-export function QuestionTableGraphic({ table, compact = false }: QuestionTableGraphicProps) {
+export function QuestionTableGraphic({
+  table,
+  compact = false,
+  badgeLabel = 'DATA SOAL',
+}: QuestionTableGraphicProps) {
   return (
     <div className="my-3 border-2 border-[#181a1f] bg-[#f9f6ef] shadow-[4px_4px_0_rgba(24,26,31,0.22)] overflow-hidden">
       <div className="bg-[#1e2128] px-3 py-2 border-b-2 border-[#181a1f] flex items-center justify-between gap-2">
@@ -13,7 +18,7 @@ export function QuestionTableGraphic({ table, compact = false }: QuestionTableGr
           {table.title}
         </span>
         <span className="font-mono text-[11px] text-[#c7cdd8] uppercase shrink-0">
-          DATA SOAL
+          {badgeLabel}
         </span>
       </div>
       <div className="overflow-x-auto">

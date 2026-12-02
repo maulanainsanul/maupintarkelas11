@@ -88,7 +88,7 @@ export default function App() {
   const handleDownloadAllPdf = useCallback(() => {
     const pages = downloadAllSubjectsPdf(SUBJECTS);
     setPdfToast(
-      `Berhasil mengunduh 1 file PDF lengkap (${SUBJECTS.length} mapel, total ${pages} halaman A4).`
+      `Berhasil mengunduh 1 file PDF lengkap (${SUBJECTS.length} mapel · 11pt Spasi 1 · ${pages} halaman A4).`
     );
     window.setTimeout(() => setPdfToast(null), 5000);
   }, []);

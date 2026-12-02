@@ -327,10 +327,36 @@ export function StudyView({
                 accentHex={subject.accentHex}
               />
 
-              {/* Numbered Points */}
+              {/* Visual Tables FIRST for Immediate Focus & Easy Memorization */}
+              {ch.visualTables.length > 0 && (
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="font-display font-extrabold text-base text-[#181a1f]">
+                      Tabel Hafalan Terstruktur (Pengertian, Ciri, Rumus &amp; Contoh)
+                    </h3>
+                    <span className="font-mono text-[11px] font-bold bg-[#3b8526] text-white px-2 py-0.5">
+                      FOKUS HAFALAN 1 TARIKAN NAPAS
+                    </span>
+                  </div>
+                  {ch.visualTables.map((tbl, tIdx) => (
+                    <QuestionTableGraphic
+                      key={tIdx}
+                      badgeLabel="TABEL HAFALAN"
+                      table={{
+                        title: tbl.title,
+                        headers: tbl.headers,
+                        rows: tbl.rows,
+                        note: tbl.caption,
+                      }}
+                    />
+                  ))}
+                </div>
+              )}
+
+              {/* Concise 1-Breath Numbered Points */}
               <div className="space-y-3">
                 <h3 className="font-display font-extrabold text-base text-[#181a1f]">
-                  Poin Materi Inti Terstruktur
+                  Ringkasan Poin Wajib Paham (1 Tarikan Napas)
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {ch.numberedPoints.map((pt, idx) => (
@@ -343,7 +369,7 @@ export function StudyView({
                           {pt.heading}
                         </h4>
                       </div>
-                      <p className="text-xs sm:text-sm text-[#3a352c] leading-relaxed">
+                      <p className="text-xs sm:text-sm text-[#3a352c] leading-snug">
                         {pt.detail}
                       </p>
                     </div>
@@ -364,26 +390,6 @@ export function StudyView({
                       </li>
                     ))}
                   </ul>
-                </div>
-              )}
-
-              {/* Visual Tables */}
-              {ch.visualTables.length > 0 && (
-                <div className="space-y-3">
-                  <h3 className="font-display font-extrabold text-base text-[#181a1f]">
-                    Tabel Perbandingan &amp; Data Kunci
-                  </h3>
-                  {ch.visualTables.map((tbl, tIdx) => (
-                    <QuestionTableGraphic
-                      key={tIdx}
-                      table={{
-                        title: tbl.title,
-                        headers: tbl.headers,
-                        rows: tbl.rows,
-                        note: tbl.caption,
-                      }}
-                    />
-                  ))}
                 </div>
               )}
 

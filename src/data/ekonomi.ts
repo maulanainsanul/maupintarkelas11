@@ -19,80 +19,80 @@ export const ekonomiSubject: Subject = {
       title: 'Badan Usaha dalam Perekonomian (BUMN, BUMD, BUMS & Koperasi)',
       illustrationId: 'eko-badan-usaha-shu',
       summary:
-        'Perekonomian Indonesia menggerakkan tiga pelaku utama (BUMN/BUMD, BUMS, dan Koperasi sebagai sokoguru perekonomian berdasar Pasal 33 UUD NRI 1945) beserta manajemen perusahaan dan perhitungan Sisa Hasil Usaha (SHU).',
+        'Pelaku ekonomi nasional mencakup BUMN/BUMD, BUMS, dan Koperasi (sokoguru Pasal 33 UUD NRI 1945) yang dikelola lewat fungsi manajemen POAC dan pembagian SHU.',
       readingPassage: {
         title: 'Bacaan Kontekstual: "Koperasi Perajin Tas Tanggulangin & Peran BUMD Jawa Timur"',
         source: 'Adaptasi Buku Ekonomi Kelas XI Kemendikbudristek (Yeni Fitriani & Aisyah Nurjanah)',
         excerpt:
           'Di sentra kerajinan kulit Tanggulangin, Sidoarjo, banyak perajin menggabungkan kekuatan permodalan dan pemasaran melalui Koperasi Usaha Mikro agar memperoleh bahan baku kulit dengan harga terjangkau. Sesuai UU No. 25 Tahun 1992, pemegang kekuasaan tertinggi koperasi adalah Rapat Anggota dan keuntungan (SHU) dibagikan adil berdasar jasa modal serta jasa usaha anggota.',
       },
+      visualTables: [
+        {
+          title: 'Matriks Badan Usaha, Perusahaan & Perbandingan BUMN–BUMS–Koperasi',
+          headers: ['Konsep / Jenis', 'Pengertian (1 Tarikan Napas)', 'Ciri / Struktur Modal & Tanggung Jawab', 'Contoh / Kunci Ulangan'],
+          rows: [
+            ['Badan Usaha vs Perusahaan', 'Badan Usaha = kesatuan yuridis-ekonomis pencari laba; Perusahaan = unit teknis penghasil barang/jasa.', 'Satu badan usaha dapat membawahi beberapa pabrik/perusahaan.', 'PT Indofood (badan usaha) membawahi pabrik mi instan (perusahaan).'],
+            ['BUMN Persero & Perum', 'Persero = cari laba & layanan publik; Perum = utamakan kemanfaatan umum (UU 19/2003).', 'Persero: modal saham >=51% negara; Perum: 100% milik negara tanpa saham.', 'Persero: PT KAI, BRI; Perum: Perum Bulog; BUMD: Perumda Delta Tirta.'],
+            ['BUMS (Perseorangan, Firma, CV, PT)', 'Usaha swasta pencari laba dalam bentuk perseorangan atau persekutuan.', 'Firma: tanggung jawab tak terbatas; CV: sekutu aktif vs pasif; PT: terbatas saham.', 'Sekutu pasif (komanditer) hanya setor modal tanpa kelola harian.'],
+            ['Koperasi (UU 25/1992)', 'Badan usaha beranggotakan orang/badan berasas kekeluargaan.', 'Perangkat: Rapat Anggota (tertinggi), Pengurus, Pengawas; 1 anggota 1 suara.', 'SHU dibagi adil sesuai Jasa Modal (simpanan) + Jasa Usaha (transaksi).'],
+          ],
+        },
+        {
+          title: 'Tabel Manajemen Badan Usaha (POAC, 6M, Tingkatan) & Rumus SHU Koperasi',
+          headers: ['Konsep Manajemen / Hitung', 'Pengertian / Rumus Cepat', 'Komponen Inti', 'Penerapan / Kunci Ulangan'],
+          rows: [
+            ['Fungsi Manajemen POAC', '4 tahap kerja manajerial berurutan (George R. Terry).', 'Planning (rencana), Organizing (tugas), Actuating (gerak), Controlling (evaluasi).', 'Evaluasi target penjualan tiap akhir bulan termasuk Controlling.'],
+            ['Unsur Manajemen (6M)', 'Enam sumber daya utama penggerak operasional badan usaha.', 'Man (SDM), Money (modal), Material (bahan), Machine (alat), Method (SOP), Market (pasar).', 'SOP produksi baku tergolong unsur Method.'],
+            ['Tingkatan Manajemen', 'Hirarki pengambil keputusan di dalam perusahaan.', 'Top (Direksi/strategi), Middle (Kepala Divisi/taktis), Lower (Mandor/teknis).', 'Supervisor mengawasi operator lini produksi = Lower Management.'],
+            ['Rumus SHU Anggota', 'SHU = Jasa Modal (JMA) + Jasa Usaha/Pembelian (JUA).', 'JMA = (Simpanan/Total Simpanan) × Bagian JM; JUA = (Belanja/Total Omzet) × Bagian JU.', 'Hitung JMA dan JUA terpisah lalu jumlahkan keduanya.'],
+          ],
+        },
+      ],
       numberedPoints: [
         {
-          heading: 'BUMN (Perum dan Persero) serta BUMD',
-          detail:
-            'Menurut UU No. 19 Tahun 2003, BUMN terbagi menjadi Perusahaan Perseroan (Persero, modal terbagi atas saham minimal 51% milik negara dan berorientasi profit) dan Perusahaan Umum (Perum, seluruh modal milik negara tanpa saham, mengutamakan layanan publik seperti Perum Bulog). BUMD dikelola pemerintah daerah.',
+          heading: 'Badan Usaha vs Perusahaan',
+          detail: 'Badan usaha adalah kesatuan yuridis-ekonomis pencari laba (berbentuk PT, CV, Koperasi), sedangkan perusahaan adalah unit teknis produksi (pabrik/gerai).',
         },
         {
-          heading: 'BUMS: Firma, CV, dan Perseroan Terbatas (PT)',
-          detail:
-            'Badan Usaha Milik Swasta mencakup Perusahaan Perseorangan, Firma (persekutuan dengan tanggung jawab sekutu tak terbatas), CV (Comanditaire Vennootschap dengan sekutu aktif/komplementer dan sekutu pasif/komanditer), serta PT (modal saham, tanggung jawab terbatas pada modal disetor).',
+          heading: 'BUMN (Persero & Perum) dan BUMD',
+          detail: 'Persero bermodal saham minimal 51% milik negara dan berorientasi laba; Perum bermodal 100% negara tanpa saham untuk layanan publik; BUMD dimiliki pemda.',
         },
         {
-          heading: 'Prinsip dan Perangkat Organisasi Koperasi (UU No. 25 Tahun 1992)',
-          detail:
-            'Perangkat organisasi koperasi terdiri atas Rapat Anggota (kekuasaan tertinggi), Pengurus, dan Pengawas. Prinsip koperasi meliputi keanggotaan sukarela-terbuka, pengelolaan demokratis (1 anggota 1 suara), pembagian SHU adil sesuai jasa usaha, serta kemandirian.',
+          heading: 'BUMS: Firma, CV, dan PT',
+          detail: 'Firma menanggung utang bersama secara tak terbatas; CV memisahkan sekutu aktif (komplementer) dan pasif (komanditer); PT membatasi tanggung jawab sebesar saham.',
         },
         {
-          heading: 'Rumus Menghitung SHU Anggota Koperasi',
-          detail:
-            'SHU anggota = Jasa Modal (JMA) + Jasa Usaha/Anggota (JUA). JMA = (Simpanan Anggota / Total Simpanan Koperasi) × Bagian SHU Jasa Modal. JUA = (Transaksi/Pembelian Anggota / Total Transaksi Koperasi) × Bagian SHU Jasa Usaha.',
+          heading: 'Prinsip, Perangkat & Rumus SHU Koperasi',
+          detail: 'Kekuasaan tertinggi ialah Rapat Anggota dengan asas 1 anggota 1 suara; SHU anggota = JMA (proporsi simpanan) + JUA (proporsi transaksi usaha).',
         },
         {
-          heading: 'Fungsi Manajemen POAC (George R. Terry)',
-          detail:
-            'Pengelolaan badan usaha memerlukan Planning (perencanaan), Organizing (pengorganisasian), Actuating (penggerakan/pelaksanaan), dan Controlling (pengawasan).',
-        },
-        {
-          heading: 'Unsur Manajemen (6M) & Tingkatan Manajemen',
-          detail:
-            'Operasional badan usaha menggerakkan 6M: Man (manusia), Money (uang), Material (bahan baku), Machine (mesin), Method (metode kerja), dan Market (pasar). Struktur manajer terbagi atas Top Management (Direksi/CEO penentu kebijakan strategis), Middle Management (Kepala Divisi), dan Lower/Supervisory Management (Mandor/Supervisor).',
+          heading: 'Manajemen POAC, 6M & Tingkatan Manajer',
+          detail: 'POAC (Planning, Organizing, Actuating, Controlling) menggerakkan unsur 6M (Man, Money, Material, Machine, Method, Market) melalui manajer Top, Middle, dan Lower.',
         },
       ],
       companionNotes: [
-        'Contoh Nyata di Sidoarjo: Perumda Delta Tirta Sidoarjo merupakan BUMD penyedia air bersih milik Pemkab Sidoarjo, sedangkan PT Kereta Api Indonesia (Persero) yang melayani jalur komuter Sidoarjo–Surabaya adalah BUMN Persero dengan modal saham.',
-        'Pada soal hitungan SHU Koperasi, periksa dua komponen terpisah: Jasa Modal (proporsi simpanan anggota) + Jasa Usaha/Pembelian (proporsi transaksi anggota).',
-      ],
-      visualTables: [
-        {
-          title: 'Perbandingan Karakteristik BUMN, BUMS, dan Koperasi',
-          headers: ['Bentuk Usaha', 'Kepemilikan Modal', 'Tujuan Utama', 'Tanggung Jawab'],
-          rows: [
-            ['BUMN Persero', 'Negara >= 51% (saham)', 'Layanan publik & mencari laba', 'Terbatas sebesar modal saham'],
-            ['BUMN Perum', '100% milik negara', 'Kemanfaatan umum (public utility)', 'Oleh negara sebagai pemilik tunggal'],
-            ['BUMS CV', 'Sekutu aktif & pasif', 'Keuntungan usaha swasta', 'Aktif: tak terbatas; Pasif: sebatas modal'],
-            ['Koperasi', 'Simpanan Pokok & Wajib anggota', 'Kesejahteraan anggota & masyarakat', 'Demokratis via Rapat Anggota (RAP)'],
-          ],
-        },
+        'Contoh Sidoarjo: Perumda Delta Tirta (BUMD air bersih) dan PT KAI Persero (BUMN jalur komuter Sidoarjo–Surabaya).',
+        'Jebakan SHU: Simpanan pokok + wajib masuk pembagi Jasa Modal, sedangkan total belanja/penjualan masuk pembagi Jasa Usaha.',
       ],
       examples: [
         {
           title: 'Menghitung SHU Anggota Koperasi',
           caseText:
-            'Total SHU Koperasi Rp40.000.000 (Jasa Modal 25% = Rp10 jt; Jasa Pembelian 30% = Rp12 jt). Total simpanan koperasi Rp100 jt dan total penjualan Rp240 jt. Budi memiliki simpanan Rp2 jt dan berbelanja Rp6 jt.',
+            'Total SHU Rp40 jt (Jasa Modal 25% = Rp10 jt; Jasa Pembelian 30% = Rp12 jt). Total simpanan Rp100 jt, omzet Rp240 jt. Simpanan Budi Rp2 jt, belanjanya Rp6 jt.',
           sasKey:
-            'JMA Budi = (2/100)×10 jt = Rp200.000. JUA Budi = (6/240)×12 jt = Rp300.000. Total SHU Budi = Rp500.000.',
+            'JMA = (2/100)×10 jt = Rp200.000; JUA = (6/240)×12 jt = Rp300.000 -> Total SHU Budi = Rp500.000.',
         },
         {
-          title: 'Membedakan Sekutu Komanditer dan Komplementer pada CV',
+          title: 'Sekutu Komanditer pada CV',
           caseText:
-            'Dalam sebuah CV, Andi hanya menyetor dana Rp100 juta tanpa ikut mengurus operasional sehari-hari.',
+            'Andi menyetor Rp100 juta ke sebuah CV tanpa ikut mengelola operasional harian perusahaan.',
           sasKey:
-            'Andi berperan sebagai sekutu pasif (komanditer) yang tanggung jawabnya hanya sebatas modal Rp100 juta yang disetorkan.',
+            'Andi berstatus sekutu pasif (komanditer) dengan tanggung jawab terbatas sebesar modal Rp100 juta.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1',
+      goldenRuleTitle: 'Kunci Hafalan Bab 1',
       goldenRuleText:
-        'Kekuasaan Tertinggi Koperasi = Rapat Anggota. SHU Anggota = (Simpanan/Total Simpanan × %Jasa Modal × SHU) + (Belanja/Total Omzet × %Jasa Usaha × SHU).',
+        'Persero = Saham >=51% | Perum = 100% Negara | Koperasi Tertinggi = Rapat Anggota | SHU = Jasa Modal + Jasa Usaha | POAC + 6M.',
     },
     {
       id: 'eko-bab-2',
@@ -100,81 +100,80 @@ export const ekonomiSubject: Subject = {
       title: 'Pendapatan Nasional & Kesenjangan Distribusi Pendapatan',
       illustrationId: 'eko-pendapatan-nasional',
       summary:
-        'Pendapatan nasional mengukur kinerja ekonomi makro suatu negara melalui enam konsep turunan (PDB hingga DI), tiga pendekatan penghitungan, pendapatan per kapita, serta ketimpangan distribusi pendapatan (Kurva Lorenz & Koefisien Gini).',
+        'Pendapatan nasional dihitung dengan tiga pendekatan menuju enam konsep turunan (PDB hingga DI), lalu diukur pemerataannya lewat IPC, Kurva Lorenz, dan Rasio Gini.',
       readingPassage: {
         title: 'Bacaan Ekonomi Makro: "Struktur Industri Pengolahan & PDRB Kabupaten Sidoarjo"',
         source: 'Adaptasi Buku Ekonomi Kelas XI & Data Makro BPS Kabupaten Sidoarjo',
         excerpt:
           'Sebagaimana Produk Domestik Bruto (PDB) di tingkat nasional, di tingkat kabupaten diukur Produk Domestik Regional Bruto (PDRB) berdasarkan nilai tambah seluruh sektor—di Kabupaten Sidoarjo didominasi industri pengolahan, perdagangan, serta perikanan tambak. Untuk menilai pemerataan hasilnya kepada masyarakat digunakan Indeks Gini dan Kurva Lorenz.',
       },
-      numberedPoints: [
-        {
-          heading: 'Tiga Pendekatan Perhitungan Pendapatan Nasional',
-          detail:
-            '1) Pendekatan Produksi: Y = Sigma(P × Q) nilai tambah (value added) seluruh sektor untuk mencegah penghitungan ganda. 2) Pendekatan Pendapatan: Y = w (upah) + r (sewa) + i (bunga) + p (laba). 3) Pendekatan Pengeluaran: Y = C (konsumsi) + I (investasi) + G (belanja pemerintah) + (X - M) ekspor neto.',
-        },
-        {
-          heading: 'Konsep PDB (GDP) vs PNB (GNP)',
-          detail:
-            'PDB (Produk Domestik Bruto) menghitung seluruh produksi barang/jasa di dalam batas wilayah negara (termasuk WNA di dalam negeri). PNB (Produk Nasional Bruto) menghitung produksi warga negara (WNI di dalam maupun luar negeri): PNB = PDB + Pendapatan Faktor Neto dari Luar Negeri (atau PDB - Pendapatan WNA di dalam negeri + Pendapatan WNI di luar negeri).',
-        },
-        {
-          heading: 'Rantai Penurunan Konsep NNP -> NNI -> PI -> DI',
-          detail:
-            'NNP = PNB - Penyusutan (Depresiasi). NNI = NNP - Pajak Tidak Langsung + Subsidi. PI = NNI + Transfer Payment - (Laba Ditahan + Iuran Asuransi + Jaminan Sosial + Pajak Perseroan). DI (Disposable Income) = PI - Pajak Langsung (seperti PPh).',
-        },
-        {
-          heading: 'Pendapatan Per Kapita (IPC)',
-          detail:
-            'IPC = PDB (atau PNB) / Jumlah Penduduk. Digunakan membandingkan tingkat kemakmuran rata-rata antarnegara, meskipun belum mencerminkan pemerataan pendapatan.',
-        },
-        {
-          heading: 'Kurva Lorenz & Indeks/Koefisien Gini',
-          detail:
-            'Koefisien Gini (G) bernilai 0 hingga 1. G < 0,30 = ketimpangan rendah; 0,30 <= G <= 0,50 = ketimpangan sedang; G > 0,50 = ketimpangan tinggi. Semakin cembung Kurva Lorenz menjauhi garis diagonal, semakin timpang distribusi pendapatan.',
-        },
-        {
-          heading: 'Kriteria Ketimpangan Pendapatan Bank Dunia',
-          detail:
-            'Bank Dunia mengukur ketimpangan dari porsi pendapatan nasional yang dinikmati oleh 40% kelompok penduduk termiskin: < 12% berarti ketimpangan TINGGI, 12%–17% berarti ketimpangan SEDANG, dan > 17% berarti ketimpangan RENDAH.',
-        },
-      ],
-      companionNotes: [
-        'Jebakan Soal PDB Pendekatan Produksi: Jangan pernah menjumlahkan harga barang setengah jadi dengan barang jadi sekaligus; gunakan hanya NILAI TAMBAH (value added) pada setiap tahap produksi untuk menghindari penghitungan ganda (double counting).',
-        'Hafalkan batas Rasio Gini: < 0,30 (rendah/merata), 0,30–0,50 (sedang), > 0,50 (tinggi/timpang).',
-      ],
       visualTables: [
         {
-          title: 'Alur Formula Konsep Pendapatan Nasional',
-          headers: ['Tahap Konsep', 'Formula Matematis Baku', 'Catatan Penting'],
+          title: 'Alur 6 Konsep Pendapatan Nasional & Tiga Pendekatan Hitung',
+          headers: ['Konsep / Pendekatan', 'Formula Matematis Baku', 'Inti Makna (1 Tarikan Napas)', 'Catatan / Anti-Jebakan'],
           rows: [
-            ['PNB (GNP)', 'PDB + Pendapatan Neto Luar Negeri', 'Berbasis kewarganegaraan (WNI)'],
-            ['NNP', 'PNB - Penyusutan (Depresiasi)', 'Produk Nasional Neto'],
-            ['NNI', 'NNP - Pajak Tidak Langsung + Subsidi', 'Pendapatan Nasional Neto'],
-            ['PI', 'NNI + Transfer Payment - (Laba Ditahan + Iuran Sosial + Pajak Perseroan)', 'Pendapatan Perseorangan'],
-            ['DI', 'PI - Pajak Langsung', 'Pendapatan siap dibelanjakan / ditabung'],
+            ['3 Pendekatan Hitung', 'Produksi: Sigma(Nilai Tambah) | Pendapatan: w+r+i+p | Pengeluaran: C+I+G+(X-M)', 'Tiga jalur mengukur total nilai produksi barang/jasa setahun.', 'Pendekatan Produksi HANYA jumlahkan nilai tambah (cegah hitung ganda).'],
+            ['PDB (GDP) -> PNB (GNP)', 'PNB = PDB + Pendapatan Neto LN (WNI LN - WNA DN)', 'PDB berbasis wilayah; PNB berbasis kewarganegaraan (WNI).', 'Jika WNA di RI > WNI di LN, maka PNB lebih kecil dari PDB.'],
+            ['NNP & NNI', 'NNP = PNB - Depresiasi | NNI = NNP - Pajak Tdk Lgsg + Subsidi', 'Produk & Pendapatan Nasional Neto bebas penyusutan/pajak tdk langsung.', 'Pajak tidak langsung (PPN) dikurangkan; subsidi ditambahkan.'],
+            ['PI & DI', 'PI = NNI + Transfer - (Laba Ditahan+Asuransi+Jamsos+Pajak Perseroan) | DI = PI - Pajak Langsung', 'PI = pendapatan rumah tangga; DI = dana siap belanja/ditabung.', 'Pajak Langsung (PPh) baru dikurangkan pada tahap akhir DI.'],
+          ],
+        },
+        {
+          title: 'Tabel Pendapatan Per Kapita, Rasio Gini, Kurva Lorenz & Bank Dunia',
+          headers: ['Indikator Pemerataan', 'Rumus / Skala Ukuran', 'Kriteria Ketimpangan Rendah -> Tinggi', 'Kunci Pembacaan'],
+          rows: [
+            ['Pendapatan Per Kapita (IPC)', 'IPC = PDB (atau PNB) / Jumlah Penduduk', 'Mengukur kemakmuran rata-rata tiap penduduk negara.', 'IPC tinggi tidak otomatis berarti distribusi pendapatan merata.'],
+            ['Koefisien Gini (G)', 'Rentang nilai 0 (merata sempurna) s.d. 1 (timpang mutlak)', 'G < 0,30 = Rendah | 0,30–0,50 = Sedang | G > 0,50 = Tinggi.', 'Semakin mendekati 0, pembagian kue ekonomi semakin merata.'],
+            ['Kurva Lorenz', 'Grafik sumbu % penduduk vs % pendapatan kumulatif', 'Dekat garis diagonal = merata; cembung jauh = timpang.', 'Luas antara garis diagonal dan kurva menentukan Rasio Gini.'],
+            ['Kriteria Bank Dunia', 'Porsi PDB yang dinikmati 40% penduduk termiskin', '> 17% = Rendah | 12%–17% = Sedang | < 12% = Tinggi.', 'Kebalikan Gini: makin kecil % kaum termiskin, makin timpang.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menghitung Pendapatan Nasional Pendekatan Pengeluaran',
-          caseText:
-            'Konsumsi C = Rp1.200 T, Investasi I = Rp450 T, Belanja Pemerintah G = Rp350 T, Ekspor X = Rp280 T, Impor M = Rp230 T.',
-          sasKey:
-            'Y = C + I + G + (X - M) = 1.200 + 450 + 350 + (280 - 230) = Rp2.050 Triliun.',
+          heading: 'Tiga Pendekatan Perhitungan Pendapatan Nasional',
+          detail: 'Produksi menjumlahkan nilai tambah tiap tahap (cegah double counting); Pendapatan menjumlahkan w+r+i+p; Pengeluaran menghitung C+I+G+(X-M).',
         },
         {
-          title: 'Menafsirkan Koefisien Gini',
-          caseText:
-            'Negara A memiliki Koefisien Gini 0,26 sedangkan Negara B memiliki Koefisien Gini 0,54.',
-          sasKey:
-            'Distribusi pendapatan Negara A jauh lebih merata (ketimpangan rendah < 0,30), sedangkan Negara B mengalami ketimpangan tinggi (> 0,50).',
+          heading: 'PDB (Wilayah) vs PNB (Kewarganegaraan)',
+          detail: 'PDB menghitung seluruh produksi di dalam wilayah RI (termasuk WNA), sedangkan PNB menghitung hasil WNI di dalam maupun luar negeri.',
+        },
+        {
+          heading: 'Rantai Turunan NNP -> NNI -> PI -> DI',
+          detail: 'PNB dikurangi penyusutan = NNP -> kurangi pajak tdk langsung + subsidi = NNI -> tambah transfer kurangi potongan = PI -> kurangi pajak langsung = DI.',
+        },
+        {
+          heading: 'Pendapatan Per Kapita (IPC)',
+          detail: 'IPC = PDB / Jumlah Penduduk untuk membandingkan kemakmuran rata-rata antarnegara menurut standar pendapatan Bank Dunia.',
+        },
+        {
+          heading: 'Kurva Lorenz, Rasio Gini & Bank Dunia',
+          detail: 'Kurva Lorenz makin melengkung menjauhi garis diagonal menandakan Gini membesar (>0,50 ketimpangan tinggi; porsi 40% termiskin Bank Dunia <12%).',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2',
+      companionNotes: [
+        'Jebakan Soal Produksi: Jangan pernah menjumlahkan harga kapas + benang + kain + baju sekaligus; hitung hanya nilai tambah tiap tahap.',
+        'Hafal kilat: Pajak Tidak Langsung dipotong di NNI; Pajak Langsung (PPh) dipotong di DI.',
+      ],
+      examples: [
+        {
+          title: 'Pendapatan Nasional Pendekatan Pengeluaran',
+          caseText:
+            'Konsumsi C = Rp1.200 T, Investasi I = Rp450 T, Pemerintah G = Rp350 T, Ekspor X = Rp280 T, Impor M = Rp230 T.',
+          sasKey:
+            'Y = 1.200 + 450 + 350 + (280 - 230) = Rp2.050 Triliun.',
+        },
+        {
+          title: 'Membaca Koefisien Gini',
+          caseText:
+            'Negara A memiliki Rasio Gini 0,26 sedangkan Negara B tercatat 0,54.',
+          sasKey:
+            'Negara A berketimpangan rendah (<0,30) dan lebih merata; Negara B berketimpangan tinggi (>0,50).',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 2',
       goldenRuleText:
-        'Pengeluaran: Y = C + I + G + (X-M). Urutan turunan: PDB -> PNB -> (-Depresiasi) NNP -> (-Pajak Tdk Lgsg) NNI -> (+Transfer - Potongan) PI -> (-Pajak Lgsg) DI.',
+        'Y = C+I+G+(X-M) | Turunan: PDB->PNB->(-Depr)NNP->(-PTL+Sub)NNI->(+Trf-Pot)PI->(-PL)DI | Gini <0,3 Rendah, >0,5 Tinggi.',
     },
     {
       id: 'eko-bab-3',
@@ -182,58 +181,72 @@ export const ekonomiSubject: Subject = {
       title: 'Ketenagakerjaan, Teori Uang, Indeks Harga & Inflasi',
       illustrationId: 'eko-inflasi-tenagakerja',
       summary:
-        'Ketenagakerjaan membedakan angkatan kerja dan bukan angkatan kerja beserta jenis pengangguran, sedangkan kebijakan moneter menjaga nilai uang dan mengendalikan inflasi yang diukur melalui indeks harga (IHK, Laspeyres, Paasche).',
+        'Ketenagakerjaan membedakan angkatan kerja dan bukan angkatan kerja beserta jenis pengangguran, sedangkan kebijakan moneter menjaga nilai uang serta mengendalikan inflasi lewat IHK, Laspeyres, dan Paasche.',
       readingPassage: {
         title: 'Bacaan Moneter & Tenaga Kerja: "Menjaga Daya Beli & Serapan Kerja Daerah Industri"',
         source: 'Buku Paket Ekonomi Kelas XI Kemendikbudristek & Edukasi Bank Indonesia',
         excerpt:
-          'Kawasan industri Buduran, Waru, dan Gedangan di Sidoarjo menyerap puluhan ribu tenaga kerja terampil. Ketika otomasi pabrik menggantikan tenaga manual, pekerja tanpa keterampilan baru berisiko mengalami pengangguran struktural. Di sisi lain, kenaikan harga bahan pokok diukur lewat Indeks Harga Konsumen (IHK) untuk merumuskan kebijakan moneter Bank Indonesia.',
+          'Kawasan industri Buduran, Waru, dan Gedangan di Sidoarjo menyerap puluhan ribu tenaga kerja terampil. Ketika otomasi pabrik menggantikan tenaga manual, pekerja tanpa keterampilan baru berisiko mengalami pengangguran struktural. Sementara itu, kenaikan harga pangan diukur lewat Indeks Harga Konsumen (IHK) untuk menentukan kebijakan moneter Bank Indonesia.',
       },
       numberedPoints: [
         {
-          heading: 'Struktur Penduduk Usia Kerja & TPAK',
+          heading: 'Penduduk Usia Kerja, TPAK & Tingkat Pengangguran',
           detail:
-            'Penduduk usia kerja (15 tahun ke atas) terbagi menjadi Angkatan Kerja (bekerja + menganggur yang aktif mencari kerja) dan Bukan Angkatan Kerja (pelajar, mahasiswa, ibu rumah tangga, pensiunan). TPAK = (Angkatan Kerja / Penduduk Usia Kerja) × 100%. Tingkat Pengangguran = (Jumlah Penganggur / Angkatan Kerja) × 100%.',
+            'Usia kerja (>=15 tahun) terbagi menjadi Angkatan Kerja (bekerja + menganggur aktif mencari kerja) dan Bukan Angkatan Kerja (pelajar, mahasiswa, ibu rumah tangga, pensiunan). TPAK = (Angkatan Kerja / Usia Kerja) × 100%; Tingkat Pengangguran = (Penganggur / Angkatan Kerja) × 100%.',
         },
         {
-          heading: 'Jenis-Jenis Pengangguran & Cara Mengatasinya',
+          heading: 'Jenis Pengangguran, Sistem Upah & Dampak',
           detail:
-            'Pengangguran Struktural (perubahan struktur ekonomi/teknologi), Siklikal/Konjungtur (resesi ekonomi), Friksional (kesenjangan informasi/pencarian kerja baru), dan Musiman (jeda musim tanam/wisata).',
+            'Pengangguran terbagi atas Struktural (alih teknologi/struktur ekonomi), Siklikal (resesi), Friksional (pindah kerja), dan Musiman (jeda musim). Sistem upah mencakup upah waktu, satuan hasil, borongan, dan UMK/UMP untuk menjaga daya beli pekerja.',
         },
         {
-          heading: 'Teori Kuantitas Uang (Irving Fisher)',
+          heading: 'Teori Kuantitas Uang Fisher & Permintaan Uang Keynes',
           detail:
-            'Dirumuskan M × V = P × T, di mana M = jumlah uang beredar, V = kecepatan peredaran uang, P = tingkat harga umum, dan T = volume transaksi barang/jasa. Bila V dan T konstan, pertambahan M berbanding lurus menaikkan harga P.',
+            'Fisher: M × V = P × T (bila V dan T tetap, kenaikan M menaikkan harga P secara sebanding). Keynes menyebut 3 motif memegang uang: transaksi, berjaga-jaga, dan spekulasi.',
         },
         {
-          heading: 'Indeks Harga Laspeyres (IL) dan Paasche (IP)',
+          heading: 'Indeks Harga Laspeyres (IL) vs Paasche (IP)',
           detail:
-            'Indeks Laspeyres menggunakan bobot kuantitas tahun dasar (Qo): IL = [Sigma(Pn × Qo) / Sigma(Po × Qo)] × 100. Indeks Paasche memakai bobot kuantitas tahun berjalan (Qn): IP = [Sigma(Pn × Qn) / Sigma(Po × Qn)] × 100.',
+            'Laspeyres memakai bobot kuantitas tahun dasar (Qo): IL = [Sigma(Pn × Qo) / Sigma(Po × Qo)] × 100. Paasche memakai bobot kuantitas tahun berjalan (Qn): IP = [Sigma(Pn × Qn) / Sigma(Po × Qn)] × 100.',
         },
         {
-          heading: 'Laju Inflasi & Kebijakan Pengendaliannya',
+          heading: 'Laju Inflasi, Penyebab & Pihak Terdampak',
           detail:
-            'Laju Inflasi = [(IHK_t - IHK_t-1) / IHK_t-1] × 100%. Tingkat keparahan: Ringan (<10%/tahun), Sedang (10–30%), Berat (30–100%), Hiperinflasi (>100%). Dikendalikan lewat Kebijakan Moneter Kontraktif Bank Sentral (naikkan BI Rate/suku bunga, jual SBI, naikkan Giro Wajib Minimum) dan Kebijakan Fiskal (naikkan pajak, hemat belanja).',
+            'Inflasi = [(IHK_t - IHK_t-1) / IHK_t-1] × 100%: Ringan (<10%), Sedang (10-30%), Berat (30-100%), Hiperinflasi (>100%). Demand-pull dipicu lonjakan permintaan; cost-push dipicu naiknya biaya produksi. Inflasi merugikan berpenghasilan tetap & penabung, namun menguntungkan debitur.',
         },
         {
-          heading: 'Penyebab Inflasi (Demand-Pull vs Cost-Push) & Sistem Upah',
+          heading: 'Kebijakan Pengendalian Inflasi (Moneter & Fiskal)',
           detail:
-            'Demand-pull inflation dipicu lonjakan permintaan agregat, sedangkan Cost-push inflation dipicu kenaikan biaya produksi (BBM, upah, bahan baku). Dalam ketenagakerjaan dikenal sistem upah menurut waktu, satuan hasil (output unit), dan upah borongan proyek.',
+            'Saat inflasi, Bank Sentral menjalankan moneter kontraktif (jual SBI/SBN, naikkan BI Rate, naikkan giro wajib minimum, kredit selektif) dan Pemerintah menjalankan fiskal kontraktif (hemat belanja negara, naikkan pajak).',
         },
       ],
       companionNotes: [
-        'Bekal Ketenagakerjaan Jawa Timur: Siswa SMA (15 tahun ke atas) yang masih sekolah penuh waktu dan belum mencari kerja digolongkan sebagai BUKAN Angkatan Kerja (bukan pengangguran terbuka).',
-        'Ingat arah Kebijakan Moneter Kontraktif saat Inflasi: BI menarik kelebihan uang beredar dengan MENJUAL SBN/SBI, MENAIKKAN BI Rate, dan MENAIKKAN Giro Wajib Minimum.',
+        'Siswa SMA (>=15 tahun) atau mahasiswa penuh waktu yang tidak bekerja dan tidak mencari kerja termasuk BUKAN Angkatan Kerja.',
+        'Atasi Inflasi = Moneter Ketat (tarik uang beredar: Jual SBN, Naikkan BI Rate, Naikkan Cash Ratio). Atasi Deflasi = Moneter Longgar (Beli SBN, Turunkan BI Rate).',
       ],
       visualTables: [
         {
-          title: 'Instrumen Kebijakan Moneter Bank Indonesia Mengatasi Inflasi vs Deflasi',
-          headers: ['Instrumen Moneter', 'Saat Terjadi Inflasi (Uang Berlebih)', 'Saat Terjadi Deflasi / Resesi'],
+          title: 'Tabel 1 — Matriks Ketenagakerjaan, Jenis Pengangguran & Sistem Upah',
+          headers: ['Konsep', 'Pengertian & Ciri/Rumus', 'Contoh / Solusi Ulangan'],
           rows: [
-            ['Suku Bunga (Diskonto / BI Rate)', 'Dinaikkan agar masyarakat menabung', 'Diturunkan untuk dorong kredit investasi'],
-            ['Operasi Pasar Terbuka (OPT)', 'Menjual surat berharga (SBI/SBN)', 'Membeli kembali surat berharga dari pasar'],
-            ['Giro Wajib Minimum (Cash Ratio)', 'Dinaikkan agar kredit bank berkurang', 'Diturunkan agar bank bisa salurkan kredit'],
-            ['Kredit Selektif & Imbauan Moral', 'Memperketat syarat pemberian kredit', 'Melonggarkan syarat kredit produktif'],
+            ['Angkatan Kerja vs Bukan', 'Angkatan Kerja: usia >=15 th yang bekerja/cari kerja; Bukan: sekolah, urus RT, pensiunan', 'TPAK = (Angkatan Kerja / Usia Kerja) × 100%'],
+            ['Pengangguran Struktural', 'Akibat perubahan struktur ekonomi atau mesin/otomasi menggantikan tenaga manual', 'Solusi: pelatihan vokasi & reskilling BLK'],
+            ['Pengangguran Siklikal', 'Akibat lesunya perekonomian (resesi) sehingga perusahaan mengurangi produksi/PHK', 'Solusi: stimulus fiskal & padat karya'],
+            ['Pengangguran Friksional', 'Bersifat sementara karena pencari kerja menunggu informasi lowongan atau baru lulus', 'Solusi: bursa kerja & portal lowongan digital'],
+            ['Pengangguran Musiman', 'Terjadi akibat pergantian musim sehingga aktivitas produksi berhenti sementara', 'Solusi: keterampilan sampingan luar musim'],
+            ['Sistem Pengupahan', 'Upah menurut waktu (harian/bulanan), satuan hasil (per unit), dan borongan (per proyek)', 'UMK ditetapkan agar upah layak tetap terjaga'],
+          ],
+        },
+        {
+          title: 'Tabel 2 — Teori Uang, Indeks Harga, Inflasi & Kebijakan Pengendaliannya',
+          headers: ['Materi Inti', 'Rumus / Kriteria Kunci', 'Arah Kebijakan / Kunci Ulangan'],
+          rows: [
+            ['Teori Fisher & Keynes', 'Fisher: M × V = P × T | Keynes: motif transaksi, berjaga-jaga, spekulasi', 'Jika V & T konstan, M naik 2x -> P naik 2x'],
+            ['Laspeyres (IL) vs Paasche (IP)', 'IL pakai bobot Qo (Old/dasar) | IP pakai bobot Qn (New/berjalan)', 'IL cenderung overstate; IP cenderung understate'],
+            ['Tingkat Keparahan Inflasi', 'Ringan <10% | Sedang 10-30% | Berat 30-100% | Hiperinflasi >100%', 'Laju = [(IHK1 - IHK0) / IHK0] × 100%'],
+            ['Jenis Penyebab Inflasi', 'Demand-Pull (permintaan melonjak) vs Cost-Push (biaya BBM/bahan baku naik)', 'Merugikan gaji tetap & kreditur; untungkan debitur'],
+            ['Moneter Kontraktif (Inflasi)', 'Naikkan BI Rate, Jual SBI/SBN (OPT), Naikkan Giro Wajib Minimum, Kredit Ketat', 'Tujuannya menarik kelebihan uang beredar'],
+            ['Moneter Ekspansif (Deflasi)', 'Turunkan BI Rate, Beli SBI/SBN (OPT), Turunkan GWM, Kredit Longgar', 'Tujuannya menambah uang beredar & kredit'],
           ],
         },
       ],
@@ -243,7 +256,7 @@ export const ekonomiSubject: Subject = {
           caseText:
             'IHK tahun 2024 tercatat 110 dan IHK tahun 2025 menjadi 115,5.',
           sasKey:
-            'Laju Inflasi = [(115,5 - 110) / 110] × 100% = (5,5 / 110) × 100% = 5% (termasuk kategori inflasi ringan).',
+            'Laju Inflasi = [(115,5 - 110) / 110] × 100% = (5,5 / 110) × 100% = 5% (kategori inflasi ringan).',
         },
         {
           title: 'Penerapan Persamaan Fisher MV = PT',
@@ -253,30 +266,30 @@ export const ekonomiSubject: Subject = {
             'P = (M × V) / T = (40.000.000.000 × 5) / 100.000.000 = Rp2.000 per unit.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3',
+      goldenRuleTitle: 'Kunci Hafalan Bab 3',
       goldenRuleText:
-        'Laspeyres = pembobot Qo (tahun dasar). Paasche = pembobot Qn (tahun berjalan). Inflasi = [(IHK_n - IHK_n-1)/IHK_n-1]×100%. Atasi Inflasi = Moneter Ketat (naikkan suku bunga, jual SBI).',
+        'Laspeyres = Qo (dasar) | Paasche = Qn (berjalan) | MV = PT | Atasi Inflasi = Naikkan BI Rate & GWM, Jual SBN/SBI, Kurangi Belanja Negara.',
     },
   ],
   quickReviewPoints: [
-    'Perum memiliki modal seluruhnya dari negara dan tidak terbagi atas saham; Persero memiliki saham minimal 51% milik negara.',
-    'Rapat Anggota adalah pemegang kekuasaan tertinggi koperasi; SHU dibagi berdasarkan jasa modal dan jasa usaha anggota.',
-    'Pendapatan Nasional Pendekatan Pengeluaran: Y = C + I + G + (X - M); Pendekatan Pendapatan: Y = w + r + i + p.',
-    'Disposable Income (DI) diperoleh dari Personal Income (PI) dikurangi Pajak Langsung.',
-    'Pelajar, mahasiswa, dan ibu rumah tangga yang tidak bekerja dan tidak mencari kerja termasuk Bukan Angkatan Kerja.',
-    'Untuk meredam inflasi tinggi, Bank Sentral menaikkan suku bunga acuan, menaikkan giro wajib minimum, dan menjual surat berharga.',
+    'Perum bermodal penuh negara tanpa saham; Persero berbentuk PT dengan minimal 51% saham negara; Rapat Anggota pemegang kuasa tertinggi koperasi.',
+    'Manajemen punya 4 fungsi POAC (Planning, Organizing, Actuating, Controlling) dan 6 unsur 6M (Man, Money, Material, Machine, Method, Market).',
+    'Pendekatan Pengeluaran: Y = C + I + G + (X - M); Pendekatan Pendapatan: Y = w + r + i + p; DI = PI - Pajak Langsung.',
+    'Gini <0,3 ketimpangan rendah; >0,5 tinggi. Syarat Bank Dunia baik jika 40% penduduk termiskin menikmati >=17% pendapatan nasional.',
+    'Pelajar/ibu rumah tangga penuh waktu bukan angkatan kerja; pengangguran struktural terjadi karena alih teknologi/industri.',
+    'Inflasi diredam dengan kebijakan moneter kontraktif: naikkan suku bunga acuan, naikkan cash ratio/GWM, dan jual SBN/SBI.',
   ],
   coreRules: [
-    { title: 'SHU Anggota Koperasi', formula: 'SHU = Jasa Modal (simpanan) + Jasa Usaha (transaksi)' },
-    { title: 'Pendekatan Pengeluaran', formula: 'Y = C + I + G + (X - M)' },
+    { title: 'SHU Anggota Koperasi', formula: 'SHU Anggota = Jasa Modal (simpanan) + Jasa Usaha (transaksi)' },
+    { title: 'Pendapatan Nasional & DI', formula: 'Y = C + I + G + (X - M) | DI = PI - Pajak Langsung' },
     { title: 'Teori Kuantitas Fisher', formula: 'M × V = P × T' },
-    { title: 'Indeks Laspeyres & Inflasi', formula: 'IL = [Sigma(Pn*Qo)/Sigma(Po*Qo)]*100 | Inf = (IHK1-IHK0)/IHK0*100%' },
+    { title: 'Laspeyres & Laju Inflasi', formula: 'IL = [Sigma(Pn*Qo)/Sigma(Po*Qo)]*100 | Inf = (IHK1-IHK0)/IHK0*100%' },
   ],
   sasTips: [
-    'Saat menghitung PNB dari PDB, perhatikan kalimat soal: tambahkan pendapatan WNI di luar negeri dan kurangkan pendapatan WNA di dalam negeri.',
-    'Pada perhitungan Laspeyres (Qo) vs Paasche (Qn), ingat huruf "O" = Old/dasar, "n" = new/berjalan.',
-    'Bedakan pengangguran Friksional (sementara pindah kerja/baru lulus) dengan Struktural (perubahan keterampilan/mesin industri).',
-    'Pastikan memahami arah kebijakan moneter: jika uang beredar terlalu banyak (inflasi), Bank Sentral menarik uang (jual SBI, naikkan bunga & cash ratio).',
+    'Hitung PNB dari PDB dengan cara: PDB + pendapatan WNI di luar negeri - pendapatan WNA di dalam negeri.',
+    'Hafalkan Laspeyres (Qo = Old/dasar) vs Paasche (Qn = New/berjalan) agar tidak terbalik saat mengalikan tabel harga.',
+    'Bedakan pengangguran Friksional (jeda pindah kerja/baru lulus) dengan Struktural (pergeseran sektor/mesin otomasi).',
+    'Pastikan memahami arah kebijakan moneter: saat inflasi BI menarik uang (jual SBI, naikkan bunga & GWM); saat deflasi BI menyalurkan uang.',
   ],
   officialSources: [
     {

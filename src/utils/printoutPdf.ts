@@ -10,7 +10,6 @@ import type { Subject } from '../types';
 export function sanitizePdfText(input: string): string {
   if (!input) return '';
   let text = input
-    // Arabic common phrases / verses fallback to clean Latin transliteration if any appear
     .replace(/[\u0600-\u06FF]+/g, (m) => `[Teks Arab: ${m.length} huruf]`)
     .replace(/→|⇒|➔/g, '->')
     .replace(/←|⇐/g, '<-')
@@ -40,11 +39,10 @@ export function sanitizePdfText(input: string): string {
     .replace(/[“”]/g, '"')
     .replace(/[‘’]/g, "'")
     .replace(/[—–]/g, '-')
-    .replace(/•|▪|●|★/g, '*')
+    .replace(/•|▪|●|★|▸/g, '*')
     .replace(/✓|✔/g, '[v]')
     .replace(/…/g, '...');
 
-  // Strip any remaining characters outside printable ASCII + Latin-1 supplement
   text = text.replace(/[^\x20-\x7E\xA0-\xFF\n]/g, ' ');
   return text.replace(/[ \t]{2,}/g, ' ').trim();
 }
@@ -62,313 +60,244 @@ function hexToRgb(hex: string): [number, number, number] {
   return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
 }
 
-function renderSubjectPageOne(doc: jsPDF, subject: Subject, index: number, total: number): void {
-  const pageW = 210;
-  const pageH = 297;
-  const margin = 10;
-  const contentW = pageW - margin * 2;
-  const [r, g, b] = hexToRgb(subject.accentHex || '#3b8526');
+const PAGE_W = 210;
+const PAGE_H = 297;
+const MARGIN = 12;
+const CONTENT_W = PAGE_W - MARGIN * 2;
+const MAX_Y = PAGE_H - 14;
+const BODY_FONT = 11;
+const LINE_STEP = 4.1; // ~11pt single spacing (spasi 1)
 
-  // Header Banner
-  doc.setFillColor(r, g, b);
-  doc.rect(margin, 8, contentW, 20, 'F');
-  doc.setDrawColor(24, 26, 31);
-  doc.setLineWidth(0.6);
-  doc.rect(margin, 8, contentW, 20, 'S');
-
-  doc.setTextColor(255, 216, 77);
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(7.5);
-  doc.text(
-    sanitizePdfText(
-      `MAPEL ${index + 1}/${total} | ${subject.code} | ${subject.category.toUpperCase()} | KELAS 11 IPS (FASE F)`
-    ),
-    margin + 3,
-    13
-  );
-
-  doc.setTextColor(255, 255, 255);
-  doc.setFontSize(12.5);
-  doc.text(sanitizePdfText(subject.name), margin + 3, 19.5);
-
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(7.5);
-  doc.text(sanitizePdfText(`Rujukan Resmi: ${subject.bookRef}`), margin + 3, 25);
-
-  // Description strip
-  let y = 31;
-  doc.setFillColor(244, 241, 234);
-  doc.rect(margin, y, contentW, 10, 'F');
-  doc.setDrawColor(184, 174, 151);
-  doc.rect(margin, y, contentW, 10, 'S');
-  doc.setTextColor(30, 32, 40);
-  doc.setFontSize(7.5);
-  const descLines = doc.splitTextToSize(sanitizePdfText(subject.description), contentW - 6).slice(0, 2);
-  doc.text(descLines, margin + 3, y + 4);
-  y += 13;
-
-  // Compute adaptive font size so all chapters fit cleanly inside Page 1 (<= 287mm)
-  const totalPoints = subject.chapters.reduce((acc, ch) => acc + ch.numberedPoints.length, 0);
-  const fontSize = totalPoints > 18 ? 6.7 : totalPoints > 14 ? 7.2 : 7.6;
-  const lineH = fontSize * 0.42;
-  const maxY = pageH - 10;
-
-  for (const ch of subject.chapters) {
-    if (y > maxY - 16) break;
-
-    // Chapter banner
-    doc.setFillColor(30, 33, 40);
-    doc.rect(margin, y, contentW, 6.2, 'F');
-    doc.setTextColor(255, 216, 77);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(8.2);
-    doc.text(sanitizePdfText(`BAB ${ch.number}: ${ch.title}`), margin + 2.5, y + 4.4);
-    y += 7.5;
-
-    // Summary
-    doc.setTextColor(40, 42, 50);
-    doc.setFont('helvetica', 'italic');
-    doc.setFontSize(fontSize);
-    const sumLines = doc.splitTextToSize(sanitizePdfText(ch.summary), contentW - 4).slice(0, 2);
-    doc.text(sumLines, margin + 2, y + 2.2);
-    y += sumLines.length * lineH + 1.8;
-
-    // Numbered points
-    doc.setFont('helvetica', 'normal');
-    for (let pIdx = 0; pIdx < ch.numberedPoints.length; pIdx++) {
-      const pt = ch.numberedPoints[pIdx];
-      if (y > maxY - 10) break;
-      const lineText = `${pIdx + 1}. ${sanitizePdfText(pt.heading)}: ${sanitizePdfText(pt.detail)}`;
-      const wrapped = doc.splitTextToSize(lineText, contentW - 5);
-      const allowed = wrapped.slice(0, Math.max(1, Math.floor((maxY - y - 7) / lineH)));
-      if (allowed.length === 0) break;
-
-      doc.setFont('helvetica', 'bold');
-      doc.setTextColor(24, 26, 31);
-      doc.text(allowed[0], margin + 2, y + 2);
-      if (allowed.length > 1) {
-        doc.setFont('helvetica', 'normal');
-        doc.setTextColor(55, 52, 45);
-        doc.text(allowed.slice(1), margin + 4.5, y + 2 + lineH);
-      }
-      y += allowed.length * lineH + 1.1;
-    }
-
-    // Golden Rule box if space fits
-    if (y + 9 <= maxY - 2) {
-      doc.setFillColor(234, 228, 214);
-      const grText = sanitizePdfText(`${ch.goldenRuleTitle}: ${ch.goldenRuleText}`);
-      const grLines = doc.splitTextToSize(grText, contentW - 6).slice(0, 2);
-      const boxH = grLines.length * lineH + 3.2;
-      if (y + boxH <= maxY) {
-        doc.rect(margin, y, contentW, boxH, 'F');
-        doc.setDrawColor(59, 133, 38);
-        doc.rect(margin, y, contentW, boxH, 'S');
-        doc.setFont('helvetica', 'bold');
-        doc.setTextColor(31, 88, 20);
-        doc.text(grLines, margin + 2.5, y + 3.2);
-        y += boxH + 2.2;
-      }
-    }
-  }
-
-  // Footer
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(6.8);
-  doc.setTextColor(90, 90, 90);
-  doc.text(
-    sanitizePdfText(`SAS Pintar - MauPintar Bimbingan Belajar | ${subject.name} | Halaman 1/2`),
-    margin,
-    pageH - 4
-  );
+function ensureSpace(doc: jsPDF, y: number, needed: number): number {
+  if (y + needed <= MAX_Y) return y;
+  doc.addPage('a4', 'portrait');
+  doc.setLineHeightFactor(1.0);
+  return 13;
 }
 
-function renderSubjectPageTwo(doc: jsPDF, subject: Subject): void {
-  const pageW = 210;
-  const pageH = 297;
-  const margin = 10;
-  const contentW = pageW - margin * 2;
-  const [r, g, b] = hexToRgb(subject.accentHex || '#3b8526');
+function renderWrappedLines(
+  doc: jsPDF,
+  lines: string[],
+  x: number,
+  y: number,
+  fontStyle: 'normal' | 'bold' | 'italic' = 'normal',
+  color: [number, number, number] = [24, 26, 31],
+  fontSize: number = BODY_FONT
+): number {
+  doc.setFont('helvetica', fontStyle);
+  doc.setFontSize(fontSize);
+  doc.setTextColor(...color);
+  doc.setLineHeightFactor(1.0);
 
-  // Compact Header Strip
-  doc.setFillColor(24, 26, 31);
-  doc.rect(margin, 8, contentW, 10, 'F');
+  let curY = y;
+  for (const line of lines) {
+    curY = ensureSpace(doc, curY, LINE_STEP + 1);
+    doc.text(line, x, curY);
+    curY += LINE_STEP;
+  }
+  return curY;
+}
+
+function renderSubjectSections(
+  doc: jsPDF,
+  subject: Subject,
+  index: number,
+  total: number
+): void {
+  const [r, g, b] = hexToRgb(subject.accentHex || '#3b8526');
+  let y = 12;
+
+  // Subject Header Banner (clear & concise)
   doc.setFillColor(r, g, b);
-  doc.rect(margin, 8, 5, 10, 'F');
+  doc.rect(MARGIN, y, CONTENT_W, 20, 'F');
+  doc.setDrawColor(24, 26, 31);
+  doc.setLineWidth(0.5);
+  doc.rect(MARGIN, y, CONTENT_W, 20, 'S');
+
   doc.setTextColor(255, 216, 77);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(9.5);
   doc.text(
-    sanitizePdfText(`${subject.name} - Tabel Ringkas, Rumus Inti, Trik SAS & Sumber Resmi`),
-    margin + 8,
-    14.5
+    sanitizePdfText(
+      `MAPEL ${index + 1}/${total} | ${subject.code} | ${subject.category.toUpperCase()} | KELAS 11 IPS`
+    ),
+    MARGIN + 3,
+    y + 5.5
   );
 
-  let y = 21;
+  doc.setTextColor(255, 255, 255);
+  doc.setFontSize(13.5);
+  doc.text(sanitizePdfText(subject.name), MARGIN + 3, y + 12);
 
-  // Render up to 3 visual tables cleanly using autoTable (strictly staying within upper 135mm)
-  const allTables = subject.chapters.flatMap((ch) => ch.visualTables).slice(0, 3);
-  for (const tbl of allTables) {
-    if (y > 142) break;
+  doc.setFont('helvetica', 'normal');
+  doc.setFontSize(9.5);
+  const refLines = doc.splitTextToSize(
+    sanitizePdfText(`Rujukan: ${subject.bookRef}`),
+    CONTENT_W - 6
+  );
+  doc.text(refLines[0] || '', MARGIN + 3, y + 17.5);
+  y += 23;
+
+  // Subject concise overview at 11pt spasi 1
+  doc.setFont('helvetica', 'normal');
+  doc.setFontSize(BODY_FONT);
+  doc.setLineHeightFactor(1.0);
+  const descLines = doc.splitTextToSize(sanitizePdfText(subject.description), CONTENT_W - 2);
+  y = renderWrappedLines(doc, descLines, MARGIN, y + 3, 'normal', [30, 32, 40]);
+  y += 2;
+
+  // Render every chapter cleanly: Header -> Summary -> Structured Tables FIRST -> 1-Breath Points -> Golden Rule
+  for (const ch of subject.chapters) {
+    y = ensureSpace(doc, y, 18);
+
+    doc.setFillColor(30, 33, 40);
+    doc.rect(MARGIN, y, CONTENT_W, 7.5, 'F');
+    doc.setTextColor(255, 216, 77);
     doc.setFont('helvetica', 'bold');
-    doc.setFontSize(7.8);
-    doc.setTextColor(24, 26, 31);
-    doc.text(sanitizePdfText(tbl.title), margin, y + 2.5);
-    y += 4;
+    doc.setFontSize(11.5);
+    const chTitleLines = doc.splitTextToSize(
+      sanitizePdfText(`BAB ${ch.number}: ${ch.title}`),
+      CONTENT_W - 5
+    );
+    doc.text(chTitleLines[0] || '', MARGIN + 2.5, y + 5.2);
+    y += 10.5;
 
-    autoTable(doc, {
-      startY: y,
-      margin: { left: margin, right: margin },
-      head: [tbl.headers.map((h) => sanitizePdfText(h))],
-      body: tbl.rows.slice(0, 5).map((row) => row.map((cell) => sanitizePdfText(cell))),
-      theme: 'grid',
-      styles: {
-        font: 'helvetica',
-        fontSize: 6.7,
-        cellPadding: 1.4,
-        textColor: [24, 26, 31],
-        lineColor: [120, 114, 102],
-        lineWidth: 0.25,
-      },
-      headStyles: {
-        fillColor: [30, 33, 40],
-        textColor: [255, 216, 77],
-        fontStyle: 'bold',
-        fontSize: 6.9,
-      },
-      alternateRowStyles: {
-        fillColor: [244, 241, 234],
-      },
-      pageBreak: 'avoid',
-    });
+    // Concise 1-breath summary
+    doc.setFont('helvetica', 'italic');
+    doc.setFontSize(BODY_FONT);
+    const sumLines = doc.splitTextToSize(sanitizePdfText(ch.summary), CONTENT_W - 2);
+    y = renderWrappedLines(doc, sumLines, MARGIN, y, 'italic', [45, 42, 36]);
+    y += 1.5;
 
-    const lastAuto = (doc as unknown as { lastAutoTable?: { finalY: number } }).lastAutoTable;
-    y = (lastAuto?.finalY ?? y + 20) + 4;
-  }
+    // Structured Memorization Tables (11pt · spasi 1)
+    for (const tbl of ch.visualTables) {
+      y = ensureSpace(doc, y, 24);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(BODY_FONT);
+      doc.setTextColor(24, 26, 31);
+      const tblTitleLines = doc.splitTextToSize(sanitizePdfText(tbl.title), CONTENT_W);
+      y = renderWrappedLines(doc, tblTitleLines, MARGIN, y, 'bold', [24, 26, 31]);
 
-  // Quick Review 2-column grid
-  y = Math.max(y, 148);
-  if (y < 210) {
-    doc.setFillColor(59, 133, 38);
-    doc.rect(margin, y, contentW, 5.8, 'F');
-    doc.setTextColor(255, 255, 255);
-    doc.setFont('helvetica', 'bold');
-    doc.setFontSize(8);
-    doc.text('RANGKUMAN KILAT POIN WAJIB HAFAL', margin + 2.5, y + 4.1);
-    y += 7.5;
+      autoTable(doc, {
+        startY: y,
+        margin: { top: 13, bottom: 14, left: MARGIN, right: MARGIN },
+        head: [tbl.headers.map((h) => sanitizePdfText(h))],
+        body: tbl.rows.map((row) => row.map((cell) => sanitizePdfText(cell))),
+        theme: 'grid',
+        styles: {
+          font: 'helvetica',
+          fontSize: BODY_FONT,
+          cellPadding: { top: 1.2, right: 1.6, bottom: 1.2, left: 1.6 },
+          textColor: [24, 26, 31],
+          lineColor: [110, 104, 92],
+          lineWidth: 0.25,
+          valign: 'top',
+        },
+        headStyles: {
+          fillColor: [30, 33, 40],
+          textColor: [255, 216, 77],
+          fontStyle: 'bold',
+          fontSize: BODY_FONT,
+        },
+        alternateRowStyles: {
+          fillColor: [244, 241, 234],
+        },
+        rowPageBreak: 'avoid',
+        showHead: 'everyPage',
+      });
 
-    const colW = (contentW - 4) / 2;
-    const pts = subject.quickReviewPoints.slice(0, 6);
-    const half = Math.ceil(pts.length / 2);
-    doc.setFont('helvetica', 'normal');
-    doc.setFontSize(6.9);
-    doc.setTextColor(24, 26, 31);
-
-    let leftY = y;
-    let rightY = y;
-    pts.forEach((pt, idx) => {
-      const num = String(idx + 1).padStart(2, '0');
-      const lines = doc.splitTextToSize(`${num}. ${sanitizePdfText(pt)}`, colW - 2).slice(0, 2);
-      if (idx < half) {
-        doc.text(lines, margin + 1, leftY + 2);
-        leftY += lines.length * 3.1 + 1.2;
-      } else {
-        doc.text(lines, margin + colW + 4, rightY + 2);
-        rightY += lines.length * 3.1 + 1.2;
-      }
-    });
-    y = Math.max(leftY, rightY) + 3;
-  }
-
-  // Side-by-side: Core Rules (Left) & SAS Tips (Right)
-  const splitY = Math.min(Math.max(y, 202), 214);
-  const halfW = (contentW - 4) / 2;
-
-  // Left box: Core Rules
-  doc.setFillColor(244, 241, 234);
-  doc.rect(margin, splitY, halfW, 44, 'F');
-  doc.setDrawColor(58, 53, 44);
-  doc.rect(margin, splitY, halfW, 44, 'S');
-  doc.setFillColor(30, 33, 40);
-  doc.rect(margin, splitY, halfW, 5.5, 'F');
-  doc.setTextColor(255, 216, 77);
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(7.5);
-  doc.text('RUMUS & ATURAN INTI', margin + 2, splitY + 3.9);
-
-  let ry = splitY + 8.5;
-  doc.setTextColor(24, 26, 31);
-  doc.setFontSize(6.7);
-  for (const rule of subject.coreRules.slice(0, 4)) {
-    if (ry > splitY + 41) break;
-    const text = `${sanitizePdfText(rule.title)}: ${sanitizePdfText(rule.formula)}`;
-    const lines = doc.splitTextToSize(text, halfW - 4).slice(0, 2);
-    doc.setFont('helvetica', 'bold');
-    doc.text(lines[0], margin + 2, ry);
-    if (lines[1]) {
-      doc.setFont('helvetica', 'normal');
-      doc.text(lines[1], margin + 2, ry + 3);
+      const lastAuto = (doc as unknown as { lastAutoTable?: { finalY: number } }).lastAutoTable;
+      y = (lastAuto?.finalY ?? y + 18) + 4;
     }
-    ry += lines.length * 3.1 + 1.5;
+
+    // Concise 1-breath points (11pt · spasi 1, no truncation)
+    if (ch.numberedPoints.length > 0) {
+      y = ensureSpace(doc, y, 10);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(BODY_FONT);
+      doc.setTextColor(31, 72, 150);
+      doc.text('Poin Wajib Paham (1 Tarikan Napas):', MARGIN, y);
+      y += LINE_STEP + 0.5;
+
+      for (let pIdx = 0; pIdx < ch.numberedPoints.length; pIdx++) {
+        const pt = ch.numberedPoints[pIdx];
+        const pointText = `${pIdx + 1}. ${sanitizePdfText(pt.heading)}: ${sanitizePdfText(pt.detail)}`;
+        doc.setFont('helvetica', 'normal');
+        doc.setFontSize(BODY_FONT);
+        const wrapped = doc.splitTextToSize(pointText, CONTENT_W - 2);
+        y = renderWrappedLines(doc, wrapped, MARGIN + 1, y, 'normal', [24, 26, 31]);
+        y += 0.8;
+      }
+      y += 1.5;
+    }
+
+    // Golden rule highlight at 11pt spasi 1
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(BODY_FONT);
+    const grText = sanitizePdfText(`${ch.goldenRuleTitle}: ${ch.goldenRuleText}`);
+    const grLines = doc.splitTextToSize(grText, CONTENT_W - 6);
+    const boxH = grLines.length * LINE_STEP + 3.5;
+    y = ensureSpace(doc, y, boxH + 3);
+    doc.setFillColor(234, 228, 214);
+    doc.rect(MARGIN, y - 3.2, CONTENT_W, boxH, 'F');
+    doc.setDrawColor(59, 133, 38);
+    doc.rect(MARGIN, y - 3.2, CONTENT_W, boxH, 'S');
+    y = renderWrappedLines(doc, grLines, MARGIN + 2.5, y + 0.5, 'bold', [29, 77, 18]);
+    y += 4;
   }
 
-  // Right box: SAS Tips
-  const rightX = margin + halfW + 4;
-  doc.setFillColor(234, 228, 214);
-  doc.rect(rightX, splitY, halfW, 44, 'F');
-  doc.setDrawColor(58, 53, 44);
-  doc.rect(rightX, splitY, halfW, 44, 'S');
-  doc.setFillColor(r, g, b);
-  doc.rect(rightX, splitY, halfW, 5.5, 'F');
+  // Quick Review + Core Rules + SAS Tips + Official Sources (all 11pt spasi 1)
+  y = ensureSpace(doc, y, 22);
+  doc.setFillColor(59, 133, 38);
+  doc.rect(MARGIN, y, CONTENT_W, 7, 'F');
   doc.setTextColor(255, 255, 255);
   doc.setFont('helvetica', 'bold');
-  doc.setFontSize(7.5);
-  doc.text('POLA PIKIR & TRIK SOAL SAS', rightX + 2, splitY + 3.9);
+  doc.setFontSize(BODY_FONT);
+  doc.text('RANGKUMAN KILAT, RUMUS INTI & TRIK SAS', MARGIN + 2.5, y + 4.9);
+  y += 10.5;
 
-  let ty = splitY + 8.5;
-  doc.setTextColor(24, 26, 31);
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(6.7);
-  for (const tip of subject.sasTips.slice(0, 4)) {
-    if (ty > splitY + 41) break;
-    const lines = doc.splitTextToSize(`* ${sanitizePdfText(tip)}`, halfW - 4).slice(0, 2);
-    doc.text(lines, rightX + 2, ty);
-    ty += lines.length * 3.1 + 1.5;
-  }
-
-  // Official Sources Box at bottom with clickable links
-  const srcY = 262;
-  doc.setFillColor(250, 248, 242);
-  doc.rect(margin, srcY, contentW, 25, 'F');
-  doc.setDrawColor(31, 72, 150);
-  doc.rect(margin, srcY, contentW, 25, 'S');
-  doc.setFont('helvetica', 'bold');
-  doc.setFontSize(7.5);
-  doc.setTextColor(31, 72, 150);
-  doc.text('SUMBER RESMI KEMENDIKBUDRISTEK / KEMENAG / RUJUKAN AKADEMIK', margin + 2.5, srcY + 4.2);
-
-  let sy = srcY + 8.5;
-  doc.setFontSize(6.7);
-  for (const src of subject.officialSources.slice(0, 2)) {
-    doc.setFont('helvetica', 'bold');
-    doc.setTextColor(24, 26, 31);
-    doc.text(sanitizePdfText(`${src.title} (${src.publisher})`), margin + 2.5, sy);
+  for (let i = 0; i < subject.quickReviewPoints.length; i++) {
+    const line = `${i + 1}. ${sanitizePdfText(subject.quickReviewPoints[i])}`;
     doc.setFont('helvetica', 'normal');
-    doc.setTextColor(24, 82, 180);
-    const urlClean = sanitizePdfText(src.url);
-    doc.textWithLink(urlClean, margin + 2.5, sy + 3.2, { url: src.url });
-    sy += 7.5;
+    doc.setFontSize(BODY_FONT);
+    const wrapped = doc.splitTextToSize(line, CONTENT_W - 2);
+    y = renderWrappedLines(doc, wrapped, MARGIN, y, 'normal', [24, 26, 31]);
   }
+  y += 2;
 
-  // Footer
-  doc.setFont('helvetica', 'normal');
-  doc.setFontSize(6.8);
-  doc.setTextColor(90, 90, 90);
-  doc.text(
-    sanitizePdfText(`SAS Pintar - MauPintar Bimbingan Belajar | ${subject.name} | Halaman 2/2`),
-    margin,
-    pageH - 4
-  );
+  for (const rule of subject.coreRules) {
+    const line = `* ${sanitizePdfText(rule.title)}: ${sanitizePdfText(rule.formula)}`;
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(BODY_FONT);
+    const wrapped = doc.splitTextToSize(line, CONTENT_W - 2);
+    y = renderWrappedLines(doc, wrapped, MARGIN, y, 'bold', [30, 33, 40]);
+  }
+  y += 2;
+
+  for (const tip of subject.sasTips) {
+    const line = `Trik SAS: ${sanitizePdfText(tip)}`;
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(BODY_FONT);
+    const wrapped = doc.splitTextToSize(line, CONTENT_W - 2);
+    y = renderWrappedLines(doc, wrapped, MARGIN, y, 'normal', [55, 50, 42]);
+  }
+  y += 3;
+
+  // Official sources
+  y = ensureSpace(doc, y, 16);
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(BODY_FONT);
+  doc.setTextColor(31, 72, 150);
+  doc.text('Sumber Buku Paket Resmi & Portal Terpercaya:', MARGIN, y);
+  y += LINE_STEP + 0.5;
+
+  for (const src of subject.officialSources) {
+    const srcText = sanitizePdfText(`${src.title} (${src.publisher}) - ${src.url}`);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(10.5);
+    const wrapped = doc.splitTextToSize(srcText, CONTENT_W - 2);
+    y = renderWrappedLines(doc, wrapped, MARGIN, y, 'normal', [24, 82, 180], 10.5);
+  }
 }
 
 export function buildAllSubjectsStudyPdf(subjects: Subject[]): jsPDF {
@@ -378,26 +307,29 @@ export function buildAllSubjectsStudyPdf(subjects: Subject[]): jsPDF {
     format: 'a4',
     compress: true,
   });
+  doc.setLineHeightFactor(1.0);
 
   subjects.forEach((subject, idx) => {
     if (idx > 0) {
       doc.addPage('a4', 'portrait');
+      doc.setLineHeightFactor(1.0);
     }
-    const pageBefore = doc.getNumberOfPages();
-    renderSubjectPageOne(doc, subject, idx, subjects.length);
-
-    // Guarantee Page 1 never spilled over; if somehow auto-paged, keep strict 2-page budget
-    const afterPageOne = doc.getNumberOfPages();
-    if (afterPageOne === pageBefore) {
-      doc.addPage('a4', 'portrait');
-    }
-    renderSubjectPageTwo(doc, subject);
-
-    // Safety guard: ensure at most 2 pages per subject
-    while (doc.getNumberOfPages() > (idx + 1) * 2) {
-      doc.deletePage(doc.getNumberOfPages());
-    }
+    renderSubjectSections(doc, subject, idx, subjects.length);
   });
+
+  // Stamp clean page footer on every page
+  const totalPages = doc.getNumberOfPages();
+  for (let p = 1; p <= totalPages; p++) {
+    doc.setPage(p);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8.5);
+    doc.setTextColor(95, 95, 95);
+    doc.text(
+      `SAS Pintar - MauPintar Bimbingan Belajar | Kelas 11 SMA IPS | 11pt Spasi 1 | Halaman ${p}/${totalPages}`,
+      MARGIN,
+      PAGE_H - 6
+    );
+  }
 
   return doc;
 }
@@ -421,49 +353,23 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
   const chaptersHtml = subject.chapters
     .map(
       (ch) => `
-      <section style="border:2px solid #181a1f; margin-bottom:16px; padding:14px; background:#fff;">
-        <h2 style="margin:0 0 6px; background:#1e2128; color:#ffd84d; padding:6px 10px; font-size:15px;">
+      <section style="border:1.5px solid #181a1f; margin-bottom:10px; padding:8px 10px; background:#fff;">
+        <h2 style="margin:0 0 4px; background:#1e2128; color:#ffd84d; padding:4px 8px; font-size:12pt; line-height:1.1;">
           Bab ${ch.number}: ${escapeHtml(ch.title)}
         </h2>
-        <p style="margin:6px 0 10px; font-style:italic; color:#333;">${escapeHtml(ch.summary)}</p>
-        ${
-          ch.readingPassage
-            ? `<div style="background:#fffdf6; border:1px solid #3a352c; padding:8px; margin-bottom:10px; font-size:12px;">
-                <strong>${escapeHtml(ch.readingPassage.title)}</strong> <em>(${escapeHtml(ch.readingPassage.source)})</em>
-                <p style="margin:4px 0 0;">${escapeHtml(ch.readingPassage.excerpt)}</p>
-              </div>`
-            : ''
-        }
-        <ol style="margin:0 0 10px 18px; padding:0;">
-          ${ch.numberedPoints
-            .map(
-              (p) =>
-                `<li style="margin-bottom:5px;"><strong>${escapeHtml(p.heading)}:</strong> ${escapeHtml(p.detail)}</li>`
-            )
-            .join('')}
-        </ol>
-        ${
-          ch.companionNotes && ch.companionNotes.length > 0
-            ? `<div style="background:#eef6ea; border:1px solid #2f6c1e; padding:8px; margin-bottom:10px; font-size:12px;">
-                <strong>Catatan Modul Pendamping &amp; Konteks Sidoarjo:</strong>
-                <ul style="margin:4px 0 0 16px; padding:0;">
-                  ${ch.companionNotes.map((n) => `<li>${escapeHtml(n)}</li>`).join('')}
-                </ul>
-              </div>`
-            : ''
-        }
+        <p style="margin:3px 0 6px; font-style:italic; color:#222; font-size:11pt; line-height:1;">${escapeHtml(ch.summary)}</p>
         ${ch.visualTables
           .map(
             (t) => `
-          <div style="margin:10px 0;">
-            <strong style="font-size:13px;">${escapeHtml(t.title)}</strong>
-            <table style="width:100%; border-collapse:collapse; margin-top:4px; font-size:12px;">
+          <div style="margin:5px 0 7px;">
+            <strong style="font-size:11pt; line-height:1;">${escapeHtml(t.title)}</strong>
+            <table style="width:100%; border-collapse:collapse; margin-top:3px; font-size:11pt; line-height:1;">
               <thead>
                 <tr>
                   ${t.headers
                     .map(
                       (h) =>
-                        `<th style="border:1px solid #181a1f; background:#1e2128; color:#ffd84d; padding:5px; text-align:left;">${escapeHtml(h)}</th>`
+                        `<th style="border:1px solid #181a1f; background:#1e2128; color:#ffd84d; padding:4px 5px; text-align:left; font-size:11pt; line-height:1;">${escapeHtml(h)}</th>`
                     )
                     .join('')}
                 </tr>
@@ -471,11 +377,11 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
               <tbody>
                 ${t.rows
                   .map(
-                    (row) =>
-                      `<tr>${row
+                    (row, idx) =>
+                      `<tr style="background:${idx % 2 === 0 ? '#ffffff' : '#f4f1ea'}; break-inside:avoid;">${row
                         .map(
                           (c) =>
-                            `<td style="border:1px solid #888; padding:5px;">${escapeHtml(c)}</td>`
+                            `<td style="border:1px solid #666; padding:4px 5px; font-size:11pt; line-height:1; vertical-align:top;">${escapeHtml(c)}</td>`
                         )
                         .join('')}</tr>`
                   )
@@ -485,7 +391,25 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
           </div>`
           )
           .join('')}
-        <div style="background:#eae4d6; border:2px solid #3b8526; padding:8px; margin-top:8px; font-size:13px;">
+        <ol style="margin:4px 0 6px 18px; padding:0; font-size:11pt; line-height:1;">
+          ${ch.numberedPoints
+            .map(
+              (p) =>
+                `<li style="margin-bottom:3px; font-size:11pt; line-height:1;"><strong>${escapeHtml(p.heading)}:</strong> ${escapeHtml(p.detail)}</li>`
+            )
+            .join('')}
+        </ol>
+        ${
+          ch.companionNotes && ch.companionNotes.length > 0
+            ? `<div style="background:#eef6ea; border:1px solid #2f6c1e; padding:5px 8px; margin-bottom:5px; font-size:11pt; line-height:1;">
+                <strong>Modul Pendamping &amp; Konteks Sidoarjo:</strong>
+                <ul style="margin:3px 0 0 16px; padding:0; font-size:11pt; line-height:1;">
+                  ${ch.companionNotes.map((n) => `<li style="margin-bottom:2px;">${escapeHtml(n)}</li>`).join('')}
+                </ul>
+              </div>`
+            : ''
+        }
+        <div style="background:#eae4d6; border:1.5px solid #3b8526; padding:5px 8px; margin-top:4px; font-size:11pt; line-height:1;">
           <strong>${escapeHtml(ch.goldenRuleTitle)}:</strong> ${escapeHtml(ch.goldenRuleText)}
         </div>
       </section>`
@@ -498,25 +422,28 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
   <meta charset="utf-8" />
   <title>Printout ${escapeHtml(subject.name)} - SAS Pintar MauPintar</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 20px; color: #181a1f; line-height: 1.45; }
-    @media print { body { margin: 10mm; } }
+    @page { size: A4; margin: 12mm; }
+    body { font-family: Arial, Helvetica, sans-serif; margin: 14px; color: #181a1f; font-size: 11pt; line-height: 1; }
+    p, li, td, th, div { font-size: 11pt; line-height: 1; }
+    @media print { body { margin: 0; } }
   </style>
 </head>
 <body>
-  <header style="background:${escapeHtml(subject.accentHex)}; color:#fff; padding:14px; border:3px solid #181a1f; margin-bottom:16px;">
-    <div style="font-size:11px; font-weight:bold; color:#ffd84d;">SAS PINTAR - MAUPINTAR BIMBINGAN BELAJAR | KELAS 11 SMA IPS</div>
-    <h1 style="margin:4px 0; font-size:22px;">${escapeHtml(subject.name)}</h1>
-    <div style="font-size:12px;">Rujukan: ${escapeHtml(subject.bookRef)}</div>
+  <header style="background:${escapeHtml(subject.accentHex)}; color:#fff; padding:10px 12px; border:2px solid #181a1f; margin-bottom:10px;">
+    <div style="font-size:10pt; font-weight:bold; color:#ffd84d; line-height:1;">SAS PINTAR - MAUPINTAR BIMBINGAN BELAJAR | KELAS 11 SMA IPS</div>
+    <h1 style="margin:3px 0; font-size:15pt; line-height:1.1;">${escapeHtml(subject.name)}</h1>
+    <div style="font-size:10.5pt; line-height:1;">Rujukan: ${escapeHtml(subject.bookRef)}</div>
   </header>
   ${chaptersHtml}
-  <section style="border:2px solid #181a1f; padding:12px; background:#f4f1ea;">
-    <h3 style="margin:0 0 8px;">Rangkuman Kilat &amp; Trik SAS</h3>
-    <ul>${subject.quickReviewPoints.map((q) => `<li>${escapeHtml(q)}</li>`).join('')}</ul>
-    <h4>Sumber Resmi</h4>
-    <ul>${subject.officialSources
+  <section style="border:1.5px solid #181a1f; padding:8px 10px; background:#f4f1ea; font-size:11pt; line-height:1;">
+    <h3 style="margin:0 0 5px; font-size:12pt; line-height:1.1;">Rangkuman Kilat, Rumus Inti &amp; Trik SAS</h3>
+    <ul style="margin:0 0 6px 18px; padding:0;">${subject.quickReviewPoints.map((q) => `<li style="margin-bottom:2px;">${escapeHtml(q)}</li>`).join('')}</ul>
+    <ul style="margin:0 0 6px 18px; padding:0;">${subject.coreRules.map((r) => `<li style="margin-bottom:2px;"><strong>${escapeHtml(r.title)}:</strong> ${escapeHtml(r.formula)}</li>`).join('')}</ul>
+    <h4 style="margin:4px 0 3px; font-size:11pt; line-height:1;">Sumber Resmi</h4>
+    <ul style="margin:0 0 0 18px; padding:0;">${subject.officialSources
       .map(
         (s) =>
-          `<li><strong>${escapeHtml(s.title)}</strong> (${escapeHtml(s.publisher)}) - <a href="${escapeHtml(s.url)}">${escapeHtml(s.url)}</a></li>`
+          `<li style="margin-bottom:2px;"><strong>${escapeHtml(s.title)}</strong> (${escapeHtml(s.publisher)}) - <a href="${escapeHtml(s.url)}">${escapeHtml(s.url)}</a></li>`
       )
       .join('')}</ul>
   </section>

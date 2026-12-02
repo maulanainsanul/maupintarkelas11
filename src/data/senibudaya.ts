@@ -19,75 +19,76 @@ export const senibudayaSubject: Subject = {
       title: 'Eksplorasi & Eksperimentasi Seni Rupa Dua dan Tiga Dimensi',
       illustrationId: 'sen-komposisi-rupa',
       summary:
-        'Penciptaan karya seni rupa 2D dan 3D memadukan unsur rupa (titik, garis, bidang, bentuk, ruang, warna, tekstur, gelap terang) dengan prinsip tata susun (kesatuan, keseimbangan, irama, penekanan, proporsi) serta eksperimentasi bahan alternatif ramah lingkungan.',
-      numberedPoints: [
-        {
-          heading: 'Unsur-Unsur Visual Seni Rupa',
-          detail:
-            'Meliputi titik (unsur terkecil), garis (nyata/semu yang membentuk karakter ekspresi), bidang (2D), bentuk/volume (3D), ruang, warna (primer: merah, kuning, biru; sekunder; tersier; komplementer), tekstur (nyata dan semu), serta gelap terang (value/chiaroscuro) untuk memberi kesan kedalaman.',
-        },
-        {
-          heading: 'Prinsip-Prinsip Komposisi Seni Rupa',
-          detail:
-            'Kesatuan (unity), Keseimbangan (simetris, asimetris, radial), Irama/Ritme (pengulangan teratur/dinamis), Penekanan/Pusat Perhatian (emphasis/focal point), Proporsi (perbandingan ukuran bagian terhadap keseluruhan), dan Keselarasan (harmony).',
-        },
-        {
-          heading: 'Karya Dua Dimensi (Dwimatra) vs Tiga Dimensi (Trimatra)',
-          detail:
-            'Karya 2D memiliki panjang dan lebar serta hanya dinikmati dari satu sisi depan (lukisan, grafis/cukil kayu, kolase, ilustrasi digital). Karya 3D memiliki panjang, lebar, dan tinggi/volume sehingga dapat dinikmati dari berbagai arah pandang (patung, keramik, instalasi, kriya anyaman).',
-        },
-        {
-          heading: 'Eksperimentasi Mixed Media & Bahan Daur Ulang',
-          detail:
-            'Seniman bereksperimen menggabungkan media konvensional (cat akrilik, pastel, tinta) dengan bahan non-konvensional (serat alam, kardus, kawat, logam bekas, bubur kertas) untuk melahirkan kebaruan tekstur dan pesan ekologis.',
-        },
-        {
-          heading: 'Seni Rupa Murni (Fine Art) vs Seni Rupa Terapan (Applied Art / Kriya)',
-          detail:
-            'Seni Rupa Murni mengutamakan kebebasan ekspresi estetika dan gagasan seniman tanpa fungsi praktis (lukisan kanvas, patung seni murni). Seni Rupa Terapan (Applied Art / Kriya) mengutamakan fungsi praktis pakai sehari-hari dengan sentuhan estetika (busana batik, tas kriya kulit, keramik cangkir, desain mebel).',
-        },
-      ],
+        'Karya seni rupa 2D dan 3D memadukan 8 unsur visual dan 6 prinsip komposisi dengan eksperimen bahan campuran (mixed media), desain mind-map, serta kepedulian dampak lingkungan.',
       readingPassage: {
         title: 'Eksplorasi Media Campuran (Mixed Media) dan Ekspresi Rupa',
         source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 1)',
         excerpt:
           'Dalam penciptaan karya seni rupa modern maupun kontemporer, seniman tidak lagi dibatasi oleh satu jenis bahan tunggal. Penggabungan cat akrilik dengan potongan kain perca, serbuk kayu, atau limbah plastik kemasan menghasilkan tekstur nyata sekaligus menguatkan pusat perhatian (focal point) komposisi. Keseimbangan asimetris sering dipilih agar karya terasa dinamis namun tetap memiliki kesatuan visual yang harmonis.',
       },
-      companionNotes: [
-        'Konteks Kriya Sidoarjo: Perajin di Kampung Batik Jetis Sidoarjo kerap bereksperimen memadukan motif klasik Beras Wutah dan Kembang Tebu dengan pewarna alami maupun kain perca menjadi karya kriya dekoratif 2D dan tas fungsional 3D.',
-        'Pendalaman Modul Siswa: Bedakan "Tekstur Nyata" (kasar/halus saat diraba jari, misal kolase pasir atau ukiran kayu) dengan "Tekstur Semu" (hanya tampak kasar secara visual lewat arsiran gambar).',
-      ],
       visualTables: [
         {
-          title: 'Matriks Unsur Warna, Prinsip Komposisi & Teknik Berkarya',
-          headers: ['Kategori', 'Konsep / Istilah', 'Penjelasan & Contoh Visual'],
+          title: 'Matriks 8 Unsur Visual, 6 Prinsip Komposisi & Teori Warna Brewster',
+          headers: ['Unsur / Prinsip', 'Pengertian (1 Tarikan Napas)', 'Jenis / Pembagian Inti', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Teori Warna', 'Primer & Komplementer', 'Primer: Merah, Kuning, Biru; Komplementer: berhadapan di lingkaran warna (Merah–Hijau)'],
-            ['Tekstur', 'Tekstur Nyata vs Semu', 'Nyata: diraba terasa kasar (kolase pasir); Semu: tampak kasar secara visual saja'],
-            ['Keseimbangan', 'Simetris vs Asimetris', 'Simetris: bobot visual kanan-kiri sama persis; Asimetris: seimbang secara dinamis'],
-            ['Teknik 3D', 'Pahat, Butsir, Cetak/Cor, Merakit', 'Pahat (kayu/batu), Butsir (tanah liat/plastisin), Merakit/Assembling (logam/limbah)'],
+            ['8 Unsur Visual Rupa', 'Elemen fisik pembangun wujud visual karya seni rupa.', 'Titik, Garis, Bidang (2D), Bentuk (3D), Ruang, Warna, Tekstur, Gelap-Terang.', 'Gelap-terang (value/chiaroscuro) ciptakan kesan volume.'],
+            ['Teori Warna Brewster', 'Pengelompokan warna dasar hingga kontras lingkaran warna.', 'Primer (Merah, Kuning, Biru), Sekunder (Oranye, Hijau, Ungu), Komplementer.', 'Warna berhadapan (Merah–Hijau) hasilkan kontras tinggi.'],
+            ['Tekstur Nyata vs Semu', 'Sifat permukaan benda saat disentuh vs ilusi penglihatan.', 'Nyata: terasa kasar saat diraba; Semu: tampak kasar secara visual.', 'Kolase pasir (Nyata) vs arsiran batang kayu di kertas (Semu).'],
+            ['6 Prinsip Komposisi', 'Kaidah tata susun agar karya harmonis dan komunikatif.', 'Kesatuan (unity), Keseimbangan, Irama, Penekanan (focal point), Proporsi, Harmoni.', 'Selendang merah di ladang kuning pucat = Focal Point (Emphasis).'],
           ],
         },
+        {
+          title: 'Tabel Karya 2D vs 3D, Murni vs Terapan, Teknik 3D & Desain Berdampak Lingkungan',
+          headers: ['Konsep Berkarya', 'Pengertian (1 Tarikan Napas)', 'Teknik / Ciri Utama', 'Contoh Penerapan'],
+          rows: [
+            ['Karya 2D vs 3D', '2D berdimensi panjang×lebar (1 arah); 3D bervolume (segala arah).', '2D: lukis, grafis, kolase; 3D: patung, keramik, anyaman, instalasi.', 'Lukisan kanvas (2D) vs Patung tanah liat (3D).'],
+            ['Seni Murni vs Terapan', 'Murni = ekspresi estetika bebas; Terapan (Kriya) = fungsi pakai praktis.', 'Murni fokus gagasan seniman; Terapan utamakan guna + estetika.', 'Lukisan ekspresionis (Murni) vs Tas kulit & batik pakai (Terapan).'],
+            ['4 Teknik Karya 3D', 'Cara membentuk media keras maupun lunak menjadi bangun ruang.', 'Butsir (tambah-kurang lunak), Pahat (kayu/batu), Cor/Cetak, Merakit.', 'Patung plastisin/tanah liat dibentuk dengan teknik Butsir.'],
+            ['Mind-Map & Dampak Lingkungan', 'Pemetaan ide desain + pilih bahan ramah lingkungan/daur ulang.', 'Eksperimen mixed media pakai limbah kertas, kain perca & serat alam.', 'Karya kolase sampah plastik mengkampanyekan laut bersih.'],
+          ],
+        },
+      ],
+      numberedPoints: [
+        {
+          heading: '8 Unsur Visual & Teori Warna Brewster',
+          detail: 'Titik, garis, bidang, bentuk, ruang, warna (primer-sekunder-komplementer), tekstur (nyata vs semu), dan gelap terang pembentuk volume.',
+        },
+        {
+          heading: '6 Prinsip Tata Susun Komposisi',
+          detail: 'Kesatuan, keseimbangan (simetris, asimetris, radial), irama, penekanan (focal point), proporsi, dan keselarasan.',
+        },
+        {
+          heading: 'Karya 2D vs 3D serta Teknik Membentuk 3D',
+          detail: '2D dinikmati dari depan (panjang×lebar), 3D bervolume dari berbagai arah melalui teknik butsir (bahan lunak), pahat (kayu/batu), cetak/cor, dan merakit.',
+        },
+        {
+          heading: 'Seni Murni vs Seni Terapan (Kriya)',
+          detail: 'Seni Murni mengutamakan ekspresi estetis bebas tanpa guna praktis, sedangkan Seni Terapan/Kriya memadukan estetika dan fungsi pakai sehari-hari.',
+        },
+        {
+          heading: 'Mind-Map Desain, Mixed Media & Kepedulian Lingkungan',
+          detail: 'Perancangan diawali mind-mapping ide lalu memadukan cat konvensional dengan bahan limbah daur ulang sebagai pesan ekologis.',
+        },
+      ],
+      companionNotes: [
+        'Konteks Kriya Sidoarjo: Perajin Kampung Batik Jetis memadukan motif Beras Wutah dengan pewarna alam serta kain perca menjadi tas kriya bernilai.',
+        'Jebakan Ujian: Tekstur Nyata = diraba kasar (kolase pasir); Tekstur Semu = diraba licin tapi tampak kasar secara visual.',
       ],
       examples: [
         {
           title: 'Menciptakan Focal Point (Penekanan)',
-          caseText:
-            'Pelukis menggambar ladang gandum bernuansa kuning pucat lalu meletakkan sosok petani mengenakan selendang merah terang di sepertiga bidang kanvas.',
-          sasKey:
-            'Kontras warna merah komplementer di antara bidang kuning pucat berfungsi sebagai pusat perhatian (emphasis / focal point).',
+          caseText: 'Pelukis melukis ladang kuning pucat lalu memberi selendang merah terang pada sosok petani.',
+          sasKey: 'Kontras warna komplementer merah–kuning berperan sebagai pusat perhatian (Focal Point / Emphasis).',
         },
         {
-          title: 'Memilih Teknik Karya Patung Tanah Liat',
-          caseText:
-            'Siswa ingin membentuk patung figuratif dari bahan lunak tanah liat dengan cara mengurangi dan menambah sedikit demi sedikit.',
-          sasKey:
-            'Teknik membentuk bahan lunak dengan menambah atau mengurangi memakai sudip disebut teknik Butsir.',
+          title: 'Teknik Patung Tanah Liat',
+          caseText: 'Siswa membentuk patung figuratif dengan menambah dan mengurangi tanah liat menggunakan sudip.',
+          sasKey: 'Teknik membentuk bahan lunak tersebut adalah teknik Butsir.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 1',
+      goldenRuleTitle: 'Kunci Hafalan Bab 1',
       goldenRuleText:
-        '2D (panjang × lebar) dinikmati dari depan; 3D (volume) dari segala arah. Warna Komplementer = saling berhadapan di lingkaran warna untuk kontras tinggi.',
+        'Warna Primer = M-K-B | Tekstur Nyata (raba) vs Semu (mata) | 3D = Butsir, Pahat, Cor, Merakit | Terapan = fungsi pakai.',
     },
     {
       id: 'sen-bab-2',
@@ -95,75 +96,76 @@ export const senibudayaSubject: Subject = {
       title: 'Menggambar Proyeksi & Perspektif Ruang',
       illustrationId: 'sen-perspektif-proyeksi',
       summary:
-        'Menggambar teknik dan arsitektural menggunakan aturan perspektif (garis horizon, titik hilang, sudut pandang mata) serta gambar proyeksi (piktorial isometris dan proyeksi ortogonal Eropa/Amerika) secara presisi.',
-      numberedPoints: [
-        {
-          heading: 'Hukum Dasar Perspektif & Garis Horizon',
-          detail:
-            'Garis Horizon (cakrawala) selalu berada sejajar dengan tinggi mata pengamat. Benda yang semakin menjauh dari mata tampak semakin mengecil dan garis sejajarnya tampak menyatu di Titik Hilang (Vanishing Point) pada garis horizon.',
-        },
-        {
-          heading: 'Perspektif 1, 2, dan 3 Titik Hilang',
-          detail:
-            '1 Titik Hilang (One-Point): bidang depan sejajar pengamat (interior lorong atau rel kereta). 2 Titik Hilang (Two-Point): objek dipandang dari sudut pojok sehingga kedua sisi miring menjauh ke kiri dan kanan horizon (eksterior sudut gedung). 3 Titik Hilang (Three-Point): sudut mata burung atau mata cacing yang menambah titik hilang vertikal di atas/bawah horizon.',
-        },
-        {
-          heading: 'Tiga Sudut Pandang Mata Pengamat',
-          detail:
-            'Sudut Mata Normal (objek sejajar garis horizon), Sudut Mata Burung (pengamat di atas horizon melihat ke bawah atap objek), dan Sudut Mata Katak/Cacing (pengamat di bawah horizon mendongak ke atas melihat gedung menjulang).',
-        },
-        {
-          heading: 'Gambar Proyeksi Aksonometri (Isometris) vs Proyeksi Ortogonal',
-          detail:
-            'Proyeksi Isometris menampilkan tiga sisi benda 3D sekaligus dalam satu gambar dengan kemiringan sumbu 30° kiri dan kanan serta skala 1:1. Proyeksi Ortogonal menampilkan tampak dua dimensi terpisah (tampak depan, atas, samping) secara tegak lurus bidang proyeksi (Kuadran I Eropa & Kuadran III Amerika).',
-        },
-        {
-          heading: 'Garis Proyeksi & Perspektif Interior serta Eksterior Rinci',
-          detail:
-            'Perspektif Interior memakai 1 titik hilang untuk memetakan ruang dalam gedung (dinding, ubin lantai konvergen, dan plafon lampu). Perspektif Eksterior memakai 2 titik hilang untuk sudut pojok luar fasad arsitektur, sedangkan 3 titik hilang mengekspresikan kedalaman gedung pencakar langit dramatis.',
-        },
-      ],
+        'Menggambar arsitektural dan teknik memakai hukum garis horizon, perspektif 1–3 titik hilang, tiga sudut pandang mata, serta proyeksi isometris 30° dan ortogonal Eropa/Amerika.',
       readingPassage: {
         title: 'Hukum Perspektif Ruang dan Proyeksi Teknik dalam Gambar Arsitektural',
         source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit 2)',
         excerpt:
           'Gambar perspektif meniru cara kerja penglihatan mata manusia: garis-garis yang sejajar di dunia nyata tampak menyatu ke satu atau beberapa titik hilang pada garis horizon. Garis horizon selalu mengikuti tinggi mata pengamat—saat pengamat memotret dari gedung tinggi (sudut mata burung), garis horizon terletak di bagian atas bidang gambar sehingga bagian atap bangunan terlihat jelas. Sebaliknya, proyeksi isometris mempertahankan ukuran sejajar bersudut 30 derajat tanpa titik hilang.',
       },
-      companionNotes: [
-        'Observasi Arsitektur Sidoarjo: Menggambar eksterior Monumen Jayandaru di Alun-alun Sidoarjo atau struktur bata merah Candi Pari di Porong dari sudut pojok paling tepat menggunakan perspektif 2 titik hilang agar kesan volume bangunan tergambar proporsional.',
-        'Tips Pengerjaan Soal: Jika garis benda semakin menjauh semakin mengecil menuju titik hilang -> Perspektif; jika garis sisi depan dan belakang tetap sejajar 30° -> Proyeksi Isometris.',
-      ],
       visualTables: [
         {
-          title: 'Perbandingan Jenis Gambar Perspektif dan Proyeksi Teknik',
-          headers: ['Jenis Gambar', 'Titik Hilang / Sudut Sumbu', 'Penggunaan Utama'],
+          title: 'Matriks Jenis Gambar Perspektif & Proyeksi Teknik (Isometris vs Ortogonal)',
+          headers: ['Jenis Gambar', 'Pengertian (1 Tarikan Napas)', 'Titik Hilang / Sudut Sumbu', 'Penggunaan / Ciri Ulangan'],
           rows: [
-            ['Perspektif 1 Titik Hilang', '1 titik hilang pada garis horizon', 'Desain interior ruangan, lorong kelas, jalan lurus'],
-            ['Perspektif 2 Titik Hilang', '2 titik hilang (kiri & kanan horizon)', 'Gambar sudut eksterior bangunan, furnitur kubus'],
-            ['Perspektif 3 Titik Hilang', '2 titik di horizon + 1 titik atas/bawah', 'Gedung pencakar langit dari sudut burung/katak'],
-            ['Proyeksi Isometris', 'Tanpa titik hilang; sumbu X & Y 30°', 'Rancangan produk teknis dengan ukuran sejajar konsisten'],
+            ['Perspektif 1 Titik Hilang', 'Bidang depan benda sejajar langsung dengan garis mata pengamat.', '1 titik hilang (vanishing point) di garis horizon.', 'Interior ruangan, lorong kelas, rel kereta api lurus.'],
+            ['Perspektif 2 Titik Hilang', 'Objek dipandang dari sudut pojok miring ke kiri dan kanan.', '2 titik hilang pada garis horizon kiri dan kanan.', 'Eksterior sudut gedung, Monumen Jayandaru & Candi Pari.'],
+            ['Perspektif 3 Titik Hilang', 'Sudut pandang ekstrem tinggi/rendah beri efek kedalaman vertikal.', '2 titik di horizon + 1 titik hilang di atas/bawah.', 'Gedung pencakar langit dari sudut burung/katak.'],
+            ['Isometris & Ortogonal', 'Isometris: tampak 3 sisi 3D sejajar; Ortogonal: tampak 2D terpisah.', 'Isometris: sumbu 30° tanpa titik hilang; Ortogonal: Kuadran I Eropa & III Amerika.', 'Gambar kerja teknik mesin dan furnitur dengan ukuran presisi.'],
+          ],
+        },
+        {
+          title: 'Tabel Garis Horizon & Tiga Sudut Pandang Mata Pengamat',
+          headers: ['Sudut Pandang', 'Posisi Garis Horizon', 'Bagian Objek yang Terlihat', 'Contoh Situasi'],
+          rows: [
+            ['Garis Horizon (Cakrawala)', 'Selalu sejajar tepat dengan tinggi mata pengamat.', 'Garis sejajar menjauh bertemu di Titik Hilang pada horizon.', 'Berdiri melihat jalan -> horizon tepat setinggi mata.'],
+            ['Sudut Mata Normal', 'Horizon berada di tengah bidang gambar.', 'Tampak depan objek sejajar setinggi manusia.', 'Menggambar ruang tamu dari posisi duduk/berdiri biasa.'],
+            ['Sudut Mata Burung (Bird Eye)', 'Horizon tinggi di bagian atas bidang gambar.', 'Atap bangunan & tata letak bawah horizon tampak luas.', 'Menggambar kota dari lantai 15 apartemen atau drone.'],
+            ['Sudut Mata Katak/Cacing', 'Horizon rendah di bagian bawah bidang gambar.', 'Bangunan menjulang megah di atas garis horizon.', 'Menggambar tugu atau pencakar langit dari dasar tanah.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menentukan Posisi Objek pada Sudut Mata Burung',
-          caseText:
-            'Pengamat berdiri di lantai 15 sebuah apartemen dan menggambar kawasan taman serta atap rumah di bawahnya.',
-          sasKey:
-            'Garis horizon berada tinggi di bagian atas kertas gambar, sedangkan seluruh objek taman dan atap rumah berada di bawah garis horizon.',
+          heading: 'Hukum Dasar Perspektif & Garis Horizon',
+          detail: 'Garis horizon selalu sejajar tinggi mata pengamat; semakin jauh objek tampak mengecil dan garis sejajarnya menyatu ke titik hilang.',
         },
         {
-          title: 'Membedakan Proyeksi Isometris dan Perspektif',
-          caseText:
-            'Dalam desain teknik mebel, sisi belakang lemari digambar tetap sama panjang dengan sisi depan tanpa mengecil menuju titik hilang.',
-          sasKey:
-            'Garis sejajar tetap sejajar tidak menyatu ke titik hilang adalah ciri Proyeksi Aksonometri/Isometris.',
+          heading: 'Perspektif 1, 2, dan 3 Titik Hilang',
+          detail: '1 titik untuk bidang sejajar (interior/lorong); 2 titik untuk sudut pojok luar bangunan (eksterior); 3 titik untuk efek gedung tinggi ekstrem.',
+        },
+        {
+          heading: 'Tiga Sudut Pandang Mata Pengamat',
+          detail: 'Mata Normal (horizon di tengah), Mata Burung (horizon di atas, atap terlihat), dan Mata Katak/Cacing (horizon di bawah, objek menjulang).',
+        },
+        {
+          heading: 'Proyeksi Isometris (30°) vs Ortogonal',
+          detail: 'Isometris menampilkan 3 sisi 3D tanpa titik hilang bersudut 30° (skala 1:1), sedangkan Ortogonal memisahkan tampak depan, atas, samping (Eropa Kuadran I / Amerika Kuadran III).',
+        },
+        {
+          heading: 'Ketepatan Interior vs Eksterior',
+          detail: 'Interior memakai 1 titik hilang agar garis ubin dan plafon konvergen rapi, sedangkan eksterior sudut bangunan memakai 2 titik hilang.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 2',
+      companionNotes: [
+        'Contoh Sidoarjo: Menggambar sudut Monumen Jayandaru atau Candi Pari Porong paling tepat memakai perspektif 2 titik hilang.',
+        'Jebakan Soal: Garis menjauh mengecil = Perspektif; garis tetap sejajar bersudut 30° = Proyeksi Isometris.',
+      ],
+      examples: [
+        {
+          title: 'Sudut Mata Burung',
+          caseText: 'Pengamat di lantai 15 apartemen menggambar atap rumah dan taman di bawahnya.',
+          sasKey: 'Garis horizon berada di bagian atas kertas dan seluruh objek berada di bawah garis horizon.',
+        },
+        {
+          title: 'Proyeksi Isometris vs Perspektif',
+          caseText: 'Pada gambar teknik lemari, sisi belakang dibuat sama panjang dan sejajar dengan sisi depan.',
+          sasKey: 'Tanpa konvergen ke titik hilang adalah ciri Proyeksi Isometris.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 2',
       goldenRuleText:
-        'Garis Horizon = tinggi mata pengamat. Perspektif memakai titik hilang (benda jauh mengecil); Proyeksi Isometris bersudut 30° tanpa titik hilang.',
+        'Horizon = tinggi mata | 1 Titik = interior | 2 Titik = pojok eksterior | Mata Burung = horizon di atas | Isometris = sejajar 30°.',
     },
     {
       id: 'sen-bab-3',
@@ -171,97 +173,97 @@ export const senibudayaSubject: Subject = {
       title: 'Apresiasi, Kritik Seni & Seni Rupa Nusantara/Kontemporer',
       illustrationId: 'sen-apresiasi-kritik',
       summary:
-        'Apresiasi dan kritik seni rupa (menurut Feldman) menilai karya secara objektif dan empatik melalui 4 tahap (Deskripsi, Analisis Formal, Interpretasi, Evaluasi) mencakup ragam seni rupa tradisi Nusantara hingga seni rupa kontemporer.',
-      numberedPoints: [
-        {
-          heading: 'Tingkatan Apresiasi Seni Rupa',
-          detail:
-            'Meliputi Apresiasi Empatik (merasakan getaran keindahan awal secara indrawi), Apresiasi Estetis (menilai bentuk, komposisi unsur, dan prinsip rupa), serta Apresiasi Kritis (menganalisis makna kontekstual, teknik, dan nilai karya secara mendalam).',
-        },
-        {
-          heading: 'Empat Tahapan Kritik Seni Rupa (Edmund Burke Feldman)',
-          detail:
-            '1) Deskripsi: mencatat fakta visual yang terlihat di karya (objek, ukuran, media, warna tanpa opini). 2) Analisis Formal: menelaah hubungan unsur dan prinsip seni (keseimbangan, ritme, kontras). 3) Interpretasi: menafsirkan gagasan, simbol, dan pesan emosional seniman. 4) Evaluasi/Penilaian: menimbang mutu karya dibanding karya sejenis serta relevansinya.',
-        },
-        {
-          heading: 'Aliran Seni Rupa Modern & Seni Rupa Nusantara',
-          detail:
-            'Seni rupa tradisi Nusantara (ukir Jepara/Asmat, batik tulis, tenun, wayang beber) mengemban fungsi sosial-ritual dan simbolis. Seni rupa modern Indonesia berkembang lewat pelopor seperti Raden Saleh (Romantisme), S. Sudjojono (PERSAGI / Realisme kerakyatan), Affandi (Ekspresionisme), hingga Hendra Gunawan.',
-        },
-        {
-          heading: 'Seni Rupa Kontemporer & Seni Instalasi/Digital',
-          detail:
-            'Seni kontemporer melampaui batas sekat media konvensional (seni instalasi ruang, video art, street art, seni interaktif digital) untuk merespons isu sosial, ekologi, dan identitas masa kini.',
-        },
-        {
-          heading: 'Empat Jenis Kritik Seni & Manajemen Pameran Sekolah',
-          detail:
-            'Kritik Seni terbagi menjadi Jurnalistik (ulasan ringkas aktual media massa), Pedagogik (bimbingan guru untuk siswa), Ilmiah/Akademik (kajian mendalam kurator berlandaskan teori seni), dan Populer (ulasan santai masyarakat). Manajemen pameran sekolah mengatur kepanitiaan, kurasi karya, display/pencahayaan, pembuatan katalog, dan buku tamu.',
-        },
-      ],
+        'Apresiasi dan kritik seni rupa mengikuti 4 tahap Feldman dan 4 jenis kritik, meliputi seni tradisi Nusantara, maestro modern Indonesia, seni instalasi kontemporer, serta manajemen pameran.',
       readingPassage: {
         title: 'Empat Tahapan Kritik Seni Rupa menurut Edmund Burke Feldman',
         source: 'Adaptasi Buku Panduan Guru Seni Rupa SMA/SMK Kelas XI (Kemendikbudristek, Unit Apresiasi & Kritik)',
         excerpt:
           'Penulisan kritik seni yang objektif mengikuti empat langkah berurutan. Tahap Deskripsi hanya mencatat fakta visual yang kasat mata seperti ukuran, media, warna, dan figur tanpa tafsiran pribadi. Tahap Analisis Formal menelaah bagaimana unsur garis, warna, dan prinsip keseimbangan/irama bekerja bersama. Tahap Interpretasi menggali pesan atau simbol di balik karya, sebelum akhirnya ditutup dengan Evaluasi mengenai kualitas pencapaian artistik karya tersebut.',
       },
-      companionNotes: [
-        'Konteks Apresiasi Jawa Timur & Sidoarjo: Pelajar SMA di Sidoarjo dapat menerapkan kritik seni Feldman ketika mengapresiasi pameran Dewan Kesenian Sidoarjo, karya instalasi lingkungan pesisir delta, maupun lukisan maestro Jawa Timur di Galeri Prabangkara Surabaya.',
-        'Kunci Pembeda Soal: Kalimat yang masih menyebut ukuran kanvas dan warna dominan = Deskripsi; menyebut simbol perjuangan/kehidupan = Interpretasi.',
-      ],
       visualTables: [
         {
-          title: 'Empat Langkah Kritik Seni Rupa Feldman & Tokoh Maestro Indonesia',
-          headers: ['Tahap Kritik / Maestro', 'Fokus / Aliran', 'Contoh Penerapan'],
+          title: 'Empat Tahapan Kritik Seni Feldman & Empat Jenis Kritik Seni Rupa',
+          headers: ['Tahap / Jenis Kritik', 'Pengertian (1 Tarikan Napas)', 'Fokus Analisis / Sasaran', 'Contoh Kalimat / Media'],
           rows: [
-            ['1. Deskripsi', 'Fakta visual objektif', 'Lukisan cat minyak di atas kanvas menampilkan kapal diterjang ombak'],
-            ['2. Analisis Formal', 'Unsur & prinsip rupa', 'Garis diagonal dinamis dan kontras gelap-terang menciptakan ketegangan'],
-            ['3. Interpretasi', 'Makna & pesan simbolik', 'Ombak besar melambangkan perjuangan manusia menghadapi alam'],
-            ['4. Evaluasi', 'Penilaian mutu & kebaruan', 'Karya berhasil memadukan teknik realis dramatis secara autentik'],
-            ['Raden Saleh / Affandi', 'Romantisme / Ekspresionisme', 'Penangkapan Pangeran Diponegoro (Raden Saleh); Potret Diri (Affandi)'],
+            ['1. Deskripsi', 'Mencatat fakta visual kasat mata tanpa opini atau pujian.', 'Ukuran, media, warna, figur dan objek yang tampak.', '"Kanvas 100×120 cm memakai cat biru dan tiga sosok nelayan."'],
+            ['2. Analisis Formal', 'Menelaah hubungan unsur rupa & prinsip komposisi.', 'Garis, ritme, keseimbangan, kontras, proporsi karya.', '"Garis diagonal dinamis dan kontras gelap-terang ciptakan ketegangan."'],
+            ['3. Interpretasi', 'Menafsirkan gagasan, simbol dan pesan emosional seniman.', 'Makna filosofis atau kritik sosial di balik simbol visual.', '"Ombak besar melambangkan keteguhan manusia hadapi alam."'],
+            ['4. Evaluasi & 4 Jenis Kritik', 'Evaluasi = menilai mutu karya; 4 Jenis: Jurnalistik, Pedagogik, Ilmiah, Populer.', 'Jurnalistik (koran), Pedagogik (guru-siswa), Ilmiah (kurator), Populer (umum).', 'Ulasan guru membimbing siswa melukis = Kritik Pedagogik.'],
+          ],
+        },
+        {
+          title: 'Tabel Apresiasi, Maestro Seni Modern Indonesia, Kontemporer & Pameran',
+          headers: ['Topik / Aliran', 'Tokoh / Tingkatan', 'Ciri Khas Karya / Fungsi', 'Contoh Karya / Kegiatan'],
+          rows: [
+            ['3 Tingkat Apresiasi', 'Empatik -> Estetis -> Kritis', 'Empatik (rasa indah awal), Estetis (nilai bentuk), Kritis (analisis makna).', 'Pengunjung galeri menganalisis konteks sejarah di balik lukisan.'],
+            ['Maestro Modern RI', 'Raden Saleh, S. Sudjojono, Affandi, Hendra G.', 'Romantisme (R. Saleh), Realisme PERSAGI (Sudjojono), Ekspresionisme (Affandi).', 'Penangkapan Diponegoro (R. Saleh); Potret Diri (Affandi).'],
+            ['Seni Rupa Kontemporer', 'Seni Instalasi, Video Art, Street Art, Digital', 'Melampaui sekat kanvas, libatkan ruang fisik & respons isu sosial/ekologi.', 'Instalasi terumbu karang dari botol plastik bekas di ruang galeri.'],
+            ['Manajemen Pameran Sekolah', 'Kepanitiaan, Kurasi, Display, Katalog & Evaluasi', 'Atur tata cahaya, alur pengunjung, pengamanan & buku tamu.', 'Karya 2D dipasang sejajar mata; 3D di atas pedestal ruang tengah.'],
           ],
         },
       ],
-      examples: [
+      numberedPoints: [
         {
-          title: 'Menyusun Kalimat Tahap Deskripsi Kritik Seni',
-          caseText:
-            'Siswa menulis: "Lukisan tersebut memiliki dimensi 100×120 cm, memakai sapuan kuas tebal berwarna biru tua dan kuning oker dengan tiga figur nelayan di perahu."',
-          sasKey:
-            'Karena hanya memaparkan hal yang tampak secara faktual tanpa menebak makna atau memuji, kalimat ini berada pada tahap Deskripsi.',
+          heading: 'Tiga Tingkatan Apresiasi Seni Rupa',
+          detail: 'Apresiasi Empatik (getaran indrawi awal), Apresiasi Estetis (penilaian unsur & prinsip rupa), dan Apresiasi Kritis (analisis makna mendalam).',
         },
         {
-          title: 'Mengenal Karakteristik Seni Instalasi Kontemporer',
-          caseText:
-            'Di ruang galeri, seniman menggantung ratusan botol plastik berjaring lampu membentuk terumbu karang yang bisa dimasuki pengunjung.',
-          sasKey:
-            'Karya ruang tiga dimensi yang mengajak keterlibatan ruang dan isu lingkungan tersebut merupakan Seni Instalasi Kontemporer.',
+          heading: 'Empat Tahapan Kritik Seni (Edmund Burke Feldman)',
+          detail: 'Berurutan dari 1. Deskripsi (fakta visual), 2. Analisis Formal (komposisi unsur-prinsip), 3. Interpretasi (makna/simbol), hingga 4. Evaluasi (penilaian mutu).',
+        },
+        {
+          heading: 'Empat Jenis Kritik Seni',
+          detail: 'Jurnalistik (ulasan aktual media massa), Pedagogik (bimbingan guru-siswa di sekolah), Ilmiah (kajian akademis kurator), dan Populer (ulasan umum santai).',
+        },
+        {
+          heading: 'Seni Tradisi Nusantara & Maestro Modern Indonesia',
+          detail: 'Meliputi batik, ukir, wayang beber hingga pelopor modern: Raden Saleh (Romantisme), S. Sudjojono (Bapak Seni Lukis Modern/PERSAGI), dan Affandi (Ekspresionisme).',
+        },
+        {
+          heading: 'Seni Kontemporer (Instalasi) & Manajemen Pameran',
+          detail: 'Seni instalasi merespons isu sosial-ekologi memakai ruang galeri tiga dimensi; pameran sekolah dikelola lewat panitia, kurasi, tata display, pencahayaan, dan katalog.',
         },
       ],
-      goldenRuleTitle: 'Kaidah Emas Bab 3',
+      companionNotes: [
+        'Konteks Sidoarjo: Siswa dapat menerapkan kritik Feldman saat mengapresiasi pameran Dewan Kesenian Sidoarjo maupun Galeri Prabangkara.',
+        'Kunci Feldman: menyebut ukuran & warna = Deskripsi; keseimbangan = Analisis Formal; simbol/makna = Interpretasi; berhasil/lemah = Evaluasi.',
+      ],
+      examples: [
+        {
+          title: 'Tahap Deskripsi Kritik Seni',
+          caseText: 'Kritikus menulis: "Lukisan berukuran 100×120 cm bersapuan cat biru tua menampilkan tiga nelayan di perahu."',
+          sasKey: 'Karena hanya memaparkan fakta tampak tanpa tafsiran makna atau pujian, termasuk tahap Deskripsi.',
+        },
+        {
+          title: 'Seni Instalasi Kontemporer',
+          caseText: 'Seniman menggantung ratusan botol plastik berjaring lampu di ruang galeri membentuk terumbu karang yang bisa dilalui pengunjung.',
+          sasKey: 'Karya ruang 3D yang merespons isu ekologi dan ruang pamer ini adalah Seni Instalasi Kontemporer.',
+        },
+      ],
+      goldenRuleTitle: 'Kunci Hafalan Bab 3',
       goldenRuleText:
-        'Urutan Kritik Seni Feldman: 1. Deskripsi (apa yang terlihat) -> 2. Analisis Formal (komposisi unsur) -> 3. Interpretasi (makna) -> 4. Evaluasi (penilaian).',
+        'Feldman: Deskripsi (fakta) -> Analisis Formal (unsur) -> Interpretasi (makna) -> Evaluasi (nilai) | Raden Saleh (Romantisme), Affandi (Ekspresionisme).',
     },
   ],
   quickReviewPoints: [
-    'Warna primer seni rupa adalah merah, kuning, dan biru; warna komplementer adalah pasangan berhadapan pada lingkaran warna (misal merah-hijau).',
-    'Tekstur nyata terasa saat diraba, sedangkan tekstur semu hanya memberi kesan bertekstur secara visual.',
-    'Garis horizon dalam gambar perspektif selalu sejajar dengan tinggi mata pengamat.',
-    'Perspektif 1 titik hilang dipakai untuk bidang sejajar pengamat; 2 titik hilang untuk sudut pojok bangunan; isometris tidak memakai titik hilang.',
-    'Empat tahapan kritik seni rupa menurut Feldman berurutan: Deskripsi -> Analisis Formal -> Interpretasi -> Evaluasi.',
-    'Raden Saleh dikenal sebagai pelopor seni lukis modern beraliran Romantisme; Affandi dikenal dengan Ekspresionisme sapuan kuas/plototan cat langsung.',
+    'Warna primer = Merah, Kuning, Biru; warna komplementer = pasangan berhadapan pada lingkaran warna (misal Merah–Hijau).',
+    'Tekstur nyata terasa saat diraba jari, sedangkan tekstur semu hanya tampak bertekstur secara visual.',
+    'Seni Murni fokus ekspresi estetika bebas, sedangkan Seni Terapan/Kriya memadukan estetika dan fungsi pakai.',
+    'Garis horizon sejajar tinggi mata; perspektif 1 titik untuk interior, 2 titik untuk pojok eksterior, isometris bersudut 30° tanpa titik hilang.',
+    'Tahap kritik seni Feldman berurutan: Deskripsi -> Analisis Formal -> Interpretasi -> Evaluasi; guru membimbing siswa memakai kritik Pedagogik.',
+    'Raden Saleh beraliran Romantisme, S. Sudjojono pendiri PERSAGI (Realisme), dan Affandi pelopor Ekspresionisme.',
   ],
   coreRules: [
-    { title: 'Warna Primer & Sekunder', formula: 'Primer (Merah, Kuning, Biru) -> Sekunder (Oranye, Hijau, Ungu)' },
-    { title: 'Perspektif vs Isometris', formula: 'Perspektif (konvergen ke Titik Hilang) | Isometris (sejajar 30°)' },
+    { title: 'Warna & Karya 3D', formula: 'Primer (M,K,B) -> Komplementer | Butsir, Pahat, Cor, Merakit' },
+    { title: 'Perspektif vs Isometris', formula: 'Perspektif (Titik Hilang di Horizon) | Isometris (Sejajar 30°)' },
     { title: '4 Tahap Kritik Feldman', formula: 'Deskripsi -> Analisis Formal -> Interpretasi -> Evaluasi' },
-    { title: 'Teknik Karya 3D', formula: 'Butsir (bahan lunak), Pahat (kayu/batu), Cor/Cetak, Merakit' },
+    { title: '4 Jenis Kritik & Maestro', formula: 'Jurnalistik, Pedagogik, Ilmiah, Populer | Saleh-Sudjojono-Affandi' },
   ],
   sasTips: [
-    'Pada soal kritik seni rupa, baca kata kunci tiap tahap: ukuran/warna/objek = Deskripsi; keseimbangan/ritme = Analisis; simbol/pesan = Interpretasi; berhasil/lemah = Evaluasi.',
-    'Hafalkan posisi garis horizon: jika pengamat melihat atap dari atas (mata burung), garis horizon berada di bagian atas gambar.',
-    'Bedakan karya 2D (hanya panjang & lebar, satu arah pandang) dan 3D (bervolume, dinikmati dari berbagai arah).',
-    'Kenali tokoh seni rupa Indonesia: Raden Saleh (Romantisme), S. Sudjojono (Bapak Seni Lukis Modern/PERSAGI), Affandi (Ekspresionisme).',
+    'Kata kunci kritik Feldman: ukuran/warna = Deskripsi; keseimbangan/ritme = Analisis; simbol/pesan = Interpretasi; mutu = Evaluasi.',
+    'Sudut pandang Mata Burung meletakkan garis horizon di bagian ATAS kertas; Mata Katak meletakkannya di BAWAH.',
+    'Bedakan karya 2D (satu sisi depan) dengan karya 3D (bervolume dan bisa dinikmati dari berbagai arah).',
+    'Ingat jenis kritik sekolah: guru mengevaluasi karya belajar siswa = Kritik Pedagogik.',
   ],
   officialSources: [
     {
