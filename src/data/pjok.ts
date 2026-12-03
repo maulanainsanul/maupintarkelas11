@@ -11,7 +11,7 @@ export const pjokSubject: Subject = {
   accentHex: '#4f5761',
   bookRef: 'Anggara Aditya Kurniawan & Damar Pamungkas — PJOK untuk SMA/MA/SMK Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Pengoptimalan Keterampilan Gerak & Strategi Taktis Permainan Invasi/Net/Lapangan, Dampak Konsep Gerak pada Atletik (estafet 4×100 m & lompat jauh), Fair Play, serta Advokasi Kebugaran Jasmani (VO2Max) & Gaya Hidup Aktif Sehat.',
+    'Mempelajari Pengoptimalan Keterampilan Gerak, Konsep Biomekanika & Strategi Taktis Permainan Invasi/Net/Lapangan & Pencak Silat, Atletik (Estafet 4×100 m, Jarak Menengah, Lompat Jauh) & Senam Lantai, Fair Play, serta Kebugaran Jasmani (FITT, DNM, VO2Max), Cedera PRICE, Gizi Seimbang & Pencegahan NAPZA.',
   chapters: [
     {
       id: 'pjok-bab-1',
@@ -19,7 +19,7 @@ export const pjokSubject: Subject = {
       title: 'Keterampilan Gerak Permainan Invasi, Net, dan Lapangan',
       illustrationId: 'pjok-permainan-bola',
       summary:
-        'Pengoptimalan keterampilan gerak, taktik, dan fair play permainan invasi (basket, sepak bola), permainan net (voli, bulu tangkis, tenis meja), lapangan (sofbol), serta pencak silat.',
+        'Pengoptimalan keterampilan gerak, biomekanika, taktik, dan fair play permainan invasi (basket, sepak bola), permainan net (voli, bulu tangkis, tenis meja), lapangan (sofbol), serta pencak silat.',
       readingPassage: {
         title: 'Strategi Penyerangan dan Pertahanan Permainan Invasi serta Net',
         source: 'Adaptasi Buku PJOK SMA/MA/SMK Kelas XI (Anggara Aditya Kurniawan & Damar Pamungkas, Kemendikdasmen TA 2026–2027)',
@@ -29,44 +29,72 @@ export const pjokSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Permainan Invasi & Net: Basket, Sepak Bola, Voli & Bulu Tangkis',
-          headers: ['Cabang & Kategori', 'Pengertian / Taktik Inti', 'Teknik Dasar Spesifik', 'Kunci Peraturan / Ulangan'],
+          headers: ['Cabang & Kategori', 'Teknik Dasar & Taktik Inti', 'Kunci Peraturan / Ulangan'],
           rows: [
-            ['Bola Basket (Invasi)', 'Serang wilayah lawan cetak 2/3 poin atau free throw.', 'Chest pass (dada), bounce pass (pantul), pivot, lay-up (2 langkah).', 'Bounce pass efektif melewati penjaga berpostur tinggi.'],
-            ['Sepak Bola (Invasi)', 'Masukkan bola ke gawang lewat kerja sama formasi 4-4-2 / 4-3-3.', 'Passing kaki bagian dalam, kontrol bola, pressing & dribble.', 'Offside: penyerang di depan bek ke-2 terakhir saat diumpan.'],
-            ['Bola Voli (Net)', 'Pantulkan bola melewati net dengan maksimal 3 sentuhan tim.', 'Passing bawah (terima servis), passing atas (tosser), smash, block.', 'Sistem rally point 25 poin; block di atas net tahan smash.'],
-            ['Bulu Tangkis (Net)', 'Jatuhkan shuttlecock di bidang lawan dengan footwork lincah.', 'Forehand/backhand grip, lob (belakang), dropshot (tipis net), smash.', 'Dropshot menipu lawan yang berjaga di garis belakang.'],
+            [
+              'Bola Basket\n(Permainan Invasi)',
+              'Teknik & Taktik:\n1. Chest pass (operan dada), Bounce pass (pantul lewati bek tinggi)\n2. Pivot: berputar bertumpu 1 kaki poros menjaga bola\n3. Lay-up: 2 langkah lalu tolak 1 kaki ke ring\n4. Pertahanan: Man-to-man vs Zone Defense',
+              'Kunci:\nBounce pass efektif melewati penjaga berpostur tinggi.',
+            ],
+            [
+              'Sepak Bola\n(Permainan Invasi)',
+              'Teknik & Taktik:\n1. Passing akurat kaki bagian dalam & kontrol bola\n2. Dribbling & pressing ketat wilayah tengah\n3. Formasi menyerang/bertahan: 4-4-2 atau 4-3-3',
+              'Aturan Offside:\nPenyerang di depan bek ke-2 terakhir saat bola diumpan rekan.',
+            ],
+            [
+              'Bola Voli &\nBulu Tangkis (Net)',
+              'Teknik Spesifik:\n1. Voli: Passing bawah (terima servis), Passing atas (tosser), Smash, Block\n2. Bulu Tangkis: Lob (belakang), Dropshot (tipis depan net), Smash tajam',
+              'Kunci:\nVoli memakai rally point 25 poin; Dropshot menipu lawan garis belakang.',
+            ],
           ],
         },
         {
-          title: 'Tabel Permainan Lapangan (Sofbol), Tenis Meja & Pencak Silat',
-          headers: ['Cabang Olahraga', 'Pengertian (1 Tarikan Napas)', 'Teknik Pegangan / Gerak Kunci', 'Tujuan Taktis / Ulangan'],
+          title: 'Permainan Lapangan (Sofbol), Tenis Meja, Pencak Silat & Fair Play',
+          headers: ['Cabang / Konsep', 'Teknik Pegangan / Gerak Kunci', 'Tujuan Taktis / Kunci Ulangan'],
           rows: [
-            ['Sofbol / Baseball (Lapangan)', 'Permainan bola kecil beregu memukul bola dan lari menyentuh 4 base.', 'Melempar (pitching), menangkap pakai glove, batting (memukul), sliding.', 'Memukul bola ke celah kosong untuk mencetak home run.'],
-            ['Tenis Meja (Net Bola Kecil)', 'Permainan net cepat memakai bet kayu berlapis karet & bola seluloid.', 'Shakehand Grip (seperti bersalaman) & Penhold Grip (seperti pena).', 'Shakehand fleksibel untuk pukulan forehand & backhand.'],
-            ['Pencak Silat (Bela Diri)', 'Seni bela diri tradisi Nusantara mengolah kuda-kuda & serangan-belaan.', 'Kuda-kuda (depan/tengah/samping), pola langkah, tangkisan, elakan.', 'Elakan menghindar tanpa sentuhan; tangkisan membendung serangan.'],
+            [
+              'Sofbol (Lapangan) &\nTenis Meja (Net Kecil)',
+              'Teknik Kunci:\n1. Sofbol: Pitching (lempar), Catching (glove), Batting (pukul), Lari 4 base & Sliding\n2. Tenis Meja: Shakehand Grip (seperti bersalaman) & Penhold Grip (seperti pena)',
+              'Kunci:\nShakehand Grip paling fleksibel untuk pukulan forehand & backhand.',
+            ],
+            [
+              'Pencak Silat\n(Bela Diri Tradisi)',
+              'Gerak Dasar:\n1. Kuda-kuda (depan, tengah, samping) sebagai pondasi keseimbangan\n2. Pola langkah terarah, pukulan & tendangan\n3. Tangkisan (membendung dengan kontak) vs Elakan (menghindar tanpa kontak)',
+              'Pembeda:\nElakan = menghindar tanpa sentuhan; Tangkisan = kontak menahan serangan.',
+            ],
+            [
+              'Biomekanika Gerak &\nFair Play (CP Fase F)',
+              'Prinsip:\n1. Biomekanika: tumpuan kaki, sudut tolakan & pusat gravitasi stabilkan gerak\n2. Fair Play: taat aturan wasit, hormati lawan, dan kepemimpinan tim',
+              'Kunci:\nFair play menjaga sportivitas dan keamanan seluruh pemain.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Bola Basket: Passing, Pivot, Lay-up & Defense',
-          detail: 'Chest pass (dada), bounce pass (pantul lewati bek tinggi), lay-up (2 langkah tolak 1 kaki), pivot (putar bertumpu 1 kaki), man-to-man dan zone defense.',
+          detail:
+            'Teknik & Strategi:\n1. Operan: Chest pass (dada) & Bounce pass (pantul lantai lewati bek tinggi)\n2. Pivot: berputar dengan satu kaki poros tetap menapak\n3. Lay-up: tembakan melayang 2 langkah bertolak 1 kaki\n4. Pertahanan: Man-to-man (jaga individu) vs Zone Defense (jaga area)',
         },
         {
           heading: 'Sepak Bola: Passing, Formasi & Offside',
-          detail: 'Umpan akurat memakai kaki bagian dalam dengan formasi 4-4-2 atau 4-3-3; offside bila penyerang di belakang bek kedua terakhir saat bola diumpan.',
+          detail:
+            'Taktik Tim:\n1. Passing akurat memakai kaki bagian dalam\n2. Formasi populer: 4-4-2 dan 4-3-3\n3. Pelanggaran Offside: penyerang berada di belakang bek kedua terakhir saat bola diumpan rekan',
         },
         {
           heading: 'Bola Voli & Bulu Tangkis (Permainan Net)',
-          detail: 'Voli memakai passing bawah/atas, smash, dan block; bulu tangkis memadukan lob jauh, smash tajam, dan dropshot tipis di depan net.',
+          detail:
+            'Teknik Net:\n1. Voli (sistem rally point 25 poin): Passing bawah, Passing atas, Smash, dan Block\n2. Bulu Tangkis: Lob tinggi ke belakang, Smash tajam, dan Dropshot tipis dekat net',
         },
         {
           heading: 'Permainan Lapangan (Sofbol) & Tenis Meja',
-          detail: 'Sofbol melatih lempar (pitching), tangkap (catching), memukul (batting), dan lari base; tenis meja memakai Shakehand Grip atau Penhold Grip.',
+          detail:
+            'Keterampilan Bola Kecil:\n1. Sofbol: Pitching, Catching, Batting, Sliding, dan lari menyentuh 4 base\n2. Tenis Meja: Shakehand Grip (pegangan jabat tangan) dan Penhold Grip (pegangan pena)',
         },
         {
-          heading: 'Bela Diri Pencak Silat',
-          detail: 'Berbasis kuda-kuda kokoh, pola langkah terarah, pukulan/tendangan, tangkisan (menahan kontak), dan elakan (menghindari sasaran).',
+          heading: 'Pencak Silat, Biomekanika & Kepemimpinan Fair Play',
+          detail:
+            'Prinsip Gerak & Etika:\n1. Pencak silat: Kuda-kuda kokoh, tangkisan (kontak), dan elakan (tanpa kontak)\n2. Biomekanika & Fair Play: efisiensi sudut/pusat gravitasi serta sportivitas tim',
         },
       ],
       companionNotes: [
@@ -87,7 +115,7 @@ export const pjokSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 1',
       goldenRuleText:
-        'Invasi = Basket/Sepak Bola | Net = Voli/Bulu Tangkis/Tenis Meja | Lapangan = Sofbol (lempar-tangkap-batting-base) | Shakehand = bersalaman.',
+        'Invasi = Basket/Sepak Bola | Net = Voli/Bulu Tangkis/Tenis Meja | Lapangan = Sofbol | Shakehand = bersalaman | Elakan = tanpa kontak.',
     },
     {
       id: 'pjok-bab-2',
@@ -105,43 +133,72 @@ export const pjokSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Nomor Atletik Lintasan & Lapangan (Estafet, Jarak Menengah, Lompat Jauh)',
-          headers: ['Nomor Atletik', 'Jenis Start / Awalan', 'Teknik Inti (1 Tarikan Napas)', 'Aturan Sah / Kunci Ulangan'],
+          headers: ['Nomor Atletik', 'Start, Fase & Teknik Inti', 'Aturan Sah / Kunci Ulangan'],
           rows: [
-            ['Lari Estafet 4×100 m', 'Pelari 1: Jongkok; Pelari 2–4: Melayang.', 'Operan Non-Visual (tanpa menoleh) upsweep/downsweep di zona tukar.', 'Jatuh tongkat atau tukar di luar changeover zone = diskualifikasi.'],
-            ['Lari Jarak Menengah (800/1500 m)', 'Start Berdiri (Standing Start).', 'Atur ritme napas, langkah hemat energi (pacing) & sprint finis.', 'Pelari ke-2/ke-4 dilarang menyalip sebelum garis masuk lintasan dalam.'],
-            ['Lompat Jauh', 'Awalan lari akselerasi penuh menuju papan tumpu.', '4 Fase: Awalan -> Tolakan 1 kaki -> Melayang -> Mendarat 2 kaki ke depan.', 'Ujung kaki injak plastisin atau jalan mundur keluar bak = tidak sah.'],
+            [
+              'Lari Estafet\n4×100 m',
+              'Start & Operan:\n1. Pelari 1: Start Jongkok sambil pegang tongkat\n2. Pelari 2–4: Start Melayang di zona pergantian\n3. Operan Non-Visual (tanpa menoleh): teknik upsweep atau downsweep',
+              'Diskualifikasi Jika:\nTongkat jatuh atau perpindahan terjadi di luar changeover zone.',
+            ],
+            [
+              'Lari Jarak Menengah\n(800 m & 1.500 m)',
+              'Start & Strategi:\n1. Memakai Start Berdiri (Standing Start)\n2. Atur ritme napas, panjang langkah hemat energi (pacing) & kick finis',
+              'Aturan Lomba:\nDilarang memotong masuk lintasan dalam sebelum melewati breakline.',
+            ],
+            [
+              'Lompat Jauh\n(4 Fase Gerak)',
+              'Urutan Fase:\n1. Awalan lari akselerasi maksimal\n2. Tolakan kuat dengan 1 kaki di papan tumpu\n3. Melayang (Gaya Jongkok / Menggantung / Berjalan di Udara)\n4. Mendarat dengan 2 kaki badan condong ke depan',
+              'Aturan Pengukuran:\nInjak plastisin atau berjalan mundur melewati bak = tidak sah.',
+            ],
           ],
         },
         {
-          title: 'Tabel Gaya Melayang Lompat Jauh & Teknik Senam Lantai',
-          headers: ['Gerak / Gaya', 'Pengertian (1 Tarikan Napas)', 'Tumpuan & Posisi Tubuh Kunci', 'Kesalahan Umum yang Dihindari'],
+          title: 'Tabel Senam Lantai: Guling Depan/Belakang, Kayang, Meroda & Handstand',
+          headers: ['Gerak Senam Lantai', 'Tumpuan & Posisi Tubuh Kunci', 'Kesalahan Umum yang Dihindari'],
           rows: [
-            ['3 Gaya Lompat Jauh', 'Gaya Jongkok (tuck), Menggantung (hang), Berjalan di Udara.', 'Ditentukan oleh sikap tubuh selama fase melayang di udara.', 'Mengukur jarak selalu dari bekas anggota tubuh terdekat ke papan tumpu.'],
-            ['Guling Depan & Belakang', 'Gerak berguling ke depan/belakang di atas matras secara membulat.', 'Guling depan bertumpu tengkuk (dagu ke dada), bukan ubun-ubun/dahi.', 'Mendaratkan dahi dapat memicu cedera tulang leher.'],
-            ['Kayang & Meroda (Cartwheel)', 'Kayang = badan membusur; Meroda = putar menyamping roda.', 'Kayang tumpu telapak tangan-kaki; Meroda tumpu tangan bergantian.', 'Lutut tertekuk saat meroda merusak keselarasan garis tubuh.'],
+            [
+              'Guling Depan &\nGuling Belakang',
+              'Teknik Aman:\n1. Guling Depan: bertumpu pada TENGKUK dengan dagu menempel dada\n2. Guling Belakang: tolak kedua telapak tangan cepat di samping telinga',
+              'Kesalahan Fatal:\nBertumpu ubun-ubun/dahi berisiko mencederai tulang leher.',
+            ],
+            [
+              'Kayang &\nHandstand',
+              'Tumpuan & Posisi:\n1. Kayang: badan membusur lentur bertumpu telapak tangan dan kaki\n2. Handstand: berdiri lurus vertikal bertumpu kedua telapak tangan',
+              'Kunci:\nLatih kekuatan otot lengan, bahu & perut sebelum handstand mandiri.',
+            ],
+            [
+              'Meroda\n(Cartwheel)',
+              'Gerak Menyamping:\nMemutar tubuh menyamping seperti roda dengan tumpuan kedua tangan dan kaki bergantian.',
+              'Kesalahan Umum:\nLutut tertekuk saat melayang merusak garis lurus tubuh.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Estafet 4×100 m: Start & Zona Tukar',
-          detail: 'Pelari 1 memakai start jongkok sambil bawa tongkat; Pelari 2–4 memakai start melayang di zona pergantian (changeover zone).',
+          detail:
+            'Pembagian Pelari:\n1. Pelari 1: memakai Start Jongkok\n2. Pelari 2–4: memakai Start Melayang di dalam zona pergantian (changeover zone) sepanjang 20–30 m',
         },
         {
           heading: 'Operan Visual vs Non-Visual',
-          detail: 'Nomor 4×100 m wajib Non-Visual (tanpa menoleh agar kecepatan maksimal), sedangkan 4×400 m boleh Visual dengan teknik upsweep atau downsweep.',
+          detail:
+            'Perbedaan Teknik:\n1. Non-Visual (4×100 m): penerima TIDAK menoleh agar kecepatan sprint tetap maksimal (upsweep/downsweep)\n2. Visual (4×400 m): penerima boleh menoleh melihat tongkat karena lari lebih lambat',
         },
         {
           heading: 'Lari Jarak Menengah (800 m & 1.500 m)',
-          detail: 'Memakai start berdiri (standing start) dan menuntut pengaturan tempo napas serta manajemen tenaga (pacing) hingga finis.',
+          detail:
+            'Kunci Lomba:\nMemakai Start Berdiri (Standing Start) dengan manajemen napas, konsistensi tempo langkah (pacing), serta akselerasi sprint menjelang finis.',
         },
         {
           heading: 'Empat Fase Lompat Jauh & Aturan Pengukuran',
-          detail: 'Awalan cepat -> Tolakan 1 kaki terkuat -> Melayang (jongkok/gantung/jalan di udara) -> Mendarat 2 kaki condong ke depan; jangan injak plastisin atau berjalan mundur.',
+          detail:
+            'Urutan & Aturan:\n1. Awalan cepat -> Tolakan 1 kaki -> Melayang (jongkok, menggantung/hang, berjalan di udara) -> Mendarat 2 kaki condong ke depan\n2. Jarak diukur dari papan tumpu ke bekas bagian tubuh terdekat; jangan injak plastisin atau berjalan mundur',
         },
         {
-          heading: 'Senam Lantai: Guling, Kayang & Meroda',
-          detail: 'Guling depan bertumpu tengkuk dengan dagu menempel dada, guling belakang didorong kedua tangan cepat, kayang membusur, dan meroda bertumpu tangan bergantian.',
+          heading: 'Senam Lantai: Guling, Kayang, Meroda & Handstand',
+          detail:
+            'Tumpuan Benar:\n1. Guling Depan bertumpu tengkuk (dagu ke dada)\n2. Guling Belakang didorong cepat kedua tangan\n3. Kayang membusur lentur\n4. Meroda berputar menyamping bertumpu tangan bergantian; Handstand bertumpu kedua tangan lurus',
         },
       ],
       companionNotes: [
@@ -167,10 +224,10 @@ export const pjokSubject: Subject = {
     {
       id: 'pjok-bab-3',
       number: 3,
-      title: 'Kebugaran Jasmani (VO2Max) & Pola Hidup Sehat Remaja',
+      title: 'Kebugaran Jasmani (FITT & VO2Max), Cedera PRICE & Pola Hidup Sehat',
       illustrationId: 'pjok-kebugaran-vo2max',
       summary:
-        'Kebugaran jasmani diukur lewat tes VO2Max dan komponen kebugaran dengan prinsip latihan FITT–DNM, pertolongan cedera PRICE, serta pencegahan pergaulan bebas dan NAPZA.',
+        'Kebugaran jasmani mencakup 10 komponen yang diukur lewat tes VO2Max dan baterai tes fisik berpedoman prinsip FITT–DNM, pertolongan cedera akut PRICE, gizi seimbang "Isi Piringku", serta pencegahan IMS–HIV dan NAPZA.',
       readingPassage: {
         title: 'Merancang Program Kebugaran FITT dan Penanganan Cedera Akut PRICE',
         source: 'Adaptasi Buku PJOK Kelas XI Kemendikdasmen (Bab 5–6 Kebugaran & Gaya Hidup Aktif) & GERMAS Kemenkes RI',
@@ -179,46 +236,73 @@ export const pjokSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Komponen Kebugaran Jasmani & Instrumen Tes Pengukurannya',
-          headers: ['Komponen Kebugaran', 'Pengertian (1 Tarikan Napas)', 'Bentuk Tes Lapangan Baku', 'Kunci Hafalan Ulangan'],
+          title: '10 Komponen Kebugaran Jasmani & Instrumen Tes Pengukurannya',
+          headers: ['Komponen Kebugaran', 'Pengertian & Bentuk Tes Baku', 'Kunci Hafalan Ulangan'],
           rows: [
-            ['Daya Tahan Kardiorespirasi (VO2Max)', 'Volume O2 maksimal tubuh saat aktivitas aerobik intens.', 'Bleep Test (MFT) & Cooper Test (lari 2,4 km / 12 menit).', 'Satuan VO2Max = ml/kgBB/menit; jantung-paru tangguh.'],
-            ['Kelincahan (Agility)', 'Kemampuan mengubah arah cepat tanpa hilang keseimbangan.', 'Shuttle Run (lari bolak-balik) & Zig-zag Run.', 'Butuh kekuatan tungkai + kontrol pusat gravitasi.'],
-            ['Kekuatan (Strength) & Daya Ledak', 'Kekuatan = tahan beban; Power = kekuatan × kecepatan.', 'Push-up, Sit-up, Pull-up 60 dtk; Power = Vertical Jump.', 'Squat jump melatih daya ledak otot tungkai.'],
-            ['Kelenturan (Flexibility)', 'Luas gerak maksimal persendian tanpa cedera.', 'Sit and Reach (cium lutut duduk) & Kayang.', 'Mengurangi risiko kram dan robekan ligamen.'],
+            [
+              'Daya Tahan Jantung-Paru\n(VO2Max)',
+              'Pengertian:\nVolume oksigen maksimal tubuh saat aktivitas aerobik intens (ml/kgBB/menit).\nTes Baku:\nBleep Test (MFT) dan Cooper Test (lari 2,4 km / 12 menit).',
+              'Kunci:\nMenilai kebugaran kardiorespirasi jangka panjang.',
+            ],
+            [
+              'Kelincahan (Agility),\nKecepatan & Reaksi',
+              'Perbedaan & Tes:\n1. Kelincahan: ubah arah cepat tanpa jatuh -> Shuttle Run & Zig-zag Run\n2. Kecepatan (Speed): tempuh jarak sesingkat mungkin -> Sprint 50–60 m\n3. Reaksi, Keseimbangan (Stork Stand) & Koordinasi',
+              'Kunci:\nShuttle Run = lari bolak-balik cepat mengukur kelincahan.',
+            ],
+            [
+              'Kekuatan (Strength),\nPower & Kelenturan',
+              'Perbedaan & Tes:\n1. Kekuatan: tahan/angkat beban -> Push-up, Sit-up, Pull-up 60 detik\n2. Daya Ledak (Power = Gaya × Kecepatan) -> Vertical Jump & Standing Broad Jump\n3. Kelenturan (Flexibility) -> Sit and Reach & Kayang',
+              'Kunci:\n10 Komponen lengkap: 4 terkait kesehatan + 6 terkait keterampilan.',
+            ],
           ],
         },
         {
-          title: 'Tabel Prinsip Latihan FITT–DNM, Pertolongan Cedera PRICE & NAPZA (UU 35/2009)',
-          headers: ['Konsep Kesehatan', 'Rumus / Komponen Inti', 'Aturan Praktis / Klasifikasi', 'Larangan / Kunci Ulangan'],
+          title: 'Prinsip FITT–DNM, Pertolongan Cedera PRICE, Gizi & NAPZA (UU 35/2009)',
+          headers: ['Konsep Kesehatan', 'Rumus, Komponen & Klasifikasi', 'Larangan / Kunci Ulangan'],
           rows: [
-            ['Prinsip FITT & DNM', 'Frequency (3–5×/mgg), Intensity (60–85% DNM), Time (30–60m), Type.', 'DNM (Denyut Nadi Maksimal) = 220 - Usia.', 'Siswa 17 tahun: DNM = 203 bpm; zona aerobik 122–173 bpm.'],
-            ['Pertolongan Cedera PRICE', 'Protection, Rest, Ice, Compression, Elevation.', 'Kompres es terbungkus kain 15–20 mnt, balut elastis, tinggikan sendi.', 'DILARANG memijat keras atau kompres panas pada fase bengkak akut.'],
-            ['Kesehatan Reproduksi & Gizi', 'Pedoman "Isi Piringku" & cegah pergaulan bebas / IMS–HIV.', 'Jaga kebersihan organ, isi waktu dengan olahraga & iman.', 'HIV tidak menular lewat jabat tangan atau duduk berdekatan.'],
-            ['Bahaya NAPZA (UU 35/2009)', 'Narkotika (Gol I–III), Psikotropika & Zat Adiktif lainnya.', 'Narkotika Gol I (ganja/heroin); Gol II (morfin); Psikotropika (ekstasi/sabu).', 'Zat Adiktif mencakup alkohol, nikotin tembakau & lem inhalan.'],
+            [
+              'Prinsip FITT &\nRumus DNM',
+              'Empat Unsur FITT:\n1. Frequency: 3–5 kali/minggu\n2. Intensity: 60%–85% DNM (DNM = 220 - Usia)\n3. Time: 30–60 menit per sesi\n4. Type: jenis latihan (joging, renang, bersepeda)',
+              'Hitung Cepat:\nSiswa 17 tahun: DNM = 203 bpm; zona aerobik 122–173 bpm.',
+            ],
+            [
+              'Pertolongan Cedera\nPRICE (24–48 Jam Awal)',
+              'Urutan Langkah:\n1. Protection: lindungi sendi cedera\n2. Rest: istirahatkan aktivitas\n3. Ice: kompres es terbungkus kain 15–20 menit\n4. Compression: balut elastis\n5. Elevation: angkat lebih tinggi dari jantung',
+              'Larangan Keras:\nDILARANG memijat keras atau mengompres panas pada fase bengkak akut.',
+            ],
+            [
+              'Gizi "Isi Piringku" &\nBahaya NAPZA (UU 35/2009)',
+              'Klasifikasi:\n1. Isi Piringku: karbohidrat, protein, sayur, buah + 8 gelas air\n2. Narkotika (Gol I ganja/heroin, Gol II morfin, Gol III kodein)\n3. Psikotropika (ekstasi, sabu) & Zat Adiktif (alkohol, nikotin, lem)',
+              'Catatan HIV/IMS:\nHIV tidak menular lewat jabat tangan, pelukan, atau duduk sebangku.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'VO2Max & Tes Daya Tahan Kardiorespirasi',
-          detail: 'VO2Max mengukur serapan oksigen maksimal selama olahraga lewat Cooper Test (2,4 km / 12 menit) atau Bleep Test.',
+          heading: '10 Komponen Kebugaran Jasmani & VO2Max',
+          detail:
+            'Komponen & Tes:\n1. Kesehatan: Daya Tahan VO2Max (Bleep/Cooper Test), Kekuatan (Push-up/Sit-up), Daya Tahan Otot, Kelenturan (Sit and Reach), Komposisi Tubuh\n2. Keterampilan: Kelincahan (Shuttle Run), Daya Ledak/Power (Vertical Jump), Kecepatan (Sprint), Keseimbangan, Koordinasi, Reaksi',
         },
         {
-          heading: 'Kelincahan, Kekuatan, Kelenturan & Daya Ledak',
-          detail: 'Kelincahan diukur dengan Shuttle Run, kekuatan dengan Push-up/Sit-up, kelenturan dengan Sit and Reach, dan daya ledak dengan Vertical Jump.',
-        },
-        {
-          heading: 'Prinsip FITT & Rumus DNM',
-          detail: 'Latihan aman mengikuti Frequency, Intensity (60%–85% DNM di mana DNM = 220 - Usia), Time, dan Type latihan.',
+          heading: 'Prinsip Latihan FITT & Rumus DNM',
+          detail:
+            'Rumus & Komponen:\n1. Frequency (3–5×/minggu), Intensity (60%–85% DNM), Time (30–60 menit), Type (jenis olahraga)\n2. DNM (Denyut Nadi Maksimal) = 220 - Usia',
         },
         {
           heading: 'Penanganan Cedera Akut PRICE',
-          detail: 'Protection (lindungi), Rest (istirahatkan), Ice (kompres dingin terbungkus), Compression (balut elastis), dan Elevation (angkat lebih tinggi dari jantung); hindari pijat fase akut.',
+          detail:
+            'Lima Langkah & Larangan:\n1. Protection (lindungi), Rest (istirahatkan), Ice (kompres es berbalut kain), Compression (balut tekan elastis), Elevation (tinggikan dari jantung)\n2. Hindari pijat keras atau kompres panas dalam 48 jam pertama cedera terkilir',
         },
         {
-          heading: 'Kesehatan Reproduksi, Gizi & Klasifikasi NAPZA (UU 35/2009)',
-          detail: 'Terapkan gizi seimbang "Isi Piringku", hindari seks bebas/IMS, serta pahami penggolongan Narkotika (Gol I–III), Psikotropika, dan Zat Adiktif.',
+          heading: 'Gizi Seimbang "Isi Piringku" & Kesehatan Reproduksi',
+          detail:
+            'Pola Hidup Sehat:\n1. Porsi seimbang makanan pokok, lauk berprotein, sayur, dan buah\n2. Pencegahan IMS/HIV lewat perilaku positif, menjaga kebersihan, serta menolak stigma keliru (HIV tidak menular via jabat tangan)',
+        },
+        {
+          heading: 'Klasifikasi & Pencegahan NAPZA (UU No. 35/2009)',
+          detail:
+            'Tiga Golongan:\n1. Narkotika: Gol I (ganja, heroin — terlarang terapi), Gol II (morfin), Gol III (kodein)\n2. Psikotropika: mengubah susunan saraf pusat (ekstasi, amfetamin/sabu)\n3. Zat Adiktif: alkohol, nikotin rokok, dan inhalan lem',
         },
       ],
       companionNotes: [
@@ -244,10 +328,10 @@ export const pjokSubject: Subject = {
   ],
   quickReviewPoints: [
     'Basket: Chest pass, Bounce pass (lewati bek tinggi), Pivot, Lay-up; Sepak bola: formasi & offside; Sofbol: lempar-tangkap-batting-base.',
-    'Voli memakai sistem rally point 25; Bulu tangkis memadukan lob & dropshot; Tenis meja memakai Shakehand atau Penhold Grip.',
+    'Voli memakai sistem rally point 25; Bulu tangkis memadukan lob & dropshot; Tenis meja memakai Shakehand atau Penhold Grip; Pencak Silat: tangkisan vs elakan.',
     'Estafet 4×100 m memakai start jongkok (pelari 1) dan start melayang + operan non-visual (pelari 2–4).',
     'Lompat jauh: awalan -> tolak 1 kaki -> melayang -> mendarat 2 kaki condong ke depan; guling depan bertumpu tengkuk.',
-    'VO2Max diuji dengan Bleep/Cooper Test; kelincahan Shuttle Run; kelenturan Sit and Reach; kekuatan Push-up/Sit-up.',
+    'VO2Max diuji dengan Bleep/Cooper Test; kelincahan Shuttle Run; kelenturan Sit and Reach; kekuatan Push-up/Sit-up; power Vertical Jump.',
     'DNM = 220 - Usia; FITT = Frequency, Intensity, Time, Type; cedera akut ditangani PRICE tanpa pijat atau kompres panas.',
   ],
   coreRules: [
@@ -266,7 +350,7 @@ export const pjokSubject: Subject = {
     {
       title: 'Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SMA/MA/SMK/MAK Kelas XI',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Anggara Aditya Kurniawan & Damar Pamungkas)',
-      description: 'Buku siswa resmi Kurikulum Merdeka terbaru (TA 2026–2027) mencakup Pengoptimalan Gerak, Taktik, Konsep Gerak, Fair Play, Kebugaran Jasmani, dan Gaya Hidup Aktif.',
+      description: 'Buku siswa resmi Kurikulum Merdeka terbaru (TA 2026–2027) mencakup Pengoptimalan Gerak, Taktik, Biomekanika, Fair Play, Kebugaran Jasmani, dan Gaya Hidup Aktif.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
@@ -276,10 +360,10 @@ export const pjokSubject: Subject = {
       url: 'https://ayosehat.kemkes.go.id',
     },
     {
-      title: 'Ruang GTK — Modul Ajar PJOK Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Referensi modul pembelajaran guru PJOK SMA di Jawa Timur/Sidoarjo beserta rubrik praktik dan soal evaluasi teori.',
-      url: 'https://guru.kemendikdasmen.go.id',
+      title: 'Zenius & Ruang GTK — Modul PJOK Fase F',
+      publisher: 'Zenius.net & Kemendikdasmen RI',
+      description: 'Referensi modul pembelajaran guru PJOK SMA beserta ringkasan komponen kebugaran jasmani, FITT, PRICE, dan atletik.',
+      url: 'https://www.zenius.net',
     },
     {
       title: 'Skola Kompas — Materi Kebugaran & Olahraga SMA Kelas XI',

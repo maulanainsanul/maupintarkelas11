@@ -221,11 +221,34 @@ function renderSubjectSections(
 
       for (let pIdx = 0; pIdx < ch.numberedPoints.length; pIdx++) {
         const pt = ch.numberedPoints[pIdx];
-        const pointText = `${pIdx + 1}. ${sanitizePdfText(pt.heading)}: ${sanitizePdfText(pt.detail)}`;
-        doc.setFont('helvetica', 'normal');
+        const detailLines = sanitizePdfText(pt.detail)
+          .split('\n')
+          .map((l) => l.trim())
+          .filter(Boolean);
+
+        doc.setFont('helvetica', 'bold');
         doc.setFontSize(BODY_FONT);
-        const wrapped = doc.splitTextToSize(pointText, CONTENT_W - 2);
-        y = renderWrappedLines(doc, wrapped, MARGIN + 1, y, 'normal', [24, 26, 31]);
+        const headingLines = doc.splitTextToSize(
+          `${pIdx + 1}. ${sanitizePdfText(pt.heading)}:`,
+          CONTENT_W - 2
+        );
+        y = renderWrappedLines(doc, headingLines, MARGIN + 1, y, 'bold', [24, 26, 31]);
+
+        for (const dLine of detailLines) {
+          const isSubHeading =
+            /^[A-Za-z0-9À-ÿ/().,&+ -]{2,55}:$/.test(dLine);
+          doc.setFont('helvetica', isSubHeading ? 'bold' : 'normal');
+          doc.setFontSize(BODY_FONT);
+          const wrapped = doc.splitTextToSize(dLine, CONTENT_W - 6);
+          y = renderWrappedLines(
+            doc,
+            wrapped,
+            MARGIN + 4,
+            y,
+            isSubHeading ? 'bold' : 'normal',
+            [24, 26, 31]
+          );
+        }
         y += 0.8;
       }
       y += 1.5;
@@ -349,6 +372,27 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
+function formatHtmlStructuredText(text: string): string {
+  return text
+    .split('\n')
+    .map((raw) => raw.trim())
+    .filter(Boolean)
+    .map((line) => {
+      const escaped = escapeHtml(line);
+      if (/^[A-Za-z0-9À-ÿ/().,&+ -]{2,55}:$/.test(line)) {
+        return `<strong>${escaped}</strong>`;
+      }
+      const m = line.match(
+        /^(Pengertian|Definisi|Ciri-ciri|Ciri|Karakteristik|Perbedaan|Jenis|Macam|Macam-macam|Rumus|Contoh|Syarat|Unsur|Struktur|Faktor|Langkah|Tahapan|Fungsi|Prinsip|Tujuan|Kunci|Dampak|Upaya|Indikator|Hukum|Rukun|Cara|Kelebihan|Kekurangan|Peran|Bentuk|Penyebab|Solusi|Strategi|Aspek|Komponen|Elemen|Aturan|Nilai|Kaidah|Kewajiban|Hak|Tipe|Klasifikasi):\s+(.+)$/i
+      );
+      if (m) {
+        return `<strong>${escapeHtml(m[1])}:</strong> ${escapeHtml(m[2])}`;
+      }
+      return escaped;
+    })
+    .join('<br/>');
+}
+
 export function downloadSubjectHtmlPrintout(subject: Subject): void {
   const chaptersHtml = subject.chapters
     .map(
@@ -381,7 +425,7 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
                       `<tr style="background:${idx % 2 === 0 ? '#ffffff' : '#f4f1ea'}; break-inside:avoid;">${row
                         .map(
                           (c) =>
-                            `<td style="border:1px solid #666; padding:4px 5px; font-size:11pt; line-height:1; vertical-align:top;">${escapeHtml(c)}</td>`
+                            `<td style="border:1px solid #666; padding:4px 5px; font-size:11pt; line-height:1; vertical-align:top;">${formatHtmlStructuredText(c)}</td>`
                         )
                         .join('')}</tr>`
                   )
@@ -395,7 +439,7 @@ export function downloadSubjectHtmlPrintout(subject: Subject): void {
           ${ch.numberedPoints
             .map(
               (p) =>
-                `<li style="margin-bottom:3px; font-size:11pt; line-height:1;"><strong>${escapeHtml(p.heading)}:</strong> ${escapeHtml(p.detail)}</li>`
+                `<li style="margin-bottom:4px; font-size:11pt; line-height:1;"><strong>${escapeHtml(p.heading)}:</strong><br/>${formatHtmlStructuredText(p.detail)}</li>`
             )
             .join('')}
         </ol>

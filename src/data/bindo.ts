@@ -11,15 +11,15 @@ export const bindoSubject: Subject = {
   accentHex: '#a85630',
   bookRef: 'K. Waskitaningtyas & Heny Marwati — Cerdas Cergas Berbahasa dan Bersastra Indonesia SMA/SMK Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Menguasai teks argumentasi dan poster promosi pangan lokal Indonesia, menyajikan teks berita inovasi beserta unsur ADIKSIMBA dan vlog, serta menggali nilai sejarah bangsa melalui cerita pendek.',
+    'Menguasai teks argumentasi, debat kritis, dan poster promosi pangan lokal Indonesia, menyajikan teks berita inovasi beserta unsur ADIKSIMBA dan vlog, serta menggali nilai sejarah bangsa melalui cerita pendek dan resensi.',
   chapters: [
     {
       id: 'bindo-bab-1',
       number: 1,
-      title: 'Mengenalkan & Mempromosikan Produk Pangan Lokal (Teks Argumentasi & Poster)',
+      title: 'Teks Argumentasi, Debat Kritis & Poster Pangan Lokal',
       illustrationId: 'bindo-argumentasi-pangan',
       summary:
-        'Teks argumentasi memadukan tesis, data fakta, dan penalaran logis untuk meyakinkan pembaca soal pangan lokal, didukung poster persuasif dan teks prosedur.',
+        'Teks argumentasi dan debat menyampaikan gagasan berbasis data fakta dan penalaran logis tentang pangan lokal, ditunjang poster persuasif dan teks prosedur.',
       readingPassage: {
         title: 'Bacaan Buku Paket: "Ketahanan Pangan Lokal Melalui Sagu dan Sorgum"',
         source: 'Cerdas Cergas Berbahasa & Bersastra Indonesia Kelas XI (Bab 1)',
@@ -28,47 +28,73 @@ export const bindoSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Hafalan Inti Teks Argumentasi, Fakta-Opini & Poster Pangan Lokal',
-          headers: ['Konsep / Unsur', 'Pengertian (1 Tarikan Napas)', 'Ciri / Struktur Kunci', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Hafalan Teks Argumentasi, Fakta-Opini, Debat & Poster Pangan Lokal',
+          headers: ['Konsep / Jenis Teks', 'Pengertian, Ciri-ciri & Perbedaan', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Teks Argumentasi', 'Teks yang meyakinkan pembaca lewat alasan dan bukti data.', 'Struktur: Pendahuluan (Tesis) -> Tubuh Argumen -> Penegasan Ulang.', 'Mengajak masyarakat konsumsi sagu dan sorgum berbasis data gizi.'],
-            ['Ide Pokok vs Pendukung', 'Pokok = gagasan utama paragraf; Pendukung = kalimat penjelas.', 'Ide pokok ada di kalimat utama; pendukung berisi data/contoh.', 'Kalimat utama di awal = Deduktif; di akhir = Induktif.'],
-            ['Kalimat Fakta vs Opini', 'Fakta = kenyataan objektif terukur; Opini = penilaian subjektif.', 'Fakta pakai angka/tanggal/sumber; Opini pakai "sebaiknya/paling".', 'Fakta: Sagu hasilkan 20–40 ton/ha; Opini: Sagu menu terbaik.'],
-            ['Poster Promosi & Prosedur', 'Media visual persuasif & langkah kerja terurut.', 'Poster: ringkas, kontras, imperatif; Prosedur: Tujuan-Alat-Langkah.', '"Ayo makan pangan lokal!" & langkah olah singkong berurutan.'],
+            [
+              'Teks Argumentasi',
+              'Pengertian:\nTeks untuk meyakinkan pembaca melalui alasan logis dan bukti fakta.\nStruktur:\n1. Pendahuluan (memuat tesis/posisi penulis)\n2. Tubuh Argumen (data, fakta, pendapat ahli)\n3. Kesimpulan (penegasan ulang)',
+              'Aplikasi:\nMeyakinkan perlunya diversifikasi sagu dan sorgum berbasis data gizi.',
+            ],
+            [
+              'Ide Pokok vs\nIde Pendukung',
+              'Perbedaan:\n1. Ide Pokok: gagasan inti yang terdapat dalam kalimat utama paragraf\n2. Ide Pendukung: kalimat penjelas berisi bukti, angka, atau contoh konkret',
+              'Letak Kalimat Utama:\nAwal = Deduktif | Akhir = Induktif | Awal-Akhir = Campuran.',
+            ],
+            [
+              'Kalimat Fakta vs\nKalimat Opini',
+              'Perbedaan:\n1. Fakta: kenyataan objektif yang dapat dibuktikan (ada angka, tanggal, lokasi, sumber resmi)\n2. Opini: penilaian subjektif penulis (ditandai kata sebaiknya, paling, menurut)',
+              'Fakta: Sagu menghasilkan 20–40 ton/ha (BPS).\nOpini: Sagu adalah pangan paling lezat.',
+            ],
+            [
+              'Debat Kritis &\nPoster / Prosedur',
+              'Unsur Debat:\n1. Mosi (topik yang diperdebatkan)\n2. Tim Afirmasi (pro), Tim Oposisi (kontra), Tim Netral, & Moderator\nCiri Poster:\nVisual kontras, kalimat singkat persuasif.\nStruktur Prosedur:\nTujuan -> Alat/Bahan -> Langkah (kalimat imperatif)',
+              'Kunci Debat:\nMenyanggah pendapat dengan data dan santun, bukan menyerang pribadi.',
+            ],
           ],
         },
         {
-          title: 'Tabel Pola Paragraf, Pola Penalaran & Konjungsi Argumentasi',
-          headers: ['Kategori', 'Jenis / Pola', 'Letak / Cara Kerja', 'Penanda Khas'],
+          title: 'Tabel Pola Pengembangan Paragraf & Pola Penalaran Argumentasi',
+          headers: ['Kategori', 'Jenis / Pola', 'Ciri-ciri & Penanda Khas'],
           rows: [
-            ['Letak Kalimat Utama', 'Paragraf Deduktif', 'Kalimat utama di awal paragraf (Umum -> Khusus)', 'Diikuti perincian bukti atau contoh'],
-            ['Letak Kalimat Utama', 'Paragraf Induktif', 'Kalimat utama berupa simpulan di akhir (Khusus -> Umum)', 'Jadi, oleh karena itu, dengan demikian'],
-            ['Letak Kalimat Utama', 'Paragraf Campuran', 'Kalimat utama di awal dan ditegaskan kembali di akhir', 'Variasi pengulangan gagasan inti'],
-            ['Pola Penalaran', 'Sebab–Akibat & Akibat–Sebab', 'Menghubungkan faktor pemicu dengan dampak logis', 'Karena, sebab, akibatnya, sehingga'],
-            ['Pola Penalaran', 'Analogi & Generalisasi', 'Analogi = banding dua hal sejenis; Generalisasi = simpulan sampel', 'Seperti, bagaikan / sebagian besar, umumnya'],
+            [
+              'Letak Kalimat Utama',
+              'Deduktif, Induktif & Campuran',
+              'Perbedaan:\n1. Deduktif: kalimat utama di awal (Umum -> Khusus)\n2. Induktif: simpulan di akhir (ditandai: jadi, oleh karena itu, dengan demikian)\n3. Campuran: ditegaskan di awal dan diulang di akhir paragraf',
+            ],
+            [
+              'Pola Penalaran\nLogis',
+              'Sebab–Akibat, Akibat–Sebab, Analogi & Generalisasi',
+              'Perbedaan:\n1. Sebab–Akibat: faktor pemicu menghasilkan dampak (karena, sehingga, akibatnya)\n2. Analogi: membandingkan dua hal berkesamaan fungsi\n3. Generalisasi: menarik simpulan umum dari sejumlah sampel data',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Struktur Teks Argumentasi',
-          detail: 'Pendahuluan (memuat tesis/posisi penulis), Tubuh Argumen (data, statistik, pendapat ahli), dan Kesimpulan (penegasan ulang).',
+          detail:
+            'Tiga Bagian Wajib:\n1. Pendahuluan: pengantar masalah dan tesis (pendapat utama penulis)\n2. Tubuh Argumen: rangkaian alasan logis, statistik, dan kutipan ahli\n3. Kesimpulan: penegasan ulang tesis secara kuat',
         },
         {
-          heading: 'Ide Pokok vs Ide Pendukung',
-          detail: 'Setiap paragraf punya satu ide pokok dalam kalimat utama, ditopang beberapa ide pendukung berisi bukti dan ilustrasi.',
+          heading: 'Ide Pokok & Pola Paragraf',
+          detail:
+            'Cara Cepat Menentukan:\n1. Kalimat utama di awal -> Paragraf Deduktif\n2. Kalimat simpulan di akhir ("oleh karena itu/jadi") -> Paragraf Induktif\n3. Ide pendukung berfungsi merinci dan membuktikan kalimat utama',
         },
         {
-          heading: 'Trik Bedakan Fakta dan Opini',
-          detail: 'Fakta objektif berisi angka, tempat, dan waktu nyata; opini subjektif memakai kata modalitas ("sebaiknya", "menurut", "sangat").',
+          heading: 'Membedakan Fakta dan Opini',
+          detail:
+            'Ciri Pembeda:\n1. Fakta: objektif, menyebut data angka, tempat, waktu, dan sumber sah\n2. Opini: subjektif, memakai kata penilaian ("sebaiknya", "terbaik", "harus")',
         },
         {
-          heading: 'Pola Pengembangan & Penalaran',
-          detail: 'Deduktif (awal), Induktif (akhir), Campuran (awal-akhir); penalaran memakai pola sebab-akibat, analogi, atau generalisasi.',
+          heading: 'Debat Kritis & Penalaran Argumentasi',
+          detail:
+            'Aturan Debat & Penalaran:\n1. Debat berpusat pada Mosi dengan Tim Afirmasi (pro) dan Oposisi (kontra)\n2. Penalaran memakai pola sebab-akibat, analogi, atau generalisasi bebas cacat logika',
         },
         {
-          heading: 'Poster Pangan & Teks Prosedur',
-          detail: 'Poster memadukan visual menarik dan kalimat persuasif EYD V; teks prosedur memakai kalimat imperatif dan konjungsi temporal.',
+          heading: 'Poster Promosi Pangan & Teks Prosedur',
+          detail:
+            'Ciri Khas:\n1. Poster: ringkas, visual kontras, kalimat persuasif baku EYD V\n2. Prosedur: Tujuan -> Bahan/Alat -> Langkah memakai kata kerja perintah (imperatif)',
         },
       ],
       companionNotes: [
@@ -88,7 +114,7 @@ export const bindoSubject: Subject = {
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 1',
-      goldenRuleText: 'Argumentasi = Tesis + Data + Penegasan | Fakta = Angka/Sumber | Deduktif = Awal; Induktif = Akhir.',
+      goldenRuleText: 'Argumentasi = Tesis + Data + Penegasan | Fakta = Angka/Sumber | Deduktif = Awal; Induktif = Akhir | Debat = Mosi + Afirmasi/Oposisi.',
     },
     {
       id: 'bindo-bab-2',
@@ -106,47 +132,77 @@ export const bindoSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Struktur Piramida Terbalik, ADIKSIMBA & Vlog Inovasi',
-          headers: ['Bagian / Unsur', 'Pengertian (1 Tarikan Napas)', 'Isi / Kriteria Wajib', 'Contoh / Kunci Ulangan'],
+          headers: ['Bagian / Unsur', 'Pengertian, Ciri-ciri & Perbedaan', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['ADIKSIMBA (5W+1H)', 'Enam unsur kelengkapan fakta berita.', 'Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.', 'Membantu pembaca memahami inti peristiwa seketika.'],
-            ['Kepala Berita (Lead)', 'Paragraf pembuka berisi fakta paling krusial.', 'Merangkum Apa, Siapa, Di mana, Kapan.', 'Tim SMAN raih emas inovasi bioplastik di Bandung, Sabtu.'],
-            ['Leher & Tubuh Berita', 'Leher = jembatan lead ke isi; Tubuh = rincian peristiwa.', 'Mengapa & Bagaimana + kutipan langsung narasumber.', '"Kami menguji ketahanan selama 3 bulan," kata peneliti.'],
-            ['Ekor Berita (Tail)', 'Informasi tambahan yang boleh dipotong tanpa merusak inti.', 'Latar kegiatan, jumlah peserta, atau catatan sejarah.', 'Kompetisi ini diikuti 120 sekolah dari 18 provinsi.'],
-            ['Vlog Berita Inovasi', 'Adaptasi teks berita ke video informatif menarik.', 'Naskah ringkas, intonasi jelas, kontak mata, B-roll.', 'Menayangkan proses alat bekerja sambil wawancara singkat.'],
+            [
+              'Unsur ADIKSIMBA\n(5W + 1H)',
+              'Kepanjangan:\n1. Apa (What)\n2. Di mana (Where)\n3. Kapan (When)\n4. Siapa (Who)\n5. Mengapa (Why)\n6. Bagaimana (How)',
+              'Fungsi:\nLead menjawab Apa-Siapa-Di mana-Kapan; Tubuh merinci Mengapa-Bagaimana.',
+            ],
+            [
+              'Struktur Piramida Terbalik\n(4 Bagian)',
+              'Urutan Dari Terpenting:\n1. Kepala Berita (Lead): intisari fakta paling krusial\n2. Leher Berita: jembatan penghubung lead menuju rincian\n3. Tubuh Berita: penjelasan proses, latar, dan kutipan langsung\n4. Ekor Berita: informasi tambahan yang dapat dipotong tanpa merusak inti',
+              'Kunci:\nMemudahkan pembaca menangkap berita seketika pada paragraf pertama.',
+            ],
+            [
+              'Vlog Berita Inovasi',
+              'Pengertian:\nAdaptasi teks berita ke video informatif menarik.\nCiri-ciri:\n1. Naskah ringkas berbasis ADIKSIMBA\n2. Artikulasi, intonasi, dan kontak mata jelas\n3. Sisipan visual produk/proses kerja (B-roll)',
+              'Aplikasi:\nMenampilkan demo filter air sambil mewawancarai ketua tim peneliti.',
+            ],
           ],
         },
         {
           title: 'Tabel Kaidah Bahasa Berita, Kata Baku KBBI VI & EYD V',
-          headers: ['Kaidah Kebahasaan', 'Aturan Baku EYD V / KBBI VI', 'Bentuk Salah (Hindari)', 'Bentuk Benar (Wajib Pakai)'],
+          headers: ['Kaidah Kebahasaan', 'Aturan Baku EYD V / KBBI VI', 'Salah vs Benar (Wajib Hafal)'],
           rows: [
-            ['Kata Depan vs Imbuhan "di"', 'Tempat = dipisah; Pasif/verba = serangkai', 'disekolah, di buat, diresmi kan', 'di sekolah, dibuat, diresmikan'],
-            ['Kutipan Kalimat Langsung', 'Koma/titik berada SEBELUM tanda petik penutup', '"Inovasi ini berhasil", kata ketua tim.', '"Inovasi ini berhasil," kata ketua tim.'],
-            ['Verba Pewarta & Pleonasme', 'Gunakan verba lapor tanpa kata mubazir', 'para hadirin sekalian sangat bersemangat sekali', 'hadirin sangat bersemangat'],
-            ['Kata Baku KBBI VI (Set 1)', 'Sesuai ejaan serapan baku kamus resmi', 'apotik, praktek, resiko, sistim, analisa', 'apotek, praktik, risiko, sistem, analisis'],
-            ['Kata Baku KBBI VI (Set 2)', 'Huruf miring untuk istilah asing & judul buku', 'efektifitas, kwalitas, nasehat, ijin, jadual', 'efektivitas, kualitas, nasihat, izin, jadwal'],
+            [
+              'Kata Depan vs\nAwalan "di-"',
+              'Perbedaan:\n1. Kata depan penunjuk tempat/arah: ditulis PISAH\n2. Imbuhan pembentuk verba pasif: ditulis SERANGKAI',
+              'Salah: disekolah, di buat\nBenar: di sekolah, dibuat',
+            ],
+            [
+              'Tanda Baca\nKutipan Langsung',
+              'Aturan EYD V:\nKoma atau titik diletakkan SEBELUM tanda petik penutup.',
+              'Salah: "Inovasi ini berhasil", katanya.\nBenar: "Inovasi ini berhasil," katanya.',
+            ],
+            [
+              'Kalimat Efektif &\nAnti-Pleonasme',
+              'Aturan:\nHindari pemborosan kata bermakna ganda serta gunakan verba pewarta (ujar, tutur, jelas).',
+              'Salah: para hadirin sekalian\nBenar: hadirin sekalian / para hadirin',
+            ],
+            [
+              'Daftar Kata Baku\nKBBI VI (Wajib Hafal)',
+              'Pedoman:\nGunakan ejaan serapan baku kamus resmi serta huruf miring untuk istilah asing.',
+              'Tidak Baku -> Baku:\napotik -> apotek | praktek -> praktik\nresiko -> risiko | sistim -> sistem\nanalisa -> analisis | efektifitas -> efektivitas\nkwalitas -> kualitas | nasehat -> nasihat\nijin -> izin | jadual -> jadwal',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Piramida Terbalik + Leher Berita',
-          detail: 'Urutan menurun dari terpenting: Kepala (Lead) -> Leher (jembatan) -> Tubuh (detail & kutipan) -> Ekor (pelengkap).',
+          detail:
+            'Urutan Menurun:\n1. Kepala (Lead): inti paling penting\n2. Leher: transisi menuju isi\n3. Tubuh: rincian Mengapa/Bagaimana & kutipan\n4. Ekor: info tambahan',
         },
         {
           heading: 'Kelengkapan ADIKSIMBA',
-          detail: 'Lead biasanya menjawab Apa-Siapa-Di mana-Kapan, sedangkan Tubuh berita merinci Mengapa dan Bagaimana.',
+          detail:
+            'Pembagian Unsur:\n1. Apa, Siapa, Di mana, Kapan umumnya dimuat pada Kepala Berita (Lead)\n2. Mengapa dan Bagaimana diuraikan lengkap pada Tubuh Berita',
         },
         {
           heading: 'Kata Depan vs Awalan "di-"',
-          detail: '"Di" penunjuk tempat dipisah ("di Sidoarjo"); "di-" pembentuk verba pasif ditulis serangkai ("diciptakan").',
+          detail:
+            'Perbedaan Penulisan:\n1. "di" + tempat = DIPISAH (di Sidoarjo, di laboratorium)\n2. "di-" + kata kerja pasif = DIGABUNG (diciptakan, diuji)',
         },
         {
           heading: 'Tanda Baca Kutipan & Huruf Miring',
-          detail: 'Koma/titik sebelum petik penutup ("..., " ujarnya); koma sebelum "melainkan/sedangkan"; huruf miring untuk istilah asing.',
+          detail:
+            'Aturan EYD V:\n1. Tanda koma/titik berada sebelum tanda petik penutup ("..., " ujarnya)\n2. Koma wajib sebelum "melainkan" dan "sedangkan"\n3. Huruf miring dipakai untuk kata asing dan judul buku',
         },
         {
           heading: 'Standar Kata Baku KBBI VI',
-          detail: 'Hafalkan: apotek, praktik, risiko, sistem, analisis, efektivitas, kualitas, nasihat, izin, jadwal.',
+          detail:
+            'Daftar Wajib Hafal:\napotek, praktik, risiko, sistem, analisis, efektivitas, kualitas, nasihat, izin, jadwal, hakikat.',
         },
       ],
       companionNotes: [
@@ -171,10 +227,10 @@ export const bindoSubject: Subject = {
     {
       id: 'bindo-bab-3',
       number: 3,
-      title: 'Menggali Nilai Sejarah Bangsa Lewat Cerita Pendek',
+      title: 'Menggali Nilai Sejarah Bangsa Lewat Cerita Pendek & Resensi',
       illustrationId: 'bindo-cerpen-sejarah',
       summary:
-        'Cerpen berlatar sejarah memadukan unsur intrinsik, konteks sosial ekstrinsik, majas, serta nilai moral-patriotisme yang dapat ditinjau lewat resensi sastra.',
+        'Cerpen berlatar sejarah memadukan unsur intrinsik, konteks sosial ekstrinsik, majas, serta nilai moral-patriotisme yang dapat dinilai lewat resensi sastra.',
       readingPassage: {
         title: 'Karya Buku Paket: Cerpen "Tukang Cukur" Karya Budi Darma',
         source: 'Cerdas Cergas Berbahasa & Bersastra Indonesia Kelas XI (Bab 3)',
@@ -184,47 +240,72 @@ export const bindoSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Unsur Intrinsik, Ekstrinsik, Nilai & Resensi Cerpen',
-          headers: ['Komponen Analisis', 'Pengertian (1 Tarikan Napas)', 'Ragam / Indikator Kunci', 'Contoh Kutipan / Penerapan'],
+          headers: ['Komponen Analisis', 'Pengertian, Jenis & Perbedaan', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Penokohan (Watak)', 'Cara pengarang melukiskan sifat tokoh cerita.', 'Analitik (disebut langsung) vs Dramatik (dialog/aksi).', 'Dramatik: Ia menyerahkan rotinya pada prajurit terluka.'],
-            ['Alur (Plot)', 'Rangkaian peristiwa sebab-akibat dalam cerita.', 'Maju (kronologis), Mundur (kilas balik), Campuran.', 'Kilas balik peristiwa Madiun 1948 dalam ingatan tokoh.'],
-            ['Sudut Pandang (POV)', 'Posisi pencerita dalam mengisahkan tokoh.', 'Orang I ("aku" utama/sampingan); Orang III (serbatahu/pengamat).', '"Aku menggenggam selebaran..." (Orang I); "Gito menatap..." (Orang III).'],
-            ['Unsur Ekstrinsik & Nilai', 'Faktor luar penciptaan karya & pesan moral hidup.', 'Sejarah zaman, latar pengarang; Nilai moral, sosial, budaya, religi.', 'Nilai patriotisme: mengantar sandi meski berbahaya.'],
-            ['Resensi Cerpen', 'Ulasan penilaian keunggulan dan kelemahan cerpen.', 'Identitas karya, sinopsis, analisis unsur, rekomendasi.', 'Menilai kekuatan dialog sejarah dan kosakata daerahnya.'],
+            [
+              'Penokohan (Watak)',
+              'Perbedaan Teknik:\n1. Analitik: watak tokoh disebut langsung oleh pengarang\n2. Dramatik: watak digambarkan lewat dialog, pikiran, tindakan, atau tanggapan tokoh lain',
+              'Dramatik:\nTokoh Gito tetap membagi beras kepada prajurit yang kelaparan.',
+            ],
+            [
+              'Alur (Plot) &\nSudut Pandang (POV)',
+              'Jenis Alur:\n1. Maju (kronologis awal ke akhir)\n2. Mundur (kilas balik masa lalu)\n3. Campuran\nJenis Sudut Pandang:\n1. Orang Pertama ("aku" utama / sampingan)\n2. Orang Ketiga ("ia/dia"/nama tokoh — serbatahu vs pengamat)',
+              'Kunci:\n"Aku berjalan..." = Orang I.\n"Gito menatap langit..." = Orang III.',
+            ],
+            [
+              'Unsur Ekstrinsik &\n5 Nilai Kehidupan',
+              'Unsur Ekstrinsik:\nLatar sejarah zaman, riwayat hidup pengarang, dan kondisi sosial.\n5 Nilai Cerpen:\n1. Moral (baik-buruk sikap)\n2. Sosial (kepedulian sesama)\n3. Budaya (adat istiadat)\n4. Religius (keimanan)\n5. Patriotisme (cinta tanah air)',
+              'Nilai Budaya vs Sosial:\nBudaya = tradisi adat; Sosial = tolong-menolong antarmasyarakat.',
+            ],
+            [
+              'Resensi Cerpen',
+              'Pengertian:\nUlasan kritis menilai kualitas karya sastra.\nStruktur:\n1. Identitas karya\n2. Sinopsis ringkas\n3. Analisis kelebihan dan kekurangan\n4. Rekomendasi bagi pembaca',
+              'Aplikasi:\nMenilai kekayaan kosakata historis dalam cerpen Budi Darma.',
+            ],
           ],
         },
         {
           title: 'Tabel Majas Sastra & Kosakata Khas Cerpen Buku Paket',
-          headers: ['Majas / Istilah', 'Definisi Ringkas', 'Ciri Penanda', 'Contoh dalam Cerpen Sejarah'],
+          headers: ['Majas / Istilah', 'Pengertian & Ciri Penanda', 'Contoh dalam Cerpen Sejarah'],
           rows: [
-            ['Personifikasi', 'Benda mati digambarkan bertindak seperti manusia', 'Kata kerja bernyawa pada benda mati', 'Sirene malam menjerit memecah sunyi Surabaya.'],
-            ['Simile (Asosiasi)', 'Perbandingan langsung memakai kata penghubung', 'Kata: seperti, bagai, bak, laksana', 'Semangat pejuang menyala laksana api obor.'],
-            ['Metafora', 'Perbandingan implisit tanpa kata hubung', 'Penggunaan kiasan makna langsung', 'Para pemuda menjadi tulang punggung revolusi.'],
-            ['Hiperbola', 'Pernyataan berlebih-lebihan untuk penegasan emosi', 'Skala melampaui kenyataan wajar', 'Suara meriam menggetarkan langit hingga ujung dunia.'],
-            ['Kosakata "Tukang Cukur"', 'Istilah historis dan lokalitas Jawa Timur', 'reyot, wenter, bungkil, Grote Postweg', 'Jalan Pos Daendels melintasi Surabaya–Sidoarjo–Pasuruan.'],
+            [
+              'Majas Personifikasi vs\nMetafora vs Simile',
+              'Perbedaan:\n1. Personifikasi: benda mati berperilaku seperti manusia\n2. Simile (Asosiasi): perbandingan langsung dengan kata seperti, bagai, bak, laksana\n3. Metafora: perbandingan kiasan implisit tanpa kata penghubung',
+              'Personifikasi: Sirene malam menjerit.\nSimile: Semangat menyala laksana obor.\nMetafora: Pemuda tulang punggung bangsa.',
+            ],
+            [
+              'Majas Hiperbola &\nKosakata "Tukang Cukur"',
+              'Hiperbola:\nPernyataan berlebih-lebihan untuk menguatkan emosi.\nKosakata Historis:\nreyot, wenter, bungkil, Grote Postweg (Jalan Pos Daendels).',
+              'Hiperbola: Suara meriam menggetarkan langit.\nKonteks: Jalan Pos Daendels melintasi Surabaya–Sidoarjo–Pasuruan.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Tujuh Unsur Intrinsik Cerpen',
-          detail: 'Tema, Tokoh & Penokohan, Latar (tempat/waktu/suasana), Alur, Sudut Pandang, Gaya Bahasa (Majas), dan Amanat.',
+          detail:
+            'Daftar Unsur Dalam:\n1. Tema (gagasan pokok)\n2. Tokoh & Penokohan\n3. Latar (tempat, waktu, suasana)\n4. Alur (plot)\n5. Sudut Pandang (POV)\n6. Gaya Bahasa (Majas)\n7. Amanat',
         },
         {
           heading: 'Analitik vs Dramatik',
-          detail: 'Analitik menyebut watak tokoh secara gamblang; Dramatik menampilkan watak lewat dialog, pikiran, atau perbuatan tokoh.',
+          detail:
+            'Perbedaan Pelukisan Watak:\n1. Analitik: narator menyebut sifat tokoh secara gamblang ("Gito penyabar")\n2. Dramatik: pembaca menyimpulkan watak dari dialog, tindakan, dan lingkungan tokoh',
         },
         {
           heading: 'Empat Variasi Sudut Pandang',
-          detail: 'Orang pertama pelaku utama/sampingan ("aku") serta orang ketiga serbatahu/pengamat (nama tokoh/"ia/dia").',
+          detail:
+            'Klasifikasi:\n1. Orang I Pelaku Utama ("aku" sebagai tokoh sentral)\n2. Orang I Pelaku Sampingan ("aku" hanya menyaksikan)\n3. Orang III Serbatahu (mengetahui isi hati semua tokoh)\n4. Orang III Pengamat (hanya melaporkan yang tampak)',
         },
         {
-          heading: 'Ekstrinsik & Lima Nilai Kehidupan',
-          detail: 'Ekstrinsik mencakup sejarah zaman dan riwayat pengarang; melahirkan nilai moral, sosial, budaya, religius, dan patriotisme.',
+          heading: 'Ekstrinsik & Nilai Kehidupan',
+          detail:
+            'Unsur Luar & Pesan:\n1. Ekstrinsik mencakup sejarah peristiwa (misal Agresi Belanda II) dan latar pengarang\n2. Nilai utama: Moral, Sosial, Budaya, Religius, dan Patriotisme',
         },
         {
           heading: 'Resensi Cerpen Sejarah',
-          detail: 'Memuat identitas karya, sinopsis ringkas, ulasan keunggulan-kelemahan unsur bahasa/alur, serta simpulan bagi pembaca.',
+          detail:
+            'Struktur Resensi:\n1. Judul dan Identitas Karya\n2. Sinopsis alur singkat\n3. Ulasan keunggulan & kelemahan bahasa/tema\n4. Simpulan dan sasaran pembaca',
         },
       ],
       companionNotes: [
@@ -248,15 +329,15 @@ export const bindoSubject: Subject = {
     },
   ],
   quickReviewPoints: [
-    'Teks Argumentasi = Pendahuluan (Tesis) + Tubuh Argumen (Data/Fakta) + Penegasan Ulang.',
+    'Teks Argumentasi = Pendahuluan (Tesis) + Tubuh Argumen (Data/Fakta) + Penegasan Ulang; Debat = Mosi + Afirmasi/Oposisi.',
     'Deduktif (kalimat utama di awal), Induktif (di akhir), Campuran (awal & akhir); Fakta wajib terukur/objektif.',
     'Struktur Piramida Terbalik berita: Kepala (Lead/ADIKSIMBA) -> Leher -> Tubuh -> Ekor.',
     'Kata depan "di/ke/dari" penunjuk tempat ditulis pisah (di pasar); imbuhan pasif ditulis serangkai (ditulis).',
     'Kata baku KBBI VI wajib hafal: apotek, praktik, risiko, sistem, analisis, efektivitas, kualitas, nasihat, izin, jadwal.',
-    'Cerpen: Analitik (langsung) vs Dramatik (aksi/dialog); resensi menilai keunggulan-kelemahan karya.',
+    'Cerpen: Analitik (langsung) vs Dramatik (aksi/dialog); resensi memuat identitas, sinopsis, ulasan unggul-lemah, rekomendasi.',
   ],
   coreRules: [
-    { title: 'Paragraf & Fakta', formula: 'Deduktif (Awal) | Induktif (Akhir) | Fakta = Data Terukur' },
+    { title: 'Paragraf, Fakta & Debat', formula: 'Deduktif (Awal) | Induktif (Akhir) | Fakta = Terukur | Debat = Mosi + Data' },
     { title: 'Piramida Berita', formula: 'Kepala (ADIKSIMBA) -> Leher -> Tubuh -> Ekor' },
     { title: 'EYD V "di" & Petik', formula: 'Tempat = pisah | Pasif = gabung | Koma sebelum petik tutup' },
     { title: 'Analisis Cerpen', formula: 'Intrinsik (7 unsur) + Ekstrinsik (sejarah/pengarang) + Resensi' },
@@ -275,22 +356,22 @@ export const bindoSubject: Subject = {
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Pedoman Resmi EYD V (Ejaan Yang Disempurnakan Edisi Kelima)',
+      title: 'Pedoman Resmi EYD V & KBBI VI Daring',
       publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen',
-      description: 'Pedoman resmi penulisan huruf kapital, huruf miring, tanda baca, dan kata depan bahasa Indonesia.',
+      description: 'Pedoman resmi penulisan kata baku, tanda baca kutipan, huruf miring, dan kata depan bahasa Indonesia.',
       url: 'https://ejaan.kemendikdasmen.go.id',
-    },
-    {
-      title: 'KBBI VI Daring (Kamus Besar Bahasa Indonesia Resmi)',
-      publisher: 'Badan Pengembangan dan Pembinaan Bahasa Kemendikdasmen',
-      description: 'Rujukan resmi pengecekan kata baku dan makna kosakata bahasa Indonesia standar SAS.',
-      url: 'https://kbbi.kemendikdasmen.go.id',
     },
     {
       title: 'Ruangguru — Artikel Materi & Bank Prediksi Soal SAS Bahasa Indonesia XI',
       publisher: 'Ruangguru Indonesia',
-      description: 'Penjelasan mudah dipahami mengenai teks argumentasi, EYD V, berita, dan cerpen beserta latihan soal.',
+      description: 'Penjelasan mudah dipahami mengenai teks argumentasi, debat, EYD V, berita, dan cerpen beserta latihan soal.',
       url: 'https://www.ruangguru.com',
+    },
+    {
+      title: 'Gramedia Literasi — Struktur Resensi, Majas & Teks Argumentasi',
+      publisher: 'Gramedia Blog Literasi',
+      description: 'Referensi tambahan pengayaan struktur resensi cerpen, jenis penalaran paragraf, dan kaidah kebahasaan SMA.',
+      url: 'https://www.gramedia.com/literasi/',
     },
   ],
   questions: [

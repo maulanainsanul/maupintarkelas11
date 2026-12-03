@@ -11,15 +11,15 @@ export const antropologiSubject: Subject = {
   accentHex: '#8f4734',
   bookRef: 'Tri Joko Sri Haryono, Suhariyanti & Rizky Sugianto Putri — Antropologi SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mengenal Pengantar Ilmu Antropologi & cabang-cabangnya (Antropologi Ragawi, Prasejarah, Keanekaragaman Bahasa, Etnografi), Kebudayaan (3 wujud & 7 unsur universal), Dinamika Kebudayaan, serta Sistem Sosial dan Etnografi Masyarakat Nusantara.',
+    'Mengenal Pengantar Ilmu Antropologi & Antropologi Ragawi (Paleoantropologi, Primatologi, Somatologi, Evolusi, Forensik), Evolusi Teknologi Prasejarah (Paleolitikum–Logam), Keanekaragaman Bahasa, Metode Etnografi (Emik–Etik), Kebudayaan (3 wujud & 7 unsur universal), serta Kekerabatan & Etnografi Nusantara.',
   chapters: [
     {
       id: 'ant-bab-1',
       number: 1,
-      title: 'Pengantar Ilmu Antropologi & Ruang Lingkupnya',
+      title: 'Pengantar Antropologi, Antropologi Ragawi & Prasejarah',
       illustrationId: 'ant-cabang-antropologi',
       summary:
-        'Antropologi mengkaji manusia secara ragawi dan budaya melalui empat fase perkembangan (Koentjaraningrat), kajian prasejarah & bahasa, etnografi emik–etik, relativisme budaya, dan multikulturalisme.',
+        'Antropologi mengkaji manusia secara biologis-ragawi (Paleoantropologi, Primatologi, Somatologi, Evolusi & Forensik), evolusi teknologi prasejarah (Paleolitikum–Logam), keanekaragaman bahasa, serta empat fase perkembangan (Koentjaraningrat).',
       readingPassage: {
         title: 'Teks Pengantar Etnografi: "Perspektif Emik & Penemuan Fosil Manusia Jawa Timur"',
         source: 'Buku Paket Antropologi SMA/MA Kelas XI Edisi Revisi (Tri Joko Sri Haryono dkk., Kemendikdasmen TA 2026–2027)',
@@ -28,46 +28,78 @@ export const antropologiSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Subdisiplin Ilmu (Ragawi, Prasejarah, Bahasa, Budaya) & 4 Fase Sejarah (Koentjaraningrat)',
-          headers: ['Rumpun / Fase Sejarah', 'Pengertian (1 Tarikan Napas)', 'Fokus Kajian / Ciri Zaman', 'Contoh / Tokoh'],
+          title: 'Subdisiplin Ilmu (Ragawi, Prasejarah, Bahasa, Budaya) & 4 Fase Sejarah',
+          headers: ['Rumpun / Fase', 'Pengertian, Fokus Kajian & Ciri Zaman', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Antropologi Fisik / Ragawi', 'Mempelajari evolusi biologis & variasi ciri ragawi manusia.', 'Paleoantropologi (fosil purba) & Somatologi (variasi fisik/genetik).', 'Temuan fosil Homo mojokertensis di Jawa Timur.'],
-            ['Budaya, Prasejarah & Bahasa', 'Mengkaji artefak prasejarah, keanekaragaman bahasa & budaya suku.', 'Prehistori/Arkeologi, Etnolinguistik (kedudukan bahasa), Etnologi.', 'Dialek Arekan di Sidoarjo-Surabaya & artefak prasejarah.'],
-            ['Fase 1 & 2 (Abad XV–XIX)', 'Fase 1: catatan musafir/penjelajah; Fase 2: susun teori evolusi budaya.', 'Kumpulkan bahan etnografi awal -> susun tingkatan evolusi suku.', 'Catatan pelayar Eropa & teori evolusionisme klasik.'],
-            ['Fase 3 & 4 (Abad XX–Kini)', 'Fase 3: ilmu bantu kolonial; Fase 4: ilmu murni akademik & terapan.', 'Fase 4 fokus kajian holistik masyarakat majemuk & pembangunan.', 'Antropologi terapan merawat multikulturalisme Indonesia.'],
+            [
+              'Antropologi Fisik /\nRagawi (CP/ATP Inti)',
+              'Empat Fokus Kajian:\n1. Paleoantropologi: evolusi manusia via fosil purba\n2. Primatologi: perilaku & anatomi primata non-manusia\n3. Somatologi & Gene Pool: variasi ciri fisik, genetik & ras manusia\n4. Antropologi Forensik: identifikasi rangka/DNA korban hukum',
+              'Contoh:\nFosil Homo mojokertensis & Pithecanthropus erectus di Jawa Timur.',
+            ],
+            [
+              'Evolusi Teknologi\nPrasejarah (CP/ATP Inti)',
+              'Urutan Zaman Batu & Logam:\n1. Paleolitikum: kapak genggam kasar, berburu meramu nomaden\n2. Mesolitikum: kjokkenmoddinger (sampah kerang) & abris sous roche\n3. Neolitikum: kapak persegi/lonjong halus, bercocok tanam menetap\n4. Zaman Logam (Perundagian): nekara perunggu & teknik a cire perdue',
+              'Kunci:\nRevolusi Neolitikum mengubah hidup food gathering -> food producing.',
+            ],
+            [
+              'Budaya, Bahasa &\n4 Fase Koentjaraningrat',
+              'Fase Sejarah:\n1. Fase 1 (<1800): catatan etnografi musafir/penjelajah\n2. Fase 2 (Abad XIX): penyusunan teori evolusi budaya\n3. Fase 3 (Awal XX): ilmu bantu pemerintahan kolonial\n4. Fase 4 (Kini): ilmu akademik & terapan untuk masyarakat majemuk',
+              'Cabang:\nArkeologi/Prehistori, Etnolinguistik (bahasa), dan Etnologi.',
+            ],
           ],
         },
         {
-          title: 'Tabel Etnografi (Emik vs Etik), Relativisme Budaya & Multikulturalisme',
-          headers: ['Konsep Antropologi', 'Pengertian (1 Tarikan Napas)', 'Ciri / Pembagian Inti', 'Penerapan / Kunci Ulangan'],
+          title: 'Tabel Metode Etnografi (Emik vs Etik), Relativisme & Multikulturalisme',
+          headers: ['Konsep Antropologi', 'Pengertian & Ciri Inti', 'Penerapan / Kunci Ulangan'],
           rows: [
-            ['Etnografi & Observasi Partisipatif', 'Penelitian tinggal bersama warga guna mendeskripsikan budaya utuh.', 'Menggabungkan wawancara mendalam dan pengamatan terlibat langsung.', 'Peneliti ikut aktivitas nelayan selama berbulan-bulan.'],
-            ['Perspektif Emik vs Etik', 'Emik = kacamata warga asli; Etik = kacamata analisis ilmiah luar.', 'Emik gali makna simbol lokal; Etik bandingkan konsep universal.', 'Makna adat menurut tetua setempat = Emik.'],
-            ['Relativisme vs Etnosentrisme', 'Memahami budaya berdasar konteks pemiliknya vs menghakimi suku lain.', 'Relativisme mencegah etnosentrisme dan sikap merendahkan adat.', 'Tidak melabeli tradisi makan tangan sebagai terbelakang.'],
-            ['Multikulturalisme Horizontal vs Vertikal', 'Keragaman setara lintas suku/agama vs keragaman hierarki kelas sosial.', 'Horizontal: etnis, bahasa, agama; Vertikal: tingkat ekonomi/pendidikan.', 'Dialog antaretnis & kebijakan afirmatif bagi kelompok rentan.'],
+            [
+              'Etnografi &\nObservasi Partisipatif',
+              'Ciri-ciri:\n1. Peneliti tinggal bersama komunitas dalam waktu lama\n2. Memadukan pengamatan terlibat langsung & wawancara mendalam\n3. Pendekatan Holistik: melihat keterkaitan religi, ekonomi & adat',
+              'Contoh:\nPeneliti ikut berlayar bersama nelayan berbulan-bulan.',
+            ],
+            [
+              'Perspektif Emik\nvs Etik',
+              'Perbedaan:\n1. Emik: sudut pandang & makna dari pelaku budaya asli (warga)\n2. Etik: sudut pandang & kategori analisis ilmiah peneliti luar',
+              'Kunci:\nEmik = suara "M"asyarakat lokal; Etik = kerangka "T"eori peneliti.',
+            ],
+            [
+              'Relativisme Budaya\nvs Etnosentrisme',
+              'Perbedaan:\n1. Relativisme Budaya: memahami adat berdasar konteks pemiliknya\n2. Etnosentrisme: menilai budaya lain lebih rendah dari budayanya sendiri',
+              'Kunci:\nTolak etnosentrisme saat menyusun laporan etnografi.',
+            ],
+            [
+              'Multikulturalisme\nHorizontal vs Vertikal',
+              'Perbedaan:\n1. Horizontal: keragaman setara suku, agama, bahasa daerah\n2. Vertikal: keragaman pelapisan sosial ekonomi & akses kekuasaan',
+              'Contoh:\nDialog antaretnis & kebijakan afirmatif bagi kelompok rentan.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Hakikat & Empat Fase Perkembangan Antropologi (Koentjaraningrat)',
-          detail: 'Antropologi (anthropos-logos) lahir dari catatan perjalanan (Fase 1), karangan evolusi budaya (Fase 2), alat bantu kolonial (Fase 3), hingga ilmu terapan modern (Fase 4).',
+          detail:
+            'Empat Fase:\n1. Fase 1: kumpulan catatan perjalanan musafir & penjelajah Eropa\n2. Fase 2: penyusunan karangan teori evolusi budaya bertingkat\n3. Fase 3: ilmu terapan untuk kepentingan pemerintah kolonial\n4. Fase 4: ilmu murni akademik dan terapan pembangunan modern',
         },
         {
-          heading: 'Cabang Antropologi Fisik & Budaya',
-          detail: 'Antropologi Fisik meliputi Paleoantropologi & Somatologi; Antropologi Budaya meliputi Prehistori/Arkeologi, Etnolinguistik, dan Etnologi.',
+          heading: 'Cabang Antropologi Ragawi/Fisik & Evolusi Manusia (CP/ATP)',
+          detail:
+            'Subdisiplin Fisik:\n1. Paleoantropologi: melacak evolusi manusia lewat fosil purba\n2. Primatologi: meneliti perilaku primata kerabat dekat manusia\n3. Somatologi & Genetika Populasi (Gene Pool): meneliti variasi ciri ragawi & genetik\n4. Antropologi Forensik: identifikasi rangka manusia untuk penyelidikan hukum',
         },
         {
-          heading: 'Etnografi, Observasi Partisipatif, Emik & Etik',
-          detail: 'Peneliti tinggal bersama warga lewat observasi partisipatif: pendekatan Emik memotret sudut pandang pelaku lokal, sedangkan Etik memakai kerangka ilmiah peneliti.',
+          heading: 'Evolusi Teknologi Prasejarah & Etnolinguistik (CP/ATP)',
+          detail:
+            'Tahapan Prasejarah:\n1. Paleolitikum (berburu-meramu nomaden, kapak genggam)\n2. Mesolitikum (semi-menetap di gua & bukit kerang)\n3. Neolitikum (bercocok tanam menetap, kapak persegi)\n4. Zaman Logam/Perundagian (teknik cetak lilin a cire perdue)\nEtnolinguistik:\nMengkaji asal-usul, struktur, dan variasi bahasa suku bangsa.',
         },
         {
-          heading: 'Relativisme Budaya vs Etnosentrisme',
-          detail: 'Relativisme menuntut setiap adat dipahami berdasar nilai masyarakat pemiliknya sendiri, menolak sikap menghakimi berdasar standar budaya sendiri (etnosentrisme).',
+          heading: 'Metode Etnografi: Observasi Partisipatif, Emik & Etik',
+          detail:
+            'Prinsip Riset:\n1. Observasi Partisipatif: peneliti hidup bersama warga sasaran kajian\n2. Emik: memahami makna menurut penuturan warga asli\n3. Etik: menganalisis temuan memakai teori ilmiah antropolog',
         },
         {
-          heading: 'Pendekatan Holistik & Multikulturalisme',
-          detail: 'Kajian holistik merangkai agama, bahasa, kekerabatan, dan ekonomi guna mengelola keragaman horizontal (suku/agama) maupun vertikal (ekonomi/status).',
+          heading: 'Relativisme Budaya, Pendekatan Holistik & Multikulturalisme',
+          detail:
+            'Sikap Ilmiah:\n1. Relativisme Budaya: memahami tradisi berdasar konteks pemiliknya (anti-etnosentrisme)\n2. Holistik: mengaitkan seluruh unsur budaya secara utuh\n3. Multikulturalisme: mengakui keragaman horizontal (suku/bahasa) & keadilan vertikal (ekonomi)',
         },
       ],
       companionNotes: [
@@ -88,7 +120,7 @@ export const antropologiSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 1',
       goldenRuleText:
-        '4 Fase Koentjaraningrat (Musafir -> Evolusi -> Kolonial -> Ilmu Terapan) | Emik (warga) vs Etik (peneliti) | Multikulturalisme Horizontal & Vertikal.',
+        '4 Fase Koentjaraningrat | Ragawi: Paleo-Primato-Somato-Forensik | Prasejarah: Paleo-Meso-Neo-Logam | Emik (warga) vs Etik (peneliti).',
     },
     {
       id: 'ant-bab-2',
@@ -106,45 +138,72 @@ export const antropologiSubject: Subject = {
       visualTables: [
         {
           title: 'Tiga Wujud Budaya & Tujuh Unsur Kebudayaan Universal',
-          headers: ['Konsep Koentjaraningrat', 'Pengertian (1 Tarikan Napas)', 'Ciri / Rincian Unsur', 'Contoh Nusantara'],
+          headers: ['Konsep Koentjaraningrat', 'Pengertian & Ciri Rincian', 'Contoh Nusantara'],
           rows: [
-            ['1. Wujud Gagasan (Sistem Budaya)', 'Kumpulan nilai, ide, dan norma abstrak di alam pikiran.', 'Tak kasat mata, menuntun sikap & hukum adat.', 'Falsafah Tri Hita Karana Bali & nilai gotong royong.'],
-            ['2. Wujud Aktivitas (Sistem Sosial)', 'Pola tindakan dan interaksi berulang antarwarga.', 'Teramati langsung dalam upacara maupun kebiasaan.', 'Tradisi Ngaben, Musyawarah Nagari, Nyadran laut.'],
-            ['3. Wujud Artefak (Kebudayaan Fisik)', 'Benda hasil karya cipta manusia yang dapat diraba.', 'Konkret, lahir dari gagasan dan aktivitas masyarakat.', 'Batik Tulis Jetis, Rumah Tongkonan, Kapal Pinisi.'],
-            ['7 Unsur Budaya Universal', 'Tujuh unsur inti yang dimiliki setiap masyarakat dunia.', 'Bahasa, Pengetahuan, Sosial, Teknologi, Ekonomi, Religi, Kesenian.', 'Sistem irigasi Subak (Teknologi + Sosial + Religi).'],
+            [
+              '3 Wujud Kebudayaan\n(Koentjaraningrat)',
+              'Urutan Abstrak -> Nyata:\n1. Gagasan (Sistem Budaya): ide, nilai & norma abstrak di pikiran\n2. Aktivitas (Sistem Sosial): tindakan berpola & upacara teramati\n3. Artefak (Kebudayaan Fisik): benda hasil karya yang dapat diraba',
+              'Contoh:\nGagasan (Tri Hita Karana), Aktivitas (Nyadran), Artefak (Batik Jetis, Pinisi).',
+            ],
+            [
+              '7 Unsur Budaya\nUniversal (Kluckhohn)',
+              'Tujuh Unsur Inti:\n1. Bahasa\n2. Sistem Pengetahuan\n3. Organisasi Sosial / Kekerabatan\n4. Peralatan Hidup & Teknologi\n5. Mata Pencaharian / Ekonomi\n6. Sistem Religi\n7. Kesenian',
+              'Contoh Paduan:\nIrigasi Subak Bali memadukan unsur Teknologi, Organisasi Sosial & Religi.',
+            ],
           ],
         },
         {
           title: 'Tabel Dinamika Perubahan Budaya & Gejala Penyesuaiannya',
-          headers: ['Proses / Gejala Budaya', 'Pengertian (1 Tarikan Napas)', 'Mekanisme / Pembeda Kunci', 'Contoh / Kunci Ulangan'],
+          headers: ['Proses / Gejala Budaya', 'Pengertian & Pembeda Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Difusi & Enkulturasi', 'Difusi = sebaran unsur budaya; Enkulturasi = pembudayaan diri.', 'Difusi menyebar antardaerah; Enkulturasi terjadi sejak masa kecil.', 'Penyebaran batik atau anak belajar bahasa ibu.'],
-            ['Akulturasi vs Asimilasi', 'Akulturasi = padu tanpa hapus ciri lama; Asimilasi = melebur jadi baru.', 'Akulturasi sisakan identitas asal; Asimilasi hilangkan batas lama.', 'Masjid Menara Kudus (Akulturasi) vs musik campuran (Asimilasi).'],
-            ['Discovery vs Invention', 'Discovery = temuan ide/fakta alam; Invention = terapan jadi produk guna.', 'Discovery baru temuan awal; Invention sudah diterima & dipakai luas.', 'Temuan sifat magnet (Discovery) -> Kompas pelaut (Invention).'],
-            ['Shock, Lag & Sinkretisme', 'Kaget budaya baru, telat norma atas teknologi & paduan kepercayaan.', 'Cultural Lag (Ogburn): alat maju pesat sedang etika warga tertinggal.', 'Adanya smartphone canggih namun masih marak hoaks/etika digital rendah.'],
+            [
+              'Difusi vs\nEnkulturasi',
+              'Perbedaan:\n1. Difusi: penyebaran unsur budaya dari satu daerah ke daerah lain\n2. Enkulturasi: proses pembudayaan individu mempelajari nilai sejak kecil',
+              'Contoh:\nPenyebaran batik ke mancanegara (Difusi) vs anak belajar bahasa ibu (Enkulturasi).',
+            ],
+            [
+              'Akulturasi vs\nAsimilasi',
+              'Perbedaan:\n1. Akulturasi: perpaduan dua budaya TANPA menghilangkan ciri asli\n2. Asimilasi: peleburan dua budaya hingga batas lama hilang membentuk budaya baru',
+              'Contoh:\nMasjid Menara Kudus (Akulturasi) vs musik campuran etnis baru (Asimilasi).',
+            ],
+            [
+              'Discovery vs\nInvention',
+              'Perbedaan:\n1. Discovery: penemuan awal ide atau sifat alam yang belum dipakai massal\n2. Invention: penyempurnaan menjadi alat/produk siap pakai masyarakat',
+              'Contoh:\nSifat magnet (Discovery) -> Kompas pelaut (Invention).',
+            ],
+            [
+              'Cultural Shock,\nCultural Lag & Sinkretisme',
+              'Perbedaan:\n1. Cultural Shock: guncangan mental menghadapi budaya asing baru\n2. Cultural Lag (Ogburn): etika/norma tertinggal dari kemajuan teknologi\n3. Sinkretisme: perpaduan dua tradisi/kepercayaan lama dan baru',
+              'Contoh:\nGawai 5G canggih tetapi warga masih marak sebar hoaks = Cultural Lag.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Tiga Wujud Kebudayaan (Koentjaraningrat)',
-          detail: 'Meliputi Sistem Budaya (gagasan abstrak/nilai), Sistem Sosial (aktivitas berpola), dan Kebudayaan Fisik (artefak benda nyata).',
+          detail:
+            'Tiga Wujud:\n1. Sistem Budaya (Gagasan): ide, nilai, dan aturan abstrak tidak kasat mata\n2. Sistem Sosial (Aktivitas): pola tindakan dan interaksi upacara warga\n3. Kebudayaan Fisik (Artefak): benda konkret hasil cipta karya manusia',
         },
         {
           heading: 'Tujuh Unsur Budaya Universal (Kluckhohn)',
-          detail: 'Bahasa, Sistem Pengetahuan, Organisasi Sosial, Peralatan/Teknologi, Mata Pencaharian, Sistem Religi, dan Kesenian.',
+          detail:
+            'Tujuh Unsur:\n1. Bahasa\n2. Sistem Pengetahuan\n3. Organisasi Sosial\n4. Teknologi & Peralatan\n5. Ekonomi / Mata Pencaharian\n6. Sistem Religi\n7. Kesenian',
         },
         {
           heading: 'Difusi, Akulturasi & Asimilasi',
-          detail: 'Difusi menyebarkan unsur budaya; Akulturasi memadukan budaya tanpa menghapus jati diri asal; Asimilasi meleburkannya menjadi budaya baru.',
+          detail:
+            'Perbedaan:\n1. Difusi: persebaran unsur budaya antarmasyarakat\n2. Akulturasi: perpaduan budaya asing yang tetap menyisakan ciri khas asli\n3. Asimilasi: peleburan total budaya yang melahirkan wujud budaya baru',
         },
         {
           heading: 'Inovasi (Discovery & Invention) serta Enkulturasi',
-          detail: 'Discovery adalah temuan awal gagasan/fakta alam, Invention adalah penyempurnaan produk siap pakai; Enkulturasi adalah proses belajar budaya sejak kecil.',
+          detail:
+            'Perbedaan:\n1. Discovery: temuan awal fakta alam/gagasan\n2. Invention: pengembangan temuan menjadi produk nyata siap pakai\n3. Enkulturasi: pembudayaan norma sejak masa kanak-kanak',
         },
         {
           heading: 'Cultural Shock, Cultural Lag & Sinkretisme',
-          detail: 'Shock adalah kegagapan masuk budaya asing; Cultural Lag (Ogburn) ketertinggalan norma menghadapi teknologi; Sinkretisme paduan tradisi kepercayaan.',
+          detail:
+            'Gejala Penyesuaian:\n1. Cultural Shock: kegagapan saat memasuki budaya asing\n2. Cultural Lag (Ogburn): ketertinggalan nilai/norma menghadapi laju teknologi\n3. Sinkretisme: paduan harmonis unsur tradisi kepercayaan berbeda',
         },
       ],
       companionNotes: [
@@ -183,44 +242,72 @@ export const antropologiSubject: Subject = {
       visualTables: [
         {
           title: 'Ragam Sistem Kekerabatan & Pranata Adat Etnografi Nusantara',
-          headers: ['Sistem / Suku Bangsa', 'Pengertian Garis Keturunan', 'Pranata / Kearifan Lokal Khas', 'Kunci Hafalan Ulangan'],
+          headers: ['Sistem Kekerabatan', 'Garis Keturunan & Suku Penganut', 'Pranata Adat Khas & Kunci Ulangan'],
           rows: [
-            ['Patrilineal (Batak, Bali, Asmat)', 'Menarik garis keturunan dari pihak ayah / marga bapak.', 'Batak: Dalihan Na Tolu; Bali: Subak & Tri Hita Karana.', 'Dalihan Na Tolu = Hula-hula, Dongan Tubu, Boru.'],
-            ['Matrilineal (Minangkabau)', 'Menarik garis keturunan dan pusaka tinggi dari pihak ibu.', 'Adat Basandi Syarak, Syarak Basandi Kitabullah; rumah gadang.', 'Suku terbesar penganut Matrilineal di Indonesia.'],
-            ['Bilateral / Parental (Jawa, Sunda, Bugis)', 'Menarik garis keturunan seimbang dari ayah dan ibu.', 'Gotong royong sambatan, tepa selira, Nyadran pesisir Sidoarjo.', 'Sama-sama menanggung hak dan peran keluarga kedua pihak.'],
+            [
+              'Patrilineal\n(Garis Ayah)',
+              'Pengertian:\nMenarik garis keturunan dan marga melalui pihak ayah.\nContoh Suku:\nBatak, Bali, Ambon, Asmat.',
+              'Pranata:\nDalihan Na Tolu (Batak: Hula-hula, Dongan Tubu, Boru) & Subak (Bali).',
+            ],
+            [
+              'Matrilineal\n(Garis Ibu)',
+              'Pengertian:\nMenarik garis keturunan, suku & harta pusaka tinggi dari pihak ibu.\nContoh Suku:\nMinangkabau.',
+              'Pranata:\nAdat Basandi Syarak, Syarak Basandi Kitabullah & Rumah Gadang.',
+            ],
+            [
+              'Bilateral / Parental\n(Ayah & Ibu Seimbang)',
+              'Pengertian:\nMenarik garis keturunan dan hak waris sejajar dari ayah maupun ibu.\nContoh Suku:\nJawa, Sunda, Bugis, Madura.',
+              'Pranata:\nGotong royong sambatan, tepa selira & Nyadran pesisir Sidoarjo.',
+            ],
           ],
         },
         {
           title: 'Tabel Kearifan Ekologi Nusantara, Glokalisasi & Laporan Etnografi',
-          headers: ['Kearifan / Konsep', 'Pengertian (1 Tarikan Napas)', 'Fungsi Sosial / Ekologi', 'Contoh / Penerapan'],
+          headers: ['Kearifan / Konsep', 'Pengertian & Fungsi Ekologi/Sosial', 'Contoh / Penerapan'],
           rows: [
-            ['Tradisi Sasi (Maluku–Papua)', 'Larangan adat memetik hasil laut/kebun pada periode tertentu.', 'Memberi jeda regenerasi alami teripang, ikan & buah.', 'Upacara buka dan tutup Sasi menjaga ekosistem pesisir.'],
-            ['Irigasi Subak & Hutan Adat', 'Pengaturan pembagian air sawah & kawasan hutan terlarang.', 'Keadilan tata air petani & mencegah banjir/kepunahan.', 'Subak (Bali) & hutan larangan adat Baduy/Kalimantan.'],
-            ['Glokalisasi & Revitalisasi', 'Perpaduan tren/teknologi global dengan identitas kriya lokal.', 'Melestarikan bahasa ibu & kriya tradisional agar tetap diminati.', 'Jaket streetwear berbahan tenun Sumba atau tas Batik Jetis.'],
-            ['Struktur Laporan Etnografi', 'Penulisan deskripsi utuh suku/komunitas hasil riset lapangan.', 'Memuat lokasi, bahasa, ekonomi, kekerabatan & religi secara etis.', 'Ditulis objektif tanpa menghakimi berdasar perspektif emik.'],
+            [
+              'Tradisi Sasi &\nIrigasi Subak',
+              'Perbedaan:\n1. Sasi (Maluku–Papua): larangan adat memetik hasil laut/hutan sementara agar alam pulih\n2. Subak (Bali): tata air sawah adil berdasar filosofi Tri Hita Karana',
+              'Fungsi:\nMenjaga regenerasi sumber daya alam & mencegah konflik air.',
+            ],
+            [
+              'Glokalisasi &\nRevitalisasi Budaya',
+              'Pengertian:\nPerpaduan inovasi tren/teknologi global dengan identitas kriya dan bahasa lokal agar diminati generasi muda.',
+              'Contoh:\nJaket streetwear berbahan tenun Sumba atau tas Batik Tulis Jetis.',
+            ],
+            [
+              'Struktur Laporan\nEtnografi Autentik',
+              'Unsur Laporan:\nLokasi geografis, bahasa, sistem ekonomi, kekerabatan, kesenian & religi.',
+              'Prinsip:\nDitulis objektif berdasarkan perspektif emik tanpa etnosentrisme.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Sistem Kekerabatan: Patrilineal, Matrilineal, Bilateral',
-          detail: 'Patrilineal menurut garis ayah (Batak, Bali), Matrilineal menurut garis ibu (Minangkabau), dan Bilateral dari ayah-ibu sejajar (Jawa, Sunda, Bugis).',
+          detail:
+            'Tiga Sistem:\n1. Patrilineal: menarik garis keturunan ayah (Batak, Bali, Asmat)\n2. Matrilineal: menarik garis keturunan & pusaka ibu (Minangkabau)\n3. Bilateral (Parental): menarik garis keturunan ayah dan ibu sejajar (Jawa, Sunda, Bugis)',
         },
         {
           heading: 'Kearifan Lokal Pengelolaan Ekologi',
-          detail: 'Pranata adat seperti Subak (irigasi Bali), Sasi (jeda panen laut/hutan Maluku-Papua), dan Nyadran nelayan Balongdowo melestarikan ekosistem alam.',
+          detail:
+            'Pranata Pelestarian:\n1. Subak (Bali): pengaturan irigasi sawah berbasis Tri Hita Karana\n2. Sasi (Maluku–Papua): masa larangan panen laut/kebun demi regenerasi alami\n3. Nyadran (pesisir Jawa/Sidoarjo): syukuran laut dan kepedulian lingkungan muara',
         },
         {
           heading: 'Pranata Sosial & Dalihan Na Tolu',
-          detail: 'Pranata keluarga, ekonomi, hukum adat, dan religi menjaga harmoni sosial, seperti keseimbangan peran Dalihan Na Tolu pada masyarakat Batak.',
+          detail:
+            'Fungsi Pranata:\nPranata keluarga, ekonomi, hukum adat, dan religi menjaga harmoni sosial, seperti keseimbangan peran Hula-hula, Dongan Tubu, dan Boru dalam Dalihan Na Tolu Batak.',
         },
         {
           heading: 'Globalisasi, Glokalisasi & Revitalisasi Bahasa',
-          detail: 'Glokalisasi memadukan kemasan modern dengan warisan lokal, didukung digitalisasi arsip dan pemakaian bahasa ibu agar budaya tetap lestari.',
+          detail:
+            'Strategi Adaptasi:\n1. Glokalisasi memadukan desain modern global dengan warisan kriya lokal\n2. Revitalisasi digital melestarikan bahasa ibu dan arsip tradisi Nusantara',
         },
         {
           heading: 'Penulisan Laporan Etnografi Autentik',
-          detail: 'Merangkum lokasi geografis, bahasa, mata pencaharian, sistem kekerabatan, dan religi secara etis berdasarkan perspektif emik warga.',
+          detail:
+            'Komponen Wajib:\nMerangkum lokasi, bahasa, mata pencaharian, sistem kekerabatan, teknologi, dan religi secara etis menggunakan perspektif emik warga.',
         },
       ],
       companionNotes: [
@@ -246,15 +333,15 @@ export const antropologiSubject: Subject = {
   ],
   quickReviewPoints: [
     'Empat fase antropologi (Koentjaraningrat): catatan musafir -> teori evolusi -> bantu kolonial -> ilmu terapan modern.',
-    'Etnografi memakai observasi partisipatif (perspektif emik warga asli vs etik peneliti), relativisme budaya, serta memahami multikulturalisme horizontal dan vertikal.',
-    'Tiga wujud kebudayaan (Koentjaraningrat): Gagasan (abstrak), Aktivitas (tindakan sosial), dan Artefak (benda fisik).',
-    'Tujuh unsur universal: Bahasa, Pengetahuan, Organisasi Sosial, Teknologi, Ekonomi, Religi, Kesenian.',
+    'Antropologi ragawi mengkaji Paleoantropologi, Primatologi, Somatologi, Evolusi & Forensik; Prasejarah mengkaji Paleolitikum–Mesolitikum–Neolitikum–Logam.',
+    'Etnografi memakai observasi partisipatif (perspektif emik warga asli vs etik peneliti), relativisme budaya, dan multikulturalisme horizontal/vertikal.',
+    'Tiga wujud kebudayaan (Koentjaraningrat): Gagasan (abstrak), Aktivitas (tindakan sosial), dan Artefak (benda fisik) beserta 7 unsur universal.',
     'Akulturasi memadukan budaya tanpa menghapus ciri lama; Asimilasi meleburkannya menjadi baru; Cultural Lag ialah etika tertinggal dari teknologi.',
     'Kekerabatan: Minangkabau (Matrilineal), Batak & Bali (Patrilineal), Jawa & Sunda (Bilateral); Subak & Sasi menjaga kelestarian alam.',
   ],
   coreRules: [
+    { title: 'Ragawi & Prasejarah', formula: 'Paleo-Primato-Somato-Forensik | Paleo->Meso->Neo->Logam' },
     { title: '3 Wujud & 7 Unsur Budaya', formula: 'Gagasan + Aktivitas + Artefak | 7 Unsur Universal' },
-    { title: 'Emik vs Etik & Multikultural', formula: 'Emik (warga) vs Etik (peneliti) | Horizontal vs Vertikal' },
     { title: 'Dinamika Budaya', formula: 'Akulturasi (ciri asli ada) vs Asimilasi (lebur) | Discovery -> Invention' },
     { title: 'Garis Keturunan', formula: 'Patrilineal (ayah) | Matrilineal (ibu) | Bilateral (keduanya)' },
   ],
@@ -268,14 +355,14 @@ export const antropologiSubject: Subject = {
     {
       title: 'Antropologi untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Tri Joko Sri Haryono, Suhariyanti & Rizky Sugianto Putri)',
-      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) materi pengantar antropologi, antropologi ragawi, budaya prasejarah, keanekaragaman bahasa, dan etnografi.',
+      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) materi pengantar antropologi, antropologi ragawi, prasejarah, keanekaragaman bahasa, dan etnografi.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Ruang GTK — Modul Ajar & Pembelajaran Mendalam Antropologi Fase F',
-      publisher: 'Kemendikdasmen RI & Dindik Jawa Timur',
-      description: 'Modul ajar, lembar kerja observasi etnografi sekolah di Sidoarjo, dan latihan soal SAS Antropologi SMA.',
-      url: 'https://guru.kemendikdasmen.go.id',
+      title: 'Zenius & Ruang GTK — Modul Antropologi Fase F',
+      publisher: 'Zenius.net & Kemendikdasmen RI',
+      description: 'Penjelasan antropologi ragawi, evolusi prasejarah, metode etnografi emik–etik, dan wujud kebudayaan.',
+      url: 'https://www.zenius.net',
     },
     {
       title: 'Skola Kompas — Materi Antropologi Budaya & Etnografi',

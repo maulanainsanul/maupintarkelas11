@@ -11,63 +11,90 @@ export const matematikaSubject: Subject = {
   accentHex: '#1f7d86',
   bookRef: 'Dicky Susanto, Savitri K. Sihombing, dkk. — Matematika SMA/SMK Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
-    'Menguasai Komposisi Fungsi dan Fungsi Invers (daerah asal/hasil dan aljabar fungsi), Lingkaran (sudut pusat/keliling, tali busur, segiempat tali busur, dan garis singgung persekutuan), serta Statistika Lanjut (diagram pencar/scatter plot, regresi linear, dan korelasi).',
+    'Menguasai Komposisi Fungsi & Fungsi Invers, Pemodelan Bunga Majemuk & Anuitas, Lingkaran (sudut pusat/keliling, tali busur, GSPL & GSPD), serta Statistika Lanjut (diagram pencar, regresi linear, korelasi) dan Matriks dasar.',
   chapters: [
     {
       id: 'mat-bab-1',
       number: 1,
-      title: 'Komposisi Fungsi dan Fungsi Invers',
+      title: 'Komposisi Fungsi, Fungsi Invers & Pemodelan Bunga Majemuk / Anuitas',
       illustrationId: 'mat-fungsi-invers',
       summary:
-        'Menguasai syarat domain real, aljabar fungsi, sifat komposisi (kanan ke kiri), syarat fungsi bijektif untuk invers, dan rumus cepat invers pecahan linear.',
+        'Menguasai syarat domain real, aljabar fungsi, sifat komposisi, invers bijektif, serta pemodelan fungsi eksponensial pada bunga majemuk dan anuitas.',
       readingPassage: {
-        title: 'Masalah Kontekstual: "Komposisi Biaya Produksi Kerupuk UMKM"',
+        title: 'Masalah Kontekstual: "Komposisi Biaya Produksi & Pinjaman UMKM"',
         source: 'Adaptasi Buku Matematika Kelas XI Kemendikdasmen (Dicky Susanto dkk., TA 2026–2027)',
         excerpt:
-          'UMKM Sidoarjo mengolah bahan mentah x kg melalui g(x) = 4x + 2 bungkus, lalu biaya produksi dihitung dengan f(m) = 5.000m + 15.000. Biaya langsung dari x kg memakai komposisi (f o g)(x) = f(g(x)), sedangkan melacak bahan dari anggaran memakai fungsi invers.',
+          'UMKM Sidoarjo mengolah bahan mentah x kg melalui g(x) = 4x + 2 bungkus, lalu biaya produksi dihitung dengan f(m) = 5.000m + 15.000. Biaya langsung memakai komposisi (f o g)(x) = f(g(x)), sedangkan simulasi bunga pinjaman modal usaha dihitung lewat bunga majemuk dan anuitas.',
       },
       visualTables: [
         {
-          title: 'Matriks Hafalan Inti Bab 1: Sifat Fungsi, Syarat Domain & Komposisi',
-          headers: ['Konsep Fungsi', 'Pengertian (1 Tarikan Napas)', 'Aturan / Syarat Mutlak', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Hafalan Bab 1: Domain, Komposisi & Pemodelan Keuangan',
+          headers: ['Konsep', 'Pengertian, Rumus & Syarat', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Domain Pecahan & Akar', 'Batas nilai x agar fungsi bernilai bilangan real.', 'Pecahan q(x) != 0; Akar g(x) >= 0; Penyebut akar > 0.', 'f(x)=akar(x-3) -> syarat x >= 3.'],
-            ['Injektif-Surjektif-Bijektif', 'Jenis pemetaan menentukan punya tidaknya invers.', 'Injektif (1-1), Surjektif (kodomain habis), Bijektif (keduanya).', 'Hanya fungsi Bijektif yang punya invers fungsi.'],
-            ['Komposisi (f o g)(x)', 'Fungsi g bekerja dulu lalu hasilnya masuk ke f.', '(f o g)(x) = f(g(x)); tidak komutatif, tapi asosiatif.', 'Jika g(2)=7 dan f(7)=17, maka (f o g)(2) = 17.'],
-            ['Aljabar Fungsi', 'Penjumlahan, pengurangan, kali, dan bagi fungsi.', 'Domain hasil = Df ∩ Dg (khusus f/g wajib g(x) != 0).', '(f+g)(x) = f(x) + g(x).'],
+            [
+              'Syarat Domain Real &\nAljabar Fungsi',
+              'Syarat Mutlak:\n1. Pecahan p(x)/q(x): penyebut q(x) != 0\n2. Akar akar(g(x)): isi akar g(x) >= 0\n3. Akar sebagai penyebut: g(x) > 0\nAljabar Fungsi:\n(f + g)(x) = f(x) + g(x) berlaku pada irisan Df ∩ Dg.',
+              'Contoh:\nf(x) = akar(2x - 8)\nSyarat: 2x - 8 >= 0 -> x >= 4.',
+            ],
+            [
+              'Jenis Pemetaan &\nKomposisi (f o g)(x)',
+              'Jenis Pemetaan:\n1. Injektif (1-1)\n2. Surjektif (kodomain habis terpasang)\n3. Bijektif (Injektif + Surjektif -> SYARAT MUTLAK PUNYA INVERS)\nKomposisi:\n(f o g)(x) = f(g(x)) bekerja dari kanan ke kiri (tidak komutatif, bersifat asosiatif).',
+              'Contoh:\ng(2) = 7 dan f(7) = 17 -> (f o g)(2) = 17.',
+            ],
+            [
+              'Bunga Majemuk &\nAnuitas (Bilangan Fase F)',
+              'Perbedaan:\n1. Bunga Majemuk: bunga dihitung dari modal + bunga periode sebelumnya\n   Rumus: M_n = M_0 (1 + i)^n\n2. Anuitas (A): pembayaran cicilan tetap per periode (terdiri atas angsuran a_n + bunga b_n)\n   Rumus: A = a_n + b_n = (M · i) / (1 - (1 + i)^-n)',
+              'Kunci:\nPada anuitas, angsuran makin membesar sementara bunga makin mengecil tiap bulan.',
+            ],
           ],
         },
         {
           title: 'Tabel Rumus Cepat Fungsi Invers & Sifat Komposisi Invers',
-          headers: ['Bentuk Fungsi Awal', 'Rumus Invers f^-1(x)', 'Syarat / Trik Hitung Cepat', 'Contoh Singkat'],
+          headers: ['Bentuk Fungsi Awal', 'Rumus Invers f^-1(x) & Trik Cepat', 'Contoh Singkat'],
           rows: [
-            ['Linear: f(x) = ax + b', 'f^-1(x) = (x - b) / a', 'a != 0 (lawan operasi & urutannya)', 'f(x)=3x-6 -> f^-1(x)=(x+6)/3'],
-            ['Pecahan: (ax + b)/(cx + d)', 'f^-1(x) = (-dx + b)/(cx - a)', 'x != a/c; tukar posisi & ubah tanda a dengan d', 'f(x)=(2x+1)/(x-3) -> (3x+1)/(x-2)'],
-            ['Kuadrat: f(x) = ax^2 + c', 'f^-1(x) = akar((x - c)/a)', 'Domain harus dibatasi x >= 0 atau x <= 0 agar bijektif', 'f(x)=x^2+4 (x>=0) -> akar(x-4)'],
-            ['Invers Komposisi', '(f o g)^-1(x) = (g^-1 o f^-1)(x)', 'Aturan sepatu-kaus kaki: urutan invers dibalik', 'f^-1 o f(x) = x (fungsi identitas)'],
+            [
+              'Linear:\nf(x) = ax + b',
+              'Rumus:\nf^-1(x) = (x - b) / a (syarat a != 0)',
+              'f(x) = 4x - 12 -> f^-1(x) = (x + 12) / 4',
+            ],
+            [
+              'Pecahan Linear:\nf(x) = (ax + b) / (cx + d)',
+              'Rumus Cepat:\nf^-1(x) = (-dx + b) / (cx - a)\nTrik:\nTukar posisi dan ubah tanda a dengan d (syarat x != a/c).',
+              'f(x) = (2x + 1) / (x - 3) -> f^-1(x) = (3x + 1) / (x - 2)',
+            ],
+            [
+              'Kuadrat & Invers Komposisi',
+              'Rumus Kuadrat:\nf(x) = ax^2 + c -> f^-1(x) = akar((x - c) / a) dengan domain dibatasi\nAturan Invers Komposisi (Sepatu-Kaus Kaki):\n(f o g)^-1(x) = (g^-1 o f^-1)(x) | (f o f^-1)(x) = x',
+              'f(x) = x^2 + 4 (x >= 0) -> f^-1(x) = akar(x - 4)',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Syarat Domain Real',
-          detail: 'Penyebut pecahan != 0; isi akar kuadrat >= 0; isi akar di penyebut wajib > 0.',
+          detail:
+            'Tiga Aturan Wajib:\n1. Penyebut pecahan != 0\n2. Isi akar kuadrat >= 0\n3. Isi akar di posisi penyebut > 0',
         },
         {
           heading: 'Urutan Kerja Komposisi',
-          detail: '(f o g)(x) = f(g(x)) bekerja dari kanan ke kiri; umumnya (f o g)(x) != (g o f)(x).',
+          detail:
+            'Aturan:\n1. (f o g)(x) = f(g(x)) dikerjakan dari kanan ke kiri\n2. Umumnya tidak komutatif: (f o g)(x) != (g o f)(x)',
         },
         {
-          heading: 'Syarat Punya Invers',
-          detail: 'Suatu fungsi memiliki invers fungsi hanya jika bersifat bijektif (korespondensi satu-satu: injektif + surjektif).',
+          heading: 'Syarat Fungsi Punya Invers',
+          detail:
+            'Syarat Tunggal:\nSuatu fungsi hanya memiliki invers fungsi apabila bersifat Bijektif (korespondensi satu-satu: injektif sekaligus surjektif).',
         },
         {
-          heading: 'Rumus Cepat Invers Pecahan',
-          detail: 'Untuk f(x) = (ax+b)/(cx+d), langsung tukar-balik tanda a dan d menjadi (-dx+b)/(cx-a).',
+          heading: 'Rumus Cepat Invers Pecahan & Komposisi',
+          detail:
+            'Rumus:\n1. Invers (ax+b)/(cx+d) = (-dx+b)/(cx-a)\n2. Invers komposisi: (f o g)^-1(x) = (g^-1 o f^-1)(x)',
         },
         {
-          heading: 'Sifat Invers Komposisi',
-          detail: '(f o g)^-1(x) = (g^-1 o f^-1)(x) dan (f o f^-1)(x) = x.',
+          heading: 'Bunga Majemuk & Anuitas (CP Bilangan)',
+          detail:
+            'Rumus Keuangan:\n1. Bunga majemuk: M_n = M_0 (1 + i)^n\n2. Anuitas: A = Angsuran (a_n) + Bunga (b_n) tetap setiap periode',
         },
       ],
       companionNotes: [
@@ -87,15 +114,15 @@ export const matematikaSubject: Subject = {
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 1',
-      goldenRuleText: '(f o g)(x) = f(g(x)) | Invers Pecahan = (-dx+b)/(cx-a) | (f o g)^-1 = g^-1 o f^-1 | Akar >= 0, Penyebut != 0.',
+      goldenRuleText: '(f o g)(x) = f(g(x)) | Invers Pecahan = (-dx+b)/(cx-a) | (f o g)^-1 = g^-1 o f^-1 | Bunga Majemuk: M_n = M_0(1+i)^n.',
     },
     {
       id: 'mat-bab-2',
       number: 2,
-      title: 'Lingkaran: Sudut, Tali Busur & Garis Singgung',
+      title: 'Lingkaran: Sudut, Tali Busur, Persamaan & Garis Singgung',
       illustrationId: 'mat-lingkaran-singgung',
       summary:
-        'Menguasai unsur lingkaran (busur, juring, tali busur, apotema), teorema sudut pusat-keliling, segiempat tali busur, persamaan lingkaran, serta GSPL dan GSPD.',
+        'Menguasai unsur lingkaran (busur, juring, tali busur), teorema sudut pusat-keliling, segiempat tali busur, persamaan lingkaran, serta GSPL dan GSPD.',
       readingPassage: {
         title: 'Aplikasi Buku Paket: "Sabuk Penggerak Dua Katrol Industri"',
         source: 'Adaptasi Bab Lingkaran Matematika Kelas XI Kemendikdasmen',
@@ -105,45 +132,77 @@ export const matematikaSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Unsur, Teorema Sudut & Persamaan Lingkaran',
-          headers: ['Konsep Lingkaran', 'Pengertian / Rumus Inti (1 Tarikan Napas)', 'Syarat / Sifat Kunci', 'Contoh / Kunci Ulangan'],
+          headers: ['Konsep Lingkaran', 'Rumus Inti & Sifat Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Busur & Juring', 'Busur = (α/360°)×2πr | Juring = (α/360°)×πr²', 'Sebanding dengan sudut pusat α; Tembereng = Juring - Segitiga.', 'Sudut 90° -> luas juring = 1/4 luas lingkaran.'],
-            ['Sudut Pusat vs Keliling', 'Sudut Pusat (α) = 2 × Sudut Keliling (β)', 'Menghadap busur yang sama; menghadap diameter = 90°.', 'Jika sudut keliling 35°, sudut pusatnya 70°.'],
-            ['Segiempat Tali Busur', 'Keempat titik sudut terletak di keliling lingkaran.', 'Jumlah dua sudut berhadapan = 180°.', 'Jika sudut P = 78°, sudut R (hadapannya) = 102°.'],
-            ['Garis Singgung Tunggal', 'Garis yang memotong lingkaran tepat di 1 titik.', 'Selalu tegak lurus (90°) terhadap jari-jari di titik singgung.', 'Dua garis singgung dari 1 titik luar sama panjang.'],
-            ['Persamaan Lingkaran', '(x - a)² + (y - b)² = r² | Pusat (0,0): x² + y² = r²', 'Pusat P(a, b) dan jari-jari r.', 'Pusat (2, -3) jari-jari 5 -> (x-2)²+(y+3)² = 25.'],
+            [
+              'Busur, Juring &\nTembereng',
+              'Rumus:\n1. Panjang Busur = (α / 360°) × 2πr\n2. Luas Juring = (α / 360°) × πr²\n3. Luas Tembereng = Luas Juring - Luas Segitiga',
+              'Contoh:\nSudut 90° -> luas juring = 1/4 luas lingkaran.',
+            ],
+            [
+              'Sudut Pusat vs\nSudut Keliling',
+              'Aturan:\n1. Sudut Pusat (α) = 2 × Sudut Keliling (β) pada busur sama\n2. Sudut keliling menghadap diameter selalu siku-siku (90°)',
+              'Contoh:\nJika sudut keliling 35°, sudut pusatnya 70°.',
+            ],
+            [
+              'Segiempat Tali Busur &\nGaris Singgung Tunggal',
+              'Sifat:\n1. Segiempat Tali Busur: jumlah dua sudut berhadapan = 180°\n2. Garis singgung selalu tegak lurus (90°) dengan jari-jari di titik singgung\n3. Dua garis singgung dari 1 titik luar sama panjang',
+              'Contoh:\nSudut P = 78° -> sudut R (hadapannya) = 102°.',
+            ],
+            [
+              'Persamaan Lingkaran',
+              'Rumus:\n1. Pusat (0, 0), jari-jari r: x² + y² = r²\n2. Pusat (a, b), jari-jari r: (x - a)² + (y - b)² = r²',
+              'Contoh:\nPusat (2, -3), r = 5 -> (x - 2)² + (y + 3)² = 25.',
+            ],
           ],
         },
         {
           title: 'Tabel Garis Singgung Persekutuan Luar (GSPL) & Dalam (GSPD) + Tripel Cepat',
-          headers: ['Jenis / Alat Bantu', 'Rumus Matematis', 'Operasi Jari-Jari', 'Tripel Pythagoras Cepat'],
+          headers: ['Jenis / Alat Bantu', 'Rumus & Operasi Jari-Jari', 'Tripel Pythagoras Cepat'],
           rows: [
-            ['GSPL (Sabuk Terbuka)', 'l = akar(d² - (R - r)²)', 'Jari-jari DIKURANGI (R - r)', '3-4-5 (6-8-10, 9-12-15, 12-16-20)'],
-            ['GSPD (Sabuk Menyilang)', 'p = akar(d² - (R + r)²)', 'Jari-jari DIJUMLAHKAN (R + r)', '5-12-13 (10-24-26)'],
-            ['Mencari Jarak Pusat (d)', 'd = akar(l² + (R - r)²) atau akar(p² + (R + r)²)', 'Sisi miring (d) selalu paling panjang', '8-15-17 dan 7-24-25'],
+            [
+              'GSPL\n(Sabuk Terbuka)',
+              'Rumus:\nl = akar(d² - (R - r)²)\nKunci:\nJari-jari DIKURANGI (R - r).',
+              'Tripel Dasar:\n3-4-5 | 6-8-10 | 9-12-15 | 12-16-20',
+            ],
+            [
+              'GSPD\n(Sabuk Menyilang)',
+              'Rumus:\np = akar(d² - (R + r)²)\nKunci:\nJari-jari DIJUMLAHKAN (R + r).',
+              'Tripel Lanjut:\n5-12-13 | 10-24-26 | 8-15-17 | 7-24-25',
+            ],
+            [
+              'Mencari Jarak Pusat (d)',
+              'Rumus:\nd = akar(l² + (R - r)²) atau d = akar(p² + (R + r)²)\nCatatan:\nJarak pusat (d) adalah sisi miring terpanjang.',
+              'Contoh GSPL:\nd=15, R=11, r=2 -> R-r=9 -> l=12 cm.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Sudut Pusat = 2 × Keliling',
-          detail: 'Jika menghadap busur sama, sudut pusat = 2× sudut keliling; sudut keliling menghadap diameter selalu 90°.',
+          heading: 'Sudut Pusat = 2 × Sudut Keliling',
+          detail:
+            'Sifat Sudut:\n1. Jika menghadap busur sama: Pusat = 2 × Keliling\n2. Sudut keliling menghadap diameter selalu 90°',
         },
         {
           heading: 'Segiempat Tali Busur',
-          detail: 'Pada segiempat tali busur ABCD, sudut A + sudut C = 180° dan sudut B + sudut D = 180°.',
+          detail:
+            'Aturan:\nPada segiempat tali busur ABCD, dua sudut berhadapan berjumlah 180° (A + C = 180° dan B + D = 180°).',
         },
         {
           heading: 'Panjang Busur & Luas Juring',
-          detail: 'Busur = (α/360°) × keliling (2πr); Juring = (α/360°) × luas (πr²).',
+          detail:
+            'Rumus:\n1. Busur = (α/360°) × 2πr\n2. Juring = (α/360°) × πr²',
         },
         {
           heading: 'Beda GSPL vs GSPD',
-          detail: 'GSPL mengurangkan jari-jari: akar(d² - (R - r)²); GSPD menjumlahkan jari-jari: akar(d² - (R + r)²).',
+          detail:
+            'Perbedaan Rumus:\n1. GSPL (Luar) mengurangkan jari-jari: l = akar(d² - (R - r)²)\n2. GSPD (Dalam) menjumlahkan jari-jari: p = akar(d² - (R + r)²)',
         },
         {
           heading: 'Persamaan Lingkaran Analitik',
-          detail: 'Pusat (a,b) jari-jari r berbentuk (x - a)² + (y - b)² = r².',
+          detail:
+            'Bentuk Baku:\nLingkaran berpusat di P(a, b) berjari-jari r memenuhi (x - a)² + (y - b)² = r².',
         },
       ],
       companionNotes: [
@@ -168,60 +227,90 @@ export const matematikaSubject: Subject = {
     {
       id: 'mat-bab-3',
       number: 3,
-      title: 'Statistika Lanjut: Diagram Pencar, Regresi Linear & Korelasi',
+      title: 'Statistika Lanjut (Regresi & Korelasi) + Matriks Dasar Fase F',
       illustrationId: 'mat-statistika-regresi',
       summary:
-        'Analisis data bivariat X dan Y lewat diagram pencar (scatter plot), regresi linear metode kuadrat terkecil, interpolasi/ekstrapolasi, residu, serta korelasi Pearson r dan determinasi r².',
+        'Analisis data bivariat (diagram pencar, regresi linear, interpolasi/ekstrapolasi, residu, korelasi r & determinasi r²) serta operasi, determinan, dan invers Matriks ordo 2×2.',
       readingPassage: {
-        title: 'Studi Bivariat: "Jam Belajar & Nilai Ujian serta Korelasi Produk"',
-        source: 'Adaptasi Bab Statistika Regresi Matematika Kelas XI Kemendikdasmen',
+        title: 'Studi Bivariat & Matriks: "Jam Belajar–Nilai Ujian serta Sistem Persamaan"',
+        source: 'Adaptasi Buku Matematika Kelas XI Kemendikdasmen (TA 2026–2027)',
         excerpt:
-          'Variabel bebas (X) diletakkan di sumbu mendatar dan variabel terikat (Y) di sumbu tegak. Persamaan regresi y_topi = a + bx selalu melewati titik pusat rata-rata (x_rata, y_rata). Nilai korelasi r menunjukkan arah dan kekuatan linear, namun korelasi tidak otomatis berarti sebab-akibat.',
+          'Pada statistika bivariat, variabel bebas (X) diletakkan di sumbu mendatar dan variabel terikat (Y) di sumbu tegak, dengan garis regresi y_topi = a + bx selalu melewati (x_rata, y_rata). Pada aljabar matriks A = [[a, b], [c, d]], determinan ad - bc menentukan ada tidaknya invers.',
       },
       visualTables: [
         {
-          title: 'Matriks Rumus Regresi Linear, Korelasi Pearson (r) & Determinasi (r²)',
-          headers: ['Komponen Statistika', 'Rumus Matematis Inti', 'Makna & Sifat Kunci', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Rumus Regresi Linear, Interpolasi, Residu & Matriks 2×2',
+          headers: ['Konsep', 'Rumus & Sifat Wajib Hafal', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Variabel X vs Y', 'X = Bebas (sumbu mendatar) | Y = Terikat (sumbu tegak)', 'X memengaruhi/memprediksi Y.', 'X = jam belajar, Y = skor ujian.'],
-            ['Gradien Regresi (b)', 'b = SSxy / SSxx = [nΣxy - (Σx)(Σy)] / [nΣx² - (Σx)²]', 'Perubahan rata-rata Y tiap X naik 1 satuan; tanda b = tanda r.', 'b = +6 artinya tiap +1 jam belajar, nilai naik 6 poin.'],
-            ['Konstanta (a)', 'a = y_rata - b · x_rata', 'Garis regresi WAJIB melalui titik (x_rata, y_rata).', 'Jika x_rata=5, y_rata=75, b=6 -> a = 45.'],
-            ['Interpolasi vs Ekstrapolasi', 'Prediksi memakai y_topi = a + bx', 'Interpolasi = di dalam rentang data (akurat); Ekstrapolasi = di luar.', 'Data X=2..8 lalu prediksi X=5 -> Interpolasi.'],
-            ['Residu (e)', 'e = y_aktual - y_topi (prediksi)', 'Kuadrat terkecil meminimalkan total kuadrat residu.', 'Aktual 80, prediksi 75 -> residu = +5.'],
+            [
+              'Variabel X vs Y &\nGaris Regresi',
+              'Aturan:\n1. X = Bebas (sumbu mendatar); Y = Terikat (sumbu tegak)\n2. Gradien b = SSxy / SSxx = [nΣxy - (Σx)(Σy)] / [nΣx² - (Σx)²]\n3. Konstanta a = y_rata - b · x_rata\n4. Garis y_topi = a + bx WAJIB lewat titik pusat (x_rata, y_rata)',
+              'Contoh:\ny_topi = 45 + 6x.\nJika x=5 -> y_topi = 75.',
+            ],
+            [
+              'Interpolasi, Ekstrapolasi\n& Residu (e)',
+              'Perbedaan:\n1. Interpolasi: prediksi DI DALAM rentang data (lebih akurat)\n2. Ekstrapolasi: prediksi DI LUAR rentang data (rawan meleset)\n3. Residu: e = y_aktual - y_topi (metode kuadrat terkecil meminimalkan Σe²)',
+              'Contoh:\nAktual 80, prediksi 75 -> residu = +5.',
+            ],
+            [
+              'Matriks Ordo 2×2\n(Operasi, Det & Invers)',
+              'Rumus Dasar:\n1. Transpose A^T: tukar baris menjadi kolom\n2. Determinan A = [[a,b],[c,d]]: det(A) = ad - bc\n3. Invers A^-1 = [1 / (ad - bc)] · [[d, -b], [-c, a]]\nSyarat:\nMatriks punya invers hanya jika det(A) != 0 (nonsingular).',
+              'Kunci:\nJika ad - bc = 0 -> matriks singular (tidak punya invers).',
+            ],
           ],
         },
         {
           title: 'Tabel Interpretasi Koefisien Korelasi Pearson (r) & Determinasi (r²)',
-          headers: ['Nilai |r| / Rumus', 'Kategori Kekuatan', 'Pola Diagram Pencar (Scatter Plot)', 'Koefisien Determinasi r² (%)'],
+          headers: ['Nilai |r| & Rumus', 'Kategori & Pola Diagram Pencar', 'Koefisien Determinasi r² (%)'],
           rows: [
-            ['0,00 – 0,19', 'Sangat Lemah / Tak Berkorelasi', 'Titik menyebar acak tidak membentuk pola garis', '0% – 3,6% variasi Y dijelaskan X'],
-            ['0,20 – 0,59', 'Lemah hingga Sedang', 'Pola garis mulai terlihat namun titik masih renggang', '4% – 34,8% variasi Y dijelaskan X'],
-            ['0,60 – 0,79', 'Kuat', 'Titik berkumpul cukup rapat mengikuti garis tren', '36% – 62,4% variasi Y dijelaskan X'],
-            ['0,80 – 1,00', 'Sangat Kuat (1 = Sempurna)', 'r (+) naik kiri-bawah ke kanan-atas; r (-) turun', 'r = 0,8 -> r² = 0,64 = 64%'],
-            ['Rumus Pearson r', 'r = SSxy / akar(SSxx · SSyy)', 'Selang nilai mutlak: -1 <= r <= +1', 'Korelasi tinggi belum tentu sebab-akibat langsung'],
+            [
+              '0,00 – 0,19',
+              'Sangat Lemah / Tidak Berkorelasi:\nTitik menyebar acak tidak membentuk pola garis.',
+              '0% – 3,6% variasi Y dijelaskan X.',
+            ],
+            [
+              '0,20 – 0,59',
+              'Lemah hingga Sedang:\nPola garis mulai terlihat namun titik masih renggang.',
+              '4% – 34,8% variasi Y dijelaskan X.',
+            ],
+            [
+              '0,60 – 0,79',
+              'Kuat:\nTitik berkumpul cukup rapat mengikuti garis tren.',
+              '36% – 62,4% variasi Y dijelaskan X.',
+            ],
+            [
+              '0,80 – 1,00\n& Rumus Pearson',
+              'Sangat Kuat (1 = Sempurna):\nr (+) naik kiri-bawah ke kanan-atas | r (-) turun kiri-atas ke kanan-bawah.\nRumus: r = SSxy / akar(SSxx · SSyy) | Batas: -1 <= r <= +1.',
+              'r = 0,8 -> r² = 0,64 = 64%.\nIngat: korelasi tidak otomatis sebab-akibat!',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Sumbu Diagram Pencar',
-          detail: 'Sumbu X = variabel bebas (prediktor/penyebab); sumbu Y = variabel terikat (respons/hasil).',
-        },
-        {
-          heading: 'Arah Tren Diagram Pencar',
-          detail: 'Naik kiri-bawah ke kanan-atas = korelasi positif (+); turun kiri-atas ke kanan-bawah = korelasi negatif (-).',
+          heading: 'Sumbu & Arah Diagram Pencar',
+          detail:
+            'Ketentuan:\n1. Sumbu X = variabel bebas; Sumbu Y = variabel terikat\n2. Naik kiri-bawah ke kanan-atas = korelasi positif (+); turun = negatif (-)',
         },
         {
           heading: 'Titik Pusat & Gradien Regresi',
-          detail: 'Garis y_topi = a + bx selalu lewat (x_rata, y_rata), dengan tanda gradien b selalu sama dengan tanda r.',
+          detail:
+            'Sifat Wajib:\n1. Garis y_topi = a + bx selalu melalui titik rata-rata (x_rata, y_rata)\n2. Tanda gradien b selalu sama dengan tanda korelasi r',
         },
         {
           heading: 'Interpolasi, Ekstrapolasi & Residu',
-          detail: 'Interpolasi (dalam rentang data) lebih akurat daripada ekstrapolasi (di luar rentang); residu = y_aktual - y_topi.',
+          detail:
+            'Perbedaan:\n1. Interpolasi (dalam rentang data) lebih akurat daripada ekstrapolasi (luar rentang)\n2. Residu e = y_aktual - y_topi',
         },
         {
-          heading: 'Rentang r dan Makna r²',
-          detail: '-1 <= r <= +1; determinasi r² menyatakan persentase pengaruh/penjelasan variasi X terhadap Y.',
+          heading: 'Rentang r & Makna Determinasi r²',
+          detail:
+            'Batas & Makna:\n1. Nilai Pearson r wajib memenuhi -1 <= r <= +1\n2. r² menunjukkan persentase variasi Y yang dijelaskan oleh variabel X',
+        },
+        {
+          heading: 'Matriks: Transpose, Determinan & Invers 2×2',
+          detail:
+            'Rumus Inti:\n1. det(A) = ad - bc\n2. Invers A^-1 = [1/(ad - bc)] · [[d, -b], [-c, a]]\n3. Syarat punya invers: det(A) != 0',
         },
       ],
       companionNotes: [
@@ -241,22 +330,22 @@ export const matematikaSubject: Subject = {
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 3',
-      goldenRuleText: 'y_topi = a + bx selalu lewat (x_rata, y_rata) | b = SSxy/SSxx | a = y_rata - b·x_rata | -1 <= r <= 1 | Determinasi = r².',
+      goldenRuleText: 'y_topi = a + bx lewat (x_rata, y_rata) | -1 <= r <= 1 | Determinasi = r² | Matriks 2×2: det = ad-bc.',
     },
   ],
   quickReviewPoints: [
     'Syarat domain real: penyebut != 0, isi akar kuadrat >= 0; fungsi punya invers hanya jika bijektif.',
-    'Komposisi (f o g)(x) = f(g(x)) [dari kanan ke kiri]; (f o g)^-1 = g^-1 o f^-1.',
-    'Invers pecahan f(x) = (ax+b)/(cx+d) adalah (-dx+b)/(cx-a).',
+    'Komposisi (f o g)(x) = f(g(x)) [kanan ke kiri]; Invers pecahan (ax+b)/(cx+d) = (-dx+b)/(cx-a); Bunga Majemuk M_n = M_0(1+i)^n.',
     'Sudut Pusat = 2 × Sudut Keliling (busur sama); sudut menghadap diameter = 90°; hadapan segiempat tali busur = 180°.',
     'GSPL = akar(d² - (R - r)²); GSPD = akar(d² - (R + r)²); Persamaan lingkaran = (x-a)² + (y-b)² = r².',
-    'Regresi y_topi = a + bx selalu lewat (x_rata, y_rata); tanda b = tanda r; determinasi = r².',
+    'Regresi y_topi = a + bx selalu lewat (x_rata, y_rata); tanda b = tanda r; determinasi = r²; -1 <= r <= 1.',
+    'Matriks 2×2 [[a,b],[c,d]]: det = ad - bc; invers A^-1 = [1/(ad-bc)]·[[d,-b],[-c,a]] jika det != 0.',
   ],
   coreRules: [
-    { title: 'Invers Pecahan & Komposisi', formula: '(-dx+b)/(cx-a) | (f o g)^-1(x) = (g^-1 o f^-1)(x)' },
+    { title: 'Invers, Komposisi & Keuangan', formula: '(-dx+b)/(cx-a) | (f o g)^-1 = g^-1 o f^-1 | M_n = M_0(1+i)^n' },
     { title: 'GSPL vs GSPD', formula: 'Luar: akar(d^2 - (R-r)^2) | Dalam: akar(d^2 - (R+r)^2)' },
     { title: 'Sudut & Lingkaran', formula: 'Pusat = 2×Keliling | Berhadapan = 180° | (x-a)^2+(y-b)^2=r^2' },
-    { title: 'Regresi & Pearson', formula: 'a = y_rata - b·x_rata | r = SSxy/akar(SSxx·SSyy) | R^2 = r^2' },
+    { title: 'Regresi, Pearson & Matriks', formula: 'a = y_rata - b·x_rata | R^2 = r^2 | det(A) = ad - bc' },
   ],
   sasTips: [
     'Hafalkan tripel Pythagoras (3-4-5, 5-12-13, 8-15-17, 7-24-25) untuk mempercepat hitungan GSPL dan GSPD.',
@@ -274,17 +363,17 @@ export const matematikaSubject: Subject = {
     {
       title: 'Ruang GTK — Capaian Pembelajaran Matematika Fase F',
       publisher: 'Kemendikdasmen RI',
-      description: 'Capaian pembelajaran, modul ajar guru SMA, dan panduan asesmen Matematika Kelas XI.',
+      description: 'Capaian pembelajaran (termasuk Bilangan/Bunga Majemuk, Matriks, Fungsi, Lingkaran, dan Regresi) untuk SMA Kelas XI.',
       url: 'https://guru.kemendikdasmen.go.id',
     },
     {
-      title: 'Rumah Pendidikan Kemendikdasmen — Numerasi SMA',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Latihan soal numerasi kontekstual resmi (fungsi, geometri lingkaran, dan regresi data).',
-      url: 'https://rumah.pendidikan.go.id',
+      title: 'Zenius & Erlangga — Bank Soal & Pembahasan Matematika Kelas XI',
+      publisher: 'Zenius Education & Penerbit Erlangga',
+      description: 'Pendalaman konsep fungsi komposisi-invers, matriks 2x2, bunga majemuk, lingkaran, dan korelasi Pearson.',
+      url: 'https://www.zenius.net',
     },
     {
-      title: 'Artikel & Bank Soal Matematika Kelas 11 Kurikulum Merdeka',
+      title: 'Ruangguru — Artikel & Bank Soal Matematika Kelas 11 Kurikulum Merdeka',
       publisher: 'Ruangguru Indonesia',
       description: 'Pembahasan ringkas konsep komposisi-invers fungsi, garis singgung lingkaran, serta diagram pencar regresi linear.',
       url: 'https://www.ruangguru.com',

@@ -11,15 +11,15 @@ export const pancasilaSubject: Subject = {
   accentHex: '#8f221d',
   bookRef: 'Sri Cahyati, Siti Nurjanah & Ali Usman — Pendidikan Pancasila SMA/SMK Kelas XI (Kemendikdasmen & BPIP · TA 2026–2027)',
   description:
-    'Mempelajari Pancasila sebagai ideologi terbuka dan kedudukannya dalam kehidupan bernegara, pelaksanaan demokrasi berdasarkan UUD NRI Tahun 1945, serta harmoni keberagaman dan budaya taat hukum.',
+    'Mempelajari Pancasila sebagai ideologi terbuka dan kedudukannya dalam kehidupan bernegara, dinamika konstitusi dan demokrasi UUD NRI 1945, hak-kewajiban warga negara, serta harmoni keberagaman, keutuhan NKRI, dan hierarki hukum.',
   chapters: [
     {
       id: 'pancasila-bab-1',
       number: 1,
-      title: 'Menjiwai Pancasila sebagai Ideologi Terbuka',
+      title: 'Menjiwai Pancasila sebagai Ideologi Terbuka & Ideologi Negara',
       illustrationId: 'pancasila-ideologi-terbuka',
       summary:
-        'Pancasila adalah meja statis dan leitstar dinamis sekaligus ideologi terbuka: nilai dasarnya tetap, namun penjabarannya adaptif menghadapi zaman.',
+        'Pancasila menjadi meja statis pemersatu bangsa sekaligus leitstar dinamis dan ideologi terbuka yang memiliki 3 tingkatan nilai serta 3 dimensi Alfian.',
       readingPassage: {
         title: 'Naskah Inti: Alinea IV Pembukaan UUD NRI 1945 & Pancasila Ideologi Terbuka',
         source: 'Buku Pendidikan Pancasila Kelas XI Kemendikdasmen & BPIP (TA 2026–2027)',
@@ -29,47 +29,72 @@ export const pancasilaSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Hafalan Inti Pancasila: Kedudukan, Meja Statis & Ideologi Terbuka',
-          headers: ['Konsep / Tokoh', 'Pengertian (1 Tarikan Napas)', 'Ciri / Unsur Pokok', 'Contoh / Kunci Ulangan'],
+          headers: ['Konsep / Topik', 'Pengertian, Ciri-ciri & Perbedaan', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Meja Statis & Leitstar Dinamis', 'Pemersatu keragaman dan bintang penuntun masa depan (Soekarno).', 'Statis = tempat berpijak bersama; Dinamis = arah pembangunan.', 'Semua suku/agama sepakat bernaung di bawah 5 sila.'],
-            ['5 Kedudukan Pancasila', 'Peran hukum dan moral Pancasila dalam bernegara.', 'Dasar Negara, Pandangan Hidup, Sumber Hukum, Kepribadian, Perjanjian Luhur.', 'Pasal 2 UU 12/2011: sumber segala sumber hukum RI.'],
-            ['Ideologi Terbuka vs Tertutup', 'Lahir dari konsensus rakyat dan luwes menerima pembaruan.', 'Terbuka = demokratis/dinamis; Tertutup = dogmatis/otoriter.', 'Pancasila menerima AI & demokrasi digital tanpa ubah sila.'],
-            ['Batas Keterbukaan Pancasila', 'Garis merah agar pembaruan tidak merusak jati diri bangsa.', 'Jaga stabilitas, tolak komunisme (TAP MPRS XXV/1966) & radikalisme.', 'Menolak gerakan pengganti dasar negara.'],
+            [
+              'Meja Statis &\nLeitstar Dinamis\n(Ir. Soekarno)',
+              'Perbedaan:\n1. Meja Statis: titik temu pemersatu seluruh suku, agama, dan golongan\n2. Leitstar Dinamis: bintang penuntun arah pembangunan masa depan bangsa',
+              'Aplikasi:\nSemua warga Indonesia bersatu di bawah 5 sila menuju masyarakat adil makmur.',
+            ],
+            [
+              '5 Kedudukan Utama Pancasila',
+              'Cakupan Peran:\n1. Dasar Negara (fondasi pemerintahan)\n2. Pandangan Hidup Bangsa (pedoman moral)\n3. Sumber Segala Sumber Hukum (Ps 2 UU 12/2011)\n4. Kepribadian Bangsa\n5. Perjanjian Luhur Pendiri Bangsa',
+              'Kunci:\nSemua UU dan Perda tidak boleh bertentangan dengan nilai Pancasila.',
+            ],
+            [
+              'Ideologi Terbuka vs\nIdeologi Tertutup',
+              'Perbedaan:\n1. Terbuka (Pancasila): lahir dari konsensus rakyat, demokratis, adaptif terhadap IPTEK\n2. Tertutup (Liberalisme/Komunisme): mutlak dari penguasa, dogmatis, menuntut ketaatan total',
+              'Batas Keterbukaan:\nMenolak komunisme/Marxisme-Leninisme (TAP MPRS XXV/1966) dan separatisme.',
+            ],
+            [
+              'Sifat Hierarkis Piramidal',
+              'Pengertian:\nKelima sila merupakan satu kesatuan utuh yang saling menjiwai.\nUrutan:\nSila 1 menjiwai Sila 2–5; Sila 5 dijiwai Sila 1–4',
+              'Kunci:\nSatu sila tidak dapat ditafsirkan terpisah atau saling dipertentangkan.',
+            ],
           ],
         },
         {
           title: 'Tabel Perbedaan 3 Tingkatan Nilai vs 3 Dimensi Ideologi (Alfian)',
-          headers: ['Kategori', 'Tingkatan / Dimensi', 'Sifat & Makna Inti', 'Wujud Konkret'],
+          headers: ['Kategori & Unsur', 'Pengertian & Ciri-ciri', 'Wujud Konkret'],
           rows: [
-            ['Tingkatan Nilai (1)', 'Nilai Dasar', 'Abstrak, tetap, tidak berubah sepanjang masa', 'Kelima sila dalam Pembukaan UUD 1945'],
-            ['Tingkatan Nilai (2)', 'Nilai Instrumental', 'Kontekstual, penjabaran aturan hukum formal', 'Pasal UUD 1945, UU Sisdiknas, Perda Sidoarjo'],
-            ['Tingkatan Nilai (3)', 'Nilai Praksis', 'Nyata, langsung dalam tindakan sehari-hari', 'Gotong royong, toleransi, musyawarah kelas'],
-            ['Dimensi Alfian (1)', 'Dimensi Realitas', 'Berakar dari budaya nyata masyarakat Indonesia', 'Nilai musyawarah & kekeluargaan Nusantara'],
-            ['Dimensi Alfian (2)', 'Dimensi Idealisme', 'Memberi harapan & cita-cita masa depan luhur', 'Mewujudkan keadilan sosial bagi seluruh rakyat'],
-            ['Dimensi Alfian (3)', 'Dimensi Fleksibilitas', 'Membuka pemikiran baru sesuai perkembangan zaman', 'Regulasi perlindungan data & ekonomi digital'],
+            [
+              '3 Tingkatan Nilai:\n1. Nilai Dasar\n2. Nilai Instrumental\n3. Nilai Praksis',
+              'Perbedaan:\n1. Nilai Dasar: hakikat abstrak dan tetap pada 5 sila\n2. Nilai Instrumental: aturan hukum penjabaran nilai dasar\n3. Nilai Praksis: sikap nyata warga sehari-hari',
+              'Dasar: Sila 1–5\nInstrumental: UUD 1945, UU, Perda Sidoarjo\nPraksis: Gotong royong, toleransi',
+            ],
+            [
+              '3 Dimensi Alfian:\n1. Realitas\n2. Idealisme\n3. Fleksibilitas',
+              'Perbedaan:\n1. Realitas: berakar dari nilai budaya nyata Indonesia\n2. Idealisme: memberi harapan cita-cita luhur\n3. Fleksibilitas: luwes menjawab tantangan zaman',
+              'Realitas: Musyawarah\nIdealisme: Keadilan sosial\nFleksibilitas: Regulasi AI & digital',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Sifat Hierarkis Piramidal',
-          detail: 'Sila 1 menjiwai Sila 2–5; setiap sila utuh dan tidak dapat ditafsirkan terpisah.',
+          detail:
+            'Pengertian:\nKelima sila merupakan satu kesatuan organis.\nPrinsip:\n1. Sila 1 menjiwai dan meliputi Sila 2, 3, 4, dan 5\n2. Tidak ada sila yang berdiri sendiri atau saling bertentangan',
         },
         {
           heading: 'Meja Statis & Leitstar Dinamis',
-          detail: 'Pancasila menyatukan seluruh kemajemukan (meja statis) sekaligus menuntun cita-cita kemerdekaan (leitstar dinamis).',
+          detail:
+            'Perbedaan Istilah Soekarno:\n1. Meja Statis: tempat berpijak bersama yang menyatukan kemajemukan\n2. Leitstar Dinamis: bintang penuntun yang menggerakkan bangsa maju ke masa depan',
         },
         {
-          heading: 'Nilai Dasar, Instrumental, Praksis',
-          detail: 'Nilai Dasar bersifat tetap; Instrumental berupa UUD/UU/Perda; Praksis berupa perilaku warga sehari-hari.',
+          heading: 'Nilai Dasar, Instrumental & Praksis',
+          detail:
+            'Perbedaan Tingkatan:\n1. Nilai Dasar: tetap sepanjang masa (kelima sila)\n2. Nilai Instrumental: hukum tertulis (UUD 1945, UU, PP, Perda)\n3. Nilai Praksis: perilaku nyata sehari-hari (musyawarah, toleransi, anti-korupsi)',
         },
         {
-          heading: 'Tiga Dimensi Alfian',
-          detail: 'Ideologi terbuka wajib memiliki dimensi Realitas (nilai nyata), Idealisme (cita-cita), dan Fleksibilitas (adaptif).',
+          heading: 'Tiga Dimensi Ideologi Terbuka (Alfian)',
+          detail:
+            'Ciri Ideologi Terbuka:\n1. Dimensi Realitas: nilai hidup nyata dalam masyarakat Indonesia\n2. Dimensi Idealisme: memancarkan cita-cita mulia bangsa\n3. Dimensi Fleksibilitas: menerima pemikiran baru tanpa kehilangan jati diri',
         },
         {
-          heading: 'Batas Keterbukaan Ideologi',
-          detail: 'Pembaruan tidak boleh melanggar sila dasar, komunisme/Marxisme-Leninisme (TAP MPRS XXV/1966), atau separatisme.',
+          heading: 'Batas Keterbukaan Ideologi Pancasila',
+          detail:
+            'Garis Merah Konstitusional:\n1. Stabilitas nasional dinamis harus terjaga\n2. Dilarang mengubah Pancasila sebagai dasar negara\n3. Menolak komunisme/Marxisme-Leninisme (TAP MPRS XXV/1966) dan radikalisme',
         },
       ],
       companionNotes: [
@@ -94,10 +119,10 @@ export const pancasilaSubject: Subject = {
     {
       id: 'pancasila-bab-2',
       number: 2,
-      title: 'Demokrasi Berdasarkan UUD NRI Tahun 1945',
+      title: 'Demokrasi, Dinamika Konstitusi & Hak-Kewajiban UUD NRI 1945',
       illustrationId: 'pancasila-demokrasi-uud',
       summary:
-        'Demokrasi Pancasila berdiri di atas negara hukum dan kedaulatan rakyat (Pasal 1 ayat 2–3), perjalanan sejarah konstitusi RI, pemilu Luber Jurdil, serta hak-kewajiban warga.',
+        'Demokrasi Pancasila bertumpu pada kedaulatan rakyat dan negara hukum (Pasal 1), dinamika periodisasi UUD 1945, pemilu LUBER JURDIL, serta hak-kewajiban warga.',
       readingPassage: {
         title: 'Pasal Kunci Konstitusi: Pasal 1(2)-(3), Pasal 22E(1) & Pasal 28E(3) UUD 1945',
         source: 'Naskah UUD NRI Tahun 1945 (JDIH Setneg & Buku Pendidikan Pancasila XI)',
@@ -106,48 +131,88 @@ export const pancasilaSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Periodisasi UUD di Indonesia & Evolusi Demokrasi RI',
-          headers: ['Periode Konstitusi', 'UUD yang Berlaku', 'Sistem Demokrasi / Pemerintahan', 'Perubahan / Ciri Kunci'],
+          title: 'Matriks Periodisasi UUD di Indonesia & Evolusi Sistem Demokrasi',
+          headers: ['Periode Konstitusi', 'UUD yang Berlaku', 'Sistem Pemerintahan & Ciri Kunci'],
           rows: [
-            ['18 Agt 1945 – 27 Des 1949', 'UUD 1945 Periode I', 'Presidensial -> Parlementer (Maklumat 14 Nov 1945)', 'Kedaulatan melalui MPR; kabinet awal revolusi'],
-            ['27 Des 1949 – 17 Agt 1950', 'Konstitusi RIS 1949', 'Parlementer Negara Serikat (16 Negara Bagian)', 'Hasil KMB; Presiden hanya kepala negara'],
-            ['17 Agt 1950 – 5 Jul 1959', 'UUDS 1950', 'Demokrasi Parlementer (Liberal)', 'Kabinet sering jatuh; Pemilu 1955; Dekrit 5 Juli 1959'],
-            ['5 Jul 1959 – 19 Okt 1999', 'UUD 1945 Periode II', 'Terpimpin (59–65) & Pancasila Orba (66–98)', 'Kekuasaan eksekutif kuat; belum ada batas periode presiden'],
-            ['1999 – Kini (4 Amandemen)', 'UUD NRI 1945 Amandemen I–IV (1999–2002)', 'Presidensial Demokrasi Era Reformasi', 'Pemilu langsung (22E), lahir DPD & MK, masa jabatan maks 2x5 th'],
+            [
+              '18 Agt 1945 – 27 Des 1949',
+              'UUD 1945 Periode I',
+              'Sistem: Presidensial -> Parlementer (Maklumat 14 Nov 1945)\nCiri: Kedaulatan rakyat melalui MPR; kabinet awal revolusi.',
+            ],
+            [
+              '27 Des 1949 – 17 Agt 1950',
+              'Konstitusi RIS 1949',
+              'Sistem: Parlementer Negara Serikat (16 Negara Bagian)\nCiri: Hasil KMB; Presiden hanya kepala negara, Perdana Menteri kepala pemerintahan.',
+            ],
+            [
+              '17 Agt 1950 – 5 Jul 1959',
+              'UUDS 1950',
+              'Sistem: Demokrasi Parlementer (Liberal)\nCiri: Kabinet sering jatuh; Pemilu pertama 1955; berakhir lewat Dekrit Presiden 5 Juli 1959.',
+            ],
+            [
+              '5 Jul 1959 – 19 Okt 1999',
+              'UUD 1945 Periode II',
+              'Sistem: Demokrasi Terpimpin (59–65) & Orde Baru (66–98)\nCiri: Kekuasaan eksekutif dominan; belum ada pembatasan masa jabatan presiden.',
+            ],
+            [
+              '1999 – Kini (4 Amandemen)',
+              'UUD NRI 1945\nAmandemen I–IV\n(1999–2002)',
+              'Sistem: Presidensial Demokrasi Era Reformasi\nCiri:\n1. Pemilu langsung Presiden & Legislatif (Pasal 22E)\n2. Lahir lembaga baru: DPD, MK, KY\n3. Masa jabatan Presiden maksimal 2x5 tahun',
+            ],
           ],
         },
         {
-          title: 'Tabel Pasal Kunci UUD NRI 1945, Hak-Kewajiban & Lembaga Yudikatif',
-          headers: ['Pasal / Konsep', 'Isi Inti (1 Tarikan Napas)', 'Prinsip / Lembaga Terkait', 'Contoh Pelaksanaan'],
+          title: 'Tabel Pasal Kunci UUD NRI 1945, 10 Pilar Demokrasi & Kewenangan MK vs MA',
+          headers: ['Pasal / Konsep', 'Pengertian, Unsur & Perbedaan', 'Contoh Pelaksanaan'],
           rows: [
-            ['Pasal 1(2) & 1(3)', 'Kedaulatan rakyat menurut UUD & negara hukum.', 'Konstitusionalisme & Rule of Law', 'Semua kebijakan tunduk pada UUD 1945'],
-            ['Pasal 22E(1)', 'Pemilu 5 tahunan: Luber Jurdil.', 'Pilih DPR, DPD, Presiden/Wapres, DPRD', 'Pilkada & Pemilu oleh KPU mandiri'],
-            ['Pasal 27–34 UUD 1945', 'Hak & kewajiban hukum, penghidupan, bela negara, pendidikan, kesra.', 'Ps 27(1) hukum; 27(3)&30 bela negara; 31 pendidikan; 34 fakir miskin', 'Wajib bayar pajak, program BOS, BPJS'],
-            ['Pasal 28E(3) & UU 9/1998', 'Kebebasan berserikat, berkumpul, dan berpendapat.', 'Tertib, damai, tidak fitnah/hoaks', 'Debat OSIS & penyampaian aspirasi legal'],
-            ['MK vs MA (Yudikatif)', 'MK uji UU terhadap UUD; MA uji aturan di bawah UU.', 'Checks and Balances', 'Judicial review ke MK atas pasal UU'],
+            [
+              'Pasal 1(2) & 1(3)\nUUD NRI 1945',
+              'Isi:\n1. Pasal 1(2): Kedaulatan di tangan rakyat dilaksanakan menurut UUD\n2. Pasal 1(3): Negara Indonesia adalah negara hukum (Rechtsstaat)',
+              'Penerapan:\nSemua kebijakan pemerintah harus tunduk pada UUD dan hukum tertulis.',
+            ],
+            [
+              'Pasal 22E(1) &\n10 Pilar Demokrasi',
+              'Asas Pemilu (5 Tahun Sekali):\nLangsung, Umum, Bebas, Rahasia, Jujur, Adil (LUBER JURDIL).\n10 Pilar (Ahmad Sanusi):\nBer-Ketuhanan, ber-HAM, berkedaulatan rakyat, cerdas, pemisahan kekuasaan, otonomi daerah, rule of law, peradilan merdeka, berkeadilan sosial, berakhlak mulia.',
+              'Penerapan:\nKPU mandiri menyelenggarakan Pemilu Presiden, DPR, DPD, DPRD, dan Pilkada.',
+            ],
+            [
+              'Hak & Kewajiban Warga\n(Pasal 27–34 UUD 1945)',
+              'Pasal Wajib Hafal:\n1. Pasal 27(1): Kesamaan hukum & pemerintahan\n2. Pasal 27(2): Pekerjaan dan penghidupan layak\n3. Pasal 27(3) & 30: Hak-kewajiban bela negara\n4. Pasal 28E(3) & UU 9/1998: Kebebasan berpendapat\n5. Pasal 31: Pendidikan | Pasal 34: Fakir miskin & jaminan sosial',
+              'Penerapan:\nTaat pajak, program BOS pendidikan, jaminan BPJS, dan debat OSIS tertib.',
+            ],
+            [
+              'Checks & Balances:\nMK vs MA',
+              'Perbedaan Kewenangan Yudikatif:\n1. Mahkamah Konstitusi (MK): menguji UU terhadap UUD 1945, memutus sengketa pemilu & pembubaran parpol\n2. Mahkamah Agung (MA): kasasi dan menguji aturan di bawah UU (PP, Perpres, Perda) terhadap UU',
+              'Penerapan:\nUji materi pasal undang-undang diajukan ke MK; uji Perda diajukan ke MA.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Periodisasi UUD & 4 Kali Amandemen',
-          detail: 'RI memakai UUD 1945 I (45–49), Konstitusi RIS (49–50), UUDS 1950 (50–59), UUD 1945 II (59–99), lalu Amandemen I–IV (1999, 2000, 2001, 2002).',
+          detail:
+            'Urutan Sejarah Konstitusi:\n1. UUD 1945 Periode I (18 Agt 1945–27 Des 1949)\n2. Konstitusi RIS (27 Des 1949–17 Agt 1950)\n3. UUDS 1950 (17 Agt 1950–5 Jul 1959)\n4. UUD 1945 Periode II (1959–1999)\n5. Amandemen I–IV UUD NRI 1945 (tahun 1999, 2000, 2001, 2002)',
         },
         {
           heading: 'Asas Pemilu LUBER JURDIL (Pasal 22E)',
-          detail: 'Pemilu 5 tahunan bersifat Langsung, Umum, Bebas, Rahasia, Jujur, dan Adil di bawah penyelenggara independen (KPU).',
+          detail:
+            'Enam Asas Pemilu 5 Tahunan:\n1. Langsung (tanpa perantara)\n2. Umum (semua warga memenuhi syarat)\n3. Bebas (tanpa paksaan)\n4. Rahasia (pilihan terlindungi)\n5. Jujur & Adil (KPU/Bawaslu netral)',
         },
         {
           heading: 'Kebebasan Berpendapat Bertanggung Jawab',
-          detail: 'Pasal 28E(3) dan UU No. 9/1998 menjamin kebebasan berpendapat dengan menghormati hak orang lain dan ketertiban umum.',
+          detail:
+            'Dasar Hukum:\nPasal 28E(3) UUD 1945 dan UU No. 9 Tahun 1998.\nSyarat:\n1. Menyampaikan aspirasi secara damai dan tertib\n2. Menghormati hak orang lain, tanpa hoaks atau ujaran kebencian',
         },
         {
-          heading: 'Hak & Kewajiban Warga (Pasal 27–34) & 10 Pilar Demokrasi',
-          detail: 'Meliputi persamaan hukum (27:1), kerja layak (27:2), bela negara (27:3 & 30), pendidikan (31), kesra (34), dan 10 pilar Ahmad Sanusi.',
+          heading: 'Hak & Kewajiban Warga Negara (Pasal 27–34)',
+          detail:
+            'Pasal Kunci:\n1. Ps 27(1): Persamaan hukum\n2. Ps 27(3) & 30: Bela negara dan pertahanan\n3. Ps 28A–J: Perlindungan HAM\n4. Ps 31: Pendidikan nasional\n5. Ps 34: Pemeliharaan fakir miskin & jaminan sosial',
         },
         {
           heading: 'Beda Kewenangan MK dan MA',
-          detail: 'MK menguji UU terhadap UUD 1945 dan memutus sengketa pemilu; MA menguji peraturan di bawah UU (PP/Perpres/Perda) terhadap UU.',
+          detail:
+            'Perbedaan:\n1. MK: menguji UU terhadap UUD 1945 & memutus sengketa hasil pemilu\n2. MA: menguji peraturan di bawah UU (PP, Perpres, Perda) terhadap UU',
         },
       ],
       companionNotes: [
@@ -172,10 +237,10 @@ export const pancasilaSubject: Subject = {
     {
       id: 'pancasila-bab-3',
       number: 3,
-      title: 'Harmoni dalam Keberagaman & Budaya Taat Hukum',
+      title: 'Harmoni Keberagaman, Keutuhan NKRI & Budaya Taat Hukum',
       illustrationId: 'pancasila-harmoni-hukum',
       summary:
-        'Keberagaman SARA dirawat lewat dialog anti-stereotip, keteguhan menghadapi ATHG Ipoleksosbudhankam, dan ketaatan pada hierarki hukum UU No. 12 Tahun 2011.',
+        'Keberagaman dirawat lewat penyelesaian konflik damai, Wawasan Nusantara, bela negara menghadapi ATHG, serta ketaatan pada hierarki hukum UU No. 12 Tahun 2011.',
       readingPassage: {
         title: 'Pasal 7 UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022',
         source: 'Buku Paket Pendidikan Pancasila Kelas XI Kemendikdasmen & BPIP',
@@ -184,48 +249,83 @@ export const pancasilaSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Hierarki Peraturan Perundang-undangan RI (UU No. 12/2011) & Asas Hukum',
-          headers: ['Urutan', 'Jenis Peraturan', 'Pembentuk / Penetap', 'Asas Konflik Hukum'],
+          title: 'Hierarki Peraturan Perundang-undangan RI (UU No. 12/2011) & 3 Asas Hukum',
+          headers: ['Urutan', 'Jenis Peraturan & Pembentuk', 'Asas Konflik Hukum (Wajib Hafal)'],
           rows: [
-            ['1 (Tertinggi)', 'UUD NRI Tahun 1945', 'Majelis Permusyawaratan Rakyat (MPR)', 'Lex Superior Derogat Legi Inferiori (Hukum tinggi kalahkan rendah)'],
-            ['2', 'Ketetapan MPR (Tap MPR)', 'Majelis Permusyawaratan Rakyat (MPR)', 'Mengikat ke dalam & keluar sebelum/pasca Tap MPR I/2003'],
-            ['3', 'UU / Perppu', 'DPR bersama Presiden (Perppu: Presiden)', 'Lex Specialis Derogat Legi Generali (Aturan khusus kalahkan umum)'],
-            ['4', 'Peraturan Pemerintah (PP)', 'Presiden (menjalankan perintah UU)', 'Lex Posterior Derogat Legi Priori (Aturan baru kalahkan lama)'],
-            ['5', 'Peraturan Presiden (Perpres)', 'Presiden (delegasi UU/PP)', 'Mengikat secara nasional untuk eksekusi pemerintahan'],
-            ['6 & 7', 'Perda Provinsi & Kab/Kota', 'DPRD bersama Gubernur / Bupati / Wali Kota', 'Tidak boleh bertentangan dengan peraturan lebih tinggi'],
+            [
+              '1–2 (Tertinggi)',
+              '1. UUD NRI Tahun 1945 (MPR)\n2. Ketetapan MPR (MPR)',
+              'Lex Superior Derogat Legi Inferiori:\nHukum yang lebih tinggi mengesampingkan hukum yang lebih rendah.',
+            ],
+            [
+              '3',
+              'UU / Perppu\n(UU: DPR + Presiden; Perppu: Presiden)',
+              'Lex Specialis Derogat Legi Generali:\nAturan hukum yang bersifat khusus mengesampingkan aturan umum.',
+            ],
+            [
+              '4–5',
+              '4. Peraturan Pemerintah / PP (Presiden)\n5. Peraturan Presiden / Perpres (Presiden)',
+              'Lex Posterior Derogat Legi Priori:\nAturan hukum yang lebih baru mengesampingkan aturan yang lebih lama.',
+            ],
+            [
+              '6–7',
+              '6. Perda Provinsi (DPRD Prov + Gubernur)\n7. Perda Kab/Kota (DPRD Kab/Kota + Bupati/Wali Kota)',
+              'Syarat Berlaku:\nTidak boleh bertentangan dengan peraturan di atasnya dan kepentingan umum.',
+            ],
           ],
         },
         {
-          title: 'Matriks Harmoni Keberagaman, 4 Peradilan MA & ATHG Ipoleksosbudhankam',
-          headers: ['Konsep / Pilar', 'Pengertian (1 Tarikan Napas)', 'Klasifikasi / Unsur Utama', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Harmoni Keberagaman, Penyelesaian Konflik, 4 Peradilan MA & ATHG NKRI',
+          headers: ['Konsep / Pilar', 'Pengertian, Ciri-ciri & Klasifikasi', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Harmoni Keberagaman', 'Keselarasan hidup tanpa diskriminasi SARA.', 'Tolak etnosentrisme, stereotip, dan ujaran kebencian.', 'Dialog lintas budaya & gotong royong kampung.'],
-            ['Kesadaran vs Kepatuhan', 'Sadar = pahami nilai aturan; Patuh = taat tanpa diawasi.', 'Kesadaran lahir dari hati -> ketaatan berkelanjutan.', 'Berhenti di belakang garis lampu merah saat malam sepi.'],
-            ['4 Lingkungan Peradilan MA', 'Cabang peradilan di bawah Mahkamah Agung RI.', 'Umum, Agama, Militer, dan Tata Usaha Negara (PTUN).', 'Sengketa SK pejabat publik diselesaikan di PTUN.'],
-            ['ATHG Ipoleksosbudhankam', 'Ancaman, Tantangan, Hambatan, Gangguan keutuhan NKRI.', 'Bidang Ideologi, Politik, Ekonomi, Sosbud, Hankam.', 'Menangkal hoaks pemecah belah & jaga produk lokal.'],
+            [
+              'Harmoni Keberagaman &\nResolusi Konflik',
+              'Pengertian:\nKeselarasan hidup di tengah perbedaan suku, agama, ras, dan antargolongan (SARA).\nFaktor Penyebab Konflik:\nEtnosentrisme, stereotip negatif, hoaks, dan kesenjangan.\nUpaya Penyelesaian:\nDialog lintas kelompok, mediasi, arbitrase, dan gotong royong.',
+              'Aplikasi:\nForum Kerukunan Umat Beragama (FKUB) mencegah gesekan antarwarga.',
+            ],
+            [
+              'Kesadaran vs\nKepatuhan Hukum',
+              'Perbedaan:\n1. Kesadaran Hukum: memahami nilai keadilan di balik aturan dari hati nurani\n2. Kepatuhan Hukum: menaati aturan secara nyata meski tidak ada aparat mengawasi',
+              'Aplikasi:\nBerhenti di belakang garis lampu merah saat malam sepi.',
+            ],
+            [
+              '4 Lingkungan\nPeradilan di Bawah MA',
+              'Klasifikasi:\n1. Peradilan Umum (pidana & perdata umum)\n2. Peradilan Agama (perkara keluarga muslim)\n3. Peradilan Militer (tindak pidana prajurit TNI)\n4. Peradilan Tata Usaha Negara / PTUN (sengketa SK pejabat publik)',
+              'Kunci:\nSengketa keputusan pemberhentian pejabat diselesaikan di PTUN.',
+            ],
+            [
+              'Wawasan Nusantara,\nBela Negara & ATHG',
+              'Pengertian:\nCara pandang bangsa tentang kesatuan wilayah Poleksosbudhankam (Pasal 25A).\nATHG:\nAncaman, Tantangan, Hambatan, Gangguan di bidang Ideologi, Politik, Ekonomi, Sosbud, Hankam.',
+              'Aplikasi:\nMenangkal hoaks pemecah belah NKRI, bijak bermedia sosial, dan cinta produk lokal.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Merawat Harmoni & Resolusi Damai',
-          detail: 'Atasi konflik SARA akibat hoaks dan sikap eksklusif lewat dialog lintas kelompok, mediasi, dan gotong royong.',
+          heading: 'Merawat Harmoni & Resolusi Konflik Damai',
+          detail:
+            'Strategi Menjaga Persatuan:\n1. Tolak etnosentrisme, stereotip, dan ujaran kebencian SARA\n2. Selesaikan perbedaan lewat musyawarah, mediasi, dan toleransi aktif',
         },
         {
           heading: 'Kesadaran vs Kepatuhan Hukum',
-          detail: 'Kesadaran hukum tumbuh dari pemahaman akan keadilan; kepatuhan hukum tampak lewat ketaatan sukarela tanpa diawasi aparat.',
+          detail:
+            'Perbedaan:\n1. Kesadaran Hukum: pemahaman internal tentang pentingnya keadilan hukum\n2. Kepatuhan Hukum: perilaku menaati aturan secara konsisten tanpa diawasi polisi',
         },
         {
-          heading: 'Urutan 7 Hukum (UU No. 12/2011)',
-          detail: 'Dari tertinggi: UUD 1945 -> Tap MPR -> UU/Perppu -> PP -> Perpres -> Perda Provinsi -> Perda Kab/Kota.',
+          heading: 'Urutan 7 Hukum (UU No. 12/2011 jo. 13/2022)',
+          detail:
+            'Hierarki Tertinggi ke Terendah:\n1. UUD NRI 1945\n2. Ketetapan MPR\n3. UU / Perppu\n4. PP (Peraturan Pemerintah)\n5. Perpres (Peraturan Presiden)\n6. Perda Provinsi\n7. Perda Kabupaten/Kota',
         },
         {
-          heading: 'Tiga Asas Penentuan Hukum',
-          detail: 'Lex Superior (tinggi kalahkan rendah), Lex Specialis (khusus kalahkan umum), dan Lex Posterior (baru kalahkan lama).',
+          heading: 'Tiga Asas Konflik Peraturan Hukum',
+          detail:
+            'Aturan Penentuan:\n1. Lex Superior: hukum tinggi mengalahkan hukum rendah\n2. Lex Specialis: hukum khusus mengalahkan hukum umum\n3. Lex Posterior: hukum terbaru mengalahkan hukum lama',
         },
         {
-          heading: '4 Peradilan MA & Waspada ATHG',
-          detail: 'MA membawahi Peradilan Umum, Agama, Militer, dan PTUN; warga wajib tangkal ATHG Ipoleksosbudhankam.',
+          heading: '4 Peradilan MA, Wawasan Nusantara & ATHG',
+          detail:
+            'Ringkasan Inti:\n1. 4 Peradilan MA: Umum, Agama, Militer, PTUN\n2. Wawasan Nusantara memandang NKRI sebagai satu kesatuan Ipoleksosbudhankam yang wajib dijaga dari ATHG',
         },
       ],
       companionNotes: [
@@ -249,10 +349,10 @@ export const pancasilaSubject: Subject = {
     },
   ],
   quickReviewPoints: [
-    'Pancasila = Meja Statis (pemersatu) & Leitstar Dinamis (bintang penuntun); nilai = Dasar, Instrumental, Praksis.',
+    'Pancasila = Meja Statis (pemersatu) & Leitstar Dinamis (bintang penuntun); 3 Tingkatan Nilai = Dasar, Instrumental, Praksis.',
     'Tiga dimensi ideologi terbuka menurut Alfian: Realitas, Idealisme, dan Fleksibilitas.',
     'Periodisasi UUD: UUD 1945 I -> Konstitusi RIS (1949) -> UUDS (1950) -> UUD 1945 II -> 4x Amandemen (1999–2002).',
-    'Pasal 1(2)-(3) = Kedaulatan rakyat & Negara hukum; Pasal 22E = Pemilu LUBER JURDIL; Pasal 28E(3) = Berpendapat.',
+    'Pasal 1(2)-(3) = Kedaulatan rakyat & Negara hukum; Pasal 22E = Pemilu LUBER JURDIL; Pasal 27–34 = Hak & Kewajiban Warga.',
     'Hierarki hukum UU 12/2011: UUD 1945 -> Tap MPR -> UU/Perppu -> PP -> Perpres -> Perda Prov -> Perda Kab/Kota.',
     '4 peradilan di bawah MA: Umum, Agama, Militer, dan PTUN; MK khusus menguji UU terhadap UUD 1945.',
   ],
@@ -265,7 +365,7 @@ export const pancasilaSubject: Subject = {
   sasTips: [
     'Jangan tertukar antara "Tingkatan Nilai" (Dasar, Instrumental, Praksis) dengan "Dimensi Alfian" (Realitas, Idealisme, Fleksibilitas).',
     'Hafalkan tanggal periode UUD dan 4 tahun Amandemen UUD 1945 (1999, 2000, 2001, 2002).',
-    'Dalam soal kasus demokrasi, pilih penyelesaian konstitusional: musyawarah, pemilu, PTUN, atau uji materi ke MK.',
+    'Dalam soal kasus demokrasi & konflik SARA, pilih penyelesaian konstitusional: musyawarah, mediasi, pemilu, PTUN, atau uji materi ke MK.',
     'Cermati kata kunci pasal: Pasal 1 (kedaulatan/hukum), 22E (pemilu), 27–34 (hak-kewajiban), 28E (berpendapat).',
   ],
   officialSources: [
@@ -278,7 +378,7 @@ export const pancasilaSubject: Subject = {
     {
       title: 'JDIH Sekretariat Negara & Naskah Resmi UUD NRI Tahun 1945',
       publisher: 'Kementerian Sekretariat Negara RI',
-      description: 'Referensi pasal UUD NRI 1945 dan UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan.',
+      description: 'Referensi pasal UUD NRI 1945 dan UU No. 12 Tahun 2011 jo. UU No. 13 Tahun 2022.',
       url: 'https://jdih.setneg.go.id',
     },
     {
@@ -288,10 +388,10 @@ export const pancasilaSubject: Subject = {
       url: 'https://www.kompas.com/skola',
     },
     {
-      title: 'JDIH Kabupaten Sidoarjo — Produk Hukum & Perda Daerah',
-      publisher: 'Pemerintah Kabupaten Sidoarjo',
-      description: 'Contoh nyata penerapan Nilai Instrumental Pancasila melalui Perda Kabupaten Sidoarjo.',
-      url: 'https://jdih.sidoarjokab.go.id',
+      title: 'Zenius & Ruangguru — Bank Materi CP/ATP Pendidikan Pancasila XI',
+      publisher: 'Zenius Education & Ruangguru Indonesia',
+      description: 'Rangkuman terstruktur periodisasi UUD, hierarki peraturan hukum, serta penyelesaian konflik SARA.',
+      url: 'https://www.zenius.net',
     },
   ],
   questions: [

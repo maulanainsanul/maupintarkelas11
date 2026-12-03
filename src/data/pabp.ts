@@ -11,71 +11,109 @@ export const pabpSubject: Subject = {
   accentHex: '#2f7a24',
   bookRef: 'Abd. Rahman & Hery Nugroho — PAI & Budi Pekerti SMA/SMK Kelas XI (Kemendikdasmen & Kemenag RI · TA 2026–2027)',
   description:
-    'Membahas berpikir kritis dan semangat IPTEK (Q.S. Ali Imran: 190-191 & Ar-Rahman: 33), akhlak mulia (menepati janji, syukur, menjaga lisan, menjauhi kenakalan remaja), dakwah-tablig, serta peradaban Islam masa modern.',
+    'Membahas berpikir kritis, IPTEK, & musyawarah (Q.S. Ali Imran: 190–191, 159 & Ar-Rahman: 33), akidah (kitab Allah, cinta Allah, khauf, raja’, tawakal), akhlak mulia, fikih muamalah, dakwah-tablig, serta peradaban Islam modern.',
   chapters: [
     {
       id: 'pabp-bab-1',
       number: 1,
-      title: 'Berpikir Kritis & Semangat Mencintai IPTEK',
+      title: 'Berpikir Kritis, Semangat IPTEK & Demokrasi Musyawarah',
       illustrationId: 'pai-tajwid-iptek',
       summary:
-        'Islam memadukan dzikir dan pikir (Ulul Albab) untuk menguasai IPTEK (Sulthan) sambil menjaga etika tabayyun dan etos kebaikan.',
+        'Islam memadukan dzikir dan pikir (Ulul Albab), penguasaan IPTEK (Sulthan), etos kerja, serta sikap lemah lembut dan bermusyawarah.',
       readingPassage: {
-        title: 'Dalil Inti: Q.S. Ali Imran: 190–191 & Q.S. Ar-Rahman: 33',
+        title: 'Dalil Inti: Q.S. Ali Imran: 190–191, Q.S. Ar-Rahman: 33 & Ali Imran: 159',
         source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Qur’an Kemenag RI (TA 2026–2027)',
         excerpt:
-          '"Sesungguhnya dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda bagi Ulul Albab, yaitu orang yang mengingat Allah sambil berdiri, duduk, atau berbaring, dan memikirkan penciptaan langit dan bumi..." (Q.S. Ali Imran: 190–191).\n"Wahai golongan jin dan manusia! Jika kamu sanggup menembus penjuru langit dan bumi, tembuslah; kamu tidak mampu menembusnya kecuali dengan kekuatan (sulthan)." (Q.S. Ar-Rahman: 33).',
+          '"Sesungguhnya dalam penciptaan langit dan bumi serta pergantian malam dan siang terdapat tanda-tanda bagi Ulul Albab..." (Q.S. Ali Imran: 190–191).\n"Wahai golongan jin dan manusia! Kamu tidak mampu menembusnya kecuali dengan kekuatan (sulthan)." (Q.S. Ar-Rahman: 33).\n"Maka berkat rahmat Allah engkau (Muhammad) berlaku lemah lembut terhadap mereka... dan bermusyawarahlah dengan mereka dalam urusan itu, lalu bertawakallah kepada Allah." (Q.S. Ali Imran: 159).',
       },
       visualTables: [
         {
-          title: 'Matriks Hafalan Inti Bab 1 (Konsep, Dalil & Kunci Ulangan)',
-          headers: ['Konsep / Topik', 'Pengertian (1 Tarikan Napas)', 'Ciri / Unsur Inti', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Hafalan Inti Bab 1 (Pengertian, Ciri-ciri & Kunci Ulangan)',
+          headers: ['Konsep / Dalil', 'Pengertian & Ciri-ciri Terstruktur', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Ulul Albab', 'Orang berakal sehat yang memadukan dzikir dan pikir.', 'Ingat Allah (berdiri/duduk/baring) + teliti alam semesta.', 'Tidak ada ciptaan Allah yang sia-sia (Ali Imran: 190–191).'],
-            ['Sulthan (IPTEK)', 'Kekuatan akal, ilmu pengetahuan, dan teknologi.', 'Wajib dikuasai untuk menembus penjuru langit-bumi.', 'Riset satelit, panel surya, filtrasi air (Ar-Rahman: 33).'],
-            ['Berpikir Kritis & Tabayyun', 'Menimbang fakta sebelum bertindak atau menyebar berita.', 'Cek sumber, uji kebenaran, bukan meragukan wahyu.', 'Verifikasi pesan libur sekolah sebelum diteruskan.'],
-            ['Fastabiqul Khairat', 'Berlomba-lomba berbuat kebaikan di dunia.', 'Kompetitif dalam prestasi dan amal nyata.', 'Q.S. Al-Maidah: 48 — keragaman jadi ajang berlomba baik.'],
-            ['Etos Kerja Islami', 'Bekerja keras, tekun, dan berkarya nyata.', 'Setiap amal dinilai Allah, Rasul, dan mukminin.', 'Q.S. At-Taubah: 105 — disiplin belajar & berkarya.'],
+            [
+              'Ulul Albab\n(Q.S. Ali Imran: 190–191)',
+              'Pengertian:\nOrang berakal sehat yang memadukan dzikir dan pikir.\nCiri-ciri:\n1. Mengingat Allah saat berdiri, duduk, dan berbaring\n2. Meneliti langit-bumi dan sadar tidak ada ciptaan sia-sia',
+              'Aplikasi:\nRiset ekologi sungai sekaligus bertasbih atas kebesaran Allah.',
+            ],
+            [
+              'Sulthan / IPTEK\n(Q.S. Ar-Rahman: 33)',
+              'Pengertian:\nKekuatan ilmu pengetahuan dan teknologi anugerah Allah.\nSyarat Menguasainya:\n1. Niat mencari rida Allah\n2. Tekun meneliti sunnatullah\n3. Bermanfaat bagi manusia dan alam',
+              'Aplikasi:\nRiset satelit, panel surya, dan alat filtrasi air tambak.',
+            ],
+            [
+              'Musyawarah & Lemah Lembut\n(Q.S. Ali Imran: 159)',
+              'Pengertian:\nPengambilan keputusan bersama secara demokratis dan santun.\nCiri-ciri:\n1. Bersikap lemah lembut (tidak keras hati)\n2. Saling memaafkan dan memohonkan ampun\n3. Membulatkan tekad lalu bertawakal',
+              'Aplikasi:\nRapat OSIS menghargai pendapat berbeda tanpa memaksakan kehendak.',
+            ],
+            [
+              'Tabayyun & Fastabiqul Khairat',
+              'Perbedaan:\n1. Tabayyun: memeriksa kebenaran berita sebelum menyebarkannya\n2. Fastabiqul Khairat (Al-Maidah: 48): berlomba dalam kebaikan\n3. Etos Kerja (At-Taubah: 105): bekerja tekun dan bertanggung jawab',
+              'Aplikasi:\nCek sumber resmi sebelum meneruskan info libur sekolah.',
+            ],
           ],
         },
         {
-          title: 'Tabel Kaidah Tajwid Wajib Hafal (Ali Imran: 190–191 & Ar-Rahman: 33)',
-          headers: ['Hukum Bacaan', 'Huruf / Syarat', 'Cara Baca / Panjang', 'Contoh Lafal Ayat'],
+          title: 'Tabel Kaidah Tajwid Wajib Hafal (Ali Imran: 190–191, 159 & Ar-Rahman: 33)',
+          headers: ['Hukum Bacaan', 'Huruf / Syarat & Cara Baca', 'Contoh Lafal Ayat'],
           rows: [
-            ['Ghunnah Musyaddadah', 'Nun (نّ) atau Mim (مّ) bertasydid', 'Dengung ditahan 2 harakat', 'Inna fii khalqi (إِنَّ)'],
-            ['Idzhar Halqi', 'Nun sukun/tanwin + أ هـ ع ح غ خ', 'Dibaca jelas tanpa dengung', 'Min aqthaari (مِنْ أَقْطَارِ)'],
-            ['Ikhfa Haqiqi', 'Nun sukun/tanwin + 15 huruf ikhfa (misal ت)', 'Samar berdengung 2 harakat', 'An tanfudzuu (أَنْ تَنْفُذُوا)'],
-            ['Ikhfa Syafawi & Idgham Mimi', 'Mim sukun + ب (Ikhfa); Mim sukun + م (Idgham)', 'Samar / melebur berdengung di bibir', 'Wa man ya’tashim billaah / Lahum maa'],
-            ['Idzhar Syafawi', 'Mim sukun + huruf selain ب dan م', 'Dibaca jelas, bibir rapat singkat', 'Istatha’tum an (اِسْتَطَعْتُمْ أَنْ)'],
-            ['Mad Wajib vs Mad Jaiz', 'Mad Thabi’i + hamzah 1 kata (Wajib) / beda kata (Jaiz)', 'Panjang 4–5 harakat', 'As-samaa’ (Wajib) / Yaa ayyuha (Jaiz)'],
-            ['Qalqalah Sughra & Kubra', 'Huruf ب ج د ط ق sukun tengah (Sughra) / akhir waqaf (Kubra)', 'Pantulan ringan vs pantulan kuat', 'Aqthaar (Sughra) / Ulil-Albaab (Kubra)'],
+            [
+              'Ghunnah Musyaddadah',
+              'Huruf:\nNun bertasydid (نّ) atau Mim bertasydid (مّ)\nCara Baca:\nDengung ditahan jelas 2 harakat',
+              'Inna fii khalqi (إِنَّ)',
+            ],
+            [
+              'Idzhar Halqi vs Ikhfa Haqiqi',
+              'Perbedaan:\n1. Idzhar Halqi: Nun sukun/tanwin + أ هـ ع ح غ خ (baca jelas tanpa dengung)\n2. Ikhfa Haqiqi: Nun sukun/tanwin + 15 huruf ikhfa (baca samar berdengung 2 harakat)',
+              'Idzhar: Min aqthaari\nIkhfa: An tanfudzuu',
+            ],
+            [
+              'Hukum Mim Sukun (3 Jenis)',
+              'Perbedaan:\n1. Ikhfa Syafawi: Mim sukun + ب (samar berdengung)\n2. Idgham Mimi: Mim sukun + م (melebur berdengung)\n3. Idzhar Syafawi: Mim sukun + huruf selain ب dan م (jelas tanpa dengung)',
+              'Ikhfa Syafawi: Ya’tashim billaah\nIdzhar Syafawi: Istatha’tum an',
+            ],
+            [
+              'Mad Wajib vs Mad Jaiz',
+              'Perbedaan:\n1. Mad Wajib Muttashil: Mad Thabi’i + hamzah dalam 1 kata (4–5 harakat)\n2. Mad Jaiz Munfashil: Mad Thabi’i + hamzah di kata berbeda (2–5 harakat)',
+              'Wajib: As-samaa’\nJaiz: Yaa ayyuha',
+            ],
+            [
+              'Qalqalah Sughra vs Kubra',
+              'Huruf:\nب ج د ط ق (Baju Di Toko)\nPerbedaan:\n1. Sughra: sukun asli di tengah kata (pantulan ringan)\n2. Kubra: waqaf di akhir ayat/kalimat (pantulan kuat)',
+              'Sughra: Aqthaar\nKubra: Ulil-Albaab',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Dzikir & Pikir (Ulul Albab)',
-          detail: 'Dzikir tanpa pikir melemahkan daya saing; pikir tanpa iman merusak moral dan alam (Ali Imran: 190–191).',
+          detail:
+            'Pengertian:\nOrang berakal sehat yang menyeimbangkan dzikir dan pikir (Q.S. Ali Imran: 190–191).\nCiri-ciri:\n1. Selalu ingat Allah saat berdiri, duduk, maupun berbaring\n2. Meneliti alam semesta hingga sadar tiada ciptaan Allah yang sia-sia',
         },
         {
-          heading: 'Syarat Penguasaan IPTEK',
-          detail: 'Sulthan pada Q.S. Ar-Rahman: 33 bermakna kekuatan ilmu pengetahuan dan teknologi yang dianugerahkan Allah SWT.',
+          heading: 'Penguasaan IPTEK (Sulthan)',
+          detail:
+            'Pengertian:\nSulthan pada Q.S. Ar-Rahman: 33 bermakna kekuatan ilmu pengetahuan dan teknologi.\nSyarat:\n1. Menguasai sains modern berlandaskan iman\n2. Menggunakannya untuk kemaslahatan manusia, bukan perusakan',
         },
         {
-          heading: 'Tabayyun & Etika Ilmiah Digital',
-          detail: 'Pelajar Muslim wajib menyaring informasi (anti-hoaks), meneliti sunnatullah, dan memakai teknologi untuk kemaslahatan.',
+          heading: 'Musyawarah & Sikap Demokratis (Ali Imran: 159)',
+          detail:
+            'Prinsip Musyawarah Islami:\n1. Lemah lembut dan tidak bersikap kasar\n2. Saling memaafkan saat terjadi perbedaan pendapat\n3. Bulat tekad melaksanakan hasil keputusan lalu bertawakal kepada Allah',
         },
         {
-          heading: 'Kunci Tajwid Cepat',
-          detail: 'Nun/Mim tasydid = Ghunnah; Mim sukun + Ba = Ikhfa Syafawi; Mad Thabi’i = 2 harakat; Qalqalah = Ba-Jim-Dal-Tha-Qaf.',
+          heading: 'Tabayyun, Fastabiqul Khairat & Etos Kerja',
+          detail:
+            'Perbedaan Fokus:\n1. Tabayyun: verifikasi fakta agar bebas hoaks\n2. Fastabiqul Khairat (Al-Maidah: 48): berlomba berbuat baik di tengah keragaman\n3. Etos Kerja (At-Taubah: 105): berkarya tekun karena amal dinilai Allah dan sesama',
         },
         {
-          heading: 'Fastabiqul Khairat & Etos Kerja',
-          detail: 'Q.S. Al-Maidah: 48 mendorong kompetisi kebaikan, sedangkan Q.S. At-Taubah: 105 menuntut kerja profesional.',
+          heading: 'Rumus Cepat Hukum Tajwid',
+          detail:
+            'Kunci Hafalan:\n1. Nun/Mim tasydid = Ghunnah\n2. Mim sukun + Ba = Ikhfa Syafawi\n3. Mim sukun + selain Ba/Mim = Idzhar Syafawi\n4. Qalqalah = Ba-Jim-Dal-Tha-Qaf (tengah = Sughra, akhir waqaf = Kubra)',
         },
       ],
       companionNotes: [
-        'LKS MGMP PAI Sidoarjo: Hafalkan beda Qalqalah Sughra (tengah kata) dan Kubra (waqaf di akhir ayat 190 "ulil-albaab").',
+        'LKS MGMP PAI Sidoarjo: Kuasai beda Qalqalah Sughra vs Kubra serta nilai musyawarah pada Q.S. Ali Imran: 159.',
         'Konteks Delta Brantas: Pelajar mengembangkan filtrasi air sungai dan biopori anti-banjir sebagai wujud nyata Ulul Albab.',
       ],
       examples: [
@@ -85,21 +123,21 @@ export const pabpSubject: Subject = {
           sasKey: 'Berpikir kritis Islami = cek ke situs/wali kelas sebelum menyebarkan pesan.',
         },
         {
-          title: 'Riset Panel Surya Siswa',
-          caseText: 'Tim KIR merancang pengolah air tenaga surya untuk tambak pesisir.',
-          sasKey: 'Menggabungkan dzikir, pikir (Ulul Albab), dan sulthan (Q.S. Ar-Rahman: 33).',
+          title: 'Riset Panel Surya & Musyawarah Tim',
+          caseText: 'Tim KIR bermusyawarah secara santun merancang pengolah air tenaga surya untuk tambak pesisir.',
+          sasKey: 'Memadukan Ulul Albab (Ali Imran: 190–191), Sulthan (Ar-Rahman: 33), dan musyawarah (Ali Imran: 159).',
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 1',
-      goldenRuleText: 'Ulul Albab = Dzikir + Pikir (Ali Imran: 190–191) | Sulthan = IPTEK (Ar-Rahman: 33) | Qalqalah = Ba-Jim-Dal-Tha-Qaf.',
+      goldenRuleText: 'Ulul Albab = Dzikir + Pikir | Sulthan = IPTEK | Ali Imran 159 = Lemah Lembut + Musyawarah + Tawakal | Qalqalah = Ba-Jim-Dal-Tha-Qaf.',
     },
     {
       id: 'pabp-bab-2',
       number: 2,
-      title: 'Akhlak Mulia & Menjauhi Perbuatan Tercela',
+      title: 'Akidah (Kitab, Cinta Allah, Khauf, Raja’, Tawakal) & Akhlak Mulia',
       illustrationId: 'pai-akhlak-remaja',
       summary:
-        'Karakter pelajar bertumpu pada amanah janji, syukur tiga dimensi, menjaga lisan (anti-ghibah/tajassus), iman kitab Allah, dan menolak tawuran serta khamr/narkoba.',
+        'Pelajar beriman kepada kitab-kitab Allah, menumbuhkan Mahabbah-Khauf-Raja’-Tawakal, menepati janji, bersyukur, menjaga lisan, serta menolak tawuran dan khamr/narkoba.',
       readingPassage: {
         title: 'Dalil Akhlak: Q.S. Al-Isra: 34, Ibrahim: 7 & Al-Maidah: 90',
         source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Kemenag RI',
@@ -108,48 +146,83 @@ export const pabpSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Pilar Akhlak Mulia & Pencegahan Perbuatan Tercela',
-          headers: ['Nilai / Larangan', 'Pengertian (1 Tarikan Napas)', 'Dalil & Unsur Kunci', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Akhlak Mulia, Cabang Iman Hati & Pencegahan Kenakalan Remaja',
+          headers: ['Nilai / Pilar', 'Pengertian, Ciri-ciri & Unsur Kunci', 'Dalil & Contoh Nyata'],
           rows: [
-            ['Menepati Janji (Al-Wafa)', 'Komitmen menunaikan ucapan dan kesepakatan.', 'Q.S. Al-Isra: 34 (janji kepada Allah, sesama, diri).', 'Hadir tepat waktu, kembalikan barang pinjaman.'],
-            ['Mensyukuri Nikmat', 'Mengakui dan memanfaatkan karunia Allah untuk taat.', 'Q.S. Ibrahim: 7 — Hati + Lisan (Alhamdulillah) + Amal.', 'Berbagi ilmu/harta agar nikmat ditambah Allah.'],
-            ['Menjaga Lisan & Tutup Aib', 'Berkata baik atau diam serta menjaga kehormatan sesama.', 'Larangan ghibah, fitnah, tajassus (Al-Hujurat: 12).', 'Tegur teman via pesan pribadi, bukan sebar tangkapan layar.'],
-            ['Anti-Tawuran Pelajar', 'Menahan amarah dan menolak kekerasan antarsekolah.', 'Kadhzmul ghaizh & ishlah (perdamaian).', 'Selesaikan konflik lewat dialog dan pembinaan sekolah.'],
-            ['Anti-Khamr & Narkoba', 'Menolak zat memabukkan dan merusak kesadaran.', 'Q.S. Al-Maidah: 90 (rijs) — Hifzhul Aql & Nafs.', 'Narkoba diqiyaskan haram karena merusak akal.'],
+            [
+              'Mencintai Allah, Khauf, Raja’ & Tawakal',
+              'Pengertian:\nEmpat sikap batin penyeimbang keimanan.\nPerbedaan:\n1. Mahabbah (Cinta Allah): menaati perintah-Nya di atas segalanya\n2. Khauf: rasa takut atas siksa Allah sehingga menjauhi maksiat\n3. Raja’: berharap penuh atas rahmat dan ampunan Allah\n4. Tawakal: berserah diri kepada Allah setelah ikhtiar maksimal',
+              'Kunci:\nKhauf mencegah sombong, Raja’ mencegah putus asa.',
+            ],
+            [
+              'Menepati Janji & Mensyukuri Nikmat',
+              'Perbedaan:\n1. Menepati Janji (Al-Wafa): memenuhi komitmen kepada Allah, sesama, dan diri sendiri\n2. Tiga Dimensi Syukur: hati (mengakui nikmat), lisan (mengucap Alhamdulillah), dan amal (berbagi & taat)',
+              'Dalil:\nQ.S. Al-Isra: 34 (janji ditanya) & Q.S. Ibrahim: 7 (syukur ditambah nikmat).',
+            ],
+            [
+              'Menjaga Lisan & Tutup Aib',
+              'Pengertian:\nBerkata baik atau diam serta melindungi kehormatan sesama.\nLarangan Terkait:\n1. Ghibah: menggunjing keburukan orang\n2. Tajassus: mengintai/mencari-cari aib orang\n3. Fitnah: menuduh tanpa bukti benar',
+              'Dalil:\nQ.S. Al-Hujurat: 12.\nContoh:\nTegur teman via pesan pribadi, bukan sebar tangkapan layar.',
+            ],
+            [
+              'Anti-Tawuran, Khamr & Narkoba',
+              'Ciri Penolakan:\n1. Menahan amarah (kadhmul ghaizh) & menempuh ishlah/dialog\n2. Menolak khamr & narkoba lewat qiyas illat: sama-sama merusak akal (hifzhul aql) dan jiwa (hifzhun nafs)',
+              'Dalil:\nQ.S. Al-Maidah: 90 (rijs / perbuatan keji).',
+            ],
           ],
         },
         {
-          title: 'Tabel Akidah Iman kepada Kitab-Kitab Allah & Perbuatan Hati Tercela',
-          headers: ['Objek / Istilah', 'Nabi Penerima / Pengertian', 'Bahasa / Hukum Dasar', 'Fungsi / Penjelasan Singkat'],
+          title: 'Tabel Akidah Iman kepada 4 Kitab Allah & Perbandingannya dengan Suhuf',
+          headers: ['Kitab / Suhuf', 'Nabi Penerima & Bahasa', 'Isi Pokok & Kedudukan'],
           rows: [
-            ['Kitab Taurat', 'Nabi Musa AS (Bani Israil)', 'Bahasa Ibrani (Abad 12 SM)', 'Berisi 10 perintah Tuhan & syariat Bani Israil'],
-            ['Kitab Zabur', 'Nabi Daud AS (Bani Israil)', 'Bahasa Qibti', 'Berisi zikir, doa, nasihat, dan pujian kepada Allah'],
-            ['Kitab Injil', 'Nabi Isa AS (Bani Israil)', 'Bahasa Suryani', 'Menyempurnakan syariat sebelumnya & kabar Nabi akhir'],
-            ['Kitab Al-Qur’an', 'Nabi Muhammad SAW (Seluruh Umat)', 'Bahasa Arab (Mutawatir)', 'Muhaimin (penjaga, pembenar, penyempurna kitab terdahulu)'],
-            ['Tajassus & Ghibah', 'Mengintai aib & menggunjing keburukan orang', 'Haram (Q.S. Al-Hujurat: 12)', 'Diumpamakan memakan daging saudara yang sudah mati'],
+            [
+              'Kitab Taurat',
+              'Nabi Musa AS (Bani Israil)\nBahasa: Ibrani (Abad 12 SM)',
+              'Isi:\nSepuluh Perintah Tuhan (The Ten Commandments) dan syariat Bani Israil.',
+            ],
+            [
+              'Kitab Zabur',
+              'Nabi Daud AS (Bani Israil)\nBahasa: Qibti',
+              'Isi:\nKumpulan zikir, doa, nasihat kebijaksanaan, dan pujian kepada Allah.',
+            ],
+            [
+              'Kitab Injil',
+              'Nabi Isa AS (Bani Israil)\nBahasa: Suryani',
+              'Isi:\nAjakan tauhid, penyucian jiwa, dan kabar gembira datangnya nabi akhir zaman.',
+            ],
+            [
+              'Kitab Al-Qur’an & Suhuf',
+              'Nabi Muhammad SAW (Seluruh Umat)\nBahasa: Arab',
+              'Kedudukan:\nMuhaimin (penjaga, pembenar, dan penyempurna kitab terdahulu).\nPerbedaan dengan Suhuf:\nSuhuf berupa lembaran wahyu singkat (Ibrahim AS & Musa AS); Kitab dibukukan utuh.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Tanggung Jawab Janji (Q.S. Al-Isra: 34)',
-          detail: 'Setiap janji—kepada Allah, sesama, maupun diri sendiri—pasti dimintai pertanggungjawaban di akhirat.',
+          heading: 'Mahabbah, Khauf, Raja’ & Tawakal',
+          detail:
+            'Keseimbangan Sikap Batin:\n1. Mahabbah: mencintai Allah melebihi makhluk\n2. Khauf: takut berbuat dosa\n3. Raja’: optimis akan rahmat Allah\n4. Tawakal: ikhtiar sungguh-sungguh lalu berserah pada ketetapan-Nya',
         },
         {
-          heading: 'Tiga Dimensi Syukur (Q.S. Ibrahim: 7)',
-          detail: 'Syukur hati (meyakini nikmat dari Allah), syukur lisan (mengucap Alhamdulillah), dan syukur perbuatan (taat dan berbagi).',
+          heading: 'Tanggung Jawab Janji & 3 Dimensi Syukur',
+          detail:
+            'Kunci Amal:\n1. Janji kepada Allah, sesama, dan diri sendiri wajib ditunaikan (Q.S. Al-Isra: 34)\n2. Syukur (Ibrahim: 7) wajib mencakup hati (yakin), lisan (Alhamdulillah), dan perbuatan (berbagi & taat)',
         },
         {
           heading: 'Menjaga Lisan & Anti-Tajassus',
-          detail: 'Jangan mencari-cari kesalahan (tajassus) atau menyebar aib (ghibah/cyberbullying); tutup aib teman agar Allah tutup aib kita.',
+          detail:
+            'Etika Pergaulan & Digital:\n1. Hindari ghibah (membuka keburukan) dan tajassus (mengintai aib)\n2. Menutup aib saudara berbuah perlindungan Allah di dunia dan akhirat',
         },
         {
           heading: 'Pengharaman Khamr & Qiyas Narkoba',
-          detail: 'Khamr disebut rijs (keji) dalam Q.S. Al-Maidah: 90; narkoba haram karena sama-sama merusak akal (hifzhul aql).',
+          detail:
+            'Dasar Hukum:\n1. Khamr disebut rijs (keji) dalam Q.S. Al-Maidah: 90\n2. Narkoba haram secara qiyas karena illat-nya sama-sama memabukkan dan merusak akal (hifzhul aql)',
         },
         {
-          heading: 'Iman Kitab & Suhuf',
-          detail: 'Wajib percaya 4 kitab (Taurat, Zabur, Injil, Al-Qur’an) serta suhuf Ibrahim AS dan Musa AS; Al-Qur’an berfungsi sebagai Muhaimin.',
+          heading: 'Iman Kitab & Suhuf Allah',
+          detail:
+            'Perbedaan:\n1. Empat Kitab: Taurat (Musa/Ibrani), Zabur (Daud/Qibti), Injil (Isa/Suryani), Al-Qur’an (Muhammad/Arab)\n2. Al-Qur’an berfungsi sebagai Muhaimin (penyempurna kitab sebelumnya)',
         },
       ],
       companionNotes: [
@@ -158,81 +231,121 @@ export const pabpSubject: Subject = {
       ],
       examples: [
         {
-          title: 'Menjaga Aib Teman di Media Sosial',
-          caseText: 'Menegur kekeliruan teman lewat pesan pribadi daripada menyebarkannya di grup publik.',
-          sasKey: 'Wujud nyata menjaga lisan, menghindari ghibah, dan menutupi aib saudara.',
+          title: 'Keseimbangan Khauf, Raja’, dan Tawakal Saat Ujian',
+          caseText: 'Siswa belajar keras sebelum SAS, berdoa agar lulus, dan tidak menyontek meski pengawas lengah.',
+          sasKey: 'Belajar = ikhtiar; jujur karena diawasi Allah = khauf; berharap nilai terbaik = raja’ + tawakal.',
         },
         {
-          title: 'Menolak Miras & Zat Adiktif',
-          caseText: 'Menolak tawaran minuman keras teman sebaya meski disebut kurang setia kawan.',
-          sasKey: 'Pelaksanaan Maqashid Syariah menjaga akal (hifzhul aql) sesuai Q.S. Al-Maidah: 90.',
+          title: 'Menjaga Aib & Menolak Zat Adiktif',
+          caseText: 'Menegur teman secara pribadi atas kekeliruannya dan menolak ajakan pesta minuman keras.',
+          sasKey: 'Menjalankan akhlak menutup aib dan Maqashid Syariah menjaga akal (hifzhul aql).',
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 2',
-      goldenRuleText: 'Syukur = Hati + Lisan + Perbuatan | Khamr & Narkoba = Haram (Hifzhul Aql) | Al-Qur’an = Muhaimin atas kitab terdahulu.',
+      goldenRuleText: 'Khauf (takut maksiat) + Raja’ (harap rahmat) + Tawakal | Syukur = Hati + Lisan + Amal | Al-Qur’an = Muhaimin.',
     },
     {
       id: 'pabp-bab-3',
       number: 3,
-      title: 'Dakwah, Khutbah, Tablig & Peradaban Islam Modern',
+      title: 'Dakwah, Fikih Jenazah, Muamalah Syariah & Peradaban Islam Modern',
       illustrationId: 'pai-dakwah-modern',
       summary:
-        'Khutbah terikat rukun ibadah, tablig menyampaikan pesan, dakwah mengajak lewat lisan-tulisan-aksi, diperkuat kiprah ulama mendunia dan pembaru modern serta fikih jenazah.',
+        'Memahami beda khutbah-tablig-dakwah, tata cara jenazah, fikih ekonomi syariah (jual beli, riba, syirkah), serta peran ulama Nusantara dan pembaru modern.',
       readingPassage: {
         title: 'Dalil Dakwah & Kebangkitan Ulama Nusantara',
         source: 'Buku Paket PAI & BP Kelas XI Kemendikdasmen & Kemenag RI (Q.S. An-Nahl: 125)',
         excerpt:
-          '"Serulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik." (Q.S. An-Nahl: 125).\nSebelum era pembaruan modern, ulama Nusantara seperti Syekh Nawawi al-Bantani dan Syekh Muhammad Arsyad al-Banjari telah menorehkan karya ilmiah mendunia, dilanjutkan K.H. Ahmad Dahlan dan K.H. Hasyim Asy’ari.',
+          '"Serulah (manusia) kepada jalan Tuhanmu dengan hikmah dan pengajaran yang baik, dan berdebatlah dengan mereka dengan cara yang baik." (Q.S. An-Nahl: 125).\nUlama Nusantara seperti Syekh Nawawi al-Bantani dan Syekh Muhammad Arsyad al-Banjari telah menorehkan karya ilmiah mendunia, dilanjutkan K.H. Ahmad Dahlan dan K.H. Hasyim Asy’ari.',
       },
       visualTables: [
         {
-          title: 'Matriks Khutbah, Tablig, Dakwah & Penyelenggaraan Jenazah',
-          headers: ['Konsep / Ibadah', 'Pengertian (1 Tarikan Napas)', 'Syarat / Rukun / Metode', 'Contoh / Kunci Ulangan'],
+          title: 'Matriks Khutbah, Tablig, Dakwah, Fikih Jenazah & Muamalah Syariah',
+          headers: ['Topik Fikih', 'Pengertian & Perbedaan Kunci', 'Rukun / Syarat / Ketentuan'],
           rows: [
-            ['Khutbah', 'Ceramah ritual ibadah bersyarat dan berukun.', 'Rukun: Hamdalah, Shalawat, Wasiat Takwa, Ayat Qur’an, Doa.', 'Khutbah Jumat (2 khutbah + duduk di antara keduanya).'],
-            ['Tablig', 'Menyampaikan ajaran Islam kepada khalayak luas.', 'Tidak terikat rukun shalat Jumat; bahasa komunikatif.', 'Pengajian akbar, siaran radio/podcast kajian.'],
-            ['Dakwah (An-Nahl: 125)', 'Mengajak ke jalan Allah secara menyeluruh.', 'Bil-Hikmah, Mau’idzah Hasanah, Mujadalah santun.', 'Bil-hal (bakti sosial), bil-qalam (literasi digital).'],
-            ['Fardhu Kifayah Jenazah', '4 kewajiban umat atas muslim yang wafat.', 'Memandikan, mengkafani (L=3, P=5 lapis), menshalatkan, menguburkan.', 'Shalat jenazah 4 takbir tanpa rukuk & sujud.'],
+            [
+              'Khutbah vs Tablig vs Dakwah',
+              'Perbedaan:\n1. Khutbah: ceramah ibadah bersyarat-berukun resmi\n2. Tablig: menyampaikan ajaran Islam terbuka tanpa rukun khutbah\n3. Dakwah: mengajak ke jalan Allah lewat lisan, tulisan (bil-qalam), dan aksi (bil-hal)',
+              '5 Rukun Khutbah:\n1. Hamdalah\n2. Shalawat Nabi\n3. Wasiat Takwa\n4. Baca ayat Al-Qur’an\n5. Doa untuk mukminin\n3 Metode Dakwah (An-Nahl: 125):\nBil-Hikmah, Mau’idzah Hasanah, Mujadalah.',
+            ],
+            [
+              'Penyelenggaraan Jenazah\n(Fardhu Kifayah)',
+              'Pengertian:\nKewajiban kolektif muslim atas jenazah sesama muslim.',
+              '4 Tahap Wajib:\n1. Memandikan\n2. Mengkafani (laki-laki 3 lapis, perempuan 5 lapis)\n3. Menshalatkan (4 takbir tanpa rukuk & sujud)\n4. Menguburkan',
+            ],
+            [
+              'Fikih Muamalah &\nEkonomi Syariah',
+              'Pengertian:\nTransaksi ekonomi halal bebas gharar (ketidakjelasan), maysir (judi), dan riba.\nPerbedaan:\n1. Jual Beli (Al-Ba’i): tukar barang halal suka sama suka\n2. Riba: tambahan bunga/kelebihan tidak sah dalam utang/tukar sejenis\n3. Syirkah / Koperasi Syariah: kerja sama modal/keahlian bagi hasil adil (mudharabah/musyarakah)',
+              'Syarat Sah Jual Beli:\nPenjual-pembeli berakal, barang halal & suci, milik sendiri, ijab-qabul jelas tanpa paksaan.',
+            ],
           ],
         },
         {
           title: 'Tabel Ulama Nusantara Mendunia & Tokoh Pembaru Islam Modern (1800 M–Kini)',
-          headers: ['Kategori & Tokoh', 'Wilayah / Gerakan', 'Karya / Gagasan Utama', 'Kunci Hafalan SAS'],
+          headers: ['Tokoh & Wilayah', 'Karya / Gerakan Utama', 'Peran Sejarah (Kunci SAS)'],
           rows: [
-            ['Hamzah Fansuri & Abdus Samad al-Falimbani', 'Aceh & Palembang (Abad 16–18)', 'Sastra tasawuf Melayu & Hidayatus Salikin', 'Perintis tradisi tulis keilmuan Islam Nusantara'],
-            ['Syekh Nawawi al-Bantani', 'Banten — Imam Masjidil Haram', 'Tafsir Marah Labid (60+ kitab berbahasa Arab)', 'Julukan Sayyid Ulama al-Hijaz (ulama mendunia)'],
-            ['Syekh M. Arsyad al-Banjari', 'Kalimantan Selatan (Banjar)', 'Kitab Sabilal Muhtadin (fikih Nusantara)', 'Rujukan fikih Syafi’iyah Asia Tenggara'],
-            ['Jamaluddin al-Afghani & M. Abduh', 'Timur Tengah / Mesir', 'Pan-Islamisme & rasionalitas pendidikan Islam', 'Pelopor kebangkitan melawan kolonialisme'],
-            ['Rifa’ah al-Tahtawi & Sayyid Ahmad Khan', 'Mesir & India', 'Penerjemahan sains modern & Aligarh College', 'Integrasi ilmu agama dengan IPTEK modern'],
-            ['K.H. Ahmad Dahlan & K.H. Hasyim Asy’ari', 'Indonesia (Muhammadiyah 1912 & NU 1926)', 'Sekolah modern & Resolusi Jihad / Pesantren', 'Pilar pembaruan pendidikan & kebangsaan RI'],
+            [
+              'Hamzah Fansuri & Abdus Samad al-Falimbani',
+              'Aceh & Palembang (Abad 16–18):\nSastra tasawuf Melayu & Kitab Hidayatus Salikin',
+              'Perintis tradisi tulis keilmuan Islam di Nusantara.',
+            ],
+            [
+              'Syekh Nawawi al-Bantani',
+              'Banten — Imam Masjidil Haram:\nTafsir Marah Labid (60+ kitab berbahasa Arab)',
+              'Bergelar Sayyid Ulama al-Hijaz; rujukan dunia Islam.',
+            ],
+            [
+              'Syekh M. Arsyad al-Banjari',
+              'Kalimantan Selatan:\nKitab Sabilal Muhtadin',
+              'Rujukan fikih bermazhab Syafi’i di Asia Tenggara.',
+            ],
+            [
+              'Jamaluddin al-Afghani & Muhammad Abduh',
+              'Timur Tengah / Mesir:\nPan-Islamisme & pembaruan rasionalitas pendidikan',
+              'Pelopor kebangkitan umat Islam melawan kolonialisme.',
+            ],
+            [
+              'Rifa’ah al-Tahtawi & Sayyid Ahmad Khan',
+              'Mesir & India:\nPenerjemahan sains modern & Aligarh College',
+              'Mendorong penguasaan IPTEK modern tanpa meninggalkan iman.',
+            ],
+            [
+              'K.H. Ahmad Dahlan & K.H. Hasyim Asy’ari',
+              'Indonesia:\nMuhammadiyah (1912) & Nahdlatul Ulama (1926)',
+              'Pembaruan pendidikan modern, pesantren, dan Resolusi Jihad.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Beda Khutbah, Tablig, Dakwah',
-          detail: 'Khutbah terikat syarat-rukun ibadah; Tablig menyampaikan pesan tanpa rukun khutbah; Dakwah mencakup lisan, tulisan (bil-qalam), dan perbuatan (bil-hal).',
-        },
-        {
-          heading: 'Tiga Metode Dakwah (An-Nahl: 125)',
-          detail: 'Bil-Hikmah (bijak sesuai kondisi audiens), Mau’idzah Hasanah (nasihat menyentuh), dan Mujadalah (dialog argumen santun).',
+          heading: 'Beda Khutbah, Tablig & Dakwah',
+          detail:
+            'Perbedaan:\n1. Khutbah: terikat syarat-rukun ibadah resmi (seperti Jumat)\n2. Tablig: menyampaikan pesan Islam tanpa rukun khutbah\n3. Dakwah: ajakan menyeluruh lewat hikmah, nasihat baik (mau’idzah hasanah), dialog santun (mujadalah), tulisan (bil-qalam), dan aksi sosial (bil-hal)',
         },
         {
           heading: 'Lima Rukun Khutbah Jumat',
-          detail: '1) Hamdalah, 2) Shalawat Nabi, 3) Wasiat Takwa, 4) Membaca ayat Al-Qur’an, 5) Mendoakan mukminin pada khutbah kedua.',
+          detail:
+            'Urutan Wajib:\n1. Membaca Hamdalah\n2. Membaca Shalawat Nabi\n3. Berwasiat Takwa\n4. Membaca ayat Al-Qur’an (minimal pada salah satu khutbah)\n5. Mendoakan kaum mukminin pada khutbah kedua',
         },
         {
-          heading: 'Ulama Nusantara Mendunia & Pembaru Modern',
-          detail: 'Karya Syekh Nawawi al-Bantani dan Syekh Arsyad al-Banjari diakui dunia; era 1800-an dilanjutkan Afghani, Abduh, Ahmad Dahlan, dan Hasyim Asy’ari.',
+          heading: 'Fikih Shalat & Kafan Jenazah',
+          detail:
+            'Ketentuan Inti:\n1. Kafan sunnah: laki-laki 3 lapis, perempuan 5 lapis\n2. Shalat jenazah 4 takbir tanpa rukuk/sujud:\n   - Takbir 1: Al-Fatihah\n   - Takbir 2: Shalawat\n   - Takbir 3: Doa jenazah\n   - Takbir 4: Doa penutup + Salam',
         },
         {
-          heading: 'Fikih Shalat Jenazah (4 Takbir)',
-          detail: 'Takbir 1: Al-Fatihah; Takbir 2: Shalawat; Takbir 3: Doa khusus jenazah; Takbir 4: Doa penutup lalu Salam (tanpa rukuk dan sujud).',
+          heading: 'Ekonomi Syariah & Larangan Riba',
+          detail:
+            'Prinsip Muamalah:\n1. Jual beli sah harus jelas barangnya (bebas gharar/maysir)\n2. Riba (bunga berbunga/eksploitasi utang) hukumnya haram\n3. Koperasi syariah & syirkah memakai akad bagi hasil (mudharabah/musyarakah) dan jual beli margin jelas (murabahah)',
+        },
+        {
+          heading: 'Ulama Nusantara & Pembaru Modern',
+          detail:
+            'Tokoh Kunci:\n1. Ulama Nusantara mendunia: Nawawi al-Bantani (Marah Labid), Arsyad al-Banjari (Sabilal Muhtadin)\n2. Pembaru dunia: Afghani, Abduh, Tahtawi, Sayyid Ahmad Khan\n3. Pembaru Indonesia: K.H. Ahmad Dahlan (Muhammadiyah) & K.H. Hasyim Asy’ari (NU)',
         },
       ],
       companionNotes: [
         'Jatim & Sidoarjo: Tradisi pesantren di Sidoarjo–Jombang mewarisi ajaran K.H. Hasyim Asy’ari (Hubbul Wathan minal Iman) dan dakwah bil-hal.',
-        'Hafalkan: Kafan laki-laki sunnah 3 lapis, perempuan 5 lapis; shalat jenazah tidak ada rukuk, sujud, maupun tahiyat.',
+        'Kunci Fikih Muamalah: Bedakan bagi hasil (mudharabah/syirkah) yang adil dengan riba (tambahan sepihak merugikan peminjam).',
       ],
       examples: [
         {
@@ -241,34 +354,34 @@ export const pabpSubject: Subject = {
           sasKey: 'Teladan nyata lewat aksi sosial merupakan bentuk dakwah bil-hal.',
         },
         {
-          title: 'Karya Ulama Indonesia di Hijaz',
-          caseText: 'Syekh Nawawi al-Bantani menulis Tafsir Marah Labid yang diajarkan hingga Timur Tengah.',
-          sasKey: 'Bukti ulama Indonesia berperan penting dalam khazanah peradaban Islam dunia.',
+          title: 'Transaksi Kantin Syariah Bebas Gharar',
+          caseText: 'Siswa menimbang berat dan menyebut harga kerupuk secara transparan sebelum akad jual beli.',
+          sasKey: 'Memenuhi rukun jual beli halal dan menghindari unsur penipuan (gharar).',
         },
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 3',
-      goldenRuleText: 'Khutbah = berukun | Tablig = pesan terbuka | Dakwah = Hikmah + Mau’idzah + Mujadalah | Jenazah = 4 tahap, kafan 3L/5P, shalat 4 takbir.',
+      goldenRuleText: 'Khutbah = 5 Rukun | Dakwah = Hikmah-Mau’idzah-Mujadalah | Jenazah = Kafan 3L/5P, Shalat 4 Takbir | Muamalah = Anti Riba & Gharar.',
     },
   ],
   quickReviewPoints: [
-    'Ulul Albab (Ali Imran: 190–191) = dzikir setiap keadaan + berpikir kritis meneliti alam; Sulthan (Ar-Rahman: 33) = kekuatan IPTEK.',
+    'Ulul Albab (Ali Imran: 190–191) = dzikir + pikir; Ali Imran: 159 = lemah lembut + musyawarah + tawakal; Ar-Rahman: 33 = Sulthan (IPTEK).',
     'Mim sukun: bertemu Ba = Ikhfa Syafawi, bertemu Mim = Idgham Mimi, selain keduanya = Idzhar Syafawi.',
-    'Syukur (Ibrahim: 7) memiliki 3 dimensi: hati, lisan, dan amal nyata; janji wajib ditepati (Al-Isra: 34).',
-    'Khamr & narkoba haram mutlak (Al-Maidah: 90) karena merusak akal (hifzhul aql); hindari ghibah dan tajassus (Al-Hujurat: 12).',
-    'Al-Qur’an berperan sebagai Muhaimin (penjaga & penyempurna) atas Taurat (Musa), Zabur (Daud), dan Injil (Isa).',
-    'Ulama Indonesia mendunia: Syekh Nawawi al-Bantani & Arsyad al-Banjari; pembaru modern: Afghani, Abduh, Ahmad Dahlan, Hasyim Asy’ari.',
+    'Cabang iman hati: Mahabbah (cinta Allah), Khauf (takut dosa), Raja’ (harap rahmat), dan Tawakal (berserah setelah ikhtiar).',
+    'Syukur (Ibrahim: 7) punya 3 dimensi (hati, lisan, amal); janji wajib ditepati (Al-Isra: 34); khamr & narkoba haram (Al-Maidah: 90).',
+    'Khutbah punya 5 rukun; Jenazah fardhu kifayah (kafan L=3, P=5, shalat 4 takbir); Muamalah wajib bebas riba, gharar, dan maysir.',
+    'Ulama Indonesia mendunia: Nawawi al-Bantani & Arsyad al-Banjari; pembaru modern: Afghani, Abduh, Ahmad Dahlan, Hasyim Asy’ari.',
   ],
   coreRules: [
-    { title: 'Ali Imran 190–191 & Ar-Rahman 33', formula: 'Ulul Albab (Dzikir + Pikir) + Sulthan (Ilmu & Teknologi)' },
-    { title: 'Tiga Pilar Syukur', formula: 'Hati (akui) + Lisan (Alhamdulillah) + Amal (taat & berbagi)' },
-    { title: 'Dakwah An-Nahl 125', formula: 'Bil-Hikmah + Mau’idzah Hasanah + Mujadalah Ahsan' },
+    { title: 'Ali Imran 190–191, 159 & Ar-Rahman 33', formula: 'Ulul Albab + Musyawarah Lemah Lembut + Sulthan (IPTEK)' },
+    { title: 'Iman Hati & 3 Pilar Syukur', formula: 'Mahabbah-Khauf-Raja’-Tawakal | Syukur = Hati + Lisan + Amal' },
+    { title: 'Dakwah & Muamalah', formula: 'Hikmah-Mau’idzah-Mujadalah | Ekonomi Syariah = Halal, Bebas Riba/Gharar' },
     { title: 'Shalat Jenazah', formula: '4 Takbir: Fatihah -> Shalawat -> Doa Jenazah -> Doa + Salam' },
   ],
   sasTips: [
     'Soal tajwid: cek huruf tepat setelah nun sukun/tanwin atau mim sukun, lalu tentukan jelas/dengung/samar/pantulan.',
-    'Soal akhlak remaja: pilih jawaban yang mengutamakan tabayyun, menutup aib (bukan ghibah/tajassus), dan menjaga akal.',
-    'Soal khutbah vs tablig: khutbah Jumat punya 5 rukun wajib dan duduk di antara dua khutbah.',
-    'Pasangkan nama ulama dengan karyanya: Nawawi al-Bantani (Marah Labid), Arsyad al-Banjari (Sabilal Muhtadin), Afghani (Pan-Islamisme).',
+    'Soal akhlak remaja: pilih jawaban yang mengutamakan tabayyun, khauf-raja’, menutup aib, dan menjaga akal (anti-narkoba).',
+    'Soal fikih: kuasai 5 rukun khutbah Jumat, urutan 4 takbir shalat jenazah, serta perbedaan riba vs bagi hasil syariah.',
+    'Pasangkan ulama dengan karyanya: Nawawi al-Bantani (Marah Labid), Arsyad al-Banjari (Sabilal Muhtadin), Afghani (Pan-Islamisme).',
   ],
   officialSources: [
     {
@@ -280,20 +393,20 @@ export const pabpSubject: Subject = {
     {
       title: 'Qur’an Kemenag RI - Teks, Terjemah, dan Tafsir Resmi',
       publisher: 'Lajnah Pentashihan Mushaf Al-Qur’an Kemenag RI',
-      description: 'Rujukan verifikasi teks, terjemahan, dan tafsir Q.S. Ali Imran: 190-191, Ar-Rahman: 33, dan Al-Maidah: 48.',
+      description: 'Rujukan verifikasi teks, terjemahan, dan tafsir Q.S. Ali Imran: 190-191, 159, Ar-Rahman: 33, dan Al-Maidah: 48.',
       url: 'https://quran.kemenag.go.id',
-    },
-    {
-      title: 'Ruang GTK — Modul Ajar & Perangkat PAI Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Portal resmi modul ajar guru PAI SMA dan latihan tajwid serta fikih terstandar nasional.',
-      url: 'https://guru.kemendikdasmen.go.id',
     },
     {
       title: 'Ruangguru — Rangkuman Materi & Prediksi Soal SAS PAI Kelas 11',
       publisher: 'Ruangguru Indonesia',
       description: 'Artikel penjelasan mudah dipahami disertai bank prediksi soal SAS PAI Semester 1.',
       url: 'https://www.ruangguru.com',
+    },
+    {
+      title: 'Zenius & Ruang GTK — Modul CP/ATP PAI Fase F Kelas XI',
+      publisher: 'Zenius Education & Kemendikdasmen RI',
+      description: 'Pendalaman konsep tajwid, akidah khauf-raja’-tawakal, muamalah syariah, dan tokoh pembaruan Islam.',
+      url: 'https://www.zenius.net',
     },
   ],
   questions: [

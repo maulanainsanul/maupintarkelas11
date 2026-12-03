@@ -11,15 +11,15 @@ export const geografiSubject: Subject = {
   accentHex: '#466925',
   bookRef: 'Budi Handoyo & Nisa Maulia — Geografi untuk SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Posisi Strategis Indonesia (letak astronomis, geografis, geologis, dan Poros Maritim Dunia), Klasifikasi & Pengelolaan Sumber Daya Alam Berkelanjutan (UU Kehutanan, Pertambangan, Kelautan), serta Keragaman Hayati di Indonesia dan Dunia (Garis Wallace & Weber, Bioma Dunia, dan Konservasi).',
+    'Mempelajari Posisi Strategis Indonesia & Pengenalan SIG/Penginderaan Jauh, Pengelolaan Sumber Daya Alam Berkelanjutan, Keragaman Hayati (Wallace–Weber, Bioma, Konservasi), serta Dinamika Kependudukan, Perubahan Iklim & Mitigasi Bencana.',
   chapters: [
     {
       id: 'geo-bab-1',
       number: 1,
-      title: 'Posisi Strategis Indonesia dan Poros Maritim Dunia',
+      title: 'Posisi Strategis Indonesia, Poros Maritim & SIG Dasar',
       illustrationId: 'geo-posisi-maritim',
       summary:
-        'Letak astronomis, geografis, dan geologis menjadikan Indonesia beriklim tropis, dilintasi jalur dagang ALKI I–III, kaya tanah vulkanik, dan berperan sebagai Poros Maritim Dunia.',
+        'Letak astronomis, geografis, dan geologis menjadikan Indonesia beriklim tropis, dilintasi jalur dagang ALKI I–III, kaya tanah vulkanik, menjadi Poros Maritim Dunia, dan dianalisis lewat Penginderaan Jauh & SIG.',
       readingPassage: {
         title: 'Teks Geografis: "Posisi Silang Indonesia, ALKI II & Koridor Maritim Selat Madura"',
         source: 'Adaptasi Buku Paket Geografi Kelas XI Edisi Revisi Kemendikdasmen (Budi Handoyo & Nisa Maulia)',
@@ -29,45 +29,72 @@ export const geografiSubject: Subject = {
       visualTables: [
         {
           title: 'Tiga Dimensi Letak Indonesia, Batas Darat & Pola Angin Monsun',
-          headers: ['Dimensi / Fenomena', 'Koordinat / Batas Wilayah', 'Pengaruh Positif (1 Tarikan Napas)', 'Tantangan / Kunci Ulangan'],
+          headers: ['Dimensi / Fenomena', 'Koordinat, Batas & Pengaruh', 'Tantangan / Kunci Ulangan'],
           rows: [
-            ['Letak Astronomis', '6° LU–11° LS & 95° BT–141° BT', 'Iklim tropis sinar surya sepanjang tahun & 3 zona waktu.', 'WIB (105° BT, +7) | WITA (120° BT, +8) | WIT (135° BT, +9).'],
-            ['Letak Geografis & ALKI', 'Antara Benua Asia–Australia & 2 Samudra', 'Persimpangan niaga laut internasional (ALKI I, II, III).', 'I: Sunda; II: Lombok–Makassar; III: Banda–Maluku; rawan illegal fishing.'],
-            ['Letak Geologis', 'Pertemuan Eurasia, Indo-Australia, Pasifik', 'Tanah vulkanik subur, geotermal & cadangan mineral melimpah.', 'Dilalui Ring of Fire: rawan gempa, tsunami & erupsi.'],
-            ['Batas Darat & Monsun', 'Darat: Malaysia, PNG, Timor Leste', 'Monsun Barat (Okt–Apr, basah -> hujan); Timur (Apr–Okt -> kemarau).', 'Pola hujan tropis memengaruhi jadwal tanam pangan nasional.'],
+            [
+              'Letak Astronomis\n(6° LU–11° LS &\n95° BT–141° BT)',
+              'Pengaruh:\n1. Lintang: iklim tropis dengan sinar surya sepanjang tahun\n2. Bujur: terbagi 3 zona waktu -> WIB (105° BT, +7), WITA (120° BT, +8), WIT (135° BT, +9)',
+              'Kunci Konversi:\nGeser ke timur +1 jam per zona; ke barat -1 jam per zona.',
+            ],
+            [
+              'Letak Geografis &\nALKI I–III',
+              'Posisi & Jalur:\nDi antara Benua Asia–Australia serta Samudra Hindia–Pasifik.\nJalur ALKI:\n1. ALKI I: Selat Sunda–Karimata\n2. ALKI II: Selat Lombok–Makassar\n3. ALKI III: Laut Banda–Maluku',
+              'Dampak:\nUntungkan jalur niaga dunia; rawan illegal fishing & penyelundupan.',
+            ],
+            [
+              'Letak Geologis &\nAngin Monsun',
+              'Lempeng & Angin:\n1. Pertemuan Eurasia, Indo-Australia, Pasifik -> tanah vulkanik subur & geotermal\n2. Monsun Barat (Okt–Apr): basah -> musim hujan\n3. Monsun Timur (Apr–Okt): kering -> musim kemarau',
+              'Tantangan:\nBerada di Ring of Fire sehingga rawan gempa, tsunami & erupsi.',
+            ],
           ],
         },
         {
-          title: 'Tabel Batas Laut UNCLOS 1982 & Lima Pilar Poros Maritim Dunia',
-          headers: ['Batas Laut / Pilar Maritim', 'Ukuran / Fokus Kebijakan', 'Hak & Kedaulatan RI', 'Kunci Ulangan'],
+          title: 'Batas Laut UNCLOS 1982, 5 Pilar Maritim & Pengenalan Indraja/SIG',
+          headers: ['Batas Laut / Konsep', 'Ukuran, Hak & Tahapan Kerja', 'Kunci Ulangan'],
           rows: [
-            ['Laut Teritorial', '12 mil laut dari garis pangkal kepulauan', 'Kedaulatan penuh udara, laut & dasar laut.', 'Hak lintas damai tetap menghormati kedaulatan RI.'],
-            ['Zona Tambahan', '24 mil laut dari garis pangkal', 'Pengawasan bea cukai, fiskal, imigrasi & saniter.', 'Mencegah pelanggaran sebelum masuk laut teritorial.'],
-            ['Zona Ekonomi Eksklusif (ZEE)', '200 mil laut dari garis pangkal', 'Hak berdaulat eksplorasi & eksploitasi SDA laut.', 'Kapal asing dilarang menangkap ikan tanpa izin di ZEE.'],
-            ['5 Pilar Poros Maritim Dunia', 'Visi Indonesia sebagai negara maritim tangguh', '1) Budaya maritim, 2) Jaga SDA laut, 3) Tol laut, 4) Diplomasi, 5) Pertahanan.', 'Tol laut menurunkan disparitas harga antar-pulau Indonesia.'],
+            [
+              'Batas Laut\nUNCLOS 1982',
+              'Tiga Zona:\n1. Laut Teritorial (12 mil): kedaulatan penuh udara, air & dasar laut\n2. Zona Tambahan (24 mil): pengawasan bea cukai, fiskal & imigrasi\n3. ZEE (200 mil): hak berdaulat eksplorasi & eksploitasi SDA laut',
+              'Kunci:\nKapal asing dilarang menangkap ikan tanpa izin di ZEE 200 mil.',
+            ],
+            [
+              '5 Pilar Poros\nMaritim Dunia',
+              'Lima Pilar:\n1. Budaya maritim\n2. Penjagaan SDA laut\n3. Infrastruktur & tol laut\n4. Diplomasi maritim\n5. Pertahanan maritim',
+              'Dampak:\nTol laut menekan disparitas harga bahan pokok antarpulau.',
+            ],
+            [
+              'Penginderaan Jauh &\nSIG (CP Keterampilan)',
+              'Konsep:\n1. Citra Satelit/Indraja merekam rona, bentuk, tekstur & asosiasi objek\n2. SIG mengolah data spasial & atribut lewat teknik tumpang susun (overlay)',
+              'Manfaat:\nMemetakan jalur rawan abrasi, banjir, dan zonasi tambak pesisir.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Letak Astronomis & Tiga Zona Waktu',
-          detail: 'Lintang 6° LU–11° LS menciptakan iklim tropis, sedangkan bujur 95° BT–141° BT membagi Indonesia ke WIB (105° BT), WITA (120° BT), dan WIT (135° BT).',
+          detail:
+            'Posisi & Pembagian:\n1. Lintang 6° LU–11° LS menciptakan iklim tropis sepanjang tahun\n2. Bujur 95° BT–141° BT membagi Indonesia -> WIB (105° BT), WITA (120° BT), dan WIT (135° BT)',
         },
         {
           heading: 'Letak Geografis, Batas Darat & ALKI I–III',
-          detail: 'Posisi silang di antara dua benua dan dua samudra dilalui ALKI I (Sunda), II (Lombok–Makassar), dan III (Banda); berbatasan darat dengan Malaysia, PNG, Timor Leste.',
+          detail:
+            'Posisi Silang:\n1. Terletak antara 2 benua (Asia–Australia) dan 2 samudra (Hindia–Pasifik)\n2. Jalur pelayaran internasional: ALKI I (Sunda), ALKI II (Lombok–Makassar), ALKI III (Banda–Maluku)\n3. Batas darat langsung: Malaysia, Papua Nugini, dan Timor Leste',
         },
         {
-          heading: 'Letak Geologis & Tiga Lempeng Tektonik',
-          detail: 'Pertemuan Lempeng Eurasia, Indo-Australia, dan Pasifik memberi tanah vulkanik subur serta geotermal sekaligus risiko gempa dan tsunami.',
+          heading: 'Letak Geologis & Pola Angin Monsun',
+          detail:
+            'Dinamika Alam:\n1. Pertemuan 3 lempeng (Eurasia, Indo-Australia, Pasifik) membentuk gunung api subur sekaligus rawan gempa/tsunami\n2. Monsun Barat (Okt–Apr) membawa musim hujan; Monsun Timur (Apr–Okt) membawa musim kemarau',
         },
         {
-          heading: 'Batas Laut UNCLOS 1982 & Angin Monsun',
-          detail: 'Laut Teritorial 12 mil, Zona Tambahan 24 mil, dan ZEE 200 mil laut; angin Monsun Barat (Okt–Apr) membawa musim hujan, Monsun Timur (Apr–Okt) membawa kemarau.',
+          heading: 'Batas Laut UNCLOS 1982 & 5 Pilar Maritim',
+          detail:
+            'Kedaulatan Maritim:\n1. Laut Teritorial: 12 mil laut (kedaulatan penuh)\n2. Zona Tambahan: 24 mil laut (pengawasan pabean-imigrasi)\n3. ZEE: 200 mil laut (hak berdaulat pemanfaatan SDA)\n4. 5 Pilar: budaya, SDA laut, tol laut, diplomasi, pertahanan maritim',
         },
         {
-          heading: 'Lima Pilar Poros Maritim Dunia',
-          detail: 'Mencakup pembangunan budaya maritim, penjagaan SDA laut, konektivitas tol laut, diplomasi maritim, dan pertahanan maritim Nusantara.',
+          heading: 'Penginderaan Jauh & SIG untuk Kajian Wilayah',
+          detail:
+            'Alat Analisis Spasial:\n1. Interpretasi citra memanfaatkan unsur rona, warna, bentuk, ukuran, pola, dan situs\n2. SIG menggabungkan beberapa peta tematik (overlay) untuk pemetaan SDA dan rawan bencana',
         },
       ],
       companionNotes: [
@@ -106,45 +133,72 @@ export const geografiSubject: Subject = {
       visualTables: [
         {
           title: 'Klasifikasi SDA, Golongan Tambang A/B/C & Sebarannya di Indonesia',
-          headers: ['Kategori / Golongan SDA', 'Pengertian (1 Tarikan Napas)', 'Komoditas Utama', 'Wilayah Sebaran di Indonesia'],
+          headers: ['Kategori / Golongan SDA', 'Pengertian & Komoditas Utama', 'Sebaran / Kunci Ulangan'],
           rows: [
-            ['SDA Terbarukan & Tak Terbarukan', 'Terbarukan cepat pulih kembali; Tak Terbarukan butuh jutaan tahun.', 'Hayati/air/surya/geotermal vs Minyak/batu bara/nikel.', 'Panas bumi sepanjang jalur gunung api; tambang di Sumatra–Papua.'],
-            ['Bahan Galian Golongan A (Strategis)', 'Mineral vital bagi pertahanan, keamanan & ekonomi negara.', 'Minyak bumi, gas alam, batu bara, nikel, timah.', 'Blok Cepu, Kaltim, Sumsel, Sulawesi Tenggara, Bangka Belitung.'],
-            ['Bahan Galian Golongan B (Vital)', 'Mineral penunjang hajat hidup orang banyak & devisa.', 'Emas, perak, tembaga, bauksit, besi.', 'Mimika Papua, Sumbawa (tembaga-emas); Bintan (bauksit).'],
-            ['Bahan Galian Golongan C (Industri)', 'Mineral bahan baku industri bangunan rakyat non-strategis.', 'Pasir, batu kapur/gamping, tanah liat, marmer.', 'Tersebar lokal di daerah karst Jawa & berbagai wilayah RI.'],
+            [
+              'SDA Terbarukan vs\nTak Terbarukan',
+              'Perbedaan:\n1. Terbarukan: cepat pulih (air, hutan, surya, angin, geotermal)\n2. Tak Terbarukan: terbentuk jutaan tahun (minyak, batu bara, logam)',
+              'Potensi RI:\nMemiliki ~40% cadangan panas bumi dunia sepanjang Cincin Api.',
+            ],
+            [
+              'Golongan A (Strategis) &\nGolongan B (Vital)',
+              'Perbedaan:\n1. Golongan A (Strategis bagi pertahanan & negara): minyak, gas, batu bara, nikel, timah\n2. Golongan B (Vital bagi hajat hidup): emas, perak, tembaga, bauksit, besi',
+              'Sebaran:\nA: Cepu, Kaltim, Bangka, Sulteng\nB: Mimika Papua (tembaga-emas), Bintan (bauksit).',
+            ],
+            [
+              'Golongan C\n(Industri Rakyat)',
+              'Pengertian:\nMineral non-strategis bahan baku industri bangunan.\nContoh:\nPasir, batu gamping/kapur, tanah liat, marmer.',
+              'Sebaran:\nTersebar merata di kawasan karst dan dataran Jawa–Nusantara.',
+            ],
           ],
         },
         {
           title: 'Tabel Prinsip Pengelolaan SDA Berkelanjutan, AMDAL & Hilirisasi',
-          headers: ['Instrumen Pengelolaan', 'Pengertian (1 Tarikan Napas)', 'Tujuan Ekologis & Ekonomi', 'Contoh Penerapan'],
+          headers: ['Instrumen Pengelolaan', 'Pengertian & Tujuan Ekologis', 'Contoh Penerapan'],
           rows: [
-            ['AMDAL', 'Kajian dampak besar proyek sebelum izin usaha diterbitkan.', 'Mencegah pencemaran air, tanah, udara & konflik warga.', 'Kawasan industri & tambang wajib lulus uji AMDAL.'],
-            ['Ekoefisiensi & Energi Terbarukan', 'Produksi maksimal memakai bahan baku & energi ramah lingkungan.', 'Menghemat SDA fosil & mengurangi emisi karbon.', 'Pembangkit panas bumi (PLTP) & panel surya atap pabrik.'],
-            ['Reklamasi Pascatambang', 'Pemulihan bentuk lahan & vegetasi setelah tambang selesai.', 'Mengembalikan fungsi ekologis hutan dan cegah longsor.', 'Penutupan lubang galian, tebar topsoil & tanam pohon lokal.'],
-            ['Hilirisasi Industri (Smelter)', 'Mengolah bijih mentah di dalam negeri menjadi produk setengah jadi/jadi.', 'Melipatgandakan nilai tambah ekonomi & serap tenaga kerja.', 'Pengolahan bijih nikel di Sulawesi/Maluku jadi bahan baterai EV.'],
+            [
+              'AMDAL\n(Analisis Dampak)',
+              'Pengertian:\nKajian kelayakan lingkungan sebelum izin usaha proyek berisiko diterbitkan.\nTujuan:\nMencegah pencemaran air, tanah, udara, dan konflik warga.',
+              'Contoh:\nKawasan industri dan tambang wajib lulus dokumen AMDAL.',
+            ],
+            [
+              'Ekoefisiensi &\nEnergi Terbarukan',
+              'Pengertian:\nProduksi optimal dengan limbah minimal & energi ramah lingkungan.\nTujuan:\nMenghemat SDA fosil serta menekan emisi gas rumah kaca.',
+              'Contoh:\nPLTP (panas bumi) dan panel surya atap pabrik.',
+            ],
+            [
+              'Reklamasi Pascatambang &\nHilirisasi (Smelter)',
+              'Perbedaan:\n1. Reklamasi: menutup lubang galian, menebar topsoil, dan reboisasi lahan bekas tambang\n2. Hilirisasi: mengolah bijih mentah di smelter dalam negeri agar bernilai tambah tinggi',
+              'Contoh:\nHilirisasi bijih nikel Sulawesi menjadi bahan baku baterai EV.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'SDA Terbarukan vs Tak Terbarukan & Hayati/Nonhayati',
-          detail: 'Terbarukan cepat pulih (air, hutan, surya, geotermal), sedangkan Tak Terbarukan sangat lambat terbentuk (minyak, batu bara, mineral logam).',
+          detail:
+            'Perbedaan:\n1. Terbarukan (Renewable): cepat pulih kembali (air, hutan, surya, angin, geotermal)\n2. Tak Terbarukan (Non-Renewable): butuh jutaan tahun terbentuk (minyak, batu bara, mineral logam)',
         },
         {
           heading: 'Penggolongan Bahan Galian A, B, C & Sebaran',
-          detail: 'Golongan A/Strategis (minyak, batu bara, nikel, timah), Golongan B/Vital (emas, tembaga, bauksit), dan Golongan C/Industri (pasir, kapur, tanah liat).',
+          detail:
+            'Tiga Golongan:\n1. Golongan A (Strategis): minyak bumi, gas, batu bara, nikel, timah\n2. Golongan B (Vital): emas, perak, tembaga, bauksit, besi\n3. Golongan C (Industri): pasir, batu kapur, tanah liat, marmer',
         },
         {
           heading: 'Potensi Kehutanan, Kelautan & Panas Bumi',
-          detail: 'Indonesia menyimpan hutan tropis luas, perikanan dan mangrove, serta sekitar 40% cadangan panas bumi dunia di sepanjang Cincin Api Pasifik.',
+          detail:
+            'Kekayaan Nasional:\n1. Hutan hujan tropis dan mangrove penahan abrasi pesisir\n2. Perikanan tangkap & budidaya tambak\n3. Sekitar 40% cadangan geotermal dunia di jalur gunung api Indonesia',
         },
         {
           heading: 'AMDAL & Prinsip Ekoefisiensi',
-          detail: 'AMDAL menyaring kelayakan ekologis proyek sebelum izin terbit, sementara ekoefisiensi meminimalkan limbah sekaligus menghemat sumber daya.',
+          detail:
+            'Instrumen Kelestarian:\n1. AMDAL menilai kelayakan dampak lingkungan proyek sebelum izin terbit\n2. Ekoefisiensi meminimalkan limbah sekaligus menghemat energi dan bahan baku',
         },
         {
           heading: 'Reklamasi Pascatambang & Hilirisasi Smelter',
-          detail: 'Reklamasi memulihkan tanah pucuk lahan bekas tambang, sedangkan hilirisasi mengolah bijih mentah di smelter dalam negeri demi nilai tambah tinggi.',
+          detail:
+            'Perbedaan:\n1. Reklamasi: pemulihan bentuk lahan, penebaran tanah pucuk (topsoil), dan penanaman vegetasi pascatambang\n2. Hilirisasi: pengolahan bijih mentah di smelter domestik untuk meningkatkan nilai tambah ekonomi',
         },
       ],
       companionNotes: [
@@ -170,57 +224,85 @@ export const geografiSubject: Subject = {
     {
       id: 'geo-bab-3',
       number: 3,
-      title: 'Keragaman Hayati di Indonesia dan Dunia (Garis Wallace, Weber & Bioma)',
+      title: 'Keragaman Hayati, Dinamika Kependudukan & Mitigasi Bencana',
       illustrationId: 'geo-wallace-weber',
       summary:
-        'Sebaran flora-fauna dipengaruhi empat faktor utama, terbagi oleh Garis Wallace dan Weber di Indonesia, membentuk enam bioma utama dunia, serta dijaga lewat konservasi in-situ dan ex-situ.',
+        'Kajian wilayah Fase F memadukan sebaran flora–fauna (Wallace–Weber, bioma, in-situ/ex-situ), dinamika kependudukan (piramida penduduk, bonus demografi, IPM), serta mitigasi bencana dan perubahan iklim.',
       readingPassage: {
-        title: 'Bacaan Flora-Fauna Nusantara: "Garis Wallace–Weber & Kawasan Mangrove Pesisir Timur"',
-        source: 'Buku Paket Geografi Kelas XI Edisi Revisi Kemendikdasmen & Konteks Ekosistem Jawa Timur',
+        title: 'Bacaan Ekologi & Kependudukan: "Wallace–Weber, Bonus Demografi & Mitigasi Pesisir"',
+        source: 'Buku Paket Geografi Kelas XI Edisi Revisi Kemendikdasmen & Konteks Jawa Timur',
         excerpt:
-          'Secara biogeografis, Pulau Jawa (termasuk kawasan pesisir Delta Brantas dan Taman Hutan Raya R. Soerjo di selatan Sidoarjo–Pasuruan) berada di sebelah barat Garis Wallace sehingga tergolong Zona Asiatis (Paparan Sunda). Sabuk hijau mangrove seperti Avicennia dan Rhizophora di pesisir timur Sidoarjo berfungsi menahan abrasi sekaligus habitat burung air migran.',
+          'Pulau Jawa termasuk Jawa Timur berada di sebelah barat Garis Wallace (Zona Asiatis) dengan sabuk hijau mangrove pesisir timur sebagai benteng alami abrasi dan banjir rob akibat perubahan iklim. Di sisi lain, struktur penduduk usia produktif (15–64 tahun) membuka peluang Bonus Demografi apabila diimbangi peningkatan pendidikan dan kesehatan (IPM).',
       },
       visualTables: [
         {
-          title: 'Tiga Zona Zoogeografi Indonesia (Garis Wallace & Garis Weber)',
-          headers: ['Zona Wilayah', 'Batas Garis & Pulau Utama', 'Ciri Fauna Khas', 'Ciri Flora Khas'],
+          title: 'Zona Zoogeografi (Wallace & Weber), Bioma Dunia & Konservasi Hayati',
+          headers: ['Zona / Konsep Hayati', 'Wilayah, Ciri Fauna/Flora & Faktor', 'Kunci Hafalan Ulangan'],
           rows: [
-            ['Barat (Asiatis / Paparan Sunda)', 'Barat Garis Wallace (Sumatra, Jawa, Bali, Kalimantan)', 'Mamalia besar & primata: gajah, harimau, badak, orangutan.', 'Hutan hujan tropis lebat, meranti, rotan, Rafflesia.'],
-            ['Tengah (Peralihan / Wallacea)', 'Antara Garis Wallace & Weber (Sulawesi, NTT/NTB, Maluku Barat)', 'Satwa endemik khas: komodo, anoa, babirusa, maleo, tarsius.', 'Sabana kering, kayu cendana, lontar, eboni.'],
-            ['Timur (Australis / Paparan Sahul)', 'Timur Garis Weber (Papua, Kep. Aru, Maluku Timur)', 'Mamalia berkantung & burung hias: kanguru pohon, kuskus, cenderawasih, kasuari.', 'Hutan sagu, matoa, nipah, eukaliptus (kayu putih).'],
+            [
+              '3 Zona Fauna RI\n(Wallace & Weber)',
+              'Pembagian Barat ke Timur:\n1. Asiatis / Sunda (Barat Wallace): Sumatra, Jawa, Bali, Kalimantan -> gajah, harimau, badak, orangutan; meranti & Rafflesia\n2. Peralihan / Wallacea (antara Wallace–Weber): Sulawesi, NTT/NTB, Maluku Barat -> komodo, anoa, babirusa, maleo; cendana\n3. Australis / Sahul (Timur Weber): Papua, Aru -> kanguru pohon, kuskus, cenderawasih; sagu & matoa',
+              'Urutan Barat -> Timur:\nWAllace dulu, baru WEber.',
+            ],
+            [
+              '4 Faktor Sebaran &\n6 Bioma Dunia',
+              'Faktor & Bioma:\n1. Faktor: Klimatik (iklim), Edafik (tanah), Fisiografis (ketinggian), Biotik\n2. Bioma: Hutan Hujan Tropis, Sabana, Gurun, Hutan Gugur, Taiga (konifer pinus), Tundra (lumut kutub)',
+              'Kunci:\nTaiga = hutan jarum sub-arktik; Tundra = padang lumut beku.',
+            ],
+            [
+              'Konservasi\nIn-Situ vs Ex-Situ',
+              'Perbedaan:\n1. In-Situ: pelestarian di dalam habitat aslinya (Taman Nasional, Cagar Alam, Suaka Margasatwa)\n2. Ex-Situ: pelestarian di luar habitat aslinya (Kebun Raya, Taman Safari, Bank Benih)',
+              'Contoh:\nIn-Situ: TN Komodo, Mangrove Pulau Lusi\nEx-Situ: Kebun Raya Purwodadi, Taman Safari.',
+            ],
           ],
         },
         {
-          title: 'Tabel 4 Faktor Persebaran, 6 Bioma Dunia & Konservasi In-Situ vs Ex-Situ',
-          headers: ['Konsep / Kategori', 'Pengertian (1 Tarikan Napas)', 'Klasifikasi / Unsur Inti', 'Contoh Nyata'],
+          title: 'Dinamika Kependudukan (SDM/Bonus Demografi) & Mitigasi Bencana (CP/ATP)',
+          headers: ['Konsep Penduduk / Bencana', 'Rumus, Klasifikasi & Tahapan', 'Kunci Aplikasi'],
           rows: [
-            ['4 Faktor Persebaran', 'Penentu persebaran flora dan fauna di permukaan bumi.', 'Klimatik (iklim/hujan), Edafik (tanah), Fisiografis (ketinggian), Biotik.', 'Teh tumbuh di lereng sejuk = faktor Klimatik & Fisiografis.'],
-            ['6 Bioma Daratan Dunia', 'Ekosistem darat raksasa yang dibentuk oleh iklim lintang & hujan.', 'Hutan Hujan Tropis, Sabana, Gurun, Hutan Gugur, Taiga (pinus), Tundra (lumut).', 'Taiga = hutan jarum konifer Rusia; Tundra = lumut tanpa pohon kutub.'],
-            ['Konservasi In-Situ', 'Pelestarian tumbuhan dan satwa langsung di dalam habitat alaminya.', 'Taman Nasional, Cagar Alam, Suaka Margasatwa, Taman Wisata Alam.', 'TN Ujung Kulon, TN Komodo, Mangrove Pulau Lusi Jabon.'],
-            ['Konservasi Ex-Situ', 'Pelestarian spesies di luar habitat aslinya melalui penangkaran/koleksi.', 'Kebun Raya, Taman Safari, Kebun Binatang, Bank Benih.', 'Kebun Raya Bogor, Kebun Raya Purwodadi, Taman Safari Prigen.'],
+            [
+              'Dinamika Penduduk &\n3 Piramida Penduduk',
+              'Faktor & Piramida:\n1. Pertumbuhan Total = (Lahir - Mati) + (Imigrasi - Emigrasi)\n2. Piramida Muda/Ekspansif: kelahiran tinggi (negara berkembang)\n3. Stasioner/Granat: seimbang muda-dewasa\n4. Tua/Konstruktif: angka kelahiran rendah, lansia dominan',
+              'Kunci:\nDependency Ratio = (Penduduk Non-Produktif / Usia 15–64 th) × 100.',
+            ],
+            [
+              'Bonus Demografi &\nKualitas SDM (IPM)',
+              'Pengertian:\nKeuntungan ekonomi saat penduduk usia produktif (15–64 th) > non-produktif (<15 & >=65 th), menuntut rasio ketergantungan rendah & IPM tinggi.',
+              'Syarat Sukses:\nPendidikan vokasi, kesehatan, dan tersedianya lapangan kerja.',
+            ],
+            [
+              'Siklus Mitigasi Bencana\n& Perubahan Iklim',
+              'Tiga Tahap BNPB:\n1. Prabencana: pemetaan rawan, jalur evakuasi, simulasi, kearifan lokal\n2. Tanggap Darurat: evakuasi korban, logistik, posko darurat\n3. Pascabencana: rehabilitasi layanan & rekonstruksi infrastruktur',
+              'Mitigasi Struktural vs Non-Struktural:\nTanggul/sabuk mangrove (struktural) vs edukasi/tata ruang (non-struktural).',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Garis Wallace & Garis Weber (Asiatis–Peralihan–Australis)',
-          detail: 'Garis Wallace memisahkan Asiatis (Sumatra, Jawa, Kalimantan, Bali) dari Peralihan (Sulawesi, NTT); Garis Weber memisahkan Peralihan dari Australis (Papua).',
+          detail:
+            'Pembagian Barat ke Timur:\n1. Zona Asiatis (barat Garis Wallace): Sumatra, Jawa, Kalimantan, Bali -> mamalia besar (harimau, gajah, orangutan)\n2. Zona Peralihan (antara Wallace & Weber): Sulawesi, NTT/NTB -> endemik (komodo, anoa, babirusa, maleo)\n3. Zona Australis (timur Garis Weber): Papua & Kepulauan Aru -> berkantung & burung hias (kuskus, cenderawasih)',
         },
         {
-          heading: 'Ciri Fauna & Flora Tiga Zona Indonesia',
-          detail: 'Barat bermamalia besar (harimau, orangutan) & meranti; Tengah bersatwa endemik (komodo, anoa, maleo) & cendana; Timur berkantung (kuskus, cenderawasih) & sagu/matoa.',
+          heading: 'Empat Faktor Sebaran, Enam Bioma & Konservasi In-Situ/Ex-Situ',
+          detail:
+            'Konsep Inti:\n1. 4 Faktor Sebaran: Klimatik, Edafik, Fisiografis, Biotik\n2. 6 Bioma: Hutan Hujan Tropis, Sabana, Gurun, Hutan Gugur, Taiga (pinus), Tundra (lumut)\n3. Konservasi: In-Situ (habitat asli: Taman Nasional) vs Ex-Situ (luar habitat: Kebun Raya, Taman Safari)',
         },
         {
-          heading: 'Empat Faktor Persebaran Flora dan Fauna',
-          detail: 'Dipengaruhi faktor Klimatik (suhu-hujan), Edafik (kesuburan-pH tanah), Fisiografis (ketinggian-lereng), dan Biotik (tumbuhan-hewan-manusia).',
+          heading: 'Dinamika Kependudukan, Piramida & Dependency Ratio (CP/ATP)',
+          detail:
+            'Komponen Kependudukan:\n1. Pertumbuhan Alami = Kelahiran - Kematian; Total = (Lahir - Mati) + (Imigrasi - Emigrasi)\n2. Piramida: Muda/Ekspansif (kelahiran tinggi), Stasioner (seimbang), Tua/Konstruktif (lansia besar)\n3. Rasio Ketergantungan = [(Penduduk <15 th + >64 th) / Penduduk 15–64 th] x 100',
         },
         {
-          heading: 'Enam Bioma Utama Dunia',
-          detail: 'Meliputi Hutan Hujan Tropis (ekuator), Sabana (rumput-pohon), Gurun (kering), Hutan Gugur (4 musim), Taiga (konifer sub-arktik), dan Tundra (lumut kutub).',
+          heading: 'Bonus Demografi & Indeks Pembangunan Manusia (IPM)',
+          detail:
+            'Syarat & Pilar:\n1. Bonus Demografi terjadi saat rasio ketergantungan rendah (<50) dan proporsi usia produktif (15–64 th) dominan\n2. Kualitas SDM diukur lewat IPM: Usia Harapan Hidup, Pendidikan, dan Pengeluaran Riil Per Kapita',
         },
         {
-          heading: 'Konservasi In-Situ vs Ex-Situ',
-          detail: 'In-Situ melindungi spesies di habitat aslinya (Taman Nasional, Cagar Alam); Ex-Situ di luar habitat aslinya (Kebun Raya, Taman Safari).',
+          heading: 'Perubahan Iklim & Siklus Mitigasi Bencana (CP/ATP)',
+          detail:
+            'Tahapan Penanggulangan:\n1. Prabencana: kesiapsiagaan, jalur evakuasi, pemetaan rawan, mitigasi struktural & non-struktural\n2. Tanggap Darurat: penyelamatan jiwa, dapur umum, dan layanan medis cepat\n3. Pascabencana: rehabilitasi sosial-ekonomi dan rekonstruksi lebih aman',
         },
       ],
       companionNotes: [
@@ -241,53 +323,53 @@ export const geografiSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 3',
       goldenRuleText:
-        'Barat -> Wallace -> Tengah (Endemik: Komodo/Anoa) -> Weber -> Timur (Kantung/Cenderawasih) | In-Situ (asli) vs Ex-Situ (luar habitat).',
+        'Wallace -> Peralihan -> Weber -> Australis | In-Situ vs Ex-Situ | Piramida Muda-Stasioner-Tua | Mitigasi: Prabencana -> Tanggap -> Pascabencana.',
     },
   ],
   quickReviewPoints: [
     'Letak astronomis 6° LU–11° LS (tropis) dan 95° BT–141° BT (WIB 105°, WITA 120°, WIT 135° BT).',
-    'Indonesia berada pada pertemuan Lempeng Eurasia, Indo-Australia, dan Pasifik serta dilalui ALKI I, II, dan III.',
+    'Indonesia berada pada pertemuan Lempeng Eurasia, Indo-Australia, dan Pasifik, dilalui ALKI I–III, dan dipetakan lewat Indraja serta overlay SIG.',
     'Batas laut UNCLOS 1982: Laut Teritorial 12 mil, Zona Tambahan 24 mil, dan ZEE 200 mil laut.',
     'Bahan tambang Golongan A (strategis: minyak, batu bara, nikel), B (vital: emas, tembaga, bauksit), C (industri: pasir, kapur).',
-    'Garis Wallace memisahkan Asiatis dan Peralihan; Garis Weber memisahkan Peralihan dan Australis.',
-    'Konservasi In-Situ di habitat asli (Taman Nasional); Ex-Situ di luar habitat asli (Kebun Raya, Taman Safari).',
+    'Garis Wallace memisahkan Asiatis dan Peralihan; Garis Weber memisahkan Peralihan dan Australis; Konservasi In-Situ di habitat asli vs Ex-Situ di luar habitat.',
+    'Bonus demografi tercapai saat usia produktif 15–64 tahun dominan & IPM tinggi; mitigasi bencana mencakup Prabencana, Tanggap Darurat, dan Pascabencana.',
   ],
   coreRules: [
     { title: 'Zona Waktu RI', formula: 'WIB (105° BT, +7) | WITA (120° BT, +8) | WIT (135° BT, +9)' },
     { title: 'Batas Laut UNCLOS', formula: 'Teritorial = 12 mil | Tambahan = 24 mil | ZEE = 200 mil' },
-    { title: 'Zona Zoogeografi RI', formula: 'Asiatis | Wallace | Peralihan | Weber | Australis' },
-    { title: 'Bahan Galian & Konservasi', formula: 'A (Strategis) B (Vital) C (Industri) | In-Situ vs Ex-Situ' },
+    { title: 'Zoogeografi & Dependency', formula: 'Asiatis | Wallace | Peralihan | Weber | Australis | DR = NonProd/Prod*100' },
+    { title: 'Bahan Galian & Mitigasi', formula: 'A-B-C | In-Situ vs Ex-Situ | Prabencana -> Darurat -> Pascabencana' },
   ],
   sasTips: [
     'Urutkan garis biogeografi dari barat ke timur secara alfabetis terbalik: WAllace dulu, baru WEber.',
     'Satwa endemik Sulawesi/NTT (komodo, anoa, babirusa, maleo) selalu masuk Zona Peralihan (Wallacea).',
     'Konversi waktu RI: geser 1 zona ke timur (+1 jam), ke barat (-1 jam).',
-    'Bedakan letak geografis (2 benua–2 samudra -> ALKI & monsun) dengan letak geologis (3 lempeng -> vulkanik & gempa).',
+    'Bedakan langkah mitigasi: pemetaan & simulasi = Prabencana; evakuasi korban = Tanggap Darurat; rekonstruksi = Pascabencana.',
   ],
   officialSources: [
     {
       title: 'Geografi untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Budi Handoyo & Nisa Maulia)',
-      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi Posisi Strategis, Sumber Daya Alam, Keragaman Hayati, Lingkungan, dan Perubahan Iklim.',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) materi Posisi Strategis, SDA, Keragaman Hayati, Kependudukan, Perubahan Iklim, dan Mitigasi Bencana.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Badan Informasi Geospasial (BIG) — Rujukan Wilayah & Batas Maritim RI',
-      publisher: 'BIG Republik Indonesia',
-      description: 'Portal resmi data spasial kepulauan, zona waktu, dan batas laut Nusantara.',
+      title: 'Badan Informasi Geospasial (BIG) & BNPB — Spasial dan Mitigasi Bencana',
+      publisher: 'BIG & BNPB Republik Indonesia',
+      description: 'Portal resmi data spasial kepulauan, zona waktu, batas laut UNCLOS, serta panduan siklus mitigasi bencana nasional.',
       url: 'https://www.big.go.id',
     },
     {
-      title: 'BPS Kabupaten Sidoarjo — Data Geografi, Iklim & Perikanan Daerah',
-      publisher: 'Badan Pusat Statistik Kabupaten Sidoarjo',
-      description: 'Statistik resmi luas wilayah kecamatan, curah hujan, dan produksi tambak bandeng/udang di Sidoarjo.',
-      url: 'https://sidoarjokab.bps.go.id',
+      title: 'Zenius & BNPB — Edukasi Dinamika Penduduk & Penanggulangan Bencana',
+      publisher: 'Zenius.net & BNPB',
+      description: 'Panduan mudah piramida penduduk, rasio ketergantungan, Garis Wallace–Weber, serta langkah mitigasi prabencana–pascabencana.',
+      url: 'https://bnpb.go.id',
     },
     {
-      title: 'Rumah Pendidikan Kemendikdasmen — Geografi Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Materi ajar interaktif dan bank soal latihan HOTS geografi untuk siswa SMA Kelas XI IPS.',
-      url: 'https://rumah.pendidikan.go.id',
+      title: 'BPS Kabupaten Sidoarjo — Data Geografi, Iklim, Kependudukan & Perikanan Daerah',
+      publisher: 'Badan Pusat Statistik Kabupaten Sidoarjo',
+      description: 'Statistik resmi luas wilayah kecamatan, curah hujan, kependudukan, dan produksi tambak di Sidoarjo.',
+      url: 'https://sidoarjokab.bps.go.id',
     },
   ],
   questions: [

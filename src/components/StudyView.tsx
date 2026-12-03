@@ -15,6 +15,7 @@ import {
 import type { Chapter, Subject } from '../types';
 import { ChapterIllustration } from './ChapterIllustration';
 import { QuestionTableGraphic } from './QuestionTableGraphic';
+import { StructuredText } from './StructuredText';
 import { downloadSubjectHtmlPrintout } from '../utils/printoutPdf';
 import { mcSound } from '../utils/sound';
 import { speakText, stopSpeaking } from '../utils/speech';
@@ -80,7 +81,7 @@ export function StudyView({
         ? `${subject.name}. Chapter ${ch.number}: ${ch.title}. ${ch.summary}. Key rule: ${ch.goldenRuleText}`
         : `${subject.name}. Bab ${ch.number}: ${ch.title}. ${ch.summary}. ${ch.numberedPoints
             .slice(0, 4)
-            .map((p, i) => `Poin ${i + 1}: ${p.heading}. ${p.detail}`)
+            .map((p, i) => `Poin ${i + 1}: ${p.heading}. ${p.detail.replace(/\n+/g, '. ')}`)
             .join('. ')} Aturan emas: ${ch.goldenRuleText}`;
 
     speakText(script, subject.audioLang, {
@@ -369,9 +370,9 @@ export function StudyView({
                           {pt.heading}
                         </h4>
                       </div>
-                      <p className="text-xs sm:text-sm text-[#3a352c] leading-snug">
-                        {pt.detail}
-                      </p>
+                      <div className="text-xs sm:text-sm text-[#3a352c] leading-snug">
+                        <StructuredText text={pt.detail} />
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -405,9 +406,9 @@ export function StudyView({
                         <div className="font-display font-bold text-sm text-[#1f4896]">
                           {ex.title}
                         </div>
-                        <p className="text-xs sm:text-sm text-[#3a352c] leading-relaxed">
-                          {ex.caseText}
-                        </p>
+                        <div className="text-xs sm:text-sm text-[#3a352c] leading-relaxed">
+                          <StructuredText text={ex.caseText} />
+                        </div>
                         <div className="bg-[#d9f0d2] border border-[#2f6c1e] p-2.5 text-xs font-semibold text-[#1d4d12]">
                           Kunci SAS: {ex.sasKey}
                         </div>

@@ -11,15 +11,15 @@ export const informatikaSubject: Subject = {
   accentHex: '#256e67',
   bookRef: 'Dela Chaerani, Solehkun Kodir, Idi Sumardi & Budi Permana — Informatika SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Berpikir Komputasional & Koding/KA 2026–2027 (Rekursi, Greedy, Pemrograman Dinamis), Strategi Algoritmik & Struktur Data (Array, Matriks, Stack, Queue, Modularitas), serta Informasi Digital (Membaca Lateral, Triangulasi) & Keamanan Data.',
+    'Mempelajari Berpikir Komputasional & Koding/KA 2026–2027 (Rekursi, Greedy, DP, Sorting–Searching, Flowchart–Pseudocode, Tree & Graph), Strategi Algoritmik, Struktur Data & SDLC (Array, Stack, Queue, Waterfall–Agile, Arsitektur & Gerbang Logika), serta Literasi Digital (Membaca Lateral, Triangulasi, Boolean) & Keamanan Data (CIA Triad, UU PDP).',
   chapters: [
     {
       id: 'inf-bab-1',
       number: 1,
-      title: 'Berpikir Komputasional: Rekursi, Greedy & Pemrograman Dinamis',
+      title: 'Berpikir Komputasional: Rekursi, Greedy, DP, Sorting & Graf',
       illustrationId: 'inf-rekursi-greedy',
       summary:
-        'Berpikir komputasional menyederhanakan optimasi melalui fungsi rekursif, algoritma Greedy, Pemrograman Dinamis (memoization), kompleksitas Big-O, serta struktur data Tree dan Graph.',
+        'Berpikir komputasional menyederhanakan optimasi melalui 4 pilar, notasi flowchart–pseudocode, fungsi rekursif, algoritma Greedy dan DP, algoritma Sorting–Searching, kompleksitas Big-O, serta struktur data Tree dan Graph.',
       readingPassage: {
         title: 'Strategi Greedy dan Pemrograman Dinamis dalam Pemilihan Aktivitas',
         source: 'Adaptasi Buku Paket Informatika SMA/MA Kelas XI Edisi Revisi (Dela Chaerani dkk., Kemendikdasmen TA 2026–2027)',
@@ -28,46 +28,73 @@ export const informatikaSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Peta Informatika XI (Edisi Revisi & Koding/KA), Rekursi, Greedy & DP',
-          headers: ['Strategi / Konsep', 'Pengertian (1 Tarikan Napas)', 'Syarat / Cara Kerja Inti', 'Contoh / Kunci Ulangan'],
+          title: 'Pilar Berpikir Komputasional, Notasi Algoritma, Rekursi, Greedy & DP',
+          headers: ['Konsep / Strategi', 'Pengertian, Syarat & Cara Kerja', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Peta Elemen Revisi 2026/2027', 'Lima fokus: Informasi Digital, Analisis Data, Strategi Algoritmik, Koding/KA, Jaringan.', 'Selaras Panduan Pembelajaran Mendalam & Koding-KA Kemendikdasmen.', 'Integrasi literasi sumber valid, struktur data, dan etika siber.'],
-            ['Rekursi', 'Teknik fungsi memanggil dirinya sendiri menuju submasalah lebih kecil.', 'Wajib punya Base Case (kondisi henti) + Recursive Case (langkah maju).', 'Tanpa Base Case -> infinite loop / stack overflow (Faktorial, Hanoi).'],
-            ['Algoritma Greedy', 'Memilih opsi paling optimal secara lokal di setiap langkah.', 'Cepat dan tidak mengubah pilihan sebelumnya; cocok untuk sub-kasus bebas.', 'Activity Selection (jam selesai tercepat) & Fractional Knapsack.'],
-            ['Pemrograman Dinamis (DP)', 'Menyelesaikan submasalah tumpang tindih sekali lalu simpan hasilnya.', 'Memakai tabel memoization/tabulasi demi hasil optimal global.', '0/1 Knapsack (barang utuh) & Fibonacci cepat.'],
+            [
+              '4 Pilar Komputasional &\nFlowchart / Pseudocode',
+              'Empat Pilar:\n1. Dekomposisi: pecah masalah besar jadi kecil\n2. Pengenalan Pola: cari kesamaan data berulang\n3. Abstraksi: saring inti penting, buang detail tak perlu\n4. Algoritma: langkah logis lewat Flowchart (diagram simbol) atau Pseudocode',
+              'Simbol Flowchart:\nOval (Start/End), Jajar genjang (Input/Output), Persegi panjang (Proses), Belah ketupat (Keputusan).',
+            ],
+            [
+              'Rekursi',
+              'Pengertian:\nFungsi yang memanggil dirinya sendiri menuju submasalah lebih kecil.\nSyarat Mutlak:\n1. Base Case (kondisi berhenti)\n2. Recursive Case (langkah mengecil menuju Base Case)',
+              'Kunci:\nTanpa Base Case terjadi infinite loop / stack overflow (Faktorial, Menara Hanoi).',
+            ],
+            [
+              'Algoritma Greedy vs\nPemrograman Dinamis (DP)',
+              'Perbedaan:\n1. Greedy: ambil opsi optimal lokal tercepat tiap langkah tanpa ubah pilihan lalu\n2. Pemrograman Dinamis: pecah submasalah tumpang tindih & simpan di tabel memoization demi optimal global',
+              'Jebakan Knapsack:\nFractional Knapsack (bisa dipecah) -> Greedy\n0/1 Knapsack (harus utuh) -> DP.',
+            ],
           ],
         },
         {
-          title: 'Tabel Kompleksitas Waktu (Big-O) & Struktur Data Tree vs Graph',
-          headers: ['Konsep / Notasi', 'Pengertian (1 Tarikan Napas)', 'Karakteristik / Urutan Kecepatan', 'Contoh Penerapan'],
+          title: 'Algoritma Sorting, Kompleksitas Big-O & Struktur Data Tree vs Graph',
+          headers: ['Algoritma / Struktur', 'Cara Kerja, Urutan & Karakteristik', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['Big-O: O(1) & O(log n)', 'O(1) = waktu tetap; O(log n) = ruang cari terbelah dua tiap langkah.', 'Paling cepat dan efisien untuk data berukuran jutaan baris.', 'Akses indeks array [i] (O(1)); Binary Search (O(log n)).'],
-            ['Big-O: O(n), O(n^2), O(2^n)', 'Pertumbuhan langkah linear, kuadratik (loop bersarang), atau eksponensial.', 'O(1) < O(log n) < O(n) < O(n^2) < O(2^n) (terlambat).', 'Linear Search O(n); Bubble Sort O(n^2); Fib naif O(2^n).'],
-            ['Pohon (Tree)', 'Struktur hierarkis bercabang dari satu Root menuju Leaf tanpa siklus.', 'Terdiri atas Root (akar), Parent, Child, dan Leaf (daun akhir).', 'Struktur folder direktori, silsilah keluarga & HTML DOM.'],
-            ['Graf (Graph)', 'Himpunan simpul (Vertex/Node) yang terhubung oleh sisi (Edge).', 'Dapat berarah (directed) maupun tak berarah dan boleh bersiklus.', 'Peta rute jalan raya, jaringan pertemanan & tol laut.'],
+            [
+              'Algoritma Pengurutan\n(Sorting)',
+              'Tiga Metode Dasar:\n1. Bubble Sort: tukar elemen bersebelahan berulang kali\n2. Selection Sort: pilih nilai terkecil lalu tukar ke depan\n3. Insertion Sort: sisipkan elemen ke posisi tepat di bagian terurut',
+              'Kunci:\nKetiga sorting sederhana memiliki kompleksitas rata-rata O(n^2).',
+            ],
+            [
+              'Kompleksitas Waktu\n(Big-O Notation)',
+              'Urutan Tercepat -> Terlambat:\n1. O(1): konstan (akses indeks array)\n2. O(log n): logaritmik (Binary Search)\n3. O(n): linear (Linear Search)\n4. O(n^2): kuadratik (Bubble Sort / loop bersarang)\n5. O(2^n): eksponensial (Fibonacci rekursif naif)',
+              'Kunci:\nMemoization memangkas Fibonacci O(2^n) menjadi O(n).',
+            ],
+            [
+              'Struktur Data:\nTree vs Graph',
+              'Perbedaan:\n1. Tree (Pohon): hierarkis satu arah TANPA siklus (Root -> Parent -> Child -> Leaf)\n2. Graph (Graf): himpunan simpul (Vertex/Node) & sisi (Edge), boleh berarah & bersiklus',
+              'Contoh:\nTree = folder direktori, HTML DOM\nGraph = peta jalan raya, jaringan pertemanan.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
+          heading: '4 Pilar Berpikir Komputasional, Flowchart & Pseudocode',
+          detail:
+            'Pilar & Notasi:\n1. Dekomposisi, Pengenalan Pola, Abstraksi, dan Perancangan Algoritma\n2. Flowchart memakai simbol baku (Oval = Mulai/Selesai, Belah Ketupat = Percabangan Ya/Tidak)\n3. Pseudocode menulis logika terstruktur menyerupai bahasa manusia',
+        },
+        {
           heading: 'Rekursi: Base Case dan Recursive Case',
-          detail: 'Fungsi rekursif memanggil dirinya sendiri hingga mencapai Base Case (kondisi berhenti) lewat penyederhanaan Recursive Case agar terhindar dari stack overflow.',
+          detail:
+            'Syarat Fungsi Rekursif:\n1. Base Case: kondisi dasar langsung mengembalikan nilai agar berhenti\n2. Recursive Case: memanggil diri sendiri dengan argumen mengecil mendekati Base Case',
         },
         {
           heading: 'Algoritma Greedy vs Pemrograman Dinamis (DP)',
-          detail: 'Greedy mengambil keputusan terbaik sesaat (cocok untuk Fractional Knapsack), sedangkan DP menyimpan hasil submasalah (memoization) demi optimal global (0/1 Knapsack).',
+          detail:
+            'Perbedaan Strategi:\n1. Greedy: memilih opsi terbaik sesaat secara lokal (Activity Selection, Fractional Knapsack)\n2. DP: menyimpan hasil submasalah tumpang tindih lewat memoization/tabulasi untuk solusi optimal global (0/1 Knapsack)',
         },
         {
-          heading: 'Kompleksitas Waktu Big-O',
-          detail: 'Urutan efisiensi dari tercepat ke terlambat: O(1) konstan < O(log n) logaritmik < O(n) linear < O(n^2) kuadratik < O(2^n) eksponensial.',
+          heading: 'Algoritma Sorting & Kompleksitas Big-O',
+          detail:
+            'Sorting & Efisiensi:\n1. Sorting dasar: Bubble Sort (tukar tetangga), Selection Sort (pilih minimum), Insertion Sort (sisip berurut)\n2. Big-O tercepat -> terlambat: O(1) < O(log n) < O(n) < O(n^2) < O(2^n)',
         },
         {
           heading: 'Struktur Data Tree vs Graph',
-          detail: 'Tree bersifat hierarkis satu arah tanpa siklus (Root-Parent-Child-Leaf), sedangkan Graph menghubungkan banyak simpul (Vertex) lewat sisi (Edge) yang boleh bersiklus.',
-        },
-        {
-          heading: 'Peta Integrasi Informatika Kelas XI',
-          detail: 'Menyatukan berpikir komputasional (strategi algoritmik), pemrograman terstruktur, serta literasi dan keamanan data digital.',
+          detail:
+            'Perbedaan:\n1. Tree: hierarki bercabang satu arah tanpa siklus (Root sampai Leaf)\n2. Graph: kumpulan simpul (Vertex) terhubung sisi (Edge) yang dapat membentuk siklus dan berarah/tak berarah',
         },
       ],
       companionNotes: [
@@ -93,10 +120,10 @@ export const informatikaSubject: Subject = {
     {
       id: 'inf-bab-2',
       number: 2,
-      title: 'Strategi Algoritmik & Pemrograman Lanjut (Array, Stack, Queue & Modularitas)',
+      title: 'Struktur Data, SDLC, Arsitektur Komputer & Gerbang Logika',
       illustrationId: 'inf-array-struktur-data',
       summary:
-        'Pemrograman lanjut menata data memakai Array 1D/2D, Stack (LIFO), Queue (FIFO), modularitas fungsi, pencarian Linear vs Binary Search, serta sistem biner-heksadesimal dan gerbang logika.',
+        'Pemrograman lanjut menata data memakai Array 1D/2D, Stack (LIFO), Queue (FIFO), modularitas fungsi, pencarian Linear vs Binary Search, alur pengembangan SDLC (Waterfall & Agile), arsitektur CPU–memori, serta sistem bilangan dan gerbang logika.',
       readingPassage: {
         title: 'Penerapan Struktur Data Antrean (Queue) dan Tumpukan (Stack)',
         source: 'Adaptasi Buku Informatika SMA/MA Kelas XI Edisi Revisi (Dela Chaerani dkk., Kemendikdasmen, Bab 3 Strategi Algoritmik)',
@@ -106,45 +133,72 @@ export const informatikaSubject: Subject = {
       visualTables: [
         {
           title: 'Matriks Struktur Data (Array, Stack, Queue) & Algoritma Pencarian',
-          headers: ['Struktur / Algoritma', 'Pengertian (1 Tarikan Napas)', 'Prinsip Kerja & Operasi', 'Contoh / Syarat Kunci'],
+          headers: ['Struktur / Algoritma', 'Pengertian & Prinsip Kerja', 'Contoh / Syarat Kunci'],
           rows: [
-            ['Array 1D & Matriks (2D)', 'Kumpulan data bertipe sama dalam satu atau dua indeks.', 'Akses A[i] atau A[baris][kolom] berawal dari indeks 0.', 'Daftar nilai siswa & tabel piksel gambar/grid.'],
-            ['Stack (Tumpukan)', 'Struktur data satu ujung keluar-masuk berprinsip LIFO.', 'LIFO (Last-In First-Out): Push (tambah atas) & Pop (ambil atas).', 'Tombol Undo editor & riwayat Back peramban.'],
-            ['Queue (Antrean)', 'Struktur data antre masuk belakang keluar depan (FIFO).', 'FIFO (First-In First-Out): Enqueue (masuk) & Dequeue (keluar).', 'Antrean loket MPP Sidoarjo & antrean printer.'],
-            ['Linear vs Binary Search', 'Linear cek berurut O(n); Binary bagi dua ruang cari O(log n).', 'Binary Search jauh lebih cepat pada data besar.', 'SYARAT MUTLAK Binary Search: data WAJIB terurut.'],
+            [
+              'Array 1D & Matriks (2D)',
+              'Pengertian:\nKumpulan data bertipe sama dalam 1 atau 2 indeks berawal dari 0.\nAkses:\nArray: A[i] | Matriks: M[baris][kolom]',
+              'Contoh:\nDaftar nilai ujian (1D) dan piksel gambar/grid peta (2D).',
+            ],
+            [
+              'Stack (Tumpukan) vs\nQueue (Antrean)',
+              'Perbedaan Prinsip:\n1. Stack = LIFO (Last-In First-Out): Push (tambah atas) & Pop (ambil atas)\n2. Queue = FIFO (First-In First-Out): Enqueue (masuk belakang) & Dequeue (keluar depan)',
+              'Contoh:\nStack = tombol Undo & Back browser\nQueue = antrean loket & antrean printer.',
+            ],
+            [
+              'Linear Search vs\nBinary Search',
+              'Perbedaan:\n1. Linear Search O(n): periksa elemen satu per satu dari awal\n2. Binary Search O(log n): bagi dua ruang pencarian tiap langkah',
+              'Syarat Mutlak:\nBinary Search HANYA bekerja pada data yang SUDAH TERURUT.',
+            ],
           ],
         },
         {
-          title: 'Tabel Modularitas Program, Sistem Bilangan Digital & Gerbang Logika',
-          headers: ['Konsep Pemrograman', 'Pengertian (1 Tarikan Napas)', 'Aturan / Tabel Logika Inti', 'Penerapan / Kunci Ulangan'],
+          title: 'SDLC (Waterfall & Agile), Modularitas, Arsitektur Komputer & Gerbang Logika',
+          headers: ['Konsep Sistem / Logika', 'Tahapan, Komponen & Aturan Inti', 'Penerapan / Kunci Ulangan'],
           rows: [
-            ['Modularitas (Fungsi/Prosedur)', 'Memecah program besar menjadi modul subprogram independen.', 'Fungsi mengembalikan nilai (return); Prosedur menjalankan aksi.', 'Mempermudah debugging & pemakaian ulang kode (reusable).'],
-            ['Biner & Heksadesimal', 'Basis 2 (0–1) bahasa mesin vs Basis 16 (0–9, A–F) ringkas.', 'Tiap 4 bit biner setara 1 digit heksadesimal (1010_2 = A_16).', 'Kode warna CSS #FF0000 & alamat MAC komputer.'],
-            ['Gerbang AND & OR', 'Rangkaian logika pemroses bit 0 (Salah) dan 1 (Benar).', 'AND = 1 jika SEMUA masukan 1; OR = 1 jika SALAH SATU 1.', '1 AND 0 = 0; 1 OR 0 = 1.'],
-            ['Gerbang NOT (Inverter)', 'Gerbang pembalik nilai logika biner.', 'Masukan 1 keluar 0; masukan 0 keluar 1.', 'NOT 1 = 0; NOT 0 = 1.'],
+            [
+              'Siklus SDLC:\nWaterfall vs Agile (CP/ATP)',
+              'Tahap Baku:\nAnalisis -> Desain -> Implementasi (Koding) -> Pengujian -> Pemeliharaan.\nPerbedaan:\n1. Waterfall: berurutan kaku tahap demi tahap (kebutuhan tetap)\n2. Agile / Scrum: iteratif cepat per sprint, fleksibel hadapi perubahan',
+              'Kunci:\nModularitas (Fungsi return nilai & Prosedur jalankan aksi) mempermudah debugging & reuse kode.',
+            ],
+            [
+              'Arsitektur Komputer\n(CPU & Memori)',
+              'Komponen Inti:\n1. ALU: hitung aritmetika & operasi logika\n2. CU (Control Unit): atur lalu lintas instruksi CPU\n3. Register: memori berkecepatan tertinggi di dalam CPU\n4. RAM (volatil sementara) vs ROM (permanen firmware boot)',
+              'Kunci:\nData di RAM hilang saat listrik mati; ROM menyimpan BIOS/UEFI.',
+            ],
+            [
+              'Biner, Heksadesimal &\nGerbang Logika',
+              'Aturan Bilangan & Logika:\n1. Biner basis 2 (0–1); Heksadesimal basis 16 (0–9, A–F; 4 bit = 1 digit heksa)\n2. AND = 1 jika SEMUA 1 | OR = 1 jika ADA 1 | NOT = pembalik\n3. NAND/NOR = kebalikan AND/OR | XOR = 1 jika masukan BERBEDA',
+              'Contoh:\n1010_2 = A_16 | 1 AND 0 = 0 | 1 XOR 1 = 0 | 1 XOR 0 = 1.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Array 1D & Matriks (Array 2D)',
-          detail: 'Array menyimpan data sejenis berdasarkan indeks mulai dari 0; Matriks 2D mengakses posisi lewat M[baris][kolom].',
+          heading: 'Array 1D, Matriks (2D), Stack (LIFO) & Queue (FIFO)',
+          detail:
+            'Struktur Dasar:\n1. Array/Matriks diindeks mulai dari 0: M[baris][kolom]\n2. Stack bekerja LIFO (Push/Pop seperti Undo)\n3. Queue bekerja FIFO (Enqueue/Dequeue seperti loket antrean)',
         },
         {
-          heading: 'Stack (LIFO) vs Queue (FIFO)',
-          detail: 'Stack bekerja Last-In First-Out (Push/Pop seperti Undo), sedangkan Queue bekerja First-In First-Out (Enqueue/Dequeue seperti loket antrean).',
+          heading: 'Modularitas & Algoritma Pencarian (Linear vs Binary)',
+          detail:
+            'Penerapan:\n1. Modularitas memecah program menjadi Fungsi (mengembalikan nilai) dan Prosedur (menjalankan aksi)\n2. Linear Search O(n) memeriksa berurut; Binary Search O(log n) jauh lebih cepat dengan syarat data TERURUT',
         },
         {
-          heading: 'Modularitas Fungsi & Prosedur',
-          detail: 'Memecah kode menjadi fungsi independen mempercepat debugging dan memungkinkan penggunaan ulang kode (reusability).',
+          heading: 'Alur Pengembangan Perangkat Lunak / SDLC (CP/ATP)',
+          detail:
+            'Lima Tahap & Model:\n1. Tahap SDLC: Analisis Kebutuhan -> Desain -> Implementasi/Koding -> Pengujian (Testing) -> Pemeliharaan\n2. Waterfall (sekuensial satu arah untuk proyek stabil) vs Agile/Scrum (sprint berulang yang adaptif)',
         },
         {
-          heading: 'Linear Search vs Binary Search',
-          detail: 'Linear memeriksa satu per satu (O(n)); Binary membagi dua terus-menerus (O(log n)) dengan syarat mutlak data sudah TERURUT.',
+          heading: 'Arsitektur Komputer (ALU, CU, Register, RAM vs ROM)',
+          detail:
+            'Fungsi Komponen:\n1. CPU terdiri atas ALU (hitung/logika), Control Unit (pengendali), dan Register (memori supercepat)\n2. RAM bersifat volatil (hilang saat mati listrik), sedangkan ROM non-volatil untuk firmware awal',
         },
         {
-          heading: 'Biner, Heksadesimal & Gerbang Logika',
-          detail: 'Komputer bekerja dalam basis 2 (biner) dan basis 16 (heksadesimal) menggunakan gerbang AND (keduanya 1), OR (minimal satu 1), dan NOT (pembalik).',
+          heading: 'Sistem Bilangan & Gerbang Logika Digital',
+          detail:
+            'Aturan Dasar:\n1. Biner (basis 2) & Heksadesimal (basis 16: A=10 sampai F=15)\n2. Gerbang: AND (semua 1 -> 1), OR (salah satu 1 -> 1), NOT (balik 0/1), XOR (beda -> 1)',
         },
       ],
       companionNotes: [
@@ -165,15 +219,15 @@ export const informatikaSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 2',
       goldenRuleText:
-        'Stack = LIFO (Undo) | Queue = FIFO (Antre) | Binary Search O(log n) wajib TERURUT | AND (semua 1), OR (ada 1), NOT (balik).',
+        'Stack = LIFO (Undo) | Queue = FIFO (Antre) | Binary Search O(log n) wajib TERURUT | SDLC: Analisis-Desain-Koding-Uji-Rawat | AND/OR/NOT/XOR.',
     },
     {
       id: 'inf-bab-3',
       number: 3,
-      title: 'Dampak Sosial Informatika, Privasi & Keamanan Data Digital',
+      title: 'Dampak Sosial Informatika, Literasi Digital & Keamanan Data',
       illustrationId: 'inf-keamanan-data',
       summary:
-        'Literasi digital Kelas XI menuntut kritisme digital anti-hoaks, pengamanan data berdasar CIA Triad, enkripsi-hashing-2FA, jaringan TCP/IP-DNS-HTTPS, serta kepatuhan lisensi dan UU PDP.',
+        'Literasi digital Kelas XI menuntut evaluasi kredibilitas informasi (membaca lateral, triangulasi, operator Boolean), pengamanan data berdasar CIA Triad, enkripsi–hashing–2FA, jaringan TCP/IP–DNS–HTTPS, serta kepatuhan lisensi dan UU PDP.',
       readingPassage: {
         title: 'Keamanan Informasi, Kriptografi Ringkas, dan Perlindungan Data Pribadi',
         source: 'Adaptasi Buku Informatika Kelas XI Edisi Revisi (Bab 1 Informasi Digital) & UU No. 27 Tahun 2022 (UU PDP)',
@@ -182,46 +236,73 @@ export const informatikaSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Keamanan Informasi (CIA Triad), Ancaman Siber & Informasi Digital (Revisi)',
-          headers: ['Konsep Keamanan / Literasi', 'Pengertian (1 Tarikan Napas)', 'Ciri / Mekanisme Utama', 'Pengaman / Kunci Ulangan'],
+          title: 'Matriks Keamanan Informasi (CIA Triad), Ancaman Siber & Informasi Digital',
+          headers: ['Konsep Keamanan / Literasi', 'Pengertian & Ciri Mekanisme', 'Pengaman / Kunci Ulangan'],
           rows: [
-            ['CIA Triad', 'Tiga pilar keamanan informasi: Confidentiality, Integrity, Availability.', 'Confidentiality = rahasia; Integrity = utuh asli; Availability = siap akses.', 'Enkripsi (C), Hash SHA-256 (I), Backup & anti-DDoS (A).'],
-            ['Phishing, Social Eng. & Ransomware', 'Taktik penipuan tautan palsu, manipulasi psikologi & penyanderaan data.', 'Mencuri sandi/OTP atau mengunci fail demi uang tebusan.', 'Tolak file APK asing, cek domain resmi & aktifkan 2FA.'],
-            ['Enkripsi vs Hashing & 2FA', 'Enkripsi = acak dua arah pakai kunci; Hash = segel satu arah.', 'HTTPS/AES bisa didekripsi kunci; SHA-256 tidak bisa dibalik.', '2FA menambah verifikasi OTP/aplikasi selain kata sandi.'],
-            ['Membaca Lateral, Triangulasi & Boolean', 'Menilai kredibilitas informasi digital lintas sumber terpercaya & riset kata kunci.', 'Membaca lateral buka tab baru cek reputasi; Triangulasi bandingkan >=3 sumber; Operator Boolean AND/OR/NOT.', 'Saring sebelum sharing untuk memutus hoaks & bias informasi.'],
+            [
+              'CIA Triad\n(Tiga Pilar Keamanan)',
+              'Tiga Pilar:\n1. Confidentiality: menjaga kerahasiaan data dari pihak tak berwenang\n2. Integrity: menjamin keutuhan data agar tidak diubah diam-diam\n3. Availability: memastikan sistem/data siap diakses kapan pun',
+              'Alat Pengaman:\nC = Enkripsi & 2FA\nI = Hash SHA-256\nA = Backup rutin & anti-DDoS.',
+            ],
+            [
+              'Ancaman Siber &\nEnkripsi vs Hashing',
+              'Ancaman & Teknik:\n1. Phishing / Social Eng.: tautan/APK palsu pencuri sandi & OTP\n2. Ransomware: mengunci fail demi uang tebusan\n3. Enkripsi (2 arah pakai kunci, misal HTTPS/AES) vs Hashing SHA-256 (segel 1 arah)',
+              'Pencegahan:\nTolak file APK asing, cek domain resmi, aktifkan 2FA & backup.',
+            ],
+            [
+              'Informasi Digital:\nMembaca Lateral & Boolean',
+              'Strategi Verifikasi:\n1. Membaca Lateral: buka tab baru untuk cek reputasi situs/penulis di luar web asal\n2. Triangulasi: bandingkan fakta minimal dari >=3 sumber terpercaya\n3. Operator Boolean: AND (persempit), OR (perluas), NOT/- (kecualikan kata)',
+              'Tujuan:\nMemutus penyebaran hoaks dan bias algoritma media sosial.',
+            ],
           ],
         },
         {
           title: 'Tabel Hukum Digital (UU PDP & Lisensi) serta Jaringan Komputer & Internet',
-          headers: ['Topik Hukum / Jaringan', 'Pengertian (1 Tarikan Napas)', 'Jenis / Protokol Kunci', 'Contoh / Kunci Ulangan'],
+          headers: ['Topik Hukum / Jaringan', 'Pengertian, Jenis & Protokol Kunci', 'Contoh / Kunci Ulangan'],
           rows: [
-            ['UU PDP (UU No. 27/2022)', 'Payung hukum perlindungan data pribadi umum & spesifik warga RI.', 'Wajib persetujuan sah pemilik sebelum data diproses atau disebar.', 'NIK, foto wajah & rekam medis tak boleh dipublikasi sembarangan.'],
-            ['Lisensi Perangkat Lunak', 'Aturan hak cipta penggunaan dan distribusi kode sumber aplikasi.', 'Proprietary (tertutup/berbayar) vs Open Source (terbuka: MIT, GPL).', 'Linux & Python bersifat Open Source; MS Office Proprietary.'],
-            ['Topologi Jaringan', 'Pola tata letak fisik maupun logis penghubung antarperangkat.', 'Star (hub/switch terpusat), Bus (kabel tunggal), Ring, Mesh (penuh).', 'Topologi Star paling umum di lab sekolah karena mudah dirawat.'],
-            ['TCP/IP, DNS & HTTPS', 'Aturan standar komunikasi antarperangkat di jaringan internet.', 'IPv4/IPv6 (alamat), DNS (ubah nama domain ke IP), HTTPS (enkripsi TLS).', 'HTTPS memakai sertifikat SSL/TLS guna melindungi transaksi web.'],
+            [
+              'UU PDP (UU No. 27/2022)\n& Lisensi Software',
+              'Aturan Hukum:\n1. UU PDP: wajib ada persetujuan sah pemilik sebelum data pribadi umum/spesifik diproses\n2. Lisensi: Proprietary (tertutup/berbayar, misal MS Office) vs Open Source (terbuka: MIT, GPL, Linux, Python)',
+              'Kunci:\nNIK, foto wajah & rekam medis termasuk data pribadi yang dilindungi UU PDP.',
+            ],
+            [
+              'Topologi Jaringan',
+              'Empat Bentuk:\n1. Star: semua node terhubung ke switch/hub pusat (paling populer di lab)\n2. Bus: satu jalur kabel utama\n3. Ring: melingkar berantai\n4. Mesh: tiap simpul saling terhubung langsung',
+              'Kunci:\nTopologi Star mudah dirawat karena 1 kabel putus tidak melumpuhkan jaringan lain.',
+            ],
+            [
+              'Protokol Jaringan:\nTCP/IP, DNS & HTTPS',
+              'Fungsi Protokol:\n1. IPv4/IPv6: alamat unik perangkat di jaringan\n2. DNS: menerjemahkan nama domain menjadi alamat IP\n3. HTTPS: komunikasi web terenkripsi dengan sertifikat SSL/TLS',
+              'Kunci:\nCek ikon gembok HTTPS sebelum login atau transaksi perbankan.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Tiga Pilar Keamanan (CIA Triad)',
-          detail: 'Confidentiality menjaga kerahasiaan data (enkripsi/2FA), Integrity menjaga keutuhan dari manipulasi (hash SHA-256), Availability menjaga akses layanan tetap nyala (backup).',
+          detail:
+            'Tiga Pilar:\n1. Confidentiality: menjaga kerahasiaan data (enkripsi, kontrol akses, 2FA)\n2. Integrity: menjaga keutuhan data dari modifikasi ilegal (hash SHA-256)\n3. Availability: menjaga sistem & layanan tetap aktif diakses (backup, anti-DDoS)',
         },
         {
-          heading: 'Ancaman Siber & Kritisme Digital Anti-Hoaks',
-          detail: 'Waspadai phishing, social engineering pencuri OTP, dan ransomware pengunci file; terapkan kritisme digital dengan memverifikasi sumber resmi sebelum menyebarkan info.',
+          heading: 'Ancaman Siber & Literasi Informasi Digital (CP/ATP)',
+          detail:
+            'Waspada & Verifikasi:\n1. Ancaman: phishing, social engineering pencuri OTP, dan ransomware\n2. Membaca Lateral: cek kredibilitas situs lewat sumber eksternal terpisah\n3. Triangulasi & Operator Boolean (AND/OR/NOT) untuk riset informasi akurat',
         },
         {
-          heading: 'Enkripsi, Hashing & 2FA',
-          detail: 'Enkripsi bersifat dua arah agar pesan terbaca pemilik kunci (HTTPS/TLS), sedangkan Hashing (SHA-256) bersifat satu arah untuk mengecek keaslian data.',
+          heading: 'Enkripsi, Hashing & Otentikasi Dua Faktor (2FA)',
+          detail:
+            'Perbedaan:\n1. Enkripsi (HTTPS/TLS/AES): mengacak data dua arah agar dapat didekripsi oleh pemilik kunci\n2. Hashing (SHA-256): menghasilkan sidik jari unik satu arah untuk memverifikasi keaslian berkas\n3. 2FA: lapis verifikasi kedua (kode OTP/aplikasi) selain sandi',
         },
         {
-          heading: 'Lisensi Perangkat Lunak & UU PDP (27/2022)',
-          detail: 'Membedakan lisensi Proprietary dan Open Source serta kewajiban izin eksplisit pemilik data pribadi berdasar UU No. 27 Tahun 2022.',
+          heading: 'Lisensi Perangkat Lunak & UU PDP (No. 27/2022)',
+          detail:
+            'Kepatuhan Hukum:\n1. Proprietary (tertutup/berbayar) vs Open Source (terbuka dimodifikasi sesuai lisensi MIT/GPL)\n2. UU PDP melarang pemrosesan dan penyebaran data pribadi umum maupun spesifik tanpa persetujuan sah subjek data',
         },
         {
           heading: 'Topologi Jaringan, TCP/IP, DNS & HTTPS',
-          detail: 'Jaringan bertopologi Star, Bus, Ring, atau Mesh berkomunikasi lewat protokol TCP/IP, penerjemah nama DNS, serta jalur terenkripsi HTTPS.',
+          detail:
+            'Arsitektur Jaringan:\n1. Topologi: Star (switch pusat), Bus, Ring, dan Mesh\n2. Protokol: alamat IPv4/IPv6, penerjemah nama domain DNS, dan jalur aman terenkripsi HTTPS',
         },
       ],
       companionNotes: [
@@ -242,22 +323,22 @@ export const informatikaSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 3',
       goldenRuleText:
-        'CIA Triad: Confidentiality (enkripsi) + Integrity (hash) + Availability (backup) | DNS = domain->IP | UU PDP = lindungi data pribadi.',
+        'CIA Triad: Confidentiality (enkripsi) + Integrity (hash) + Availability (backup) | Lateral Reading + Triangulasi | DNS = domain->IP | UU PDP = lindungi data pribadi.',
     },
   ],
   quickReviewPoints: [
     'Setiap fungsi rekursif wajib punya Base Case sebagai kondisi berhenti agar tidak mengalami infinite loop/stack overflow.',
-    'Greedy memilih opsi terbaik sesaat (Fractional Knapsack); Dynamic Programming menyimpan hasil submasalah (0/1 Knapsack).',
+    'Greedy memilih opsi terbaik sesaat (Fractional Knapsack); Dynamic Programming menyimpan hasil submasalah (0/1 Knapsack); Bubble/Selection/Insertion Sort berorde O(n^2).',
     'Stack bekerja LIFO (Push/Pop = Undo), Queue bekerja FIFO (Enqueue/Dequeue = Antre); Binary Search O(log n) wajib data terurut.',
+    'SDLC berurutan dari Analisis -> Desain -> Implementasi -> Pengujian -> Pemeliharaan (Waterfall sekuensial vs Agile iteratif); CPU terdiri atas ALU, CU, Register.',
     'CIA Triad keamanan: Confidentiality (kerahasiaan/enkripsi), Integrity (keutuhan/hash SHA-256), Availability (ketersediaan/backup).',
-    'Kritisme digital mengecek kebenaran sumber, tanggal, dan bias sebelum menyebarkan informasi agar terhindar dari hoaks.',
-    'Topologi Star paling mudah dikelola lewat switch terpusat; DNS menerjemahkan domain ke IP; UU PDP melindungi data pribadi.',
+    'Membaca lateral & triangulasi menangkal hoaks; Topologi Star memakai switch terpusat; DNS menerjemahkan domain ke IP; UU PDP melindungi data pribadi.',
   ],
   coreRules: [
     { title: 'Rekursi & Big-O', formula: 'Base Case + Recursive Case | O(1) < O(log n) < O(n) < O(n^2) < O(2^n)' },
-    { title: 'Stack vs Queue', formula: 'Stack = LIFO (Push/Pop) | Queue = FIFO (Enqueue/Dequeue)' },
+    { title: 'Stack, Queue & SDLC', formula: 'Stack = LIFO | Queue = FIFO | Waterfall vs Agile' },
     { title: 'Binary Search & Logika', formula: 'O(log n) Data Wajib Terurut | AND (keduanya 1), OR (ada 1), NOT (balik)' },
-    { title: 'CIA Triad & Jaringan', formula: 'Confidentiality + Integrity + Availability | DNS + HTTPS + UU PDP' },
+    { title: 'CIA Triad & Literasi', formula: 'Confidentiality + Integrity + Availability | Lateral Reading + UU PDP' },
   ],
   sasTips: [
     'Untuk menelusuri kode rekursif, tulis substitusi panggilan bertahap dari atas hingga menyentuh Base Case.',
@@ -269,7 +350,7 @@ export const informatikaSubject: Subject = {
     {
       title: 'Informatika untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Dela Chaerani, Solehkun Kodir, Idi Sumardi & Budi Permana)',
-      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Informasi Digital, Analisis Data, Strategi Algoritmik, dan Jaringan.',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Informasi Digital, Analisis Data, Strategi Algoritmik, SDLC, dan Jaringan.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
@@ -285,9 +366,9 @@ export const informatikaSubject: Subject = {
       url: 'https://www.bssn.go.id',
     },
     {
-      title: 'Brain Academy / Ruangguru — Materi Informatika SMA Kelas 11',
-      publisher: 'Ruangguru Indonesia',
-      description: 'Artikel ringkas dan bank soal terpercaya materi struktur data, berpikir komputasional, dan keamanan siber.',
+      title: 'Brain Academy / Ruangguru & Zenius — Materi Informatika SMA Kelas 11',
+      publisher: 'Ruangguru Indonesia & Zenius.net',
+      description: 'Artikel ringkas dan bank soal terpercaya materi struktur data, sorting, berpikir komputasional, SDLC, dan keamanan siber.',
       url: 'https://www.brainacademy.id',
     },
   ],

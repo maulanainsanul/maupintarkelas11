@@ -11,7 +11,7 @@ export const sosiologiSubject: Subject = {
   accentHex: '#623787',
   bookRef: 'Joan Hesti Gita Purwasih & Seli Septiana Pratiwi — Sosiologi SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Kelompok Sosial dalam Masyarakat (syarat Robert K. Merton & Soerjono Soekanto, Gemeinschaft/Gesellschaft, In-group/Out-group, Kelompok Primer/Sekunder, Dinamika & Jejaring Sosial) serta Permasalahan Sosial Akibat Pengelompokan Sosial (Eksklusi Sosial, Partikularisme, Kemiskinan, Kriminalitas, Ketidakadilan, dan Nepotisme).',
+    'Mempelajari Kelompok Sosial dalam Masyarakat (Merton, Soekanto, Tönnies, Cooley, Sumner, Durkheim), Permasalahan Sosial Akibat Pengelompokan Sosial (Eksklusi, Partikularisme, Kemiskinan, Kriminalitas, Nepotisme), serta Konflik Sosial, Kekerasan (Galtung), Akomodasi, Sosiometri, dan Integrasi Sosial.',
   chapters: [
     {
       id: 'sos-bab-1',
@@ -29,46 +29,77 @@ export const sosiologiSubject: Subject = {
       visualTables: [
         {
           title: 'Klasifikasi Kelompok Sosial Menurut Para Tokoh Sosiologi',
-          headers: ['Tokoh & Tipologi', 'Pengertian (1 Tarikan Napas)', 'Ciri Kunci / Pembagian', 'Contoh Nyata'],
+          headers: ['Tokoh & Tipologi', 'Pengertian & Ciri-ciri Pembagian', 'Contoh Nyata'],
           rows: [
-            ['Tönnies: Gemeinschaft vs Gesellschaft', 'Paguyuban (ikatan batin alami) vs Patembayan (kontrak sementara).', 'Paguyuban: by blood (darah), of place (tempat), of mind (jiwa).', 'Keluarga/RT desa vs Serikat buruh/PT.'],
-            ['Cooley: Primer vs Sekunder', 'Kelompok tatap muka intim vs kelompok formal berorientasi tujuan.', 'Primer: akrab-personal; Sekunder: rasional-impersonal.', 'Sahabat karib vs Asosiasi profesi.'],
-            ['Sumner: In-Group vs Out-Group', 'Kelompok rasa "kami" (simpati) vs kelompok luar "mereka".', 'In-group ekstrem memicu etnosentrisme dan konflik sosial.', 'Suporter fanatik klub vs suporter tim lawan.'],
-            ['Merton: Membership vs Reference', 'Anggota resmi terdaftar vs kelompok acuan penuntun sikap.', 'Reference group diteladani meski belum menjadi anggota.', 'Anggota OSIS vs Siswa SMA meniru mahasiswa PTN.'],
-            ['Durkheim: Mekanik vs Organik', 'Solidaritas masyarakat seragam (desa) vs spesialisasi kerja (kota).', 'Mekanik: kesadaran kolektif & hukum represif; Organik: hukum restitutif.', 'Desa agraris tradisional vs Kota industri modern.'],
+            [
+              'Ferdinand Tönnies:\nGemeinschaft vs Gesellschaft',
+              'Perbedaan:\n1. Gemeinschaft (Paguyuban): ikatan batin alami -> by blood (darah), of place (tempat), of mind (jiwa)\n2. Gesellschaft (Patembayan): ikatan lahiriah sementara berdasar kontrak rasional',
+              'Contoh:\nKeluarga/RT desa (Paguyuban) vs Serikat buruh/PT (Patembayan).',
+            ],
+            [
+              'Charles H. Cooley:\nPrimer vs Sekunder',
+              'Perbedaan:\n1. Primer: tatap muka akrab, intim, personal\n2. Sekunder: formal, impersonal, berorientasi tujuan',
+              'Contoh:\nSahabat karib (Primer) vs Asosiasi profesi (Sekunder).',
+            ],
+            [
+              'W.G. Sumner:\nIn-Group vs Out-Group',
+              'Perbedaan:\n1. In-Group: kelompok "kami" berlandas simpati & solidaritas\n2. Out-Group: kelompok luar "mereka" yang memicu sikap etnosentris jika ekstrem',
+              'Contoh:\nSuporter fanatik klub (in-group) vs suporter tim lawan (out-group).',
+            ],
+            [
+              'Merton & Durkheim:\nAcuan & Solidaritas',
+              'Pembagian:\n1. Merton: Membership (anggota resmi) vs Reference (kelompok panutan)\n2. Durkheim: Mekanik (desa seragam, hukum represif) vs Organik (kota spesialisasi kerja, hukum restitutif)',
+              'Contoh:\nSiswa meniru gaya mahasiswa PTN = Reference Group.',
+            ],
           ],
         },
         {
           title: 'Tabel Hakikat, Syarat Kelompok & Dinamika Kelompok Sosial',
-          headers: ['Konsep Kelompok', 'Pengertian (1 Tarikan Napas)', 'Unsur / Indikator Utama', 'Peran / Kunci Ulangan'],
+          headers: ['Konsep Kelompok', 'Pengertian & Unsur Utama', 'Peran / Kunci Ulangan'],
           rows: [
-            ['Pengelompokan vs Kelompok', 'Himpunan fisik tanpa ikatan vs kesatuan berstruktur & berkesadaran.', 'Syarat Soekanto: sadar anggota, timbal balik, pengikat, berkaidah.', 'Penunggu bus di halte = belum kelompok sosial.'],
-            ['Kriteria Merton (3 Syarat)', 'Tiga tolok ukur objektif terbentuknya kelompok sosial.', '1) Pola interaksi ajek, 2) Mengaku anggota, 3) Diakui pihak luar.', 'Pengakuan eksternal membedakan dari sekadar kerumunan.'],
-            ['Kepemimpinan Kelompok', 'Kemampuan tokoh memengaruhi anggota mencapai tujuan bersama.', 'Otoriter (komando sepihak), Demokratis (partisipatif), Laissez-faire.', 'Kepemimpinan demokratis jaga kohesi kelompok jangka panjang.'],
-            ['Konformitas & Jejaring Sosial', 'Penyesuaian sikap mengikuti norma kelompok & peta relasi simpul-ikatan.', 'Konformitas patuh norma; Jejaring terdiri atas nodes & ties (tatap muka/digital).', 'Tekanan teman sebaya mendorong konformitas positif/negatif.'],
+            [
+              'Syarat Kelompok\n(Soekanto & Merton)',
+              'Syarat Soekanto:\n1. Sadar menjadi bagian kelompok\n2. Hubungan timbal balik\n3. Faktor pengikat & struktur kaidah\nKriteria Merton:\nPola interaksi ajek, mengaku anggota, dan diakui pihak luar',
+              'Kunci:\nOrang antre di halte tanpa kesadaran = bukan kelompok sosial.',
+            ],
+            [
+              'Kepemimpinan Kelompok',
+              'Tiga Gaya:\n1. Otoriter: komando sepihak pemimpin\n2. Demokratis: musyawarah & partisipatif\n3. Laissez-faire: kebebasan penuh tanpa arahan',
+              'Kunci:\nGaya demokratis menjaga kohesi kelompok jangka panjang.',
+            ],
+            [
+              'Konformitas &\nJejaring Sosial',
+              'Pengertian:\n1. Konformitas: penyesuaian sikap mengikuti norma kelompok\n2. Jejaring Sosial: peta relasi simpul (nodes) & ikatan (ties)',
+              'Kunci:\nTekanan teman sebaya mendorong konformitas positif maupun negatif.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Syarat Kelompok Sosial (Soekanto & Merton)',
-          detail: 'Soekanto mensyaratkan kesadaran anggota, interaksi timbal balik, pengikat bersama, dan struktur kaidah; Merton menambahkan pengakuan pihak luar.',
+          detail:
+            'Kriteria Pembentuk:\n1. Soerjono Soekanto: kesadaran keanggotaan, interaksi timbal balik, pengikat bersama, berstruktur, dan berkaidah\n2. Robert K. Merton: interaksi ajek, mengaku sebagai anggota, dan diakui oleh pihak luar kelompok',
         },
         {
           heading: 'Gemeinschaft vs Gesellschaft (Tönnies)',
-          detail: 'Gemeinschaft berikatan batin kekal (by blood, of place, of mind); Gesellschaft berikatan lahiriah sementara berbasis kontrak ekonomi.',
+          detail:
+            'Perbedaan:\n1. Gemeinschaft (Paguyuban): ikatan batin kekal -> by blood (sedarah), of place (tempat), of mind (ideologi/jiwa)\n2. Gesellschaft (Patembayan): ikatan lahiriah sementara berbasis kontrak ekonomi/kerja',
         },
         {
           heading: 'Primer–Sekunder (Cooley) & In–Out Group (Sumner)',
-          detail: 'Kelompok Primer akrab tatap muka, Sekunder formal-impersonal; In-Group menumbuhkan solidaritas "kami" dan Out-Group memandang "mereka".',
+          detail:
+            'Klasifikasi:\n1. Primer: akrab, tatap muka, emosional vs Sekunder: formal, impersonal\n2. In-Group: solidaritas "kami" vs Out-Group: pandangan luar "mereka" yang berisiko memicu etnosentrisme',
         },
         {
           heading: 'Membership vs Reference & Solidaritas Durkheim',
-          detail: 'Membership = anggota resmi, Reference = kelompok panutan; Durkheim membagi Solidaritas Mekanik (homogen/desa) dan Organik (spesialisasi/kota).',
+          detail:
+            'Klasifikasi:\n1. Merton: Membership (anggota resmi) vs Reference (kelompok panutan walau bukan anggota)\n2. Durkheim: Solidaritas Mekanik (desa homogen, hukum represif) vs Organik (kota terspesialisasi, hukum restitutif)',
         },
         {
           heading: 'Dinamika Kelompok: Kepemimpinan, Konformitas & Jejaring',
-          detail: 'Kelompok berubah akibat konflik, gaya kepemimpinan (demokratis/otoriter), tingkat konformitas terhadap norma, serta perluasan jejaring sosial (nodes & ties).',
+          detail:
+            'Faktor Pengubah:\n1. Gaya kepemimpinan (demokratis, otoriter, laissez-faire)\n2. Konformitas terhadap norma sebaya\n3. Perluasan jejaring sosial melalui simpul (nodes) dan ikatan (ties)',
         },
       ],
       companionNotes: [
@@ -94,10 +125,10 @@ export const sosiologiSubject: Subject = {
     {
       id: 'sos-bab-2',
       number: 2,
-      title: 'Permasalahan Sosial Akibat Pengelompokan Sosial',
+      title: 'Permasalahan Sosial, Konflik & Bentuk Akomodasi',
       illustrationId: 'sos-permasalahan-eksklusi',
       summary:
-        'Pengelompokan sosial yang disertai partikularisme dan prasangka memicu eksklusi sosial, kemiskinan struktural, kriminalitas, nepotisme, serta konflik yang butuh akomodasi damai.',
+        'Pengelompokan sosial yang disertai partikularisme memicu eksklusi sosial, kemiskinan struktural, kriminalitas, nepotisme, serta konflik dan kekerasan (Coser, Dahrendorf, Galtung) yang menuntut penyelesaian akomodatif.',
       readingPassage: {
         title: 'Bacaan Studi Kasus: "Partikularisme vs Universalisme dalam Layanan Publik"',
         source: 'Buku Paket Sosiologi Kelas XI Edisi Revisi Kemendikdasmen',
@@ -106,46 +137,83 @@ export const sosiologiSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Matriks Masalah Sosial Akibat Pengelompokan & Solusi Inklusif',
-          headers: ['Masalah Sosial', 'Pengertian (1 Tarikan Napas)', 'Akar Penyebab & Dampak', 'Solusi / Kunci Ulangan'],
+          title: 'Matriks Masalah Sosial, Konflik (Coser/Dahrendorf) & Kekerasan (Galtung)',
+          headers: ['Masalah / Teori', 'Pengertian, Jenis & Akar Masalah', 'Solusi / Kunci Ulangan'],
           rows: [
-            ['Partikularisme vs Universalisme', 'Mengutamakan kepentingan golongan sendiri di atas kepentingan umum.', 'Fanatisme in-group -> hancurkan meritokrasi & layanan publik.', 'Terapkan Universalisme (aturan adil tanpa pandang bulu).'],
-            ['Eksklusi Sosial', 'Proses peminggiran kelompok rentan dari akses pendidikan, kerja & politik.', 'Stigma sosial & minim fasilitas -> difabel/warga miskin tersisih.', 'Inklusi sosial: jalur ramp difabel, beasiswa & ruang partisipasi.'],
-            ['Kemiskinan Struktural vs Kultural', 'Struktural = akibat kebijakan/akses tdk adil; Kultural = sikap pasrah.', 'Kurang akses modal/pendidikan vs budaya apatis turun-temurun.', 'Afirmasi akses modal/pelatihan kerja & ubah etos kerja.'],
-            ['Kriminalitas, Stereotip & Nepotisme', 'Kriminalitas dipelajari di sebaya (Sutherland); Nepotisme utamakan kerabat.', 'Pelabelan (stereotip) -> prasangka -> diskriminasi & korupsi jabatan.', 'Seleksi terbuka berbasis meritokrasi & penegakan hukum adil.'],
+            [
+              'Partikularisme,\nNepotisme & Eksklusi',
+              'Perbedaan:\n1. Partikularisme: utamakan golongan sendiri di atas aturan umum (picu nepotisme)\n2. Eksklusi Sosial: peminggiran kelompok rentan dari pendidikan, kerja & politik',
+              'Solusi:\nUniversalisme (meritokrasi adil) dan Inklusi Sosial (akses difabel & beasiswa).',
+            ],
+            [
+              'Kemiskinan Struktural\nvs Kultural',
+              'Perbedaan:\n1. Struktural: akibat sistem, kebijakan & akses modal tidak adil\n2. Kultural: akibat sikap mental pasrah/apatis turun-temurun',
+              'Solusi:\nAfirmasi akses modal/pelatihan kerja & penguatan etos kerja.',
+            ],
+            [
+              'Kriminalitas, Stereotip\n& Prasangka',
+              'Proses:\n1. Sutherland (Asosiasi Diferensial): kejahatan dipelajari lewat interaksi sebaya\n2. Stereotip (pelabelan) -> Prasangka -> Diskriminasi nyata',
+              'Solusi:\nPendampingan lingkungan sebaya sehat & penegakan hukum setara.',
+            ],
+            [
+              'Teori Konflik &\nSegitiga Galtung',
+              'Konsep Inti:\n1. Coser: konflik realistis (tujuan jelas) vs non-realistis (pelampiasan)\n2. Dahrendorf: konflik kelas wewenang (penguasa vs dikuasai)\n3. Johan Galtung: Kekerasan Langsung (fisik), Struktural (ketimpangan sistem), Kultural (pembenaran adat)',
+              'Kunci:\nSegitiga Galtung menjelaskan kekerasan fisik berakar pada sistem & budaya.',
+            ],
           ],
         },
         {
           title: 'Tabel 5 Bentuk Akomodasi Penyelesaian Konflik Antarkelompok',
-          headers: ['Bentuk Akomodasi', 'Pengertian (1 Tarikan Napas)', 'Peran Pihak Ketiga / Mekanisme', 'Contoh Konflik'],
+          headers: ['Bentuk Akomodasi', 'Pengertian & Mekanisme', 'Contoh Konflik'],
           rows: [
-            ['Mediasi', 'Perundingan damai dibantu penasihat netral tanpa putusan mengikat.', 'Mediator hanya memberi saran; keputusan di tangan pihak berkonflik.', 'Guru BK memediasi perselisihan dua kelompok siswa.'],
-            ['Arbitrasi', 'Penyelesaian lewat pihak ketiga yang memberi putusan MENGIKAT wajib ditaati.', 'Arbitrator berwenang memutus saat pihak gagal sepakat.', 'BANI atau Disnaker memutuskan sengketa upah buruh-pabrik.'],
-            ['Konsiliasi', 'Pertemuan mempertemukan keinginan pihak lewat lembaga resmi.', 'Lembaga perwakilan duduk bersama menyusun kesepakatan damai.', 'Komisi tetap mempertemukan warga terdampak dan perusahaan.'],
-            ['Kompromi & Adjudikasi', 'Kompromi: saling kurangi tuntutan; Adjudikasi: putusan pengadilan.', 'Kompromi tanpa pihak luar; Adjudikasi lewat hakim peradilan.', 'Perusahaan & warga sepakat relokasi atau gugatan PTUN.'],
+            [
+              'Mediasi',
+              'Pengertian:\nPerundingan damai dibantu penasihat netral.\nCiri:\nMediator hanya memberi saran; putusan TIDAK mengikat.',
+              'Contoh:\nGuru BK memediasi perselisihan dua kelompok siswa.',
+            ],
+            [
+              'Arbitrasi',
+              'Pengertian:\nPenyelesaian lewat wasit/pihak ketiga.\nCiri:\nArbitrator menjatuhkan putusan MENGIKAT yang wajib ditaati kedua pihak.',
+              'Contoh:\nBANI atau Disnaker memutus sengketa upah buruh-pabrik.',
+            ],
+            [
+              'Konsiliasi',
+              'Pengertian:\nPertemuan mempertemukan keinginan pihak bersengketa melalui lembaga resmi/komisi tetap.',
+              'Contoh:\nKomisi tetap mempertemukan warga terdampak dan pihak perusahaan.',
+            ],
+            [
+              'Kompromi &\nAdjudikasi',
+              'Perbedaan:\n1. Kompromi: kedua pihak saling mengurangi tuntutan tanpa wasit\n2. Adjudikasi: penyelesaian lewat jalur resmi hakim pengadilan',
+              'Contoh:\nGugatan sengketa di Pengadilan Negeri atau PTUN (Adjudikasi).',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Partikularisme vs Universalisme & Nepotisme',
-          detail: 'Partikularisme mengutamakan golongan/kerabat sendiri (memicu nepotisme), sedangkan universalisme menegakkan aturan objektif dan meritokrasi.',
+          detail:
+            'Perbedaan:\n1. Partikularisme: mengutamakan golongan/kerabat sendiri sehingga menyuburkan nepotisme\n2. Universalisme: menegakkan aturan objektif tanpa pandang bulu berbasis meritokrasi',
         },
         {
-          heading: 'Eksklusi Sosial & Inklusi Sosial',
-          detail: 'Eksklusi meminggirkan kelompok rentan dari layanan dasar dan partisipasi publik; diatasi dengan kebijakan inklusif tanpa diskriminasi.',
-        },
-        {
-          heading: 'Kemiskinan Kultural vs Struktural',
-          detail: 'Kemiskinan kultural berasal dari sikap pasrah budaya, sedangkan struktural akibat sistem/akses modal, kerja, dan kebijakan yang timpang.',
+          heading: 'Eksklusi Sosial & Kemiskinan Struktural vs Kultural',
+          detail:
+            'Konsep Inti:\n1. Eksklusi Sosial: peminggiran difabel/warga miskin dari layanan dasar; diatasi dengan Inklusi Sosial\n2. Kemiskinan Struktural (sistem timpang) vs Kemiskinan Kultural (sikap pasrah)',
         },
         {
           heading: 'Kriminalitas (Sutherland), Stereotip & Prasangka',
-          detail: 'Menurut Edwin H. Sutherland (asosiasi diferensial), kejahatan dipelajari dalam interaksi sebaya; stereotip dan prasangka menyuburkan diskriminasi.',
+          detail:
+            'Mekanisme:\n1. Edwin H. Sutherland: perilaku kriminal dipelajari melalui asosiasi diferensial kelompok sebaya\n2. Rantai diskriminasi: Stereotip (pelabelan) -> Prasangka (sikap negatif) -> Diskriminasi (tindakan)',
+        },
+        {
+          heading: 'Konflik Sosial (Coser, Dahrendorf) & Kekerasan Galtung (CP/ATP)',
+          detail:
+            'Klasifikasi:\n1. Lewis Coser: Konflik Realistis (kecewa tuntutan nyata) vs Non-Realistis (pelampiasan kebencian)\n2. Johan Galtung: Kekerasan Langsung (fisik/verbal), Struktural (sistem tak adil), dan Kultural (ideologi/adat pembenar)',
         },
         {
           heading: 'Lima Bentuk Akomodasi Konflik',
-          detail: 'Mediasi (penasihat tak mengikat), Arbitrasi (wasit mengikat), Konsiliasi (lembaga pertemuan), Kompromi (saling mengalah), dan Adjudikasi (pengadilan).',
+          detail:
+            'Perbedaan:\n1. Mediasi: pihak ketiga memberi saran TIDAK mengikat\n2. Arbitrasi: pihak ketiga memberi putusan MENGIKAT\n3. Konsiliasi: lembaga mempertemukan kedua pihak\n4. Kompromi: saling mengurangi tuntutan\n5. Adjudikasi: putusan hakim di pengadilan',
         },
       ],
       companionNotes: [
@@ -166,15 +234,15 @@ export const sosiologiSubject: Subject = {
       ],
       goldenRuleTitle: 'Kunci Hafalan Bab 2',
       goldenRuleText:
-        'Partikularisme -> Nepotisme & Eksklusi | Solusi = Universalisme & Inklusi | Mediasi (tak mengikat) vs Arbitrasi (mengikat) vs Adjudikasi (pengadilan).',
+        'Partikularisme -> Nepotisme & Eksklusi | Galtung: Langsung-Struktural-Kultural | Mediasi (tak mengikat) vs Arbitrasi (mengikat) vs Adjudikasi (pengadilan).',
     },
     {
       id: 'sos-bab-3',
       number: 3,
-      title: 'Penelitian Sosial Sederhana & Penanggulangan Masalah Kelompok',
+      title: 'Penelitian Sosial Sederhana, Integrasi & Reintegrasi Sosial',
       illustrationId: 'sos-penelitian-inklusi',
       summary:
-        'Sosiolog memetakan kohesi dan isolasi kelompok memakai sosiometri Moreno, membedakan kelompok teratur dari kerumunan/publik, serta merancang integrasi sosial dan riset partisipatif.',
+        'Sosiolog memetakan kohesi dan isolasi kelompok memakai sosiometri Moreno, membedakan kelompok teratur dari kerumunan/publik, serta merancang integrasi–reintegrasi sosial dan riset partisipatif.',
       readingPassage: {
         title: 'Panduan Analisis Lapangan: "Memetakan Kohesi Kelas Melalui Sosiometri Moreno"',
         source: 'Adaptasi Bab Penelitian Sosial Buku Sosiologi Kelas XI Edisi Revisi Kemendikdasmen',
@@ -184,44 +252,77 @@ export const sosiologiSubject: Subject = {
       visualTables: [
         {
           title: 'Perbandingan Kelompok Sosial Teratur vs Kelompok Semu (Kerumunan & Publik)',
-          headers: ['Kategori Kelompok', 'Pengertian (1 Tarikan Napas)', 'Struktur & Durasi Ikatan', 'Contoh Lapangan'],
+          headers: ['Kategori Kelompok', 'Pengertian & Struktur Ikatan', 'Contoh Lapangan'],
           rows: [
-            ['Kelompok Sosial Teratur', 'Kesatuan sosial berstruktur peran, norma, dan tujuan bersama.', 'Ada struktur tetap, aturan, dan berlangsung jangka panjang.', 'OSIS, paguyuban tani, serikat guru.'],
-            ['Kerumunan (Crowd)', 'Kumpulan fisik spontan karena pusat perhatian sesaat.', 'Tanpa struktur mapan; bubar saat fokus perhatian berakhir.', 'Penonton kecelakaan jalan, antrean konser.'],
-            ['Publik', 'Kelompok luas yang berinteraksi tak langsung melalui media.', 'Tanpa tatap muka fisik; opini fluktuatif mengikuti isu berita.', 'Pembaca portal berita daring, pemirsa TV.'],
+            [
+              'Kelompok Sosial\nTeratur',
+              'Ciri-ciri:\n1. Memiliki struktur peran, norma, dan tujuan bersama\n2. Interaksi terpola serta berlangsung jangka panjang',
+              'Contoh:\nOSIS, paguyuban tani, serikat guru.',
+            ],
+            [
+              'Kerumunan (Crowd)',
+              'Ciri-ciri:\n1. Kumpulan fisik spontan di satu lokasi karena pusat perhatian sesaat\n2. Tanpa struktur mapan; bubar saat fokus berakhir',
+              'Contoh:\nPenonton kecelakaan jalan, antrean konser.',
+            ],
+            [
+              'Publik',
+              'Ciri-ciri:\n1. Berinteraksi tidak langsung melalui media (berita/medsos)\n2. Tidak berkumpul fisik; opini fluktuatif mengikuti isu',
+              'Contoh:\nPembaca portal berita daring, pemirsa TV.',
+            ],
           ],
         },
         {
-          title: 'Tabel Sosiometri Moreno, Integrasi Sosial & Prosedur Riset Sosial',
-          headers: ['Konsep / Tahap', 'Pengertian (1 Tarikan Napas)', 'Jenis / Unsur Inti', 'Penerapan / Kunci Ulangan'],
+          title: 'Tabel Sosiometri Moreno, Integrasi–Reintegrasi & Prosedur Riset Sosial',
+          headers: ['Konsep / Tahap', 'Pengertian & Unsur Inti', 'Penerapan / Kunci Ulangan'],
           rows: [
-            ['Sosiometri (J.L. Moreno)', 'Teknik memetakan pola ketertarikan & penolakan dalam kelompok.', 'Star (simpul paling banyak dipilih) vs Isolate (tidak dipilih).', 'Isolate diintegrasikan lewat proyek kolaborasi lintas kelas.'],
-            ['Tiga Bentuk Integrasi Sosial', 'Penyatuan unsur masyarakat majemuk menjadi keserasian.', 'Normatif (kesamaan norma), Fungsional (saling butuh peran), Koersif (paksaan).', 'Ketergantungan petani–pedagang–sopir = Integrasi Fungsional.'],
-            ['Kohesi & Pemberdayaan', 'Penguatan rasa saling percaya & kemandirian kelompok rentan.', 'Kohesi = ikatan lintas kelompok; Pemberdayaan = bukan sekadar karitas.', 'Pelatihan kerja & akses modal lebih berkelanjutan dari sedekah sesaat.'],
-            ['Alur Penelitian Sosial', 'Tahapan ilmiah mengkaji permasalahan kelompok di lapangan.', 'Masalah -> Kajian Pustaka -> Data (Observasi/Wawancara/Angket) -> Analisis -> Laporan.', 'Observasi terlibat cocok mendalami pola interaksi harian.'],
+            [
+              'Sosiometri\n(Jacob L. Moreno)',
+              'Konsep:\nTeknik memetakan relasi ketertarikan & penolakan dalam sosiogram.\nPosisi:\n1. Star: simpul paling banyak dipilih\n2. Isolate: anggota yang tidak dipilih sama sekali',
+              'Tindak Lanjut:\nIsolate dirangkul lewat proyek kelompok lintas kelas.',
+            ],
+            [
+              'Integrasi Sosial &\nReintegrasi Sosial',
+              'Tiga Bentuk Integrasi:\n1. Normatif: kesamaan nilai/norma (Pancasila)\n2. Fungsional: saling butuh antarprofesi\n3. Koersif: paksaan pihak berkuasa\nReintegrasi:\nMembangun ulang norma & kepercayaan pascakonflik',
+              'Contoh:\nKetergantungan petani–pedagang–sopir = Integrasi Fungsional.',
+            ],
+            [
+              'Kohesi &\nPemberdayaan',
+              'Perbedaan:\n1. Kohesi Sosial: mempererat percaya diri lintas kelompok\n2. Pemberdayaan: memberi pelatihan & modal mandiri (bukan bantuan karitas sesaat)',
+              'Kunci:\nPelatihan vokasi lebih berkelanjutan daripada santunan konsumtif.',
+            ],
+            [
+              'Alur Penelitian\nSosial Sederhana',
+              'Urutan Tahap:\n1. Merumuskan masalah\n2. Kajian pustaka\n3. Kumpul data (Observasi/Wawancara/Angket)\n4. Analisis data\n5. Penulisan laporan',
+              'Kunci:\nObservasi partisipatif cocok memotret pola interaksi harian.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Sosiometri Jacob L. Moreno (Star vs Isolate)',
-          detail: 'Sosiometri memetakan relasi anggota dalam sosiogram untuk mengenali tokoh sentral (star) dan anggota terpinggir (isolate).',
+          detail:
+            'Fungsi & Simpul:\n1. Memetakan pola pilihan dan penolakan anggota kelompok dalam grafik sosiogram\n2. Star = tokoh sentral paling banyak dipilih\n3. Isolate = anggota terpinggir yang tidak mendapat pilihan',
         },
         {
           heading: 'Kelompok Teratur vs Kerumunan & Publik',
-          detail: 'Kerumunan (crowd) berkumpul fisik spontan sementara, Publik berinteraksi jarak jauh lewat media, sedangkan Kelompok Teratur berstruktur dan berkesinambungan.',
+          detail:
+            'Perbedaan:\n1. Kelompok Teratur: berstruktur norma dan berkesinambungan\n2. Kerumunan (Crowd): berkumpul fisik spontan sementara\n3. Publik: berinteraksi jarak jauh lewat media tanpa tatap muka fisik',
         },
         {
           heading: 'Kohesi Sosial & Pemberdayaan Berkelanjutan',
-          detail: 'Kohesi merawat persatuan lintas kelompok tanpa menghapus identitas, dan pemberdayaan membangun kapasitas ekonomi/pendidikan alih-alih bantuan karitas sesaat.',
+          detail:
+            'Fokus Program:\n1. Kohesi Sosial merawat persatuan lintas kelompok tanpa menghapus identitas\n2. Pemberdayaan membangun kapasitas ekonomi/pendidikan jangka panjang, bukan bantuan karitas sesaat',
         },
         {
-          heading: 'Tiga Bentuk Integrasi Sosial',
-          detail: 'Integrasi terwujud secara Normatif (nilai/norma bersama), Fungsional (saling ketergantungan profesi), atau Koersif (paksaan kekuasaan).',
+          heading: 'Integrasi (Normatif–Fungsional–Koersif) & Reintegrasi Sosial',
+          detail:
+            'Bentuk & Pemulihan:\n1. Normatif: berdasar kesepakatan norma bersama\n2. Fungsional: berdasar saling ketergantungan pembagian kerja\n3. Koersif: berdasar paksaan penguasa\n4. Reintegrasi: memulihkan kembali tatanan norma & relasi warga pascakonflik',
         },
         {
           heading: 'Alur Penelitian Sosial Sederhana',
-          detail: 'Berurutan dari rumusan masalah -> kajian pustaka -> pengumpulan data (observasi, wawancara, angket) -> analisis -> laporan ilmiah.',
+          detail:
+            'Tahapan Ilmiah:\n1. Rumusan masalah\n2. Kajian pustaka\n3. Pengumpulan data (observasi, wawancara, angket)\n4. Analisis data\n5. Laporan penelitian sosial',
         },
       ],
       companionNotes: [
@@ -250,17 +351,17 @@ export const sosiologiSubject: Subject = {
     'Durkheim membedakan solidaritas mekanik (desa homogen) dan solidaritas organik (kota pembagian kerja kompleks).',
     'Merton membedakan Membership Group (anggota resmi) dan Reference Group (kelompok panutan); dinamika dipengaruhi kepemimpinan, konformitas, dan jejaring.',
     'Partikularisme menyuburkan nepotisme dan eksklusi sosial; diatasi dengan universalisme, meritokrasi, dan inklusi sosial.',
-    'Akomodasi konflik: Mediasi (penasihat netral), Arbitrasi (keputusan mengikat), Konsiliasi (lembaga), Kompromi, dan Adjudikasi (pengadilan).',
-    'Kerumunan berkumpul fisik sementara, Publik berinteraksi lewat media, dan sosiometri memetakan posisi Star serta Isolate.',
+    'Galtung membagi kekerasan menjadi langsung, struktural, dan kultural; akomodasi konflik meliputi mediasi, arbitrasi, konsiliasi, kompromi, dan adjudikasi.',
+    'Kerumunan berkumpul fisik sementara, Publik berinteraksi lewat media, sosiometri memetakan Star & Isolate, dan reintegrasi memulihkan pascakonflik.',
   ],
   coreRules: [
     { title: '3 Tipe Gemeinschaft', formula: 'By Blood (darah) | Of Place (tempat) | Of Mind (jiwa/ideologi)' },
-    { title: 'Solidaritas & Dinamika', formula: 'Mekanik vs Organik | Kepemimpinan + Konformitas + Jejaring' },
+    { title: 'Solidaritas & Kekerasan', formula: 'Mekanik vs Organik | Galtung: Langsung-Struktural-Kultural' },
     { title: 'Akomodasi Konflik', formula: 'Mediasi (saran) | Arbitrasi (mengikat) | Adjudikasi (pengadilan)' },
     { title: 'Kelompok Semu & Integrasi', formula: 'Kerumunan (fisik) vs Publik (media) | Normatif-Fungsional-Koersif' },
   ],
   sasTips: [
-    'Hafal pasangan tokoh: Tönnies (Gemeinschaft/Gesellschaft), Cooley (Primer/Sekunder), Sumner (In/Out-Group), Durkheim (Mekanik/Organik), Moreno (Sosiometri).',
+    'Hafal pasangan tokoh: Tönnies (Gemeinschaft/Gesellschaft), Cooley (Primer/Sekunder), Sumner (In/Out-Group), Durkheim (Mekanik/Organik), Moreno (Sosiometri), Galtung (Kekerasan).',
     'Bedakan kemiskinan kultural (sikap pasrah) vs struktural (kebijakan & akses sumber daya timpang).',
     'Pada soal sengketa, bedakan Mediasi (pihak ketiga hanya saran) dengan Arbitrasi (pihak ketiga memutus mengikat).',
     'Cek kata kunci interaksi: kumpul fisik sesaat = Kerumunan; diskusi lewat media = Publik.',
@@ -269,14 +370,14 @@ export const sosiologiSubject: Subject = {
     {
       title: 'Sosiologi untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen (Joan Hesti Gita Purwasih & Seli Septiana Pratiwi)',
-      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Kelompok Sosial dan Permasalahan Sosial Akibat Pengelompokan.',
+      description: 'Buku siswa resmi Edisi Revisi Kurikulum Merdeka (TA 2026–2027) mencakup Kelompok Sosial, Masalah Sosial, Konflik, Kekerasan, dan Integrasi.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
-      title: 'Ruang GTK — Modul Ajar Sosiologi Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Modul ajar, instrumen asesmen sosiometri, dan bank soal latihan guru MGMP Sosiologi SMA.',
-      url: 'https://guru.kemendikdasmen.go.id',
+      title: 'Zenius Education — Rangkuman Sosiologi SMA Kelas 11',
+      publisher: 'Zenius.net',
+      description: 'Penjelasan jelas klasifikasi kelompok sosial, teori konflik, kekerasan Galtung, dan sosiometri.',
+      url: 'https://www.zenius.net',
     },
     {
       title: 'Skola Kompas — Materi & Latihan Soal Sosiologi Kelas XI',

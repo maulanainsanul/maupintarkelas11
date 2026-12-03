@@ -12,7 +12,7 @@ export const binggrisLanjutSubject: Subject = {
   bookRef:
     'Rida Afrilyasanti & Anik Muslikah Indriastuti — Bahasa Inggris Tingkat Lanjut SMA/MA Kelas XI (Edisi Revisi Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mata pelajaran pilihan peminatan IPS/Humaniora berdasarkan buku resmi Bahasa Inggris Tingkat Lanjut Kelas XI: menganalisis Legend & Folklore Nusantara, Fantasy Stories (Narrative Complex Past & Reporting Verbs), serta Analytical & Hortatory Exposition dengan soal dan audio standar en-US.',
+    'Mata pelajaran pilihan peminatan IPS/Humaniora berdasarkan buku resmi Bahasa Inggris Tingkat Lanjut Kelas XI: menganalisis Legend & Folklore Nusantara, Fantasy Stories, serta Analytical Exposition, Hortatory Exposition & Discussion Text (Pros/Cons) dengan audio standar en-US.',
   chapters: [
     {
       id: 'binglanjut-bab-1',
@@ -20,7 +20,7 @@ export const binggrisLanjutSubject: Subject = {
       title: 'Unit 1: Legend — Exploring Cultural Heritage & Narrative Structure',
       illustrationId: 'binglanjut-legend',
       summary:
-        'Unit 1 explores Nusantara legends through Orientation–Complication–Resolution–Coda, Simple Past, action/saying verbs, adverbial time clauses, and moral inference.',
+        'Unit 1 explores Nusantara legends through Orientation–Complication–Resolution–Coda, Simple Past, action/saying/thinking verbs, adverbial time clauses, and moral inference.',
       readingPassage: {
         title: 'Excerpt: "The Legend of the Holy Stone" (Textbook Unit 1)',
         source: 'Bahasa Inggris Tingkat Lanjut Kelas XI (Rida Afrilyasanti & Anik M. Indriastuti)',
@@ -29,46 +29,63 @@ export const binggrisLanjutSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Master Table Unit 1: Legend Structure, Purpose & Reading Comprehension',
-          headers: ['Concept', 'Core Meaning (1 Breath)', 'Key Elements / Clues', 'Sample / Exam Tip'],
+          title: 'Master Table Unit 1: Legend Structure, Purpose & Comprehension',
+          headers: ['Concept', 'Meaning, Structure & Features', 'Sample / Exam Tip'],
           rows: [
-            ['Social Function of Legend', 'Traditional story explaining origins & moral lessons.', 'Cultural hero, sacred object, origin of places.', 'The Legend of Holy Stone (Papua) & Sura-Baya (Jatim).'],
-            ['Generic Structure', 'Orientation -> Complication -> Resolution -> Coda.', 'Setting/Who -> Crisis -> Outcome -> Moral.', '"Long ago..." = Orientation; crisis = Complication.'],
-            ['Explicit vs Implicit Info', 'Explicit = stated directly; Implicit = inferred.', 'Character motives, traits, universal moral.', 'Infer greed caused conflict among villagers.'],
-            ['Adverbial Time Clauses', 'Dependent clauses linking events chronologically.', 'when, while, before, after, as soon as, until.', 'As soon as they touched the stone, it glowed warmly.'],
+            [
+              'Social Function &\nGeneric Structure of Legend',
+              'Social Function:\nEntertains readers while explaining cultural origins and moral lessons.\nStructure:\n1. Orientation (who, when, where)\n2. Complication (rising crisis & conflict)\n3. Resolution (problem solved, happy or tragic)\n4. Coda (explicit moral message)',
+              'Sample:\nThe Legend of the Holy Stone (Papua) & Sura-Baya (Jatim).',
+            ],
+            [
+              'Explicit vs Implicit Info &\nAdverbial Time Clauses',
+              'Difference:\n1. Explicit: facts stated directly in text\n2. Implicit: inferred character motives or moral values\nTime Connectors:\nwhen, while, before, after, as soon as, until',
+              'Sample:\n"As soon as they touched the stone, it glowed warmly."',
+            ],
           ],
         },
         {
-          title: 'Grammar Matrix Unit 1: Legend Tenses, Verbs & Irregular V2 List',
-          headers: ['Language Feature', 'Grammar Function', 'High-Frequency Exam Words', 'Sample Usage'],
+          title: 'Grammar Matrix Unit 1: Past Tenses, Action/Saying Verbs & Irregular V2',
+          headers: ['Language Feature', 'Usage & High-Frequency Forms', 'Sample Sentence'],
           rows: [
-            ['Simple Past (V2)', 'Completed past narrative actions', 'lived, dropped, found, protected', 'The shepherd discovered a warm glowing stone.'],
-            ['Irregular Verbs V1 -> V2', 'Frequently tested past tense forms', 'teach->taught, seek->sought, forbid->forbade, sink->sank', 'The elders forbade villagers from fighting.'],
-            ['Action Verbs', 'Physical movements driving the plot', 'hunted, climbed, escaped, gathered', 'They climbed the mossy hill before dusk.'],
-            ['Saying & Thinking Verbs', 'Dialogue delivery & internal thoughts', 'warned, whispered, realized, believed', 'He realized that greed destroys harmony.'],
+            [
+              'Simple Past &\nIrregular Verbs (V2)',
+              'Function:\nCompleted actions in past narratives.\nIrregular Traps:\n1. teach -> taught | seek -> sought\n2. forbid -> forbade | sink -> sank\n3. choose -> chose | keep -> kept',
+              'Sample:\n"The elders forbade villagers from fighting greedily."',
+            ],
+            [
+              'Action, Saying &\nThinking Verbs',
+              'Difference:\n1. Action Verbs: physical movements (hunted, climbed, escaped)\n2. Saying Verbs: dialogue tags (warned, whispered, replied)\n3. Thinking Verbs: internal realization (realized, believed, regretted)',
+              'Sample:\n"He realized that greed destroys harmony."',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Four Stages of Legend Text',
-          detail: 'Orientation (who/when/where) -> Complication (rising crisis) -> Resolution (solution) -> Coda (optional moral message).',
+          detail:
+            'Structure:\n1. Orientation: introduces characters, time, and setting\n2. Complication: triggers conflict or greed\n3. Resolution: resolves the crisis\n4. Coda: optional moral takeaway',
         },
         {
-          heading: 'Past Tense & Irregular Verbs',
-          detail: 'Master V2 forms common in legends: teach-taught, seek-sought, forbid-forbade, sink-sank, choose-chose.',
+          heading: 'Simple Past & Irregular V2 Verbs',
+          detail:
+            'High-Frequency V2:\n1. teach -> taught | seek -> sought\n2. forbid -> forbade | sink -> sank\n3. choose -> chose | hide -> hid',
         },
         {
           heading: 'Action, Saying & Thinking Verbs',
-          detail: 'Action verbs show plot steps; saying verbs mark speech ("warned"); thinking verbs reveal motives ("regretted").',
+          detail:
+            'Differences:\n1. Action: physical events ("climbed, gathered")\n2. Saying: direct/indirect speech ("warned")\n3. Thinking: mental state ("realized")',
         },
         {
           heading: 'Adverbial Time Clauses',
-          detail: 'Connect events cleanly with "when, while, before, after, as soon as, until".',
+          detail:
+            'Time Connectors:\nLink chronological events cleanly with "when, while, before, after, as soon as, until".',
         },
         {
           heading: 'Moral & Implicit Inference',
-          detail: 'Compare character motives across the Complication to infer implied lessons accurately.',
+          detail:
+            'Strategy:\nCompare character motives during Complication against final Resolution to infer implicit moral lessons.',
         },
       ],
       companionNotes: [
@@ -106,45 +123,72 @@ export const binggrisLanjutSubject: Subject = {
       visualTables: [
         {
           title: 'Master Table Unit 2: Fairy Tale, Fantasy & Descriptive Modifiers',
-          headers: ['Concept', 'Core Meaning (1 Breath)', 'Key Pattern / Indicators', 'Sample Phrase / Clause'],
+          headers: ['Concept', 'Meaning, Features & Patterns', 'Sample Phrase / Clause'],
           rows: [
-            ['Fairy Tale & Fantasy', 'Magical non-realistic fiction with heroic quests.', 'Enchanted realms, supernatural items, moral growth.', 'A floating library guarded by wise stone owls.'],
-            ['Expanded Noun Phrase', 'Packed noun description for vivid imagery.', 'Determiner + Opinion/Size/Age/Material + Noun.', 'an ancient silver pocket watch.'],
-            ['Adverbs (Time/Place/Manner)', 'Clarifies when, where, and how actions occur.', 'Time (midnight), Place (beside the tower), Manner (-ly).', 'The watch chimed softly before midnight.'],
-            ['Adjective Clause -> Phrase', 'Shortens relative clauses for concise style.', 'Omit who/which + be (or use V-ing / V3 participle).', '"the guard who stood" -> "the guard standing...".'],
+            [
+              'Fairy Tale vs\nFantasy Story',
+              'Features:\n1. Enchanted worlds, magical objects, and supernatural helpers\n2. Heroic quest showing character growth\n3. Sensory imagery (visual, auditory, tactile)',
+              'Sample:\n"A floating library guarded by wise stone owls."',
+            ],
+            [
+              'Expanded Noun Phrase &\nAdverbs (Manner/Place/Time)',
+              'Noun Phrase Order:\nDeterminer + Opinion + Size + Age + Material + Noun\nAdverb Order:\nManner (-ly) -> Place -> Time',
+              'NP: "an ancient silver pocket watch"\nAdverbs: "chimed softly beside the tower before midnight"',
+            ],
+            [
+              'Adjective Clauses &\nClause Reduction',
+              'Pronouns:\nwho (subject person), whom (object person), whose (possession), which/that (things)\nReduction Rule:\nDrop "who/which + be" or turn active verb into V-ing participle.',
+              'Full: "the guard who stood beside the gate"\nReduced: "the guard standing beside the gate"',
+            ],
           ],
         },
         {
           title: 'Grammar Matrix Unit 2: Past Continuous vs Simple Past & Reported Speech',
-          headers: ['Sentence Type', 'Exact Transformation Rule', 'Direct / Prompt', 'Correct Target Form'],
+          headers: ['Sentence Type', 'Exact Transformation Rule', 'Correct Target Form'],
           rows: [
-            ['Past Background vs Event', 'While + was/were + V-ing, S + V2', 'Cross bridge (ongoing) + chime (sudden)', 'While she was crossing, the watch chimed.'],
-            ['Reported Statement', 'Shift tense back (V1->V2, will->would)', 'She said, "I see a golden key."', 'She said that she saw a golden key.'],
-            ['Reported Modal / Future', 'can->could, will->would, may->might', 'He whispered, "We will return safely."', 'He whispered that they would return safely.'],
-            ['Reported Command/Warning', 'reporting verb + Object + (not) to + V1', '"Do not open the gate," he warned her.', 'He warned her not to open the gate.'],
+            [
+              'Past Continuous vs\nSimple Past',
+              'Formula:\nWhile + S + was/were + V-ing (ongoing background), S + V2 (sudden interruption)',
+              'Correct:\n"While she was crossing, the watch chimed."',
+            ],
+            [
+              'Reported Statement &\nModals Backshift',
+              'Rules:\n1. Present (V1) -> Past (V2)\n2. can -> could | will -> would | may -> might\n3. Simple Past -> Past Perfect (had + V3)',
+              'Direct: "I see a golden key."\nReported: She said that she saw a golden key.',
+            ],
+            [
+              'Reported Command /\nNegative Warning',
+              'Formula:\nS + told / warned + Object + (not) to + V1\nTrap:\nPlace "not" BEFORE "to + V1".',
+              'Direct: "Do not open the gate," he warned her.\nReported: He warned her not to open the gate.',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Fairy Tale & Fantasy Traits',
-          detail: 'Feature enchanted settings, magical helpers/objects, internal character growth, and sensory imagery (visual, auditory, tactile).',
+          heading: 'Fairy Tale & Fantasy Characteristics',
+          detail:
+            'Characteristics:\n1. Enchanted settings and magical helpers/artifacts\n2. Clear moral contrast and hero’s inner growth\n3. Rich visual, auditory, and tactile imagery',
         },
         {
           heading: 'Past Continuous vs Simple Past',
-          detail: '"While + was/were + V-ing" shows an ongoing background action; Simple Past (V2) expresses the interrupting event.',
+          detail:
+            'Difference:\n1. "While + was/were + V-ing": ongoing background action\n2. Simple Past (V2): sudden event interrupting the background',
         },
         {
           heading: 'Direct to Indirect Speech',
-          detail: 'Backshift tenses one step back (present -> past, will -> would) and convert negative orders to "warned/told + Object + not to + V1".',
+          detail:
+            'Rules:\n1. Backshift tenses one step (V1->V2, will->would, can->could)\n2. Convert negative orders into "warned/told + Object + not to + V1"',
         },
         {
           heading: 'Adjective Clauses & Reduction',
-          detail: 'Use "who, whom, whose, which, where" to modify nouns; reduce active clauses by dropping pronoun + be into V-ing ("standing beside the gate").',
+          detail:
+            'Rules:\n1. Use who/whom/whose/which/where properly\n2. Reduce active clauses by dropping relative pronoun + be into V-ing ("standing beside...")',
         },
         {
-          heading: 'Adverbs of Time, Place & Manner',
-          detail: 'Combine manner ("softly"), place ("inside her satchel"), and time ("before midnight") smoothly to build atmosphere.',
+          heading: 'Adverbs of Manner, Place & Time',
+          detail:
+            'Standard Sequence:\nPlace Manner first ("softly"), then Place ("beside the tower"), then Time ("before midnight").',
         },
       ],
       companionNotes: [
@@ -169,10 +213,10 @@ export const binggrisLanjutSubject: Subject = {
     {
       id: 'binglanjut-bab-3',
       number: 3,
-      title: 'Unit 3: Analytical & Hortatory Exposition — Critical Arguments & Civic Voice',
+      title: 'Unit 3: Analytical, Hortatory Exposition & Discussion Text',
       illustrationId: 'binglanjut-exposition',
       summary:
-        'Unit 3 contrasts Analytical vs Hortatory Exposition using PEEL paragraphs, concession markers (although/despite), passive modals, nominalization, and civic voice.',
+        'Unit 3 contrasts Analytical Exposition, Hortatory Exposition, and Discussion Text (Pros vs Cons) using PEEL paragraphs, concession markers, passive modals, and nominalization.',
       readingPassage: {
         title: 'Excerpt: "Restoring Coastal Mangroves Around the Brantas Estuary"',
         source: 'Sidoarjo Environmental Literacy Module — English Grade XI Advanced',
@@ -181,46 +225,63 @@ export const binggrisLanjutSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Master Table Unit 3: Analytical vs Hortatory, PEEL & Nominalization',
-          headers: ['Concept', 'Core Meaning (1 Breath)', 'Structure / Mechanism', 'Exam Clue / Sample'],
+          title: 'Master Table Unit 3: Analytical vs Hortatory vs Discussion Text & PEEL',
+          headers: ['Text Type / Method', 'Meaning, Structure & Differences', 'Exam Clue / Sample'],
           rows: [
-            ['Analytical Exposition', 'Argues an issue is true or important.', 'Thesis -> Arguments -> Reiteration (restatement).', 'Ends with "is crucial / essential" (no "should").'],
-            ['Hortatory Exposition', 'Urges readers to do/avoid an action.', 'Thesis -> Arguments -> Recommendation.', 'Ends with "should / ought to / must".'],
-            ['PEEL Argument Method', 'Four-step academic paragraph structure.', 'Point -> Evidence -> Explanation -> Link.', 'Supports claims with data before linking to thesis.'],
-            ['Nominalization', 'Turns verbs/adjectives into abstract nouns.', 'erode->erosion; conserve->conservation.', 'Creates formal, objective academic tone.'],
+            [
+              'Analytical vs Hortatory\nvs Discussion Text',
+              'Differences:\n1. Analytical Exposition: Thesis -> Arguments -> Reiteration (persuades importance)\n2. Hortatory Exposition: Thesis -> Arguments -> Recommendation (urges action via should/must)\n3. Discussion Text: Issue -> Arguments For (Pros) -> Arguments Against (Cons) -> Conclusion/Recommendation (balances two sides)',
+              'Clue:\nDiscussion always weighs BOTH pros and cons objectively.',
+            ],
+            [
+              'PEEL Argument &\nNominalization',
+              'PEEL Steps:\n1. Point (topic claim)\n2. Evidence (facts/statistics)\n3. Explanation (how evidence proves claim)\n4. Link (connects back to thesis)\nNominalization:\nTurns verbs/adjectives into nouns (erode -> erosion; conserve -> conservation).',
+              'Effect:\nNominalization builds formal academic tone.',
+            ],
           ],
         },
         {
           title: 'Grammar Matrix Unit 3: Concession, Cause-Effect & Passive Modality',
-          headers: ['Grammar Item', 'Syntactic Rule', 'Key Difference', 'Academic Sample'],
+          headers: ['Grammar Item', 'Exact Rule & Difference', 'Academic Sample'],
           rows: [
-            ['Although / Even though', 'Followed by full Clause (S + V)', 'Concession linking two finite clauses', 'Although coastal waves are strong, mangroves absorb them.'],
-            ['Despite / In spite of', 'Followed by Noun Phrase / V-ing', 'No finite verb after connector', 'Despite strong coastal waves, mangroves thrive.'],
-            ['Passive Modal', 'Modal (must/should/can) + be + V3', 'Focuses objectively on policy action', 'Wetland habitats must be preserved strictly.'],
-            ['Modality Strength', 'must/ought to (strong) vs may/could (tentative)', 'Matches urgency of Recommendation', 'Schools ought to plant coastal mangroves yearly.'],
+            [
+              'Although / Even though vs\nDespite / In spite of',
+              'Difference:\n1. Although / Even though + Full Clause (S + V)\n2. Despite / In spite of + Noun Phrase or V-ing (no finite verb)',
+              'Although waves are strong, mangroves absorb them.\nDespite strong waves, mangroves thrive.',
+            ],
+            [
+              'Passive Modal &\nModality Strength',
+              'Formula:\nModal (must/should/can/may) + be + V3\nStrength Scale:\n1. Strong urgency: must, ought to, have to\n2. Tentative: may, might, could',
+              'Sample:\n"Wetland habitats must be preserved strictly."',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Analytical vs Hortatory Ending',
-          detail: 'Analytical closes with Reiteration (restates importance); Hortatory closes with Recommendation (urges action via should/ought to).',
+          heading: 'Analytical vs Hortatory vs Discussion',
+          detail:
+            'Differences:\n1. Analytical: closes with Reiteration (restatement)\n2. Hortatory: closes with Recommendation (should/ought to)\n3. Discussion: presents Issue + Arguments For (Pros) + Arguments Against (Cons) + Balanced Conclusion',
         },
         {
           heading: 'PEEL Paragraph Design',
-          detail: 'Build persuasive paragraphs via Point (claim), Evidence (data), Explanation (reasoning), and Link (back to thesis).',
+          detail:
+            'Four Steps:\n1. Point (main claim)\n2. Evidence (fact/data)\n3. Explanation (reasoning)\n4. Link (connect back to thesis)',
         },
         {
           heading: 'Although vs Despite',
-          detail: '"Although / Even though" require Subject + Verb; "Despite / In spite of" require Noun Phrase or Gerund (V-ing).',
+          detail:
+            'Rule:\n1. "Although / Even though" + Subject + Verb\n2. "Despite / In spite of" + Noun Phrase or Gerund (V-ing)',
         },
         {
-          heading: 'Passive Voice & Modality',
-          detail: 'Use "modal + be + V3" for formal policy proposals and calibrate urgency ("must/ought to" vs "may/could").',
+          heading: 'Passive Modals & Modality',
+          detail:
+            'Usage:\n1. Passive policy form: modal + be + V3\n2. Calibrate tone: "must/ought to" (urgent) vs "may/could" (tentative)',
         },
         {
-          heading: 'Nominalization & Bias Check',
-          detail: 'Nominalization ("conserve" -> "conservation") raises formality while checking whether conclusions match empirical evidence.',
+          heading: 'Nominalization & Evidence Check',
+          detail:
+            'Skill:\nConvert actions into abstract nouns ("conserve" -> "conservation") and verify that conclusions strictly match empirical evidence.',
         },
       ],
       companionNotes: [
@@ -240,7 +301,7 @@ export const binggrisLanjutSubject: Subject = {
         },
       ],
       goldenRuleTitle: 'Unit 3 Golden Rule',
-      goldenRuleText: 'Analytical = Reiteration | Hortatory = Recommendation (should/ought to) | Although + S+V; Despite + NP/V-ing.',
+      goldenRuleText: 'Analytical = Reiteration | Hortatory = Recommendation | Discussion = Issue + Pros + Cons + Conclusion | Despite + NP.',
     },
   ],
   quickReviewPoints: [
@@ -248,17 +309,17 @@ export const binggrisLanjutSubject: Subject = {
     'Irregular Past V2 traps: teach->taught, seek->sought, forbid->forbade, sink->sank.',
     'Past Continuous (was/were + V-ing) = ongoing background action; Simple Past (V2) = interrupting event.',
     'Adjective Clauses (who/whom/whose/which) can be reduced cleanly; Reported Warnings use "verb + Obj + (not) to + V1".',
-    'Analytical ends with Reiteration; Hortatory ends with Recommendation (should/ought to/must) using PEEL paragraphs.',
+    'Analytical ends with Reiteration; Hortatory ends with Recommendation; Discussion weighs Issue + Arguments For (Pros) & Against (Cons).',
     'Although / Even though + Clause (S+V) | Despite / In spite of + Noun Phrase / Gerund (V-ing).',
   ],
   coreRules: [
     { title: 'Past Interruption', formula: 'While + S + was/were + V-ing, S + V2 (Simple Past)' },
     { title: 'Reported Imperative', formula: '"Don\'t + V1" -> S + warned/told + Obj + not to + V1' },
-    { title: 'Exposition Closing', formula: 'Analytical -> Reiteration | Hortatory -> Recommendation (Should)' },
+    { title: 'Exposition & Discussion', formula: 'Analytical: Reiteration | Hortatory: Should | Discussion: Pros vs Cons' },
     { title: 'Concession Connectors', formula: 'Although + Clause (S+V) | Despite / In spite of + NP / V-ing' },
   ],
   sasTips: [
-    'Read the closing paragraph first: "is essential/crucial" = Analytical Reiteration; "should/ought to" = Hortatory Recommendation.',
+    'Read the closing paragraph first: "is essential/crucial" = Analytical; "should/ought to" = Hortatory; balanced Pros/Cons = Discussion.',
     'Check what follows the blank: Subject+Verb -> "although/because"; Noun Phrase -> "despite/because of".',
     'For legend moral inference, focus on how character choices in Complication lead to the Resolution.',
     'In Reported Speech, verify tense backshift AND correct placement of "not to" before V1.',
@@ -267,7 +328,7 @@ export const binggrisLanjutSubject: Subject = {
     {
       title: 'Bahasa Inggris Tingkat Lanjut untuk SMA/MA Kelas XI (Edisi Revisi)',
       publisher: 'Pusat Perbukuan Kemendikdasmen RI (SIBI)',
-      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) karya Rida Afrilyasanti & Anik Muslikah Indriastuti mencakup Unit Legend, Fantasy, dan Exposition.',
+      description: 'Buku siswa resmi Edisi Revisi (TA 2026–2027) karya Rida Afrilyasanti & Anik Muslikah Indriastuti mencakup Unit Legend, Fantasy, Exposition, dan Discussion.',
       url: 'https://buku.kemendikdasmen.go.id',
     },
     {
@@ -277,16 +338,16 @@ export const binggrisLanjutSubject: Subject = {
       url: 'https://pusbuk.kemendikdasmen.go.id',
     },
     {
-      title: 'Rumah Pendidikan Kemendikdasmen — Ruang Murid Fase F',
-      publisher: 'Kemendikdasmen RI',
-      description: 'Media pembelajaran resmi dan latihan bacaan authentic texts untuk jenjang SMA Jurusan IPS.',
-      url: 'https://rumah.pendidikan.go.id',
-    },
-    {
       title: 'BBC Learning English — Grammar & Vocabulary Reference',
       publisher: 'BBC World Service',
       description: 'Referensi terpercaya latihan reading comprehension, narrative tenses, relative clauses, dan academic connectors.',
       url: 'https://www.bbc.co.uk/learningenglish',
+    },
+    {
+      title: 'Zenius & Ruangguru — English Advanced Fase F Reference',
+      publisher: 'Zenius Education & Ruangguru Indonesia',
+      description: 'Materi pendamping discussion text, analytical/hortatory exposition, serta reported speech untuk SAS.',
+      url: 'https://www.zenius.net',
     },
   ],
   questions: [

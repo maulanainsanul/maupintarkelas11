@@ -1,4 +1,5 @@
 import type { QuestionTable } from '../types';
+import { StructuredText } from './StructuredText';
 
 interface QuestionTableGraphicProps {
   table: QuestionTable;
@@ -41,16 +42,19 @@ export function QuestionTableGraphic({
                 key={rIdx}
                 className={rIdx % 2 === 0 ? 'bg-[#ffffff]' : 'bg-[#eae4d6]'}
               >
-                {row.map((cell, cIdx) => (
-                  <td
-                    key={cIdx}
-                    className={`px-3 py-2 border-b border-r border-[#b8ae97] last:border-r-0 text-[#181a1f] ${
-                      cIdx === 0 ? 'font-semibold' : 'font-normal'
-                    } ${/^[Rp0-9.,%+\-/: ]+$/.test(cell.trim()) ? 'font-mono tabular-nums' : ''}`}
-                  >
-                    {cell}
-                  </td>
-                ))}
+                {row.map((cell, cIdx) => {
+                  const isNumeric = /^[Rp0-9.,%+\-/: ]+$/.test(cell.trim());
+                  return (
+                    <td
+                      key={cIdx}
+                      className={`px-3 py-2 border-b border-r border-[#b8ae97] last:border-r-0 text-[#181a1f] align-top ${
+                        cIdx === 0 ? 'font-semibold' : 'font-normal'
+                      } ${isNumeric ? 'font-mono tabular-nums' : ''}`}
+                    >
+                      {isNumeric ? cell : <StructuredText text={cell} compact={compact} />}
+                    </td>
+                  );
+                })}
               </tr>
             ))}
           </tbody>

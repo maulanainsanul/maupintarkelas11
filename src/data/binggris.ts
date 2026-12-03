@@ -11,15 +11,15 @@ export const binggrisSubject: Subject = {
   accentHex: '#1f4896',
   bookRef: 'Puji Astuti, dkk. — Bahasa Inggris: English for Change SMA/MA Kelas XI (Kemendikdasmen · TA 2026–2027)',
   description:
-    'Mempelajari Digital Literacies and My Identities (Analytical Exposition & Digital Etiquette), Love Your Environment (Descriptive/Procedural & Eco-awareness), serta Healthy Life for a Healthy Future (Hortatory Exposition). Seluruh soal dan audio berbahasa Inggris (en-US) dengan pembahasan bahasa Indonesia.',
+    'Mempelajari Digital Literacies and My Identities (Analytical Exposition, Social Media Captions & Opinion/Agreeing-Disagreeing), Love Your Environment (Descriptive/Procedural, Passive Voice & Comparison), serta Healthy Life for a Healthy Future (Hortatory Exposition, Conditionals & Invitation).',
   chapters: [
     {
       id: 'binggris-bab-1',
       number: 1,
-      title: 'Digital Literacies and My Identities (Analytical Exposition)',
+      title: 'Digital Literacies and My Identities (Analytical Exposition & Captions)',
       illustrationId: 'binggris-digital-literacy',
       summary:
-        'Unit 1 integrates Analytical Exposition essays, digital footprint etiquette, Subject Questions, Transitional Words, and polite opinion/offer expressions.',
+        'Unit 1 integrates Analytical Exposition essays, digital footprint etiquette, social media captions, Subject Questions, Transitional Words, and polite opinion expressions.',
       readingPassage: {
         title: 'Unit 1 Excerpt: "Why Digital Etiquette Matters for High School Students"',
         source: 'Adapted from English for Change Grade XI (Puji Astuti, dkk.)',
@@ -28,46 +28,73 @@ export const binggrisSubject: Subject = {
       },
       visualTables: [
         {
-          title: 'Master Table Unit 1: Analytical Exposition & Digital Literacy',
-          headers: ['Concept', 'Core Meaning (1 Breath)', 'Structure / Rule', 'Exam Clue / Sample'],
+          title: 'Master Table Unit 1: Analytical Exposition, Captions & Digital Literacy',
+          headers: ['Concept', 'Meaning, Structure & Differences', 'Exam Clue / Sample'],
           rows: [
-            ['Analytical Exposition', 'Essay persuading readers an issue is important.', 'Thesis -> Arguments -> Reiteration (restatement).', 'Ends with "In conclusion / Therefore" without "should".'],
-            ['Hortatory Exposition (Compare)', 'Essay persuading readers to act/not act.', 'Thesis -> Arguments -> Recommendation.', 'Ends with modal "should / ought to / must".'],
-            ['Digital Footprint & Netiquette', 'Permanent online trace & polite online conduct.', 'Verify news (fact-check), use 2FA, respect copyright.', 'Check official portals before reposting school rumors.'],
-            ['Agreeing & Disagreeing', 'Expressing opinions politely in discussion.', 'Agree: "I couldn’t agree more"; Disagree: "I see your point, however..."', 'Avoid rude remarks when debating digital ethics.'],
+            [
+              'Analytical Exposition vs\nHortatory Exposition',
+              'Difference:\n1. Analytical Exposition: persuades readers an issue is important\n   Structure:\n   - Thesis (writer stance)\n   - Arguments (reasons + facts)\n   - Reiteration (restatement without command)\n2. Hortatory Exposition: persuades readers to take action\n   Structure:\n   - Thesis -> Arguments -> Recommendation (uses should/must)',
+              'Clue:\nAnalytical ends with "In conclusion / Therefore" without "should".',
+            ],
+            [
+              'Digital Footprint, Netiquette &\nSocial Media Captions',
+              'Meaning:\nPermanent trace of online actions and polite digital conduct.\nCaption Types (Functional Text):\n1. Identification (who/what)\n2. Cutline (who + action + context)\n3. Quote / Group Identification / Expanded caption',
+              'Sample:\nVerify news before reposting; activate 2FA; credit image owners.',
+            ],
+            [
+              'Expressing Opinions,\nAgreeing & Disagreeing',
+              'Patterns:\n1. Giving Opinion: "In my view..." / "I strongly believe..."\n2. Agreeing: "I couldn’t agree more" / "That’s a valid point"\n3. Polite Disagreeing: "I see your point, however..." / "I respectfully disagree"',
+              'Clue:\nAlways keep disagreements polite and evidence-based.',
+            ],
           ],
         },
         {
-          title: 'Grammar Matrix Unit 1: Subject Questions, Transitional Words & Suggestions',
-          headers: ['Grammar Item', 'Formula / Pattern', 'Key Function', 'Sample Sentence'],
+          title: 'Grammar Matrix Unit 1: Subject Questions, Connectors, Suggestions & Offers',
+          headers: ['Grammar Item', 'Formula / Pattern', 'Sample Sentence'],
           rows: [
-            ['Subject Questions', 'Who / What + Verb (NO do/does/did)', 'Asks who/what performs the action', 'Who manages the school privacy campaign?'],
-            ['Transitional Sequence Words', 'Firstly, Secondly, Moreover, Furthermore, In conclusion', 'Connects logical arguments in sequence', 'Firstly, check the URL; moreover, verify the author.'],
-            ['Suggestions', 'Why don’t you + V1? / How about + V-ing? / had better + V1', 'Giving practical advice politely', 'How about enabling two-factor authentication?'],
-            ['Offers', 'Would you like me to + V1? / Shall I + V1?', 'Offering help + polite acceptance/refusal', 'Shall I help you verify that news source?'],
+            [
+              'Subject Questions',
+              'Pattern:\nWho / What + Main Verb (+ Object)?\nRule:\nDo NOT insert auxiliary "do / does / did" when Who/What is the subject.',
+              'Correct:\n"Who manages the school privacy campaign?"',
+            ],
+            [
+              'Transitional Sequence &\nCausal Words',
+              'Types:\n1. Sequence: Firstly, Secondly, Moreover, Furthermore, In addition\n2. Conclusion: Therefore, Consequently, In conclusion',
+              'Correct:\n"Firstly, check the URL; moreover, verify the author."',
+            ],
+            [
+              'Suggestions &\nOffers',
+              'Patterns:\n1. Suggestions: Why don’t you + V1? / How about + V-ing? / S + had better + V1\n2. Offers: Would you like me to + V1? / Shall I + V1?',
+              'Suggestion: "How about enabling 2FA?"\nOffer: "Shall I check that link?"',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Analytical Exposition Structure',
-          detail: 'Thesis (writer stance) -> Arguments (reasons + evidence) -> Reiteration (restating thesis without giving commands).',
+          detail:
+            'Structure:\n1. Thesis: introduces topic and writer’s position\n2. Arguments: logical reasons backed by data\n3. Reiteration: restates thesis without giving direct commands',
         },
         {
           heading: 'Subject Questions Rule',
-          detail: 'When "Who" or "What" is the subject, place the conjugated verb directly after it without auxiliary "do/does/did".',
+          detail:
+            'Rule:\n1. Ask who/what performs the action using "Who / What + conjugated Verb"\n2. Never add "do/does/did" in affirmative subject questions',
         },
         {
           heading: 'Transitional & Causal Markers',
-          detail: 'Use "firstly, moreover, in addition" to order points and "therefore, because, consequently" to show reasoning.',
+          detail:
+            'Usage:\n1. Ordering points: firstly, moreover, furthermore\n2. Stating result: therefore, because, consequently, in conclusion',
         },
         {
-          heading: 'Digital Identity Safety',
-          detail: 'Never post personal IDs publicly, activate 2FA, cite sources properly, and avoid cyberbullying.',
+          heading: 'Digital Safety & Captions',
+          detail:
+            'Key Practices:\n1. Protect personal IDs, enable 2FA, and avoid cyberbullying\n2. Write clear captions explaining photo context, credit, and purpose',
         },
         {
-          heading: 'Expressing Opinions & Offers',
-          detail: 'State views via "From my perspective..." and soften disagreement using "I respect your view, yet...".',
+          heading: 'Opinions, Offers & Polite Disagreement',
+          detail:
+            'Expressions:\n1. Opinion: "From my perspective..."\n2. Agreement: "I completely agree"\n3. Soft Disagreement: "I understand your view, yet..."',
         },
       ],
       companionNotes: [
@@ -105,45 +132,67 @@ export const binggrisSubject: Subject = {
       visualTables: [
         {
           title: 'Master Table Unit 2: Descriptive, Procedure & 3R Eco-Actions',
-          headers: ['Text / Concept', 'Core Meaning (1 Breath)', 'Structure / Features', 'Exam Clue / Sample'],
+          headers: ['Text / Concept', 'Meaning, Structure & Features', 'Exam Clue / Sample'],
           rows: [
-            ['Descriptive Text', 'Describes a specific place, object, or issue.', 'Identification -> Description (Simple Present + adjectives).', 'Portrays polluted riverbanks or green Adiwiyata yard.'],
-            ['Procedure Text', 'Shows step-by-step actions to achieve a goal.', 'Goal -> Materials/Tools -> Steps (Imperative V1 + sequence).', '"How to Make Organic Compost": First, wash; next, mix.'],
-            ['3R Principle', 'Reduce (cut use), Reuse (use again), Recycle (reprocess).', 'Practical waste hierarchy for schools and homes.', 'Making eco-bricks from wrappers = Recycle/Reuse.'],
-            ['Expanded Noun Phrase', 'Modifier(s) + Head Noun describing details.', 'Opinion/Size/Condition/Material + Noun.', '"clean dry plastic bottles" / "biodegradable kitchen waste".'],
+            [
+              'Descriptive Text vs\nProcedure Text',
+              'Difference:\n1. Descriptive Text: describes a specific place or issue\n   Structure: Identification -> Description (Simple Present + adjectives)\n2. Procedure Text: explains step-by-step instructions\n   Structure: Goal -> Materials/Tools -> Steps (Imperative V1 + sequence)',
+              'Sample:\nDescriptive: Adiwiyata green schoolyard.\nProcedure: "First, wash; next, press wrappers tightly."',
+            ],
+            [
+              '3R Principle &\nExpanded Noun Phrase',
+              '3R Waste Hierarchy:\n1. Reduce: cut down single-use plastic\n2. Reuse: use items again\n3. Recycle: reprocess waste into new items\nNoun Phrase Order:\nOpinion / Size / Condition / Material + Head Noun',
+              'Sample NP:\n"clean dry plastic bottles"\n"biodegradable kitchen waste"',
+            ],
           ],
         },
         {
           title: 'Grammar Matrix Unit 2: Cause-Effect, Passive Voice & Comparison',
-          headers: ['Grammar Feature', 'Exact Formula', 'Key Trap to Watch', 'Correct Example'],
+          headers: ['Grammar Feature', 'Exact Formula & Usage Rule', 'Correct Example'],
           rows: [
-            ['Because vs Because of', 'because + Clause (S+V) | because of / due to + Noun Phrase', 'Never put Verb phrase directly after "due to"', 'Floods happen because people litter / due to plastic litter.'],
-            ['Simple Present Passive', 'S + am/is/are + V3 (+ by Agent)', 'Use V3 past participle, not V1', 'Organic waste is sorted by students every Friday.'],
-            ['Simple Past & Modal Passive', 'S + was/were + V3 | S + should/must + be + V3', 'Always insert "be" after modal', 'Plastic bottles must be rinsed before pressing.'],
-            ['Degrees of Comparison', 'Adj-er / more + Adj (Comp) | Adj-est / most + Adj (Super)', 'One-syllable uses -er/-est; long adjectives more/most', 'Glass jars are cleaner and more durable than thin bags.'],
+            [
+              'Because vs\nBecause of / Due to',
+              'Difference:\n1. because + Complete Clause (S + V)\n2. because of / due to + Noun Phrase (no finite verb)',
+              'Correct:\n"Floods happen because people litter."\n"Floods happen due to plastic litter."',
+            ],
+            [
+              'Passive Voice\n(Present, Past & Modal)',
+              'Formulas:\n1. Present Passive: S + am/is/are + V3\n2. Past Passive: S + was/were + V3\n3. Modal Passive: S + should/must + be + V3',
+              'Correct:\n"Organic waste is sorted by students."\n"Bottles must be rinsed before pressing."',
+            ],
+            [
+              'Degrees of Comparison',
+              'Formulas:\n1. Positive: as + Adj + as\n2. Comparative: Adj-er / more + Adj + than\n3. Superlative: the + Adj-est / the most + Adj',
+              'Correct:\n"Glass jars are cleaner and more durable than thin bags."',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
-          heading: 'Descriptive vs Procedure',
-          detail: 'Descriptive describes qualities (Identification-Description); Procedure guides actions (Goal-Materials-Steps with imperative verbs).',
+          heading: 'Descriptive vs Procedure Text',
+          detail:
+            'Difference:\n1. Descriptive: Identification -> Description (portraits & sensory adjectives)\n2. Procedure: Goal -> Materials -> Steps (imperative verbs V1)',
         },
         {
           heading: 'Imperatives & Sequence Words',
-          detail: 'Start steps with base verb V1 ("Separate, press, seal") ordered by "first, next, then, finally".',
+          detail:
+            'Pattern:\n1. Begin procedural steps with base verb V1 ("Separate, press, seal")\n2. Link order with "first, next, then, after that, finally"',
         },
         {
           heading: 'Because vs Because of / Due to',
-          detail: '"Because" takes a complete clause (S+V); "because of" and "due to" take a Noun Phrase.',
+          detail:
+            'Rule:\n1. Use "because" before a full clause (Subject + Verb)\n2. Use "because of" or "due to" before a Noun Phrase',
         },
         {
-          heading: 'Passive Voice Rules',
-          detail: 'Present Passive = am/is/are + V3; Past Passive = was/were + V3; Modal Passive = modal + be + V3.',
+          heading: 'Passive Voice Patterns',
+          detail:
+            'Formulas:\n1. Simple Present: am/is/are + V3\n2. Simple Past: was/were + V3\n3. Modal: modal (must/should/can) + be + V3',
         },
         {
           heading: 'Degrees of Comparison',
-          detail: 'Compare two impacts with "-er / more ... than", and peak level with "the -est / the most ...".',
+          detail:
+            'Rules:\n1. Short adjectives (1 syllable): "-er / -est" (cleaner, cleanest)\n2. Long adjectives (2+ syllables): "more / most" (more durable)',
         },
       ],
       companionNotes: [
@@ -181,45 +230,67 @@ export const binggrisSubject: Subject = {
       visualTables: [
         {
           title: 'Master Table Unit 3: Hortatory Exposition & Healthy Life Terms',
-          headers: ['Concept / Term', 'Core Meaning (1 Breath)', 'Markers / Elements', 'Exam Clue / Sample'],
+          headers: ['Concept / Term', 'Meaning, Structure & Features', 'Exam Clue / Sample'],
           rows: [
-            ['Hortatory Exposition', 'Persuades readers to take or avoid an action.', 'Thesis -> Arguments -> Recommendation.', 'Final paragraph uses "should / ought to / must".'],
-            ['Balanced Diet & Hydration', 'Proportionate nutrients + adequate water daily.', 'Carbs, protein, fiber, vitamins, low sugar.', 'Eating whole foods prevents afternoon fatigue.'],
-            ['Sedentary Lifestyle', 'Routine with too much sitting and low activity.', 'Long screen time, lack of daily exercise.', 'Needs regular stretching and active breaks.'],
-            ['Sleep Hygiene & Mental Well-being', 'Healthy sleep habits + balanced emotional state.', 'Adequate sleep (7–9 hrs), screen-free bedtime.', 'Switching off phones early improves mood & focus.'],
+            [
+              'Hortatory Exposition',
+              'Meaning:\nText persuading readers to do or avoid something.\nStructure:\n1. Thesis (issue & stance)\n2. Arguments (reasons + facts)\n3. Recommendation (call to action)',
+              'Clue:\nFinal paragraph uses "should / ought to / had better / must".',
+            ],
+            [
+              'Health Literacy Vocabulary',
+              'Key Terms:\n1. Balanced Diet: right carbs, protein, fiber, vitamins\n2. Sedentary Lifestyle: prolonged sitting with little exercise\n3. Sleep Hygiene: screen-free rest (7–9 hours)\n4. Hydration & Mental Well-being: adequate water + stress management',
+              'Sample:\nSwitching off phones before sleep improves classroom focus.',
+            ],
           ],
         },
         {
           title: 'Grammar Matrix Unit 3: Conditionals (Type 1 & 2) & Formal Invitation',
-          headers: ['Structure', 'Exact Formula / Parts', 'Meaning / Usage', 'Sample Sentence / Layout'],
+          headers: ['Structure', 'Exact Formula & Parts', 'Sample Sentence / Layout'],
           rows: [
-            ['Conditional Type 1', 'If + S + V1(s/es), S + will/can/should + V1', 'Real possible future result', 'If teens sleep well, they will focus better.'],
-            ['Conditional Type 2', 'If + S + V2 / were, S + would/could + V1', 'Unreal present / polite advice', 'If students slept earlier, they would feel fresher.'],
-            ['Modals of Advice', 'S + should / ought to / had better + V1', 'Signal for Hortatory Recommendation', 'We had better limit sugary bottled drinks.'],
-            ['Formal Invitation', 'Invitee -> Body (Occasion, Day/Date, Time, Venue) -> RSVP -> Inviter', 'Polite official event request', '"You are cordially invited to Health Seminar (RSVP: 081...)"'],
+            [
+              'Conditional Type 1\n(Real Future)',
+              'Formula:\nIf + S + V1(s/es), S + will / can / should + V1\nRule:\nNever put "will" inside the "if" clause.',
+              'Sample:\n"If teens sleep well, they will focus better."',
+            ],
+            [
+              'Conditional Type 2\n(Unreal Present)',
+              'Formula:\nIf + S + V2 / were, S + would / could + V1\nNote:\nUse "were" for all subjects in formal standard English.',
+              'Sample:\n"If students slept earlier, they would feel fresher."',
+            ],
+            [
+              'Modals of Advice &\nFormal Invitation',
+              'Advice Pattern:\nS + should / ought to / had better + V1\nFormal Invitation Parts:\n1. Invitee -> 2. Body (Occasion, Day/Date, Time, Venue) -> 3. RSVP -> 4. Inviter',
+              'Invitation Clue:\nRSVP = Répondez s’il vous plaît (confirmation of attendance).',
+            ],
           ],
         },
       ],
       numberedPoints: [
         {
           heading: 'Hortatory Exposition Purpose',
-          detail: 'Membujuk pembaca bertindak lewat urutan Thesis -> Arguments -> Recommendation (memakai should, ought to, had better, must).',
+          detail:
+            'Structure:\n1. Thesis -> 2. Arguments -> 3. Recommendation\nLanguage Clue:\nUses advice modals ("should", "ought to", "had better", "must") in the closing paragraph.',
         },
         {
           heading: 'Conditional Type 1 (Real Future)',
-          detail: 'If-clause memakai Present Simple (jangan pakai "will" setelah "if"); main clause memakai will/can + V1.',
+          detail:
+            'Formula:\nIf + Present Simple (V1/s/es), Subject + will/can + V1.\nUsage:\nExpresses realistic cause and future result.',
         },
         {
           heading: 'Conditional Type 2 (Unreal Present)',
-          detail: 'If-clause memakai Past Simple (V2 atau "were" untuk semua subjek); main clause memakai would/could + V1.',
+          detail:
+            'Formula:\nIf + Past Simple (V2 / were), Subject + would/could + V1.\nUsage:\nExpresses imaginary present situations or polite advice.',
         },
         {
-          heading: 'Health Literacy Vocabulary',
-          detail: 'Pahami arti "sedentary lifestyle", "balanced diet", "adequate sleep", "hydration", dan "mental well-being".',
+          heading: 'Health Literacy Terms',
+          detail:
+            'Key Vocabulary:\n1. Sedentary lifestyle (too much sitting)\n2. Balanced diet (nutritious proportions)\n3. Adequate sleep & hydration\n4. Mental well-being',
         },
         {
-          heading: 'Formal Invitation Parts',
-          detail: 'Wajib memuat Invitee (penerima), Occasion (acara), Day/Date, Time, Venue, RSVP (konfirmasi), dan Inviter (pengundang).',
+          heading: 'Formal Invitation Components',
+          detail:
+            'Required Elements:\n1. Invitee (receiver)\n2. Occasion, Day/Date, Time, Venue\n3. RSVP contact\n4. Inviter (host)',
         },
       ],
       companionNotes: [
@@ -282,9 +353,9 @@ export const binggrisSubject: Subject = {
       url: 'https://www.bbc.co.uk/learningenglish',
     },
     {
-      title: 'Brain Academy — Kisi-Kisi & Contoh Soal SAS Bahasa Inggris XI',
-      publisher: 'Brain Academy (Ruangguru)',
-      description: 'Artikel pembahasan soal teks Analytical/Hortatory Exposition, Passive Voice, dan Suggestions.',
+      title: 'Brain Academy & Zenius — Kisi-Kisi SAS Bahasa Inggris XI',
+      publisher: 'Brain Academy (Ruangguru) & Zenius',
+      description: 'Artikel pembahasan soal teks Analytical/Hortatory Exposition, Passive Voice, Captions, dan Suggestions.',
       url: 'https://www.brainacademy.id',
     },
   ],
